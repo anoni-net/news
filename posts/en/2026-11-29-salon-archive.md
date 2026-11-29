@@ -2,7 +2,7 @@
 title: Salon's closure and its 250,000 articles in the Wayback Machine
 short_title: Salon's closure and the Wayback Machine
 description: The US online magazine Salon announced on 5 November that it is ceasing publication. The Internet Archive has launched Salon Explorer, an experimental interface for finding nearly three decades of Salon's pages in the Wayback Machine by writer and year. Readers can also save the stories they care about while they are still online, either to the Wayback Machine or on their own computers.
-date: 2026-11-29T00:05:00+08:00
+date: 2026-11-29T09:56:00+08:00
 slug: salon-archive
 categories: [press]
 regions: [US]

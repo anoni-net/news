@@ -1,7 +1,7 @@
 ---
 title: Salon 停刊與 Wayback Machine 裡的 25 萬篇文章
 description: 美國網路媒體 Salon 11 月 5 日宣布停刊，Internet Archive 用 Wayback Machine 近三十年的存檔，推出可以依作者與年份查找的實驗性介面 Salon Explorer。讀者在意的報導，也可以趁還在線上時自行送存或存在自己手上。
-date: 2026-11-29T00:05:00+08:00
+date: 2026-11-29T09:56:00+08:00
 slug: salon-archive
 categories: [press]
 regions: [US]
