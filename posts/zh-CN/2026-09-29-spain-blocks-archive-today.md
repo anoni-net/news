@@ -1,7 +1,7 @@
 ---
 title: 西班牙对 archive.today 的行政封锁
 description: 西班牙文化部的知识产权委员会以行政决定封锁网页存档服务 archive.today 与它的镜像域名，没有经过法院，OONI 的测量也看得到异常。
-date: 2026-09-29T07:05:00+08:00
+date: {created: 2026-09-29T07:05:00+08:00, updated: 2026-11-29T09:55:00+08:00}
 slug: spain-blocks-archive-today
 categories:
   - censorship
@@ -48,7 +48,7 @@ OONI 的测量结果也出现变化。9 月 1 日到 27 日，西班牙对 archi
 
 archive.today 存下网页的快照，让人在原页面被删除或修改之后，仍然可以读到当时的内容。西班牙封锁了整个域名，存在上面的所有快照在多数运营商的网络上都无法打开。程序是行政决定加上运营商的协议，不需要法院介入，范围又扩及镜像域名。
 
-OONI 6 月到 9 月的测量显示，中国大陆早就连不上这类存档服务，archive.ph 的 308 次测量有 273 次异常。GreatFire 也记录 web.archive.org 从 2016 年起在中国大陆持续被封锁。在印度尼西亚，archive.is 有 155 次测量被 OONI 确认为封锁。
+OONI 6 月到 9 月的测量显示，中国大陆早就连不上这类存档服务，archive.ph 的 308 次测量有 273 次异常。GreatFire 从 2012 年 4 月起就记录到 web.archive.org 在中国大陆受到干扰。在印度尼西亚，archive.is 有 155 次测量被 OONI 确认为封锁。
 
 在境内需要保存网页证据的人，与其依赖公开的存档服务，不如把证据存在自己手上。开源的浏览器扩展 SingleFile（AGPL-3.0 授权，9 月 24 日发布新版）可以把整页存成一个 HTML 文件，支持 Chrome、Firefox、Edge 与 Safari。界面有简体中文，安装之后在要保存的页面点击工具栏上的按钮即可。身在境外的人可以另外存到 Wayback Machine，多留一份公开的快照。
 
