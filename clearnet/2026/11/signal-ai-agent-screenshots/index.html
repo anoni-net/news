@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Signal 對作業系統 AI 助理的截圖封鎖與限制 | anoni.net 新聞導讀</title>
+<meta name="description" content="Signal 在 iOS 與 Android 版限制作業系統內建的 AI 助理擷取對話，Mac 版沒有這項保護，Mac 使用者要自行在 Siri 設定排除 Signal。">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://anoni.net/news/2026/11/signal-ai-agent-screenshots/">
+<link rel="alternate" hreflang="zh-Hant" href="https://anoni.net/news/2026/11/signal-ai-agent-screenshots/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anoni.net/news/zh-cn/2026/11/signal-ai-agent-screenshots/">
+<link rel="alternate" hreflang="en" href="https://anoni.net/news/en/2026/11/signal-ai-agent-screenshots/">
+<link rel="alternate" hreflang="x-default" href="https://anoni.net/news/2026/11/signal-ai-agent-screenshots/">
+<meta http-equiv="onion-location" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/11/signal-ai-agent-screenshots/">
+<link rel="stylesheet" href="/news/css/news.css?v=00cad8f024">
+<link rel="stylesheet" href="/news/css/fonts-tc.css?v=0b3799e314">
+<link rel="icon" href="/news/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="anoni.net 新聞導讀" href="https://anoni.net/news/feed.xml">
+<meta property="og:site_name" content="anoni.net 新聞導讀">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Signal 對作業系統 AI 助理的截圖封鎖與限制">
+<meta property="og:description" content="Signal 在 iOS 與 Android 版限制作業系統內建的 AI 助理擷取對話，Mac 版沒有這項保護，Mac 使用者要自行在 Siri 設定排除 Signal。">
+<meta property="og:url" content="https://anoni.net/news/2026/11/signal-ai-agent-screenshots/">
+<meta property="og:image" content="https://assets.anoni.net/news/og/2026/11/signal-ai-agent-screenshots-zh-tw-70f05d8d.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Signal 對作業系統 AI 助理的截圖封鎖與限制">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="Signal 對作業系統 AI 助理的截圖封鎖與限制">
+<meta property="article:published_time" content="2026-11-30T00:00:00+08:00">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Signal 對作業系統 AI 助理的截圖封鎖與限制",
+  "description": "Signal 在 iOS 與 Android 版限制作業系統內建的 AI 助理擷取對話，Mac 版沒有這項保護，Mac 使用者要自行在 Siri 設定排除 Signal。到 11 月 29 日，Siri AI 不支援中文，Gemini 自動讀取畫面的螢幕情境限用英文。對話另一端的人開了這些功能時，自己的訊息一樣可能被讀取。",
+  "datePublished": "2026-11-30T00:00:00+08:00",
+  "url": "https://anoni.net/news/2026/11/signal-ai-agent-screenshots/",
+  "mainEntityOfPage": "https://anoni.net/news/2026/11/signal-ai-agent-screenshots/",
+  "image": "https://assets.anoni.net/news/og/2026/11/signal-ai-agent-screenshots-zh-tw-70f05d8d.png",
+  "inLanguage": "zh-Hant",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "anoni.net",
+      "url": "https://anoni.net/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://anoni.net/news/logo-512.png",
+        "width": 512,
+        "height": 512
+      }
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "anoni.net",
+    "url": "https://anoni.net/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://anoni.net/news/logo-512.png",
+      "width": 512,
+      "height": 512
+    }
+  },
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Signal is Serious About Protecting Your Privacy",
+      "url": "https://signal.org/blog/protecting-your-privacy/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "By Default, Signal Doesn't Recall",
+      "url": "https://signal.org/blog/signal-doesnt-recall/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Add 'Block Siri AI' setting to Settings > Privacy",
+      "url": "https://github.com/signalapp/Signal-iOS/commit/9256c9583"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "AssistantScreenSecurityObserver.kt",
+      "url": "https://github.com/signalapp/Signal-Android/blob/main/app/src/main/java/org/thoughtcrime/securesms/components/AssistantScreenSecurityObserver.kt"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Signal Moves to Block AI Agents",
+      "url": "https://www.eff.org/deeplinks/2026/11/signal-now-blocks-ai-agents"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Victory! You Can Now Exclude Apps from Siri AI",
+      "url": "https://www.eff.org/deeplinks/2026/10/victory-you-can-now-exclude-apps-siri-ai"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "About iOS 27 Updates",
+      "url": "https://support.apple.com/en-us/149076"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "How to get Siri AI",
+      "url": "https://support.apple.com/en-us/127893"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Use screen actions to chat with the Gemini mobile app",
+      "url": "https://support.google.com/gemini/answer/15850607?hl=en"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Signal blocks screenshots by Apple, Google operating systems to protect data from AI agents",
+      "url": "https://therecord.media/signal-no-screenshots-by-apple-google-operating-systems"
+    }
+  ],
+  "articleSection": "加密與通訊"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "新聞導讀",
+      "item": "https://anoni.net/news/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "加密與通訊",
+      "item": "https://anoni.net/news/category/encryption/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Signal 對作業系統 AI 助理的截圖封鎖與限制"
+    }
+  ]
+}
+</script>
+<script defer src="/news/js/read-aloud.js?v=e0dabe595f" data-anoni="read-aloud"></script>
+<script data-anoni="before-send">
+(function () {
+  // 網址只留這四個 utm_ 參數，其餘 query 與 # 之後的片段一律拿掉
+  var UTM = ["utm_source", "utm_medium", "utm_campaign", "utm_content"];
+  // 允許的點擊事件與各欄位的值，來自 build.py 的 ANALYTICS_EVENTS
+  var EVENTS = {"home-story-click": {"section": ["featured", "timeline"]}, "listen-click": {}, "next-read-click": {"block": ["tools", "thread", "category", "pager"]}, "source-click": {}, "subscribe-click": {"channel": ["rss", "newsletter", "bluesky"], "where": ["masthead", "article", "footer"]}};
+
+  function scrubUrl(url) {
+    if (typeof url !== "string" || !url) return url;
+    var hash = url.indexOf("#");
+    if (hash >= 0) url = url.slice(0, hash);
+    var q = url.indexOf("?");
+    if (q < 0) return url;
+    var kept = [];
+    var parts = url.slice(q + 1).split("&");
+    for (var i = 0; i < parts.length; i++) {
+      if (UTM.indexOf(parts[i].split("=")[0]) >= 0 && parts[i].length <= 64) kept.push(parts[i]);
+    }
+    return kept.length ? url.slice(0, q) + "?" + kept.join("&") : url.slice(0, q);
+  }
+
+  // 螢幕尺寸捨去到百位，判斷裝置類別夠用，又不留精確的指紋
+  function coarseScreen(screen) {
+    if (typeof screen !== "string") return screen;
+    var m = screen.match(/^(\d+)x(\d+)$/);
+    if (!m) return screen;
+    var floor100 = function (n) { return Math.max(100, Math.floor(n / 100) * 100); };
+    return floor100(+m[1]) + "x" + floor100(+m[2]);
+  }
+
+  // 事件的欄位要剛好是清單上的那幾個，值也要在清單裡，否則整筆不送
+  function scrubData(name, data) {
+    var spec = EVENTS[name];
+    var out = {};
+    var count = 0;
+    if (data && typeof data === "object") {
+      for (var extra in data) {
+        if (Object.prototype.hasOwnProperty.call(data, extra) && !Object.prototype.hasOwnProperty.call(spec, extra)) return null;
+      }
+    }
+    for (var key in spec) {
+      if (!Object.prototype.hasOwnProperty.call(spec, key)) continue;
+      if (!data || spec[key].indexOf(data[key]) < 0) return null;
+      out[key] = data[key];
+      count++;
+    }
+    return count ? out : undefined;
+  }
+
+  window.anoniBeforeSend = function (type, payload) {
+    // data-do-not-track 只看舊的 doNotTrack，Global Privacy Control 在這裡一併尊重
+    if (window.navigator && window.navigator.globalPrivacyControl === true) return null;
+    if (type !== "event" || !payload || typeof payload !== "object") return null;
+    var out = {};
+    for (var key in payload) {
+      if (Object.prototype.hasOwnProperty.call(payload, key)) out[key] = payload[key];
+    }
+    out.url = scrubUrl(out.url);
+    out.referrer = scrubUrl(out.referrer);
+    out.screen = coarseScreen(out.screen);
+    if (typeof out.name === "string") {
+      if (!Object.prototype.hasOwnProperty.call(EVENTS, out.name)) return null;
+      var data = scrubData(out.name, out.data);
+      if (data === null) return null;
+      if (data) out.data = data; else delete out.data;
+    } else {
+      // 頁面瀏覽不該帶 data 與 name
+      delete out.data;
+      delete out.name;
+    }
+    return out;
+  };
+
+  // 點擊事件：帶 data-anoni-event 的連結被點時呼叫 umami.track()，不擋換頁。
+  // Umami 送出時帶 keepalive，換頁之後請求照樣完成。DNT、網域限制與上面的過濾都在 track() 裡生效
+  var PREFIX = "data-anoni-event";
+  document.addEventListener("click", function (e) {
+    var el = e.target && e.target.closest ? e.target.closest("[" + PREFIX + "]") : null;
+    if (!el || !window.umami || typeof window.umami.track !== "function") return;
+    var data = {};
+    for (var i = 0; i < el.attributes.length; i++) {
+      var attr = el.attributes[i];
+      if (attr.name.indexOf(PREFIX + "-") === 0) data[attr.name.slice(PREFIX.length + 1)] = attr.value;
+    }
+    try {
+      window.umami.track(el.getAttribute(PREFIX), data);
+    } catch (err) {
+      // 統計壞掉不該影響連結
+    }
+  }, true);
+})();
+</script>
+<script defer src="https://aa.anoni.net/script.js" data-website-id="3790f14b-870c-4c29-83eb-dbb2977c65a9" data-domains="anoni.net" data-before-send="anoniBeforeSend" data-do-not-track="true"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__home" href="/news/"><img class="site-header__logo" src="/news/logo-wordmark-white.svg?v=debd9394d0" alt="anoni.net" width="116" height="28"> <span class="site-header__product">新聞導讀</span></a>
+  </div>
+</header>
+<main class="story-wrap">
+<article class="story" data-print-label="出自 anoni.net 新聞導讀：" data-print-url="https://anoni.net/news/2026/11/signal-ai-agent-screenshots/">
+  <header class="story__head">
+    <p class="story__date"><a class="cat cat--encryption" href="/news/category/encryption/">加密與通訊</a>
+ <span aria-hidden="true">·</span> <time datetime="2026-11-30T00:00:00+08:00">2026 年 11 月 30 日 星期一</time></p>
+    <h1 class="story__title">Signal 對作業系統 AI 助理的截圖封鎖與限制</h1>
+    <p class="story__dek">Signal 在 iOS 與 Android 版限制作業系統內建的 AI 助理擷取對話，Mac 版沒有這項保護，Mac 使用者要自行在 Siri 設定排除 Signal。到 11 月 29 日，Siri AI 不支援中文，Gemini 自動讀取畫面的螢幕情境限用英文。對話另一端的人開了這些功能時，自己的訊息一樣可能被讀取。</p>
+    <p class="story__byline">
+      <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/news/assets/favicons/signal.org-c81c8229.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/github.com-90043607.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/github.com-90043607.png" width="16" height="16" alt="" decoding="async"></span> <span>整理 10 篇原文，來自 Signal、Signal-iOS（GitHub）、Signal-Android（GitHub） 等 7 個出處</span></a></span>
+      <span>導讀：anoni.net 社群</span>
+    </p>
+<nav class="story__langs" role="navigation" aria-label="其他語言"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.87,15.07L10.33,12.56L10.36,12.53C12.1,10.59 13.34,8.36 14.07,6H17V4H10V2H8V4H1V6H12.17C11.5,7.92 10.44,9.75 9,11.35C8.07,10.32 7.3,9.19 6.69,8H4.69C5.42,9.63 6.42,11.17 7.67,12.56L2.58,17.58L4,19L9,14L12.11,17.11L12.87,15.07M18.5,10H16.5L12,22H14L15.12,19H19.87L21,22H23L18.5,10M15.88,17L17.5,12.67L19.12,17H15.88Z" /></svg> 其他語言：<a href="/news/zh-cn/2026/11/signal-ai-agent-screenshots/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>、<a href="/news/en/2026/11/signal-ai-agent-screenshots/" hreflang="en" lang="en">English</a></nav>
+    <aside class="listen" data-read-aloud hidden>
+      <div class="listen__bar">
+        <button type="button" class="listen__button" data-listen-play data-state="idle" data-label-idle="朗讀這篇" data-label-playing="暫停" data-label-paused="繼續朗讀" data-anoni-event="listen-click"><span class="listen__play"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z" /></svg></span><span class="listen__pause"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14,19H18V5H14M6,19H10V5H6V19Z" /></svg></span> <span data-label>朗讀這篇</span></button>
+        <button type="button" class="listen__toggle" data-listen-toggle aria-expanded="false" aria-controls="listen-panel"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 13C6.14 13 4.59 14.28 4.14 16H2V18H4.14C4.59 19.72 6.14 21 8 21S11.41 19.72 11.86 18H22V16H11.86C11.41 14.28 9.86 13 8 13M8 19C6.9 19 6 18.1 6 17C6 15.9 6.9 15 8 15S10 15.9 10 17C10 18.1 9.1 19 8 19M19.86 6C19.41 4.28 17.86 3 16 3S12.59 4.28 12.14 6H2V8H12.14C12.59 9.72 14.14 11 16 11S19.41 9.72 19.86 8H22V6H19.86M16 9C14.9 9 14 8.1 14 7C14 5.9 14.9 5 16 5S18 5.9 18 7C18 8.1 17.1 9 16 9Z" /></svg> <span>調整</span></button>
+      </div>
+      <div class="listen__panel" id="listen-panel" hidden>
+        <div class="listen__options">
+          <label class="listen__field" data-voice-field hidden><span>語音</span> <select class="listen__select" data-voice data-group-tw="華語（台灣）" data-group-cn="華語（中國）" data-group-zh="華語" data-group-yue="粵語"></select></label>
+          <label class="listen__field"><span>速度</span> <select class="listen__select" data-rate><option value="0.8">0.8 倍</option><option value="1" selected>1 倍</option><option value="1.25">1.25 倍</option><option value="1.5">1.5 倍</option></select></label>
+        </div>
+        <p class="listen__note">用這台裝置內建的語音朗讀，文章不會傳到其他伺服器。選擇的語音與速度只存在這個瀏覽器裡。<a href="/news/reading/#listening">朗讀的完整說明</a></p>
+      </div>
+    </aside>
+  </header>
+  <div class="story__body content">
+<p>Signal 宣布在 iPhone 與 Android 版限制作業系統內建的 AI 代理（能替使用者讀取畫面、操作 App 的 AI 助理）擷取對話，Mac 版沒有這項保護。到 11 月 29 日，Apple 的 Siri AI（iOS 27 推出的新版 Siri）不支援中文，Google 的 Gemini 自動讀取畫面的螢幕情境也限用英文。依 Signal 的部落格，資料被擷取之後受影響的是對話裡的所有人，包含另一端開了這些功能的人。</p>
+<p>作業系統的 AI 代理靠掃描螢幕取得資訊，Signal 11 月 20 日的部落格提到 Google 與 Apple 把 Gemini 與 Siri AI 這類代理功能深度整合進作業系統，Signal 的對話因此被擷取。依 Signal 的說法，擷取的內容會存進代理當下使用的本機資料庫或遠端伺服器，之後就不在 Signal 的控制範圍內。Signal 在 2025 年 5 月處理過類似的問題，當時在 Windows 11 預設開啟 Screen security（讓 Signal 畫面無法被截圖的設定），擋下 Microsoft Recall。</p>
+<p>iPhone 上的 Signal 在 iOS 27 直接擋下截圖，App 內與 App Switcher（切換 App 時顯示的縮圖畫面）都包括在內。設定叫 Block Siri AI（封鎖 Siri AI），位在 Signal 的隱私設定裡，名稱出自 Signal-iOS 的原始碼。想截圖的人可以關掉這項設定，電子前哨基金會（EFF）11 月 24 日的文章寫明它預設開啟。</p>
+<p>Android 版在偵測到 AI 助理要求讀取畫面時才自動打開 Screen security，之後 Signal 裡的畫面都不能截圖，直到使用者關掉。Signal 的部落格提到，在 Pixel 以外許多廠商的 Android 上，Signal 停用截圖之後就無法可靠地得知使用者試過截圖。直接停用截圖會讓截圖無聲失效、讓使用者困惑，所以 Signal 改成偵測 AI 助理。自動打開時會跳出提示讓使用者再關閉，Signal-Android 的原始碼寫明關閉之後 90 天內不會再提示。</p>
+<p>Signal 在部落格要求作業系統廠商提供開發者簡單、有文件的方式，讓 App 退出 AI 的讀取與處理。The Record 的報導寫到，Apple 沒有立即回應，Microsoft 與 Google 拒絕評論。</p>
+<h2 id="perspective">導讀觀點</h2>
+<p>端對端加密保護的是訊息在傳輸途中與伺服器上的內容，只有對話雙方的裝置能解開。訊息顯示在螢幕上時已經解密，作業系統能取得的畫面內容跟使用者看到的相同，所以內建的 AI 讀取畫面不需要破解任何加密。Signal 的部落格把這件事寫成作業系統的 AI 功能削弱了 Signal 獨立保證隱私的能力。</p>
+<p>擋下截圖無法涵蓋其他可能的途徑，例如 AI 代理可能透過檔案系統讀取裝置上已有的內容，Signal 在部落格裡也稱這次補救不完整。依 Signal 的說明，Mac 版沒有封鎖 Siri AI 是因為找不到可靠擋下截圖的 API（應用程式介面）。多數代理正是用截圖讀取 App 的資料，macOS 卻只對持續的螢幕錄製有防護。Signal 給 Mac 使用者的建議因此改從系統設定著手。</p>
+<p>群組裡有成員關掉保護、使用 Mac，或用的是無法偵測到 AI 助理的 Android 機型時，對話內容仍可能從那個人的裝置被 AI 讀取。Signal 的部落格提到，關掉保護可能讓自己與聯絡人的 Signal 內容都暴露給 AI 代理。</p>
+<p>作業系統的設定只跟開了 Siri AI 或 Gemini 螢幕情境的人有關，Signal 的設定則每個用 Signal 的人都該看一次。更新 App 之後，iPhone 使用者可以到 Signal 的隱私設定確認 Block Siri AI 是否開啟，Android 使用者看到提示時可以選擇保留 Screen security。Signal-Android 的原始碼顯示偵測到助理時打開的就是同一個 Screen security，所以不必等提示就能自行打開，代價是 Signal 裡無法截圖。</p>
+<p>Apple 這一側已有使用者能調整的設定，iOS 27.2 在「設定」的 Siri 加入 Excluded Apps（排除的 App 清單），可以選定不讓 Siri、搜尋與建議讀取的 App。macOS 27 的「系統設定」也有同一項，Signal 給 Mac 使用者的唯一建議就是把 Signal 加入清單，防止 Siri AI 主動讀取訊息內容。依 EFF 10 月的文章，排除 Signal 之後，連呼叫 Siri 詢問 Signal 畫面上的內容也無法取得回答。Signal 的 Block Siri AI 是讓 Signal 裡無法截圖，屬於另一種機制，iPhone 使用者可以兩項都開。</p>
+<p>Android 上用 Gemini 的人可以關閉自動讀取畫面的螢幕情境，位置在 Gemini 設定的 Screen context，分成 Use text from screen（使用畫面上的文字）與 Use screenshot（使用截圖）兩項。Google 的說明頁沒有依 App 個別設定的選項，EFF 10 月的文章也寫明沒有，到 11 月 29 日只能對所有 App 一起關閉。手動點「Ask about…」詢問畫面內容的功能不受這兩項影響。</p>
+  </div>
+<aside class="source-slip" id="sources" aria-labelledby="source-slip-heading">
+  <h2 class="source-slip__heading" id="source-slip-heading">原文（10 篇）</h2>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://signal.org/blog/protecting-your-privacy/" data-anoni-event="source-click"><img class="source-slip__icon" src="/news/assets/favicons/signal.org-c81c8229.png" width="16" height="16" alt="" loading="lazy" decoding="async">Signal is Serious About Protecting Your Privacy</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>Signal</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-11-20">2026 年 11 月 20 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://signal.org/blog/signal-doesnt-recall/" data-anoni-event="source-click"><img class="source-slip__icon" src="/news/assets/favicons/signal.org-c81c8229.png" width="16" height="16" alt="" loading="lazy" decoding="async">By Default, Signal Doesn&#39;t Recall</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>Signal</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2025-05-21">2025 年 5 月 21 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://github.com/signalapp/Signal-iOS/commit/9256c9583" data-anoni-event="source-click"><img class="source-slip__icon" src="/news/assets/favicons/github.com-90043607.png" width="16" height="16" alt="" loading="lazy" decoding="async">Add &#39;Block Siri AI&#39; setting to Settings &gt; Privacy</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>Signal-iOS（GitHub）</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-11-02">2026 年 11 月 2 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://github.com/signalapp/Signal-Android/blob/main/app/src/main/java/org/thoughtcrime/securesms/components/AssistantScreenSecurityObserver.kt" data-anoni-event="source-click"><img class="source-slip__icon" src="/news/assets/favicons/github.com-90043607.png" width="16" height="16" alt="" loading="lazy" decoding="async">AssistantScreenSecurityObserver.kt</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>Signal-Android（GitHub）</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.eff.org/deeplinks/2026/11/signal-now-blocks-ai-agents" data-anoni-event="source-click"><img class="source-slip__icon" src="/news/assets/favicons/eff.org-4545a257.png" width="16" height="16" alt="" loading="lazy" decoding="async">Signal Moves to Block AI Agents</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>EFF</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-11-24">2026 年 11 月 24 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.eff.org/deeplinks/2026/10/victory-you-can-now-exclude-apps-siri-ai" data-anoni-event="source-click"><img class="source-slip__icon" src="/news/assets/favicons/eff.org-4545a257.png" width="16" height="16" alt="" loading="lazy" decoding="async">Victory! You Can Now Exclude Apps from Siri AI</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>EFF</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-10-28">2026 年 10 月 28 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://support.apple.com/en-us/149076" data-anoni-event="source-click"><img class="source-slip__icon" src="/news/assets/favicons/support.apple.com-573bbc30.png" width="16" height="16" alt="" loading="lazy" decoding="async">About iOS 27 Updates</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>Apple</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://support.apple.com/en-us/127893" data-anoni-event="source-click"><img class="source-slip__icon" src="/news/assets/favicons/support.apple.com-573bbc30.png" width="16" height="16" alt="" loading="lazy" decoding="async">How to get Siri AI</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>Apple</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-11-12">2026 年 11 月 12 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://support.google.com/gemini/answer/15850607?hl=en" data-anoni-event="source-click"><img class="source-slip__icon" src="/news/assets/favicons/support.google.com-cb930f6f.png" width="16" height="16" alt="" loading="lazy" decoding="async">Use screen actions to chat with the Gemini mobile app</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>Google</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://therecord.media/signal-no-screenshots-by-apple-google-operating-systems" data-anoni-event="source-click"><img class="source-slip__icon" src="/news/assets/favicons/therecord.media-6dc9e82c.png" width="16" height="16" alt="" loading="lazy" decoding="async">Signal blocks screenshots by Apple, Google operating systems to protect data from AI agents</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>The Record</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-11-23">2026 年 11 月 23 日</time></dd></div>
+    </dl>
+  </div>
+</aside>
+</article>
+<nav class="thread" role="navigation" aria-labelledby="thread-heading">
+  <h2 class="thread__heading" id="thread-heading">同一事件的導讀</h2>
+  <ol class="thread__list">
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-09-27T03:21:00+08:00">2026 年 9 月 27 日</time>
+      <a class="thread__title" href="/news/2026/09/ios27-siri-ai-data-access/" data-anoni-event="next-read-click" data-anoni-event-block="thread">iOS 27 Siri AI 的資料存取設定</a>
+    </li>
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-11-03T00:00:00+08:00">2026 年 11 月 3 日</time>
+      <a class="thread__title" href="/news/2026/11/siri-ai-exclude-apps/" data-anoni-event="next-read-click" data-anoni-event-block="thread">iOS 27.2 的 Siri AI 排除 App 設定</a>
+    </li>
+    <li class="thread__item thread__item--current">
+      <time class="thread__date" datetime="2026-11-30T00:00:00+08:00">2026 年 11 月 30 日</time>
+      <span><span class="thread__title">Signal 對作業系統 AI 助理的截圖封鎖與限制</span> <span class="thread__here">本篇</span></span>
+    </li>
+  </ol>
+</nav>
+<nav class="related cat--encryption" role="navigation" aria-labelledby="related-heading">
+  <h2 class="thread__heading" id="related-heading">同分類的其他導讀</h2>
+  <p class="brief__category"><a class="cat cat--encryption" href="/news/category/encryption/">加密與通訊</a>
+</p>
+  <ol class="thread__list">
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-11-24T00:05:00+08:00">2026 年 11 月 24 日</time>
+      <a class="thread__title" href="/news/2026/11/uk-apple-encryption-order/" data-anoni-event="next-read-click" data-anoni-event-block="category">英國政府對 Apple 技術能力通知的保密主張與調查權力法庭判決</a>
+    </li>
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-11-18T00:00:00+08:00">2026 年 11 月 18 日</time>
+      <a class="thread__title" href="/news/2026/11/signal-verification-subpoena/" data-anoni-event="next-read-click" data-anoni-event-block="category">Signal 協定一對一對話的機器檢查證明與美國大陪審團傳票</a>
+    </li>
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-11-15T00:00:00+08:00">2026 年 11 月 15 日</time>
+      <a class="thread__title" href="/news/2026/11/lenovo-fingerprint-usb/" data-anoni-event="next-read-click" data-anoni-event-block="category">Lenovo 指紋隨身碟的未加密 SD 卡與加密宣稱的判斷方式</a>
+    </li>
+  </ol>
+  <p class="related__all"><a href="/news/category/encryption/" data-anoni-event="next-read-click" data-anoni-event-block="category">「加密與通訊」的全部 15 篇導讀</a></p>
+</nav>
+<p class="subscribe">想收到新的導讀：<a href="/news/subscribe/" data-anoni-event="subscribe-click" data-anoni-event-channel="rss" data-anoni-event-where="article"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.18,15.64A2.18,2.18 0 0,1 8.36,17.82C8.36,19 7.38,20 6.18,20C5,20 4,19 4,17.82A2.18,2.18 0 0,1 6.18,15.64M4,4.44A15.56,15.56 0 0,1 19.56,20H16.73A12.73,12.73 0 0,0 4,7.27V4.44M4,10.1A9.9,9.9 0 0,1 13.9,20H11.07A7.07,7.07 0 0,0 4,12.93V10.1Z" /></svg> <span>RSS</span></a>、<a href="https://form.anoni.net/s/cmc9ceju1000dlj017fiathzq" data-anoni-event="subscribe-click" data-anoni-event-channel="newsletter" data-anoni-event-where="article"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 6C22 4.9 21.1 4 20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6M20 6L12 11L4 6H20M20 18H4V8L12 13L20 8V18Z" /></svg> <span>訂閱電子報</span></a>、<a href="https://bsky.app/profile/news.anoni.net" data-anoni-event="subscribe-click" data-anoni-event-channel="bluesky" data-anoni-event-where="article"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg> <span>在 Bluesky 追蹤</span></a></p>
+<nav class="pager pager--story" aria-label="文章導覽">
+  <a class="pager__item pager__item--older" href="/news/2026/11/salon-archive/" data-anoni-event="next-read-click" data-anoni-event-block="pager"><span class="pager__label">較舊的一篇 <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z" /></svg></span> <span class="pager__title">Salon 停刊與 Wayback Machine 裡的 25 萬篇文章</span></a>
+  <a class="pager__all" href="/news/">所有文章</a>
+</nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="site-footer__links" aria-label="頁尾">
+      <a href="/news/subscribe/" data-anoni-event="subscribe-click" data-anoni-event-channel="rss" data-anoni-event-where="footer"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.18,15.64A2.18,2.18 0 0,1 8.36,17.82C8.36,19 7.38,20 6.18,20C5,20 4,19 4,17.82A2.18,2.18 0 0,1 6.18,15.64M4,4.44A15.56,15.56 0 0,1 19.56,20H16.73A12.73,12.73 0 0,0 4,7.27V4.44M4,10.1A9.9,9.9 0 0,1 13.9,20H11.07A7.07,7.07 0 0,0 4,12.93V10.1Z" /></svg> RSS</a>
+      <a href="https://form.anoni.net/s/cmc9ceju1000dlj017fiathzq" data-anoni-event="subscribe-click" data-anoni-event-channel="newsletter" data-anoni-event-where="footer"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 6C22 4.9 21.1 4 20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6M20 6L12 11L4 6H20M20 18H4V8L12 13L20 8V18Z" /></svg> 訂閱電子報</a>
+      <a href="https://bsky.app/profile/news.anoni.net" data-anoni-event="subscribe-click" data-anoni-event-channel="bluesky" data-anoni-event-where="footer"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg> 在 Bluesky 追蹤</a>
+      <a href="/news/history/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.5,8H12V13L16.28,15.54L17,14.33L13.5,12.25V8M13,3A9,9 0 0,0 4,12H1L4.96,16.03L9,12H6A7,7 0 0,1 13,5A7,7 0 0,1 20,12A7,7 0 0,1 13,19C11.07,19 9.32,18.21 8.06,16.94L6.64,18.36C8.27,20 10.5,21 13,21A9,9 0 0,0 22,12A9,9 0 0,0 13,3" /></svg> 導讀歷史</a>
+      <a href="/news/contribute/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14.06,9L15,9.94L5.92,19H5V18.08L14.06,9M17.66,3C17.41,3 17.15,3.1 16.96,3.29L15.13,5.12L18.88,8.87L20.71,7.04C21.1,6.65 21.1,6 20.71,5.63L18.37,3.29C18.17,3.09 17.92,3 17.66,3M14.06,6.19L3,17.25V21H6.75L17.81,9.94L14.06,6.19Z" /></svg> 投稿專欄</a>
+      <a href="/news/about/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M11,9H13V7H11M12,20C7.59,20 4,16.41 4,12C4,7.59 7.59,4 12,4C16.41,4 20,7.59 20,12C20,16.41 16.41,20 12,20M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M11,17H13V11H11V17Z" /></svg> 關於新聞導讀</a>
+      <a href="/news/reading/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M21,4H3A2,2 0 0,0 1,6V19A2,2 0 0,0 3,21H21A2,2 0 0,0 23,19V6A2,2 0 0,0 21,4M3,19V6H11V19H3M21,19H13V6H21V19M14,9.5H20V11H14V9.5M14,12H20V13.5H14V12M14,14.5H20V16H14V14.5Z" /></svg> 閱讀說明</a>
+      <a href="https://github.com/anoni-net/news/issues/new"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13,10H11V6H13V10M13,12H11V14H13V12M22,4V16A2,2 0 0,1 20,18H6L2,22V4A2,2 0 0,1 4,2H20A2,2 0 0,1 22,4M20,4H4V17.2L5.2,16H20V4Z" /></svg> 回報錯誤</a>
+      <a href="https://anoni.net/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 5.69L17 10.19V18H15V12H9V18H7V10.19L12 5.69M12 3L2 12H5V20H11V14H13V20H19V12H22" /></svg> anoni.net 首頁</a>
+      <a href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/11/signal-ai-agent-screenshots/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M11.9124 17.1581zM17.9817 1.14a8.419 8.419 0 00-4.4695 3.1196A21.4277 21.4277 0 0116.512 0a12.4187 12.4187 0 00-3.9996 4.3595l.64-2.5497a14.6284 14.6284 0 00-1.8998 5.3494l1.1198.48a33.1264 33.1264 0 015.6094-6.4993zm.82 13.0686c-.82-1.5199-2.9197-3.0097-5.1295-4.3896-.51-.3-.61-1.4098-.53-1.8898l-.5099-.24a6.3693 6.3693 0 00.16 2.3898c.24.75.9999 1.5998 1.5198 2.7997a18.158 18.158 0 01.72 2.9197 13.1686 13.1686 0 01-.54 6.1193 4.2595 4.2595 0 01-1.4298 1.9198l-.24.16c4.1595.13 8.829-4.6295 5.9793-9.789zm-5.3995 4.7894a6.6193 6.6193 0 00-.42-1.9997 12.4087 12.4087 0 00-.7498-1.4399 6.2293 6.2293 0 01-.16-2.0698 6.9992 6.9992 0 00.32 1.9398 11.0788 11.0788 0 01.6899 1.2999 8.999 8.999 0 01.5899 2.2697 10.4289 10.4289 0 01-.35 2.9997 5.1094 5.1094 0 01-.4 1 4.8495 4.8495 0 00.7-1.52 12.4187 12.4187 0 00.36-4.4794 11.6087 11.6087 0 00-.46-1.8898c-.44-1.2-1.0699-2.2298-1.1499-2.4698a16.2082 16.2082 0 01-.39-3.3596 14.3084 14.3084 0 00.44 3.1197c.08.24.8 1.3798 1.2999 2.5797a7.4692 7.4692 0 01.48 1.7298 10.7188 10.7188 0 01-.53 5.1594 3.9996 3.9996 0 01-.35.82 3.7196 3.7196 0 00.8-1.41 16.1382 16.1382 0 000-8.109c-.42-1.2799-1.4099-2.3998-1.6499-3.1697a7.6792 7.6792 0 01-.08-2.3897l-2.1497-1c.56 1.44.6599 2.5598.08 2.9998-2.2598 1.8698-5.9994 3.9995-5.9994 7.1092 0 3.3196 1.9998 6.9092 7.0492 7.1792a12.9986 12.9986 0 01-1.6998-.56 3.4496 3.4496 0 01-1.3098-.8998l-.13-.14A9.339 9.339 0 016.233 18.658a2.7097 2.7097 0 01-.08-1.5199 6.6793 6.6793 0 013.2797-3.9995 10.099 10.099 0 00.9999-.61c.4699-.29.7699-1.5298 1.0798-2.5297-.16.77-.34 2.2598-1.0599 2.8197-.29.22-.6099.43-.9299.64-1.2798.8798-2.5397 1.6998-3.1696 3.8095a2.8197 2.8197 0 00.08 1.3799 9.319 9.319 0 001.9498 3.5096s.13.13.13.16a2.9997 2.9997 0 001.9397 1.1499c-.29-.16-.5299-.35-.7399-.48a4.3595 4.3595 0 01-1.9998-3.5996 3.6996 3.6996 0 012.1798-3.3896 3.5796 3.5796 0 001.6798-2.3798 3.1197 3.1197 0 01-1.5898 2.4998 3.9996 3.9996 0 00-2.0998 3.1696 5.6594 5.6594 0 001.8898 3.3996 4.0796 4.0796 0 001.5898.72 2.8897 2.8897 0 01-.4799-.5 4.9995 4.9995 0 01-.45-.9999 2.9997 2.9997 0 01-.27-.9999 3.5996 3.5996 0 01.64-2.3697 2.8397 2.8397 0 00.9-1.3499 2.8697 2.8697 0 01-.72 1.5099 2.9997 2.9997 0 00-.56 2.2397 4.0596 4.0596 0 00.29.93 3.9996 3.9996 0 00.51.9998c.18.21.26.37.5499.48a6.4793 6.4793 0 00.49-2.3498 9.519 9.519 0 000-1.7598c-.13-.7999-.4-1.5998-.4-2.2397.12.5899.43 1.3798.61 2.2097a5.6294 5.6294 0 01.11 1.7298c0 .56-.08 1-.16 1.4899a1.9998 1.9998 0 01-.45.9299 3.2097 3.2097 0 001.1099-1.9998 7.8991 7.8991 0 00.32-2.3598z"/></svg> onion 版本</a>
+    </nav>
+<nav class="site-footer__langs" role="navigation" aria-label="頁尾的其他語言"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.87,15.07L10.33,12.56L10.36,12.53C12.1,10.59 13.34,8.36 14.07,6H17V4H10V2H8V4H1V6H12.17C11.5,7.92 10.44,9.75 9,11.35C8.07,10.32 7.3,9.19 6.69,8H4.69C5.42,9.63 6.42,11.17 7.67,12.56L2.58,17.58L4,19L9,14L12.11,17.11L12.87,15.07M18.5,10H16.5L12,22H14L15.12,19H19.87L21,22H23L18.5,10M15.88,17L17.5,12.67L19.12,17H15.88Z" /></svg> 其他語言：<a href="/news/zh-cn/2026/11/signal-ai-agent-screenshots/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>、<a href="/news/en/2026/11/signal-ai-agent-screenshots/" hreflang="en" lang="en">English</a></nav>
+    <p>文章以 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hant">CC-BY 4.0</a> 授權，引用的原文著作權屬於原作者。</p>
+    <p>本站以自架的 Umami 計算閱讀量與點擊，不使用 cookie，瀏覽器開啟「請勿追蹤」或 GPC 時不送出。onion 版本不載入。</p>
+  </div>
+</footer>
+</body>
+</html>
