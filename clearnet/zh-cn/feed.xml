@@ -6,7 +6,111 @@
 <atom:link href="https://anoni.net/news/zh-cn/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从科技与开源的角度，导读国际隐私、匿名网络与网络审查的新闻，每篇附上原文与导读观点。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 00:05:00 +0800</lastBuildDate>
+<item>
+<title>纽约与加州的社交平台年龄确认规则与数据保管</title>
+<link>https://anoni.net/news/zh-cn/2026/11/age-verification-id-data-ny-ca/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/11/age-verification-id-data-ny-ca</guid>
+<pubDate>Mon, 30 Nov 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>美国纽约与加州 2027 年 1 月起要求社交平台确认用户的年龄，没有确认年龄、或未成年且没有家长同意的账号，不提供依算法推荐的动态与深夜的通知。纽约的规则限制确认年龄时能收集与保存的数据，并要求以政府证件确认年龄的平台另外提供不必出示证件的方式。规则以位在两州的用户为对象。</description>
+<content:encoded>&lt;p&gt;整理 11 篇原文，来自 New York State Attorney General、Office of the Governor of California、EFF 等 9 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;美国纽约与加州从 2027 年 1 月起，社交平台要先确认用户已成年，才能提供依算法推荐的动态（平台替用户挑选内容、不断往下推送的首页）与深夜的通知。纽约州总检察长的新闻稿写到，这两项功能与未成年人的抑郁、焦虑、饮食与睡眠障碍有关，加州州长的新闻稿也把禁止对未满 16 岁的人提供成瘾功能列为保护未成年人的措施。加州的法律 1 月 1 日生效，纽约为 SAFE for Kids Act 制定的规则 1 月 25 日生效，两州以外的读者不在规则的范围内。&lt;/p&gt;
+&lt;p&gt;在纽约，未满 18 岁或没有确认年龄的用户只会看到自己关注或选择的账号、依固定顺序（例如时间排序）排列的内容，午夜到早上 6 点也不会收到通知。有家长同意时例外，没有同意的人也不会因此被挡在平台之外。加州的 SB 976 同样要求未满 18 岁的人取得家长同意，AB 1709 对未满 16 岁的人则是有家长同意也不提供。&lt;a href=&#34;https://anoni.net/news/zh-cn/2026/10/california-ab1856-open-source-exemption/&#34;&gt;AB 1043&lt;/a&gt; 是另一套机制，让操作系统把账号持有人填写的年龄范围提供给 App。&lt;/p&gt;
+&lt;p&gt;纽约的规则适用于用户至少两成时间花在算法动态上的平台。企业可以自选准确度达到规则标准、能保护用户数据的确认方式，总检察长的新闻稿举的例子有上传照片或视频，以及验证电子邮件或电话号码再比对其他信息。把政府证件列为确认方式的企业，要另外提供至少一种不必出示证件的方式。提供零知识证明（只证明已成年、不透露其他数据的密码学方法）的企业，以及依其他法律本来就要收集证件的企业，可以不另外提供这种方式。&lt;/p&gt;
+&lt;p&gt;企业确认年龄时能留下什么，纽约的规则也有限制。用来确认的数据只能收集最少量、不得挪作他用，用完要立即删除，或者去标识化之后才能继续使用。要保存五年的是跟账号连在一起的记录，内容有确认的日期、方式与结果，规则写明除此之外不要求保存其他可以识别个人的数据。平台委托外部的验证服务商时，受托的服务商同样受这些规定约束。&lt;/p&gt;
+&lt;p&gt;路易斯安那州的证件扫描服务商 IDScan 替租车公司、大麻药房这类实体柜台扫描证件，9 月传出云平台上的客户数据被窃。暗网上的销售者声称握有美国与加拿大超过 1.53 亿张驾照，KrebsOnSecurity 采访证件被卖的人之后，判断数据看来来自 IDScan。这起泄露跟社交平台的年龄确认是两件事，把两者连在一起的是 KrebsOnSecurity 的观察与它采访的隐私研究者。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
+&lt;p&gt;交出证件或照片之后，副本可能留在验证服务商手上。The Record 引述 KrebsOnSecurity 的作者，他在 IDScan 事件之后的两个月里找到二十几家常默认保存证件扫描件的身份验证服务商，委托验证的公司常要多付费才能停止。KrebsOnSecurity 采访的隐私研究者认为，以保护未成年人为由要求出示驾照的线上身份机制让敏感数据流向越来越多第三方服务商，监督却跟不上。两党的国会议员 11 月 23 日也写信给数家身份验证服务商，要求尽量少收集、分享与保存个人数据。&lt;/p&gt;
+&lt;p&gt;零知识证明让企业只收到已成年这个结果，不获取证件本身。欧盟的年龄验证方案采用这种做法，本站 9 月整理过&lt;a href=&#34;https://anoni.net/news/zh-cn/2026/09/eu-age-verification-blueprint/&#34;&gt;它的隐私设计与争议&lt;/a&gt;。Google 在 2025 年 7 月以 Apache-2.0 许可证开源零知识证明的库 longfellow-zk，可以搭配现有的数字证件标准。纽约的规则没有要求平台提供零知识证明，平台会不会采用要等规则生效后才知道。&lt;/p&gt;
+&lt;p&gt;对同一套规则，电子前哨基金会（EFF，数字权利组织）担心去标识化的数据被用来训练 AI 模型、泄露之后被重新识别，也把五年的记录列为滥用与泄露的风险。规则要求平台采取合理措施检测用户隐藏或谎报所在地，EFF 认为这会扩大位置追踪，可能波及 VPN 用户。&lt;/p&gt;
+&lt;p&gt;成年人也可能被误判为未成年人，这时可以申诉。纽约的规则要求企业在 10 个工作日内答复或要求补件，申诉时至少要能用一种政府证件以外的资料佐证。成年人被误判的比率，规则没有定上限，只要求每年认证时列出 18 到 30 岁的误判率。&lt;/p&gt;
+&lt;p&gt;位在纽约的用户被要求确认年龄时，可以先读平台的说明再选择方式，规则要求平台写出提供哪些方式、数据的用途与删除的时间和方式。照片、视频与电话号码这些替代方式同样会把数据交给企业。不想确认年龄的人依新闻稿仍可使用平台，看到的是依固定顺序排列、只来自关注或选择账号的内容。加州的规则到 11 月 24 日还是草案，加州的用户要等定稿才知道平台会提供哪些方式。&lt;/p&gt;
+&lt;p&gt;在中国大陆，2021 年起网络游戏用户必须用真实有效的身份信息注册和登录，企业不得以游客体验模式等任何形式向未实名的用户提供服务。对未成年人，企业只能在周五、周六、周日和法定节假日每日 20 时至 21 时提供 1 小时服务。智能终端首次进入未成年人模式时要提供设置生日或选择年龄的方式，退出需家长验证同意，依据是国家互联网信息办公室（国家网信办）2024 年发布的指引。国家网信办 2026 年 9 月 18 日公开征求意见的规定草案（征求意见稿）第十条，拟要求终端制造者设置未成年人模式的联动与退出核验。&lt;/p&gt;
+&lt;p&gt;比较其他地方的规定时，隐私方面可以看有没有不出示证件的方式、企业能保存哪些数据与保存多久、委托的验证服务商是否同样受约束。未成年人保护方面可以看被误判的人如何申诉，以及规则能不能实际阻止未成年人使用这些功能。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（11 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-release-final-safe-kids-act-rules&#34;&gt;Attorney General James and Governor Hochul Release Final SAFE for Kids Act Rules to Protect Children Online&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;New York State Attorney General&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-28&#34;&gt;2026 年 7 月 28 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ag.ny.gov/sites/default/files/2026-07/safe_for_kids_act_rule_text.pdf&#34;&gt;SAFE for Kids Act Rule Text&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;New York State Attorney General&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-28&#34;&gt;2026 年 7 月 28 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/&#34;&gt;Governor Newsom signs the strongest child safety chatbot and social media laws in the nation&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Office of the Governor of California&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-10&#34;&gt;2026 年 9 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year&#34;&gt;New York and California Age Gating Rules Go Into Effect in the New Year&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;2026 年 11 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/idscan-data-breach-warning-congressional-letter&#34;&gt;Lawmakers warn ID verification companies to bolster security after September hack&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;2026 年 11 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://krebsonsecurity.com/2026/09/fbi-probes-service-selling-153m-drivers-licenses/&#34;&gt;FBI Probes Service Selling 153M+ Drivers Licenses&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;KrebsOnSecurity&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-01&#34;&gt;2026 年 9 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.google/technology/safety-security/opening-up-zero-knowledge-proof-technology-to-promote-privacy-in-age-assurance/&#34;&gt;Now open source: our Zero-Knowledge Proof (ZKP) libraries for age assurance&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-07-03&#34;&gt;2025 年 7 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/longfellow-zk/longfellow-zk&#34;&gt;longfellow-zk&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.gov.cn/zhengce/2021-08/30/content_5634208.htm&#34;&gt;坚决防止未成年人沉迷网络游戏——国家新闻出版署有关负责人就《关于进一步严格管理 切实防止未成年人沉迷网络游戏的通知》答记者问&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中国政府网&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-08-30&#34;&gt;2021 年 8 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cac.gov.cn/2024-11/15/c_1733364304749288.htm&#34;&gt;移动互联网未成年人模式建设指南&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;国家互联网信息办公室&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-11-15&#34;&gt;2024 年 11 月 15 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cac.gov.cn/2026-09/18/c_1791482017777471.htm&#34;&gt;关于《国务院关于保障未成年人健康安全使用网络的规定（征求意见稿）》公开征求意见的通知&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;国家互联网信息办公室&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-18&#34;&gt;2026 年 9 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Signal 对操作系统 AI 助理的截图封锁与限制</title>
 <link>https://anoni.net/news/zh-cn/2026/11/signal-ai-agent-screenshots/</link>
@@ -1914,100 +2018,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中国网信网&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-09-15&#34;&gt;2025 年 9 月 15 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Facebook 照片里的 FBMD 标识符与 Brave 桌面版的移除功能</title>
-<link>https://anoni.net/news/zh-cn/2026/11/brave-photo-metadata/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/11/brave-photo-metadata</guid>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>Brave 桌面版从 1.98 起，保存或上传图片时自动移除 Meta 加在 Facebook 照片里的 FBMD 标识符。照片的位置、设备与拍摄时间不在移除范围，到 11 月 15 日为止 Android 与 iOS 版也还没有。</description>
-<content:encoded>&lt;p&gt;整理 10 篇原文，来自 Brave、GitHub、IPTC 等 6 个出处&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;Brave 11 月 12 日公布，桌面版从 1.98 起，保存或上传图片时会自动移除 Meta 加在 Facebook 照片里的 &lt;code&gt;FBMD&lt;/code&gt; 标识符。用 Brave 桌面版的人更新之后就有这项保护，Android 与 iOS 版到 11 月 15 日为止还没有，公告写的是计划推出。照片的位置、设备型号与拍摄时间不在这次的移除范围。&lt;/p&gt;
-&lt;p&gt;依 Brave 的公告，Meta 把标识符存在国际新闻电信委员会（IPTC）定义的照片元数据（附在文件里、平常看不到的数据）里。IPTC 为新闻业制定标准，摄影师与出版者用它的格式在图片里附上图说、作者与版权信息。&lt;/p&gt;
-&lt;p&gt;IPTC 过去测试 Facebook 如何处理上传的照片时，发现 Facebook 删掉大部分原有的元数据。Facebook 另外在“Special Instructions”字段加上一串以 &lt;code&gt;FBMD&lt;/code&gt; 开头的长字符串。另一个人下载同一张照片再上传，这串值维持不变。Brave 在 7 月重做同样的测试，标识符仍然在。&lt;/p&gt;
-&lt;p&gt;公告假设有人用另一个名字经营 Instagram 账号，跟家人与同事认识的 Facebook 实名账号分开。他替两个账号各用不同的电子邮件别名，也许还用了 VPN 隐藏 IP 地址。他下载朋友在 Facebook 贴出的投票呼吁图片、发到自己的 Instagram 之后，标识符跟着文件一起过去，Meta 就可能用它把 Instagram 账号连到朋友的帖子与周围的实名人际关系。连结一旦存在，Meta 可能向 Facebook 上认识他的人推荐那个 Instagram 账号，这笔连结也可能外泄或因法律请求而交出。&lt;/p&gt;
-&lt;p&gt;Brave 的公告提到，Meta 没有公开标识符的用途，也没有说明为何把它加在图片的元数据里。Brave 也写到 Meta 可能没有拿它来追踪，但在没有公开信息时，Brave 会把各种可能与对隐私的影响都纳入考量。到 11 月 15 日为止，本文查不到 Meta 对这个标识符或对 Brave 公告的说明，也查不到 2019 年 IPTC 之后、Brave 以外的重新测试。&lt;/p&gt;
-&lt;p&gt;保存图片时，Brave 在下载完成前拿掉标识符，之后改用其他浏览器或 App 上传也不会带着它。上传图片到网站时，Brave 送出的是移除后的副本，电脑里的原始文件不变。功能列在 10 月 27 日的 1.98.60 版本说明里，对应的需求 2019 年就开在 Brave 的 GitHub 上。&lt;/p&gt;
-&lt;p&gt;Brave 公告的标题与第一段把 Instagram 与 Facebook 并列，但文中的测试与演示步骤都用 Facebook 的照片。到 11 月 15 日为止，本文找不到 Instagram 照片也带着 &lt;code&gt;FBMD&lt;/code&gt; 的独立测试。IPTC 2019 年的社交网站测试表在 Instagram 一列只写网站不提供另存或下载，也没有显示嵌入的元数据。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;IPTC 2016 与 2019 年的测试都发现两个字段的值跟上传的不同，IPTC 推测是 Facebook 填入的。Job Id 字段每上传一次就换一个值，“Special Instructions”字段的 &lt;code&gt;FBMD&lt;/code&gt; 则在别人重新上传时保持不变。IPTC 写明不对这些值的用途做任何假设，2019 年时也找不到 Facebook 的规格或声明。Brave 的公告只处理 &lt;code&gt;FBMD&lt;/code&gt;、没有提到 Job Id，写的效果是让 Meta 更难跨账号与网站连结同一张照片，没有写能完全阻止。&lt;/p&gt;
-&lt;p&gt;照片的其他元数据有正当用途，例如相册 App 依日期与地点整理照片。Brave 把移除位置、设备与日期时间列为之后想加的功能，并写到会让用户决定何时移除。&lt;/p&gt;
-&lt;p&gt;Brave 拿 Chrome 当没有这项保护的对照。2012 年有人在 Firefox 的问题跟踪系统提出上传时自动删除 EXIF（相机写进照片的拍摄信息）的请求，到 11 月 15 日为止状态是不修复（WONTFIX）。该请求针对的是 EXIF，跟 &lt;code&gt;FBMD&lt;/code&gt; 所在的 IPTC 字段分属不同格式。&lt;/p&gt;
-&lt;p&gt;用 Brave 桌面版的人更新到 1.98 以上即可，公告没有提到需要另外开启或设置。Brave 的公告附了确认的步骤，先用 Chrome 这类浏览器从 &lt;code&gt;facebook.com&lt;/code&gt; 另存一张照片，再用在浏览器里运行的 image metadata viewer 打开。“Special Instructions”字段会出现 &lt;code&gt;FBMD&lt;/code&gt; 开头的值。改在 Brave 里用同一个查看网站选取该文件，&lt;code&gt;FBMD&lt;/code&gt; 的值就不见了。&lt;/p&gt;
-&lt;p&gt;对在中国大陆或海外使用简体中文的读者，GreatFire 到 10 月 18 日的最后一次测试显示 &lt;code&gt;brave.com&lt;/code&gt; 在中国大陆 100% 被封锁，自 2017 年 5 月 13 日起就有干扰纪录。下载与更新用的 &lt;code&gt;laptop-updates.brave.com&lt;/code&gt; 最近一次有效测试同样被封锁。Apple 的 iTunes 查询接口在 10 月 20 日的回传里，中国大陆区商店查不到 Brave（这不等于 Brave 或 Apple 公告下架），台湾、香港、日本、韩国与新加坡的商店则查得到 iOS 版 1.96。这项功能到 11 月 15 日只在桌面版，这些地区的 iOS 用户暂时用不到。&lt;/p&gt;
-&lt;p&gt;依保存与上传这两个移除时间点推断，下载与上传都没有经过 Brave 桌面版的文件不在保护范围内，在手机上用 App 保存与分享的照片也一样。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（10 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://brave.com/privacy-updates/40-remove-tracking-metadata/&#34;&gt;Brave removes tracking metadata from Instagram and Facebook photos&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Brave&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-12&#34;&gt;2026 年 11 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://community.brave.app/t/release-channel-1-98-60/660299&#34;&gt;Release Channel 1.98.60&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Brave&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-27&#34;&gt;2026 年 10 月 27 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/brave/brave-browser/issues/5238&#34;&gt;Strip metadata from images on download/upload&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2019-07-14&#34;&gt;2019 年 7 月 14 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://iptc.org/news/what-does-facebook-do-with-your-photo-metadata/&#34;&gt;IPTC investigates: what does Facebook do with your photo metadata?&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;IPTC&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2019-07-22&#34;&gt;2019 年 7 月 22 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://iptc.org/standards/photo-metadata/social-media-sites-photo-metadata-test-results-2019/&#34;&gt;Social Media Sites Photo Metadata Test Results 2019&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;IPTC&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://bugzilla.mozilla.org/show_bug.cgi?id=743152&#34;&gt;Automatically delete personal EXIF data from images when uploading&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Mozilla&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2012-04-06&#34;&gt;2012 年 4 月 6 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/brave.com&#34;&gt;Is https://brave.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/laptop-updates.brave.com&#34;&gt;Is https://laptop-updates.brave.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://itunes.apple.com/lookup?id=1052879175&amp;amp;country=cn&#34;&gt;iTunes lookup API (cn)&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://itunes.apple.com/lookup?id=1052879175&amp;amp;country=tw&#34;&gt;iTunes lookup API (tw)&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

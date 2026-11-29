@@ -6,7 +6,118 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 00:05:00 +0800</lastBuildDate>
+<item>
+<title>Age assurance rules and data handling for social media platforms in New York and California</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/11/age-verification-id-data-ny-ca/</link>
+<guid isPermaLink="false">anoni-news:en/2026/11/age-verification-id-data-ny-ca</guid>
+<pubDate>Mon, 30 Nov 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>From January 2027, New York and California require social media platforms to confirm users&#39; ages, and accounts that are unconfirmed, or belong to minors without parental consent, get no algorithmic feeds or late-night notifications. New York&#39;s rules limit what data can be collected and kept during age checks, and platforms that accept government ID must also offer a way that does not require it. The rules cover users located in the two states.</description>
+<content:encoded>&lt;p&gt;Based on 12 sources, including New York State Attorney General, Office of the Governor of California, EFF&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;From January 2027, social media platforms in New York and California must confirm that a user is an adult before showing them an algorithmic feed (the home feed a platform curates and keeps pushing as you scroll) or sending notifications late at night. In the New York Attorney General&#39;s press release, these two features are tied to depression, anxiety, and eating and sleep disorders among children, and in the California Governor&#39;s press release, the ban on offering addictive features to under-16s is listed as a child protection measure. California&#39;s law takes effect on 1 January, and New York&#39;s rules under the SAFE for Kids Act take effect on 25 January. Readers outside the two states are not covered.&lt;/p&gt;
+&lt;p&gt;In New York, users who are under 18 or have not confirmed their age will see only content from accounts they follow or select, in a set sequence such as chronological order, and will get no notifications between midnight and 6 a.m., according to the Attorney General&#39;s press release. Parental consent lifts these limits, and users without it are not cut off from the platform. California&#39;s SB 976 likewise requires parental consent for under-18s, while AB 1709 does not allow these features for under-16s even with consent. &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/10/california-ab1856-open-source-exemption/&#34;&gt;AB 1043&lt;/a&gt; is a separate mechanism, under which the operating system passes the age range entered by the account holder to apps.&lt;/p&gt;
+&lt;p&gt;New York&#39;s rules apply to platforms where users spend at least 20 percent of their time on algorithmic feeds. Companies can pick any age assurance method that meets the rules&#39; accuracy standards and protects users&#39; data, and examples in the press release include uploading an image or video, or verifying an email address or phone number and cross-checking it against other information. A company that lists government ID as a method must also offer at least one method that does not require it. Companies that offer zero-knowledge proofs (a cryptographic method that proves a user is an adult without revealing anything else), and companies already required by other laws to collect ID, are exempt from offering that alternative.&lt;/p&gt;
+&lt;p&gt;New York&#39;s rules also limit what companies can keep after checking someone&#39;s age. They may collect only the minimum data needed, may not use it for any other purpose, and must delete it immediately after use, or de-identify it and use it only in that state. What must be kept for five years is a record tied to the account, such as the date, the method used and whether the result was adult or minor, and under the rules, no other personally identifying data beyond this record is required to be kept. When a platform hires an outside verification company, that company is bound by the same rules.&lt;/p&gt;
+&lt;p&gt;IDScan, an ID scanning company in Louisiana that scans IDs at in-person counters for clients such as car rental companies and cannabis dispensaries, was reported in September to have had client data stolen from its cloud platform. A seller on the dark web claimed to hold more than 153 million driver&#39;s licences from the United States and Canada, and after interviewing people whose IDs were being sold, KrebsOnSecurity concluded that the data appears to come from IDScan. The breach and age checks on social media are separate matters, and the link between them comes from KrebsOnSecurity&#39;s observations and a privacy researcher it interviewed.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;Once you hand over an ID or a photo, a copy may stay with the verification company. The Record quotes KrebsOnSecurity&#39;s author as saying that in the couple of months after the IDScan incident he found more than twenty identity verification companies that often keep ID scans by default, and that the companies hiring them often have to pay extra to stop it. The privacy researcher KrebsOnSecurity interviewed believes that online identity schemes requiring a driver&#39;s licence in the name of child protection are sending sensitive data to more and more third-party companies, with oversight falling behind. On 23 November, members of Congress from both parties also wrote to several identity verification companies asking them to minimise the personal data they collect, share and keep.&lt;/p&gt;
+&lt;p&gt;Zero-knowledge proofs let a company receive only the result that a user is an adult, without getting the ID itself. The EU&#39;s age verification scheme takes this approach, and in September we looked at &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/09/eu-age-verification-blueprint/&#34;&gt;its privacy design and disputes&lt;/a&gt;. In July 2025, Google open-sourced longfellow-zk, its zero-knowledge proof library, under the Apache-2.0 licence, and it can work with existing digital credential standards. New York&#39;s rules do not require platforms to offer zero-knowledge proofs, and whether platforms adopt them will only be known after the rules take effect.&lt;/p&gt;
+&lt;p&gt;Reviewing the same rules, the Electronic Frontier Foundation (EFF), a digital rights group, is concerned that de-identified data could be used to train AI models or re-identified after a breach, and also counts the five-year record as a risk of misuse and breach. The rules require platforms to take reasonable steps to detect users concealing or misrepresenting their location, which EFF believes will expand location tracking and may affect VPN users.&lt;/p&gt;
+&lt;p&gt;Adults can also be wrongly classified as minors, and they can appeal. New York&#39;s rules require companies to respond or ask for more information within 10 business days, and an appeal must accept at least one kind of supporting information other than government ID. The rules set no ceiling on how often adults are misclassified, and only require the misclassification rate for users aged 18 to 30 to be reported in each annual certification.&lt;/p&gt;
+&lt;p&gt;Users in New York who are asked to confirm their age can read the platform&#39;s explanation before choosing a method, since the rules require platforms to state which methods they offer, what the data is used for, and when and how it is deleted. Alternatives such as photos, videos and phone numbers also hand data to a company. Per the press release, people who do not want to confirm their age can still use the platform, seeing content only from accounts they follow or select, in a set sequence. California&#39;s rules were still a draft as of 24 November, so users in California will not know which methods platforms will offer until they are final.&lt;/p&gt;
+&lt;p&gt;Singapore puts the duty on app stores, and since 1 April 2026 the five stores designated by the Infocomm Media Development Authority (IMDA), including Apple&#39;s App Store and Google Play, have had to establish whether a user is under 18. As in New York, each store chooses its own method, and IMDA&#39;s list, updated in April 2026, ranges from a check against Singpass or an identity document to AI estimation from a face or voice. The code also calls for data minimisation under Singapore&#39;s Personal Data Protection Act.&lt;/p&gt;
+&lt;p&gt;In mainland China, every online game account must be registered with real identity information, and games may not serve unregistered users in any form, including guest modes, according to an August 2021 Q&amp;amp;A from the National Press and Publication Administration on its notice on online gaming by minors. The notice limited minors to one hour of play, between 8 and 9 in the evening on Fridays, weekends and public holidays.&lt;/p&gt;
+&lt;p&gt;When comparing rules elsewhere, on privacy, look at whether there is a way to avoid showing ID, what data companies may keep and for how long, and whether hired verification companies are bound by the same rules. On child protection, look at how people who are misclassified can appeal, and whether the rules actually stop minors from using these features.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (12)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-release-final-safe-kids-act-rules&#34;&gt;Attorney General James and Governor Hochul Release Final SAFE for Kids Act Rules to Protect Children Online&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;New York State Attorney General&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-28&#34;&gt;28 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ag.ny.gov/sites/default/files/2026-07/safe_for_kids_act_rule_text.pdf&#34;&gt;SAFE for Kids Act Rule Text&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;New York State Attorney General&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-28&#34;&gt;28 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/&#34;&gt;Governor Newsom signs the strongest child safety chatbot and social media laws in the nation&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Office of the Governor of California&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-10&#34;&gt;10 September 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year&#34;&gt;New York and California Age Gating Rules Go Into Effect in the New Year&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;24 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/idscan-data-breach-warning-congressional-letter&#34;&gt;Lawmakers warn ID verification companies to bolster security after September hack&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;24 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://krebsonsecurity.com/2026/09/fbi-probes-service-selling-153m-drivers-licenses/&#34;&gt;FBI Probes Service Selling 153M+ Drivers Licenses&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;KrebsOnSecurity&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-01&#34;&gt;1 September 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.google/technology/safety-security/opening-up-zero-knowledge-proof-technology-to-promote-privacy-in-age-assurance/&#34;&gt;Now open source: our Zero-Knowledge Proof (ZKP) libraries for age assurance&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-07-03&#34;&gt;3 July 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/longfellow-zk/longfellow-zk&#34;&gt;longfellow-zk&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/regulations/codes-of-practice/code-of-practice-app-distribution-services/code-of-practice-for-online-safety-app-distribution-services.pdf&#34;&gt;Code of Practice for Online Safety – App Distribution Services&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Infocomm Media Development Authority&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.imda.gov.sg/-/media/imda/files/news-and-events/media-room/media-releases/2025/01/ads-code/factsheet-on-age-assurance.pdf&#34;&gt;Factsheet on Age Assurance under the ADS Code&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Infocomm Media Development Authority&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-01-15&#34;&gt;15 January 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.imda.gov.sg/how-we-can-help/age-assurance&#34;&gt;Keeping Young Users Safe Online&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Infocomm Media Development Authority&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-04-22&#34;&gt;22 April 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.gov.cn/zhengce/2021-08/30/content_5634208.htm&#34;&gt;坚决防止未成年人沉迷网络游戏——国家新闻出版署有关负责人就《关于进一步严格管理 切实防止未成年人沉迷网络游戏的通知》答记者问&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中国政府网&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-08-30&#34;&gt;30 August 2021&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Signal&#39;s screenshot blocking against operating system AI assistants, and its limits</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/11/signal-ai-agent-screenshots/</link>
@@ -1956,100 +2067,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中国网信网&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-09-15&#34;&gt;15 September 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>The FBMD Identifier in Facebook Photos and Its Removal in Brave&#39;s Desktop Browser</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/11/brave-photo-metadata/</link>
-<guid isPermaLink="false">anoni-news:en/2026/11/brave-photo-metadata</guid>
-<pubDate>Sat, 21 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>From version 1.98, Brave&#39;s desktop browser automatically strips the FBMD identifier that Meta adds to Facebook photos whenever an image is saved or uploaded. Location, device and capture time are not removed, and as of 15 November the Android and iOS versions do not have the feature.</description>
-<content:encoded>&lt;p&gt;Based on 10 sources, including Brave, GitHub, IPTC&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;Brave announced on 12 November that, from version 1.98, its desktop browser automatically removes the &lt;code&gt;FBMD&lt;/code&gt; identifier that Meta adds to Facebook photos whenever an image is saved or uploaded. People using Brave on desktop get the protection once they update. As of 15 November the Android and iOS versions do not have it, and the announcement describes them only as planned. A photo&#39;s location, device model and capture time are outside the scope of this change.&lt;/p&gt;
-&lt;p&gt;According to Brave&#39;s announcement, Meta stores the identifier in photo metadata (data attached to the file that is not normally visible) defined by the International Press Telecommunications Council (IPTC). The IPTC sets standards for the news industry, and photographers and publishers use its formats to embed captions, author names and copyright information in images.&lt;/p&gt;
-&lt;p&gt;When the IPTC tested how Facebook handles uploaded photos, it found that Facebook deleted most of the existing metadata and added a long string beginning with &lt;code&gt;FBMD&lt;/code&gt; to the &#34;Special Instructions&#34; field. When someone else downloaded the same photo and uploaded it again, the value stayed the same. Brave repeated the test in July and found the identifier still there.&lt;/p&gt;
-&lt;p&gt;The announcement describes a hypothetical person who runs an Instagram account under a different name, kept apart from the real-name Facebook account that family and colleagues know. They use a separate email alias for each account, and maybe a VPN to hide their IP address. If they download an image a friend posted on Facebook urging people to vote and share it on their Instagram, the identifier travels with the file, and Meta could use it to link the Instagram account to the friend&#39;s post and the real-name network around it. Once that link exists, Meta might suggest the Instagram account to people who know them on Facebook, and the link could also leak or be handed over in response to a legal request.&lt;/p&gt;
-&lt;p&gt;Brave&#39;s announcement notes that Meta has not disclosed what the identifier is for or why it is placed in image metadata. The announcement also acknowledges that Meta may not use it for tracking, and states that without public information Brave weighs every possibility and its privacy implications. As of 15 November we could find no explanation from Meta about the identifier or about Brave&#39;s announcement, and no retest other than Brave&#39;s since the IPTC&#39;s 2019 round.&lt;/p&gt;
-&lt;p&gt;When an image is saved, Brave removes the identifier before the download finishes, so it does not come along if the file is later uploaded through another browser or app. When an image is uploaded to a website, Brave sends a stripped copy and leaves the original file on the computer unchanged. The feature appears in the release notes for version 1.98.60 on 27 October, and the corresponding request was opened on Brave&#39;s GitHub in 2019.&lt;/p&gt;
-&lt;p&gt;The title and first paragraph of Brave&#39;s announcement mention Instagram alongside Facebook, but the tests and demonstration steps in it all use Facebook photos. As of 15 November we found no independent test showing that Instagram photos also carry &lt;code&gt;FBMD&lt;/code&gt;. In the IPTC&#39;s 2019 table of social media sites, the Instagram row records only that the site offers no way to save or download images and that no embedded metadata was displayed.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;In both its 2016 and 2019 tests, the IPTC found two fields whose values differed from what was uploaded, and assumed Facebook had filled them in. The Job Id field got a new value with every upload, while the &lt;code&gt;FBMD&lt;/code&gt; value in &#34;Special Instructions&#34; stayed the same when someone else uploaded the photo again. The IPTC states that it makes no assumptions about what these values are for, and in 2019 it could find no specification or statement from Facebook. Brave&#39;s announcement deals only with &lt;code&gt;FBMD&lt;/code&gt; and does not mention Job Id, and the effect it describes is making it harder for Meta to link the same photo across accounts and sites, not preventing it altogether.&lt;/p&gt;
-&lt;p&gt;Other photo metadata has legitimate uses, such as photo apps sorting pictures by date and place. Brave lists removing location, device and date and time as features it would like to add later, and says users will decide when to remove them.&lt;/p&gt;
-&lt;p&gt;Brave uses Chrome as the comparison case without this protection. In 2012 someone filed a request in Firefox&#39;s bug tracker to delete EXIF data (the shooting details a camera writes into a photo) automatically on upload, and as of 15 November its status is WONTFIX. That request concerns EXIF, which is a different format from the IPTC field that holds &lt;code&gt;FBMD&lt;/code&gt;.&lt;/p&gt;
-&lt;p&gt;People using Brave on desktop only need to update to 1.98 or later, and the announcement mentions no setting to turn on. The announcement includes steps to check. Save a photo from &lt;code&gt;facebook.com&lt;/code&gt; in a browser such as Chrome, then open it in an image metadata viewer that runs in the browser, and the &#34;Special Instructions&#34; field shows a value beginning with &lt;code&gt;FBMD&lt;/code&gt;. Open the same metadata viewer in Brave and choose the same file, and the value is gone.&lt;/p&gt;
-&lt;p&gt;When we checked on 20 October, GreatFire&#39;s last test in mainland China, on 18 October, had found &lt;code&gt;brave.com&lt;/code&gt; 100% blocked, with interference recorded since 13 May 2017, and its most recent valid test of &lt;code&gt;laptop-updates.brave.com&lt;/code&gt;, used for downloads and updates, was also blocked. On the same day, Apple&#39;s iTunes lookup API returned no Brave listing in the mainland China App Store (a lookup result, not an announcement of removal by Brave or Apple), while the Taiwan, Hong Kong, Japan, South Korea and Singapore stores listed Brave 1.96 (6 October). In none of those places does the App Store version bring this protection, since as of 15 November Brave has only announced plans for mobile.&lt;/p&gt;
-&lt;p&gt;Inferring from the two points at which the identifier is removed, saving and uploading, files that were neither downloaded nor uploaded through Brave on desktop are not protected, and neither are photos saved and shared through apps on a phone.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (10)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://brave.com/privacy-updates/40-remove-tracking-metadata/&#34;&gt;Brave removes tracking metadata from Instagram and Facebook photos&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Brave&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-12&#34;&gt;12 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://community.brave.app/t/release-channel-1-98-60/660299&#34;&gt;Release Channel 1.98.60&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Brave&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-27&#34;&gt;27 October 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/brave/brave-browser/issues/5238&#34;&gt;Strip metadata from images on download/upload&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2019-07-14&#34;&gt;14 July 2019&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://iptc.org/news/what-does-facebook-do-with-your-photo-metadata/&#34;&gt;IPTC investigates: what does Facebook do with your photo metadata?&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;IPTC&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2019-07-22&#34;&gt;22 July 2019&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://iptc.org/standards/photo-metadata/social-media-sites-photo-metadata-test-results-2019/&#34;&gt;Social Media Sites Photo Metadata Test Results 2019&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;IPTC&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://bugzilla.mozilla.org/show_bug.cgi?id=743152&#34;&gt;Automatically delete personal EXIF data from images when uploading&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Mozilla&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2012-04-06&#34;&gt;6 April 2012&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/brave.com&#34;&gt;Is https://brave.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/laptop-updates.brave.com&#34;&gt;Is https://laptop-updates.brave.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://itunes.apple.com/lookup?id=1052879175&amp;amp;country=cn&#34;&gt;iTunes lookup API (cn)&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://itunes.apple.com/lookup?id=1052879175&amp;amp;country=tw&#34;&gt;iTunes lookup API (tw)&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
