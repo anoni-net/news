@@ -1,7 +1,7 @@
 ---
 title: 转接境外诈骗电话的 Android 手机与来电号码
 description: 台湾刑事警察局 11 月 19 日公布一组案件，诈骗团伙用插着台湾本地 SIM 卡的 Android 手机替境外机房拨出诈骗电话。来电显示台湾手机号码不代表对方人在台湾，接到自称机关的电话，可以挂断后改拨官方号码或台湾的 165 反诈骗咨询专线查证。
-date: 2026-11-29T00:00:00+08:00
+date: 2026-11-29T09:55:00+08:00
 slug: android-sim-relay
 categories: [security]
 regions:

@@ -3,7 +3,7 @@ title: Android phones relaying overseas scam calls from Taiwanese numbers
 short_title: Android phones relaying overseas scam calls
 description: Taiwan's Criminal Investigation Bureau announced on 19 November a set of cases in which scam rings used Android phones loaded with Taiwanese SIM cards to place calls for call centres abroad. A Taiwanese number on caller ID does not mean the caller is in Taiwan. If someone claiming to be from an agency calls, you can hang up and dial the official number or Taiwan's 165 anti-fraud hotline instead.
 meta_description: Scam rings in Taiwan used Android phones with local SIM cards to relay calls from abroad, so a Taiwanese number on caller ID can hide an overseas caller.
-date: 2026-11-29T00:00:00+08:00
+date: 2026-11-29T09:55:00+08:00
 slug: android-sim-relay
 categories: [security]
 regions:

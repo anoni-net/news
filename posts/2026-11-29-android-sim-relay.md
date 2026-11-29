@@ -1,7 +1,7 @@
 ---
 title: 轉接境外詐騙電話的 Android 手機與來電號碼
 description: 刑事局 11 月 19 日公布一組案件，詐團用插著國內 SIM 卡的 Android 手機替境外機房撥出詐騙電話。來電顯示台灣門號不代表對方人在台灣，接到自稱機關的電話，可以掛斷改撥官方號碼或 165 查證。
-date: 2026-11-29T00:00:00+08:00
+date: 2026-11-29T09:55:00+08:00
 slug: android-sim-relay
 categories: [security]
 regions:
