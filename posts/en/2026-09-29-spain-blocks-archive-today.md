@@ -1,7 +1,7 @@
 ---
 title: Spain’s administrative block on archive.today
 description: A commission under Spain's Ministry of Culture has ordered ISPs to block the archive.today web archive and its mirror domains without any court ruling, and OONI measurements show the effect.
-date: 2026-09-29T07:05:00+08:00
+date: {created: 2026-09-29T07:05:00+08:00, updated: 2026-11-29T09:55:00+08:00}
 slug: spain-blocks-archive-today
 categories:
   - censorship
@@ -46,7 +46,7 @@ archive.today saves snapshots of web pages so that people can still read them af
 
 OONI data shows the effect. Between 1 and 27 September, 205 of 641 measurements of archive.ph from Spain were anomalous, against 2 of 410 for the Internet Archive's web.archive.org. An anomaly is not a confirmed block, only a result that differs from the control.
 
-Across Asia, access to web archives already varies widely. From June to September, 273 of 308 OONI measurements of archive.ph in mainland China were anomalous, and GreatFire records web.archive.org as continuously blocked there since 2016. In Indonesia, OONI confirmed 155 measurements of archive.is as blocked. In Taiwan, only 41 of 1,183 measurements of archive.ph were anomalous.
+Across Asia, access to web archives already varies widely. From June to September, 273 of 308 OONI measurements of archive.ph in mainland China were anomalous, and GreatFire has recorded interference with web.archive.org there since April 2012. In Indonesia, OONI confirmed 155 measurements of archive.is as blocked. In Taiwan, only 41 of 1,183 measurements of archive.ph were anomalous.
 
 Anyone who cites archived pages as evidence should avoid relying on a single archive, since whether readers can open an archived copy depends on where they are. Where the Wayback Machine is reachable, saving a copy there as well adds a public snapshot. To keep evidence in your own hands, the open-source browser extension SingleFile, licensed under AGPL-3.0 and updated on 24 September, saves a whole page as one HTML file. It works in Chrome, Firefox, Edge and Safari, its interface includes Traditional and Simplified Chinese, and saving a page takes one click on its toolbar button.
 
