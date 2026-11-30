@@ -6,7 +6,104 @@
 <atom:link href="https://anoni.net/news/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Mon, 30 Nov 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>The breach of 1Password&#39;s backend systems and the account data taken</title>
+<link>https://anoni.net/news/en/2026/12/1password-backend-incident/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/1password-backend-incident</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>Relevant to anyone who uses 1Password. On 25 November, 1Password announced that an attacker had used an employee&#39;s GitHub account to plant malicious code in its backend services and taken some users&#39; names, email addresses and account administration data. The announcement says vault contents were not accessed and users do not need to change anything. As of 30 November the investigation is still under way, and neither how the account was compromised nor how many people were affected has been disclosed.</description>
+<content:encoded>&lt;p&gt;Based on 11 sources, including 1Password, SecurityWeek, The Register&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;1Password announced on 25 November that an attacker had gained access to an employee&#39;s corporate GitHub account and used it to push malicious code to its backend services. The malicious code downloaded the names, email addresses and other account data of a subset of users. The announcement says the attacker at no time accessed vault contents, and that users do not need to change anything in their accounts. As of 30 November the full investigation is not finished, and how the account was compromised and how many people were affected have not been disclosed.&lt;/p&gt;
+&lt;p&gt;Of the data taken, names, email addresses and the tokens in invitation and account recovery emails matter most to readers. The attacker also took SRP parameters (data used to verify a user&#39;s identity at sign-in) and public keys. 1Password explains that the SRP parameters cannot be used to sign in to an account, and that public keys are public by design. According to replies from 1Password&#39;s official X account compiled by the security blog piyolog, 1Password was still emailing affected customers on 26 November.&lt;/p&gt;
+&lt;p&gt;A token is a credential attached to the link in an invitation or account recovery email, and the small number of users who were in the middle of either process during the incident have been notified separately. A token alone cannot get into an account; it has to be combined with single sign-on (SSO) through an organisation&#39;s account, or a code sent to the registered email address. 1Password&#39;s internal checks found no evidence of accounts being taken over with a leaked token. The codes have also been lengthened from six digits to ten letters and numbers, making them harder to guess.&lt;/p&gt;
+&lt;p&gt;The attacker also copied source code from private repositories and got into 1Password&#39;s CI/CD system (the pipeline that builds, tests and deploys software automatically). CI/CD holds internal credentials the products need to run, and all that may have been exposed have been rotated; the announcement says services and product security were not affected. The Register argues that the attacker&#39;s access to CI/CD may be the more troubling part. Its report notes that 1Password has not explained how an employee&#39;s GitHub account let the attacker deploy code to its backend services, nor how far the attacker&#39;s access to its software build and distribution infrastructure extended.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;The keys that encrypt a vault are derived from the account password the user remembers together with the Secret Key, and 1Password&#39;s announcement and support page both say the company holds neither. The Secret Key is 34 letters and numbers, kept only on devices the user has signed in on and in the Emergency Kit (a backup document that contains the Secret Key), and the support page says that without it, a brute-force attack on 1Password&#39;s servers cannot decrypt the data. The SRP parameters taken in the breach are also derived from these two, and SecurityWeek cites a 1Password representative on the company&#39;s community forum explaining that the account password cannot be brute-forced from them without the Secret Key. All of these security explanations come from 1Password&#39;s own documents and staff, and the full investigation is not yet complete.&lt;/p&gt;
+&lt;p&gt;1Password&#39;s announcement says vault contents were not obtained this time, whereas in LastPass&#39;s 2022 incident, a backup of customer vault data was copied by the attacker. The Register writes that the breach resembles the first stage of the LastPass breach, when the attacker stole source code from the development environment. According to LastPass, the attacker then used that source code and technical information to target another employee, and only after that copied the backup. Fields such as website usernames and passwords in that backup were encrypted, and LastPass&#39;s notice said the attacker may attempt to brute-force master passwords to decrypt them.&lt;/p&gt;
+&lt;p&gt;Encryption cannot protect the data a provider has to keep on its servers anyway in order to send email and manage accounts, such as names, email addresses and sign-in times. That is mostly what was taken here, and The Register points out that a list of email addresses belonging to people known to use a particular password manager is useful to a phisher. The same report adds that a password manager that has just been breached gives the sender a plausible reason to get in touch.&lt;/p&gt;
+&lt;p&gt;KeePassXC, an open-source password manager, stores passwords in an encrypted file on the user&#39;s own device, and its website says no data is stored on remote servers and there is no cloud service or subscription. Keeping the file only on your own devices means not leaving a name and email address with a provider. The trade-off is that syncing and backing up the file across devices is up to the user.&lt;/p&gt;
+&lt;p&gt;1Password&#39;s announcement advises caution with unexpected emails, texts and calls that mention 1Password, invitations or account recovery. 1Password will never contact users to ask for their account password or Secret Key, and the announcement advises entering them only in the official app you opened yourself, or on the official website at an address you typed yourself. Per that advice, do not enter either on a page opened from a link in an email or text message that asks for them. Names and email addresses that have already leaked cannot be recalled by changing the account password, so when a message mentioning 1Password arrives later, it is safer to check through the app or an address you type yourself.&lt;/p&gt;
+&lt;p&gt;As of 9 October 2026, Japan&#39;s Act on the Protection of Personal Information and Singapore&#39;s Personal Data Protection Act required the organisations they cover to report certain breaches to the regulator. Reporting in Hong Kong was voluntary, and an amendment to Taiwan&#39;s Personal Data Protection Act adding a duty to report to a regulator had not yet taken effect. Notifying the people affected is not always required either, as Singapore&#39;s law requires it only where significant harm is likely. Not receiving a notice therefore does not in itself show that a person&#39;s data was untouched.&lt;/p&gt;
+&lt;p&gt;As of 30 November, 1Password has not explained how the GitHub account was compromised. An update note on the announcement says a root cause analysis (a report on how the incident started and unfolded) will be published in the coming weeks, once the full investigation is complete.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (11)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://1password.com/blog/update-on-nov-2026-security-incident&#34;&gt;Update on a security incident involving 1Password&amp;#39;s backend systems&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-25&#34;&gt;25 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.1password.com/secret-key-security/&#34;&gt;About your Secret Key&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/&#34;&gt;1Password Breach Exposes Customer Data, Internal Source Code&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;SecurityWeek&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;26 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317&#34;&gt;Hackers help themselves to 1Password&amp;#39;s source code and customer data&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Register&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;26 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://piyolog.hatenadiary.jp/entry/2026/11/26/153937&#34;&gt;1Passwordへの不正アクセスについてまとめてみた&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;piyolog&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;26 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.lastpass.com/posts/notice-of-recent-security-incident&#34;&gt;Notice of Recent Security Incident&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;LastPass&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://keepassxc.org/&#34;&gt;KeePassXC Password Manager&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;KeePassXC&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://laws.e-gov.go.jp/law/415AC0000000057&#34;&gt;個人情報の保護に関する法律&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;e-Gov 法令検索&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P16A-&#34;&gt;Personal Data Protection Act 2012, Part 6A&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Singapore Statutes Online&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pcpd.org.hk/english/enforcement/data_breach_notification/dbn.html&#34;&gt;Data Breach Notification&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;個人資料私隱專員公署&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021&#34;&gt;個人資料保護法&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Age assurance rules and data handling for social media platforms in New York and California</title>
 <link>https://anoni.net/news/en/2026/11/age-verification-id-data-ny-ca/</link>
@@ -1930,143 +2027,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Human Rights Watch&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-11&#34;&gt;11 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>The Bureau of Consular Affairs website breach and 72,702 leaked passport photo files</title>
-<link>https://anoni.net/news/en/2026/11/boca-passport-leak/</link>
-<guid isPermaLink="false">anoni-news:en/2026/11/boca-passport-leak</guid>
-<pubDate>Sat, 21 Nov 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Taiwan&#39;s Bureau of Consular Affairs, part of the Ministry of Foreign Affairs, found on 4 November that some of its websites had been broken into. Some passport photos uploaded between 3 September and 2 November through online appointments, travel agency bulk applications and conditional online passport renewal were leaked, 72,702 files in all. Applications made over the counter or through the one-stop service at household registration offices are not included. According to the bureau&#39;s announcement and Q&amp;A, passports remain valid, and people confirmed to be within the scope can get a free replacement until 14 May 2027 (checked on 15 November). Some letters of authorisation verified by Taiwan&#39;s representative office in New York and some ABTC application data were also leaked, and ABTC applicants can ask to change their photo until 31 December.</description>
-<content:encoded>&lt;p&gt;Based on 16 sources, including 外交部領事事務局, iThome, 風傳媒&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;Taiwan&#39;s Bureau of Consular Affairs (BOCA), part of the Ministry of Foreign Affairs, announced on 9 November that some of its websites had been broken into, and in an update on 12 November confirmed that three kinds of data had been taken without authorisation. The largest set is passport photos: some of the photos people uploaded between 3 September and 2 November through individual online appointments, bulk applications filed by travel agencies and the conditional online passport renewal service, 72,702 files in all. Applications made over the counter or through the one-stop service at household registration offices are not included, and the official Q&amp;amp;A notes that not everyone who applied through those three channels in that period is affected. According to the bureau, passports already issued remain valid, and people confirmed to be within the scope can apply for a free replacement until 14 May 2027.&lt;/p&gt;
-&lt;p&gt;According to BOCA&#39;s announcement, it began finding signs on the afternoon of 4 November that some of its websites had been intruded upon, and it immediately isolated the servers involved, preserved evidence and reported the incident to the cybersecurity authority. The websites came back online after the code was repaired and security tested. Citing a digital forensics report, the official Q&amp;amp;A says no leak of other personal data, such as names, dates of birth, national ID numbers or passport numbers, has been found. As of 15 November, official documents did not state the cause of the intrusion or name the contractor involved.&lt;/p&gt;
-&lt;p&gt;The second set is scanned letters of authorisation verified by Taiwan&#39;s representative office in New York between 26 October 2011 and 6 November 2026, 26,072 files in all. According to the Q&amp;amp;A on these letters, they were verified for overseas Taiwanese living in New York, New Jersey, Pennsylvania and Connecticut who authorised relatives or friends in Taiwan to handle matters on their behalf. Cases handled in Taiwan or at other overseas missions are not included. Original letters still within their authorisation period remain valid and do not need to be redone.&lt;/p&gt;
-&lt;p&gt;The third set is application data for the APEC Business Travel Card (ABTC), a business travel card that applicants obtain through BOCA. According to the ABTC Q&amp;amp;A, the application data includes the application category (such as manufacturing, wholesale or finance), job title and nominating agency. The announcement says what was taken is part of the data submitted through the online application form between 1 September and 10 November, covering 774 applications. Besides those three fields, the leaked data includes the applicant&#39;s photo, application number, sex and place of birth, but not names, passport numbers or contact details.&lt;/p&gt;
-&lt;p&gt;The announcement also says that if the contractor is found to have failed to meet the security obligations in its contract, the bureau will pursue its liability and seek compensation under the law. BOCA will also compile evidence and refer the intrusion to the judicial authorities for investigation.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;According to the official Q&amp;amp;A updated on 13 November, a passport photo can identify a person, so it is personal data protected under Taiwan&#39;s Personal Data Protection Act (PDPA). No specific misuse has been confirmed as resulting from the incident. Anyone who finds their photo being misused or used in a scam should keep the evidence and report it to the police. In the Q&amp;amp;A&#39;s words, as long as a person&#39;s facial features have not changed, there should be no need to apply for a new passport because of the incident.&lt;/p&gt;
-&lt;p&gt;Under Taiwan&#39;s Cyber Security Management Act as amended in September 2025, a government agency that becomes aware of a cybersecurity incident must report it to the competent authority and to its superior or supervising agency, and then submit a report on its investigation, handling and improvements. The same Act requires government agencies that outsource the operation of information systems to supervise the contractor&#39;s security management and to set out liability for breach of contract in a written agreement.&lt;/p&gt;
-&lt;p&gt;Under the current PDPA, an agency that violates the Act, resulting in personal data being stolen or leaked, must notify the people concerned by appropriate means after the facts are established, and official documents take no position on whether BOCA violated the Act. Amendments promulgated in November 2025 but not yet in force would instead require notification as soon as an agency becomes aware that personal data has leaked, and as of 15 November the Laws &amp;amp; Regulations Database still listed their effective date as undetermined. The Q&amp;amp;A on the letters of authorisation says the bureau has reported the incident to the PDPA&#39;s competent authority as required by law. As of 15 November, the only public channels were the announcement and a hotline for checking whether a photo was leaked (details below), and official documents did not say whether people whose photos fall within the scope would be notified individually.&lt;/p&gt;
-&lt;p&gt;Rules elsewhere in Asia offer a comparison, though none of them apply to this Taiwanese incident: as of 9 October 2026, data users in Hong Kong had no statutory duty to report a personal data breach to the Office of the Privacy Commissioner for Personal Data (PCPD), whose June 2023 guidance recommends notifying the office and the affected people as soon as practicable. Making breach notification mandatory was among the amendment proposals the government listed in January 2025, and government papers to the Legislative Council in July 2026 still described amending the privacy ordinance as under study. In Singapore, the Personal Data Protection Commission (PDPC) states on its page about the Personal Data Protection Act 2012 that the Act generally does not apply to public agencies in relation to collecting, using or disclosing personal data (as of 15 November), so its breach notification duties, such as notifying the PDPC within three calendar days of assessing a breach as notifiable (as of 9 October 2026), generally would not cover a breach at a ministry itself (our inference). Under the same Act, a data intermediary processing personal data on behalf of a public agency must notify that agency of a breach without undue delay (as of 9 October 2026).&lt;/p&gt;
-&lt;p&gt;In mainland China, Article 57 of the Personal Information Protection Law requires any personal information handler, public or private, to take remedial measures immediately when a leak occurs or may occur, and to notify the authorities responsible for personal information protection and the affected individuals, without setting a number of days. Separately, the national cybersecurity incident reporting measures issued by the Cyberspace Administration of China, in force since 1 November 2025, require departments of central and state organs and their directly affiliated units to report to their own department&#39;s cyber affairs office within two hours, against four hours to the provincial cyberspace office for most other network operators. That deadline applies only to incidents graded &#34;relatively major&#34; or above, and the grading guide attached to the measures usually puts a leak of personal information on one million people or more in that grade (a general clause on large volumes sets no figure). The measures cover cybersecurity incidents rather than personal information leaks as such (as of 9 October 2026).&lt;/p&gt;
-&lt;p&gt;People who applied through online appointments, travel agency bulk applications or conditional online renewal between 3 September and 2 November can check whether their photo was leaked by calling a hotline set up by a contractor BOCA commissioned, (02) 8979-3100, from 09:00 to 12:00 and 13:30 to 18:00 on weekdays. Other questions about the incident and replacements can go to the bureau&#39;s passport issuance division at (02) 2343-2807 or (02) 2343-2808, or by email to boca4006@boca.gov.tw. Grantors and grantees of letters of authorisation with questions can call the document authentication enquiry line at +886-2-2343-2913 or contact the New York office at +1-212-486-0088.&lt;/p&gt;
-&lt;p&gt;The free replacement is open only to people confirmed to be within the scope of the leak whose passports have been issued and are still valid, and applications are in principle accepted for six months after the measure was announced on 13 November. Applicants go in person to BOCA or one of the Ministry of Foreign Affairs&#39; four regional offices with proof of identity, a photo and the old passport, and someone applying on another person&#39;s behalf needs a letter of authorisation. The new passport is issued once free of charge with a full validity period, the old one is surrendered, and all new passports are sent by post. Whether to replace is left to each person&#39;s own judgement.&lt;/p&gt;
-&lt;p&gt;The official Q&amp;amp;A reminds applicants that a new passport comes with a new passport number and new issue and expiry dates, so anyone who has already used the old passport for visas, tickets or other travel arrangements should check whether they are affected. A replacement brings a new photo, number and validity period, but the leaked photos still show the holder&#39;s face, and replacing the passport cannot retrieve them (our inference).&lt;/p&gt;
-&lt;p&gt;ABTC applicants worried about their photo can ask to change it before 31 December by sending a new photo to abtc1@boca.gov.tw or calling (02) 2343-2975. The email subject should give the 12-digit application number and the words &#34;更換照片&#34; (&#34;change photo&#34;). For applications still under review, BOCA replaces the photo in its system. Cardholders can get a free replacement card, which takes 10 working days, and the old card is cancelled and cannot be used in the meantime.&lt;/p&gt;
-&lt;p&gt;The ABTC Q&amp;amp;A advises not giving personal data or clicking links when unknown calls, emails or messages ask for them, and verifying instead through the channels listed on BOCA&#39;s official website or by calling the 165 anti-fraud hotline. According to a Storm Media report of 12 November, BOCA had previously received reports of social engineering emails (messages that impersonate an official body to lure recipients into clicking a link or filling in data) sent in the name of confirmation emails from its &#34;passport photo upload system&#34;. The report advised calling the official hotline directly on receiving an email or text message claiming to be from BOCA that asks you to click a link to &#34;confirm your photo&#34; or &#34;fill in missing data&#34;. We did not find this warning in the official passport photo Q&amp;amp;A updated on 13 November.&lt;/p&gt;
-&lt;p&gt;People who did not apply for a passport through those three channels in that period, did not have a letter of authorisation verified at the New York office and did not use the ABTC online form have nothing to do because of this incident (the anti-scam advice still applies). Next to watch are the full forensic findings, the inquiry into the contractor&#39;s liability and the criminal referral, and whether BOCA notifies people whose photos fall within the scope individually.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (16)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.boca.gov.tw/cp-56-8323-50e8c-1.html&#34;&gt;外交部領事事務局部分網站遭駭說明&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;外交部領事事務局&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-09&#34;&gt;9 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.boca.gov.tw/dl-5293-cfad58e9ab4743aabfb06a055f0ea4dd.html&#34;&gt;護照大頭照遭駭外洩民眾詢問參考問答&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;外交部領事事務局&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-13&#34;&gt;13 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.boca.gov.tw/dl-5290-a8f80c0f35234479b41cdf0f7fbd91be.html&#34;&gt;駐紐約辦事處自民國 100 年 10 月 26 日至 115 年 11 月 6 日期間驗證的部分授權書掃描檔遭駭 民眾詢問參考問答&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;外交部領事事務局&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.boca.gov.tw/dl-5291-a68857a32e9c4b42a5ef8970edc78b40.html&#34;&gt;亞太經濟合作（APEC）商務旅行卡（ABTC）線上填表系統遭駭 民眾詢問參考問答&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;外交部領事事務局&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180446&#34;&gt;外交部領務局網站遭駭，逾7.2萬個護照大頭照外洩，另有授權書及ABTC資料遭取得&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-12&#34;&gt;12 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.storm.mg/article/11180844&#34;&gt;出國注意，7萬人護照大頭貼外洩！9月後3管道申辦該換照嗎　領務局賠償、QA一鍵查詢&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;風傳媒&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-12&#34;&gt;12 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297&#34;&gt;資通安全管理法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021&#34;&gt;個人資料保護法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pcpd.org.hk/english/enforcement/data_breach_notification/dbn.html&#34;&gt;Data Breach Notification&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;PCPD&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pcpd.org.hk/english/resources_centre/publications/files/guidance_note_dbn_e.pdf&#34;&gt;Guidance on Data Breach Handling and Data Breach Notifications&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;PCPD&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-06-30&#34;&gt;30 June 2023&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.info.gov.hk/gia/general/202501/22/P2025012200305.htm&#34;&gt;Prevention of personal data breaches and financial crimes&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Hong Kong Government&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-01-22&#34;&gt;22 January 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.legco.gov.hk/yr2026/chinese/panels/itb/papers/itb20260713cb2-1000-3-c.pdf&#34;&gt;有關維護資訊保安的工作&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;香港立法會&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-13&#34;&gt;13 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pdpc.gov.sg/overview-of-pdpa/the-legislation/personal-data-protection-act&#34;&gt;Personal Data Protection Act&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;PDPC&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P16A-&#34;&gt;Personal Data Protection Act 2012, Part 6A&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Singapore Statutes Online&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html&#34;&gt;中华人民共和国个人信息保护法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中国人大网&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-08-20&#34;&gt;20 August 2021&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm&#34;&gt;国家网络安全事件报告管理办法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中国网信网&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-09-15&#34;&gt;15 September 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

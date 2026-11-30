@@ -6,7 +6,79 @@
 <atom:link href="https://anoni.net/news/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Mon, 30 Nov 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Tue, 01 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>1Password 後端系統的入侵事件與外流的帳號資料</title>
+<link>https://anoni.net/news/2026/12/1password-backend-incident/</link>
+<guid isPermaLink="false">anoni-news:2026/12/1password-backend-incident</guid>
+<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>與使用 1Password 的人有關。1Password 11 月 25 日公告，攻擊者透過一名員工的 GitHub 帳號在後端服務植入惡意程式碼，取走一部分使用者的姓名、email 與帳號管理資料。公告寫保管庫的內容沒有被存取、使用者不必更改設定，到 11 月 30 日調查還沒結束，帳號被盜的經過與受影響的人數都還沒公布。</description>
+<content:encoded>&lt;p&gt;整理 7 篇原文，來自 1Password、SecurityWeek、The Register 等 6 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;1Password 11 月 25 日公告，攻擊者取得一名員工的公司 GitHub 帳號，把惡意程式碼推送到後端服務。惡意程式碼下載了一部分使用者的姓名、email 與其他帳號資料。公告寫攻擊者在任何時候都沒有存取保管庫的內容，使用者也不必更改帳號裡的任何設定。到 11 月 30 日，完整的調查還沒結束，帳號如何被盜與受影響的人數都還沒公布。&lt;/p&gt;
+&lt;p&gt;被取走的資料裡，姓名、email 與邀請和帳號復原信裡的 token 跟讀者最直接相關。同時被取走的還有 SRP 參數（登入時驗證身分用的資料）與公開金鑰，1Password 的說明是 SRP 參數無法用來登入帳號，公開金鑰本來就設計成公開的。依資安部落格 piyolog 整理的官方 X 帳號回覆，1Password 在 11 月 26 日仍在陸續以 email 通知受影響的客戶。&lt;/p&gt;
+&lt;p&gt;token 是邀請或帳號復原信裡連結附帶的憑證，事件期間正在進行這兩種流程的少數使用者已經另外收到通知。單靠 token 無法進入帳號，還要搭配組織帳號的單一登入（SSO），或寄到註冊信箱的驗證碼。1Password 的內部檢查沒有找到有人用外流 token 接管帳號的紀錄。驗證碼之後也從六位數字加長為十個英數字元，讓人更難靠猜測通過。&lt;/p&gt;
+&lt;p&gt;攻擊者也從不公開的程式碼庫複製了原始碼，並進入 1Password 的 CI/CD 系統（自動建置、測試與部署程式的流程）。CI/CD 裡存有讓產品運作的內部憑證，可能外洩的都已經更換，公告寫服務與產品安全沒有受到影響。The Register 認為攻擊者進入 CI/CD 這一點可能更令人擔心。報導提到 1Password 沒有說明員工的 GitHub 帳號如何讓攻擊者把程式碼部署到後端，也沒有交代攻擊者在軟體建置與發布系統裡能接觸到多少。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;保管庫的加密金鑰由使用者記住的帳號密碼與 Secret Key 一起產生，1Password 的公告與說明頁都寫公司不持有這兩項。Secret Key 是 34 個英數字元，只存在使用者登入過的裝置與 Emergency Kit（存放 Secret Key 的備份文件）裡，說明頁寫沒有它就無法在伺服器上暴力破解出資料。被取走的 SRP 參數同樣用到這兩項，SecurityWeek 引述 1Password 代表在社群論壇的說明，沒有 Secret Key 就無法從參數暴力破解出帳號密碼。上面的安全說明都出自 1Password 自己的文件與員工，完整的調查也還沒結束。&lt;/p&gt;
+&lt;p&gt;公告寫這次保管庫的內容沒有被取得，同為密碼管理器的 LastPass 在 2022 年的事件裡，客戶保管庫的備份則被攻擊者複製。The Register 認為這次的經過讓人想起 LastPass 事件的第一階段，也就是攻擊者從開發環境取走原始碼的那一步。依 LastPass 的說明，攻擊者之後用這些原始碼與技術資料鎖定另一名員工，才進一步複製了備份。備份裡的帳號密碼等欄位經過加密，LastPass 的公告寫攻擊者可能嘗試暴力破解主密碼來解開。&lt;/p&gt;
+&lt;p&gt;加密保護不到服務商為了寄信、管理帳號，本來就要在伺服器上保存的資料，例如姓名、email 與登入時間。被取走的主要是這一類，The Register 提到一份已知使用某個密碼管理器的 email 清單對寄釣魚信的人很有用。報導也寫，寄信者能以密碼管理器剛發生入侵事件為由，寫出看似合理的聯絡信。&lt;/p&gt;
+&lt;p&gt;開源的 KeePassXC 把密碼存成本機的加密檔案，官網寫資料不存放在遠端伺服器，也不提供雲端服務與訂閱。只放在本機時，使用者不必在服務商那裡留下姓名與 email。代價是在多台裝置之間同步與備份檔案，要由使用者自行安排。&lt;/p&gt;
+&lt;p&gt;1Password 的公告建議留意意料之外、提到 1Password、邀請或帳號復原的 email、簡訊與電話。1Password 不會主動向使用者索取帳號密碼或 Secret Key，公告建議這兩項只在自行打開的官方 App，或自行輸入網址的官網上輸入。從信件或簡訊的連結開啟、要求輸入帳號密碼或 Secret Key 的頁面，照公告的建議都不要輸入。已經外流的姓名與 email 無法靠更換帳號密碼收回，之後收到提到 1Password 的信，改從 App 或自行輸入的網址確認比較安全。&lt;/p&gt;
+&lt;p&gt;到 11 月 30 日，1Password 還沒有交代 GitHub 帳號如何被盜。公告的更新註記寫，完整調查結束後會在接下來幾週公布根本原因分析（說明事件起因與經過的報告）。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（7 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://1password.com/blog/update-on-nov-2026-security-incident&#34;&gt;Update on a security incident involving 1Password&amp;#39;s backend systems&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-25&#34;&gt;2026 年 11 月 25 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.1password.com/secret-key-security/&#34;&gt;About your Secret Key&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/&#34;&gt;1Password Breach Exposes Customer Data, Internal Source Code&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;SecurityWeek&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;2026 年 11 月 26 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317&#34;&gt;Hackers help themselves to 1Password&amp;#39;s source code and customer data&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The Register&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;2026 年 11 月 26 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://piyolog.hatenadiary.jp/entry/2026/11/26/153937&#34;&gt;1Passwordへの不正アクセスについてまとめてみた&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;piyolog&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;2026 年 11 月 26 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.lastpass.com/posts/notice-of-recent-security-incident&#34;&gt;Notice of Recent Security Incident&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;LastPass&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://keepassxc.org/&#34;&gt;KeePassXC Password Manager&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;KeePassXC&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>紐約與加州的社群平台年齡確認規則與資料保管</title>
 <link>https://anoni.net/news/2026/11/age-verification-id-data-ny-ca/</link>
@@ -1606,88 +1678,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Human Rights Watch&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-11&#34;&gt;2026 年 11 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>外交部領務局網站入侵與 72,702 個護照大頭照檔案的外洩</title>
-<link>https://anoni.net/news/2026/11/boca-passport-leak/</link>
-<guid isPermaLink="false">anoni-news:2026/11/boca-passport-leak</guid>
-<pubDate>Sat, 21 Nov 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>外交部領事事務局 11 月 4 日發現部分網站遭入侵。9 月 3 日至 11 月 2 日透過網路預約、旅行社團件與有條件式線上申換護照上傳的部分大頭照外洩，共 72,702 個檔案，臨櫃與戶政事務所的一站式服務申辦的不在範圍內。依領務局的公告與問答，護照效力不受影響，經確認在範圍內的人可在 2027 年 5 月 14 日前免費換照（11 月 15 日查證）。駐紐約辦事處驗證的授權書與 ABTC 申請資料也有部分外洩，ABTC 申請人可在 12 月 31 日前申請更換照片。</description>
-<content:encoded>&lt;p&gt;整理 8 篇原文，來自 外交部領事事務局、iThome、風傳媒 等 4 個出處&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;外交部領事事務局（領務局）11 月 9 日公告部分網站遭駭客入侵，11 月 12 日更新內容，確認三類資料遭未經授權取得。數量最多的是護照大頭照，民眾在 9 月 3 日至 11 月 2 日透過個人網路預約、旅行社團件與有條件式線上申換護照上傳的部分照片，共 72,702 個檔案。透過戶政事務所的一站式服務與臨櫃申辦的案件不在範圍內，官方問答也寫到，同一期間用這三種管道申辦的人並非全部受影響。依官方說法，已核發的護照照常有效，經確認在範圍內的人可在 116 年 5 月 14 日（2027 年 5 月 14 日）前申請免費換照。&lt;/p&gt;
-&lt;p&gt;根據領務局的公告，11 月 4 日下午陸續發現部分網站疑似遭入侵，隨即隔離相關主機、保存事證並通報資安主管機關。網站經程式修復與安全檢測後已恢復上線。官方問答依資安鑑識報告，提到尚未發現姓名、出生日期、身分證字號與護照號碼等其他個人資料外洩。到 11 月 15 日查證時，官方文件沒有寫入侵的成因與委外廠商的名稱。&lt;/p&gt;
-&lt;p&gt;第二類是駐紐約辦事處從 2011 年 10 月 26 日到 2026 年 11 月 6 日驗證的部分授權書掃描檔，共 26,072 個檔案。依授權書的問答，遭取得的是旅居紐約州、紐澤西州、賓州與康乃狄克州的僑民，委託國內親友代辦事項時驗證的授權書。國內與其他駐外館處的案件不在範圍內。仍在授權期間的授權書正本照常有效，不必重新辦理。&lt;/p&gt;
-&lt;p&gt;第三類是亞太經濟合作商務旅行卡（ABTC）的申請資料。ABTC 是向領務局申請的商務旅行卡，依 ABTC 的問答，申請資料包含申請類別（例如製造、批發、金融）、職務名稱與推薦機關。依公告，遭取得的是 9 月 1 日至 11 月 10 日從線上填表網站申請的部分資料，共 774 個申請案。外洩的欄位除了這三項，還有申請人照片、申請案號、性別與出生地，姓名、護照號碼與聯繫資訊不在其中。&lt;/p&gt;
-&lt;p&gt;公告也提到，若查出委外廠商未依契約履行資安防護義務，將依法追究責任並求償。領務局也會彙整事證，移送司法機關偵查駭客的入侵行為。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;依 11 月 13 日更新的官方問答，護照照片具有辨識個人身分的功能，屬於受《個人資料保護法》（個資法）保障的個人資料。尚無經確認因本次事件而發生的具體濫用情形。發現照片遭冒用或涉及詐騙時，要保留證據並向警方報案。官方問答的說法是，在容貌特徵沒有改變下，應無必要因此重新申請護照。&lt;/p&gt;
-&lt;p&gt;依 2025 年 9 月修正的《資通安全管理法》，公務機關知悉資通安全事件時要向主管機關與上級或監督機關通報，之後提出調查、處理及改善報告。同一部法律也要求公務機關委外維運資通系統時監督受託者的資安管理機制，並在書面契約載明違約責任。&lt;/p&gt;
-&lt;p&gt;現行個資法規定，機關違反個資法、致個人資料被竊取或洩漏時應查明後以適當方式通知當事人，官方文件對領務局是否違反個資法沒有表態。2025 年 11 月公布、尚未施行的修正條文，改成知悉個人資料洩漏時就應通知當事人，到 11 月 15 日全國法規資料庫仍標示生效日期未定。授權書的問答寫到已依法通報個資法主管機關。到 11 月 15 日查證時，公開的管道只有公告與撥打查詢專線確認照片是否外洩（見下段），官方文件沒有寫會不會個別通知照片在範圍內的人。&lt;/p&gt;
-&lt;p&gt;9 月 3 日至 11 月 2 日透過網路預約、旅行社團件或有條件式線上申換護照申辦的人，想確認照片有沒有外洩，可以撥領務局委託廠商設置的查詢專線 (02) 8979-3100。服務時間是週一至週五 09:00 至 12:00、13:30 至 18:00。事件與換照的其他問題，可以撥護照製發服務組的 (02) 2343-2807、(02) 2343-2808，或寫信到 boca4006@boca.gov.tw。授權書的授權人與被授權人有疑問，可以撥文件證明諮詢專線 +886-2-2343-2913，或聯絡駐紐約辦事處 +1-212-486-0088。&lt;/p&gt;
-&lt;p&gt;免費換照只受理經確認在外洩範圍內、護照已核發且仍有效的人，原則在 11 月 13 日公布措施後 6 個月內申請。申請人到領務局或外交部的四個辦事處臨櫃辦理，備妥身分證明、照片與舊護照，代辦者需要委任書。新護照一次性免費換發並給完整效期，舊護照繳回，統一郵寄發照。要不要換由個人自行評估。&lt;/p&gt;
-&lt;p&gt;依官方問答的提醒，換發新護照會改變護照號碼與起迄日期，已用原護照辦簽證、訂票或其他旅行安排的人要確認是否受影響。換照會換上新照片、新號碼與效期，但已外洩的照片仍是本人的臉，換照無法收回這些照片（本文的推論）。&lt;/p&gt;
-&lt;p&gt;ABTC 申請人擔心照片外洩，可在 12 月 31 日前寄新照片到 abtc1@boca.gov.tw 或撥專線 (02) 2343-2975 申請更換。寄信時主旨寫明 12 碼的申請單號與「更換照片」。審核中的案件由領務局在系統內替換照片。已領卡的人可以免費換發，作業時間 10 個工作天，期間舊卡註銷、無法使用。&lt;/p&gt;
-&lt;p&gt;ABTC 的問答提醒，不明電話、信件或訊息要求提供個人資料或點選連結時不要提供或點選，改由領務局官網所列的管道查證或撥 165 反詐騙諮詢專線。依風傳媒 11 月 12 日的報導，領務局過去曾接獲民眾反映，有人冒用「護照照片上傳系統」確認預約信的名義寄出社交工程郵件（假冒官方名義、誘使收件人點連結或補填資料的郵件）。報導的建議是，收到自稱領務局、要求點連結「確認照片」或「補填資料」的信件或簡訊時直接撥官方專線查證。護照大頭照的官方問答（11 月 13 日更新）沒有找到這項說明。&lt;/p&gt;
-&lt;p&gt;沒有在上述期間透過三種管道申辦護照、沒有在駐紐約辦事處驗證授權書，也沒有用 ABTC 線上填表的人，沒有需要依事件辦理的手續（防詐的提醒仍然適用）。之後可以看資安鑑識的完整結果、委外廠商的責任調查與移送偵查，以及領務局會不會個別通知照片在範圍內的人。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（8 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.boca.gov.tw/cp-56-8323-50e8c-1.html&#34;&gt;外交部領事事務局部分網站遭駭說明&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;外交部領事事務局&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-09&#34;&gt;2026 年 11 月 9 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.boca.gov.tw/dl-5293-cfad58e9ab4743aabfb06a055f0ea4dd.html&#34;&gt;護照大頭照遭駭外洩民眾詢問參考問答&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;外交部領事事務局&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-13&#34;&gt;2026 年 11 月 13 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.boca.gov.tw/dl-5290-a8f80c0f35234479b41cdf0f7fbd91be.html&#34;&gt;駐紐約辦事處自民國 100 年 10 月 26 日至 115 年 11 月 6 日期間驗證的部分授權書掃描檔遭駭 民眾詢問參考問答&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;外交部領事事務局&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.boca.gov.tw/dl-5291-a68857a32e9c4b42a5ef8970edc78b40.html&#34;&gt;亞太經濟合作（APEC）商務旅行卡（ABTC）線上填表系統遭駭 民眾詢問參考問答&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;外交部領事事務局&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180446&#34;&gt;外交部領務局網站遭駭，逾7.2萬個護照大頭照外洩，另有授權書及ABTC資料遭取得&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-12&#34;&gt;2026 年 11 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.storm.mg/article/11180844&#34;&gt;出國注意，7萬人護照大頭貼外洩！9月後3管道申辦該換照嗎　領務局賠償、QA一鍵查詢&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;風傳媒&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-12&#34;&gt;2026 年 11 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=A0030297&#34;&gt;資通安全管理法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021&#34;&gt;個人資料保護法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
