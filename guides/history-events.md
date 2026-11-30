@@ -71,7 +71,8 @@
 - `11-30`｜事件｜事件日期 1999-11-30｜US（西雅圖）｜WTO 部長會議開幕當天，抗議者封鎖會場附近的路口，開幕式取消｜大規模街頭抗議，Indymedia 的志工在街頭拍攝並上網發布（Indymedia 上線日是 11-24，見該筆）｜來源：「1999 Seattle WTO protests」https://en.wikipedia.org/wiki/1999_Seattle_WTO_protests ，發布者：英文維基百科（「On the morning of Tuesday, November 30, 1999, the DAN's plan was put into effect.」，副本 wto.txt）。街頭拍攝見「Indymedia」https://en.wikipedia.org/wiki/Indymedia ，發布者：英文維基百科（「When the protests began, a hundred videographers were on the streets filming, joined by photographers and journalists, all working as volunteers.」，副本 indy.txt）｜只有二手來源。歐美事件，跟亞洲讀者的關係與審查主軸都弱
 - `11-30`｜事件｜事件日期 2002-11-30｜KR｜駐韓美軍裝甲車壓死兩名女中學生的追悼燭光集會開始｜燭光集會之後成為韓國公民集會的形式，跟隱私與審查的關係薄弱｜來源：「11월 30일」韓文維基日期頁（「2002년 - 여중생 추모 촛불 집회 시작」，副本 ko.txt）｜只有二手來源（事件專頁沒抓到，主軸相關度低）
 - `11-30`｜事件｜事件日期 2012-11-30｜TW｜台灣論壇關站｜事由沒查｜來源：「11月30日」中文維基日期頁（副本 zh.txt）｜只有二手來源（只有日期頁一句，不夠當 `also`）
-- `12-01`｜法律與判決｜事件日期 1948-12-01｜KR｜大韓民國制定國家保安法（法律第 10 號），以處罰反國家團體為主｜韓國此後數十年言論與通訊管制的主要法源，2020 年代仍有廢止之爭｜來源：「국가보안법」國家法令資訊中心 https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=7221 ，發布者：韓國法制處（搜尋摘要：「[시행 1948. 12. 1.] [법률 제10호, 1948. 12. 1., 제정]」，頁面本身沒有存副本）｜日期有出入：英文維基寫 1948-11-19 國會通過、12-01 施行，一手頁面標 12-01 制定。以「制定、施行」12-01 寫，不寫成通過日
+- `12-01`｜法律與判決｜事件日期 1948-12-01｜KR｜大韓民國制定國家保安法（法律第 10 號），以處罰反國家團體為主｜韓國此後數十年言論與通訊管制的主要法源，2020 年代仍有廢止之爭｜來源：「국가보안법」國家法令資訊中心 https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=7221 ，發布者：韓國法制處（2026-11-30 實際讀取頁面：법률 제10호，제정일 1948. 12. 1.，시행일 1948. 12. 1.，頁面本身沒有存副本）｜制定與施行日已對到一手來源（2026-11-30）。國會通過日 1948-11-19 只有英文維基的二手來源，以「制定、施行」12-01 寫，不寫成通過日。「以處罰反國家團體為主」與「2020 年代仍有廢止之爭」這次未核對。2026 年當作 12-01 的 `also`
+- 已用 2026 `12-01`｜事件｜事件日期 2010-12-01｜US｜維基解密在 11-28 開始發布美國外交電報後，Amazon 停止替它在 AWS 美國區的鏡像提供託管，網站退回瑞典業者 Bahnhof 的主機。參議院國土安全與政府事務委員會主席的聲明寫 Amazon 當天上午告知其幕僚已停止託管，AWS 之後的聲明否認是政府詢問或 DDoS 所致，理由是違反服務條款。12-03 起 DNS 業者 EveryDNS、PayPal、MasterCard、Visa 也陸續切斷往來｜雲端、DNS 與付款業者各自以條款或其他理由切斷往來，一個發布網站失去主機、網域解析與金流，鏡像頁在 12-12 列出 1,885 個鏡像｜來源：「WikiLeaks ousted from Amazon US」https://www.theregister.com/on-prem/2010/12/01/wikileaks-ousted-from-amazon-us/1025848 ，發布者：The Register（2010-12-01），AWS 聲明「Message」https://web.archive.org/web/20101231191813/https://aws.amazon.com/message/65348/ ，發布者：Amazon Web Services（頁面沒有發布日期），「WikiLeaks.org resurrected in US of A」https://www.theregister.com/on-prem/2010/12/14/wikileaksorg-resurrected-in-us-of-a/479666 ，發布者：The Register（2010-12-14，EveryDNS 的 12-03 與付款業者的先後），「Wikileaks.org domain comes back online, helped by new DNS providers」https://thenextweb.com/news/wikileaks-org-domain-comes-back-online-with-the-help-of-new-dns-providers ，發布者：The Next Web（2010-12-13，鏡像數）｜只有二手來源（12-01 這個日期靠 The Register 引用的 Netcraft 紀錄與參議員聲明，參議院委員會的新聞稿原文頁打不開，AWS 聲明沒有日期。PayPal、MasterCard、Visa 的確切日期各報不一）｜畫面：維基解密當天的推文「WikiLeaks servers at Amazon ousted」
 - `12-02`｜法律與判決｜事件日期 1766-12-02｜SE｜瑞典議會通過出版自由法令，取消出版前的審查（神學書籍除外），並規定公文開放給人民查閱｜一般視為世界第一部保障出版自由與資訊公開的法律，2023 年列入聯合國教科文組織世界記憶名錄｜來源：「Tryckfrihetsförordningen 1766」https://riksarkivet.se/resurser/tryckfrihetsforordningen-1766 ，發布者：Riksarkivet（瑞典國家檔案館），「Freedom of the Press Act of 1766」https://www.britannica.com/topic/Freedom-of-the-Press-Act-of-1766 ，發布者：Britannica｜日期已對到來源（搜尋摘要寫 2 December 1766，兩頁沒有存副本逐字核對）
 - `12-03`｜法律與判決｜事件日期 1998-12-03｜AT（維也納，33 個會員國）｜瓦聖納協定第四次全體會議（12-02 至 12-03）議定修改加密產品的出口管制，對一般市售加密軟體的規定與放寬範圍各方說法不同｜加密出口管制從各國單獨規定走向多國協調的一次調整，「加密戰爭」的一環｜來源：美國商務部新聞稿「03 December 1998」https://www.globalsecurity.org/intell/library/news/1998/12/98120301_clt.html ，「Notice to Exporters」https://www.international.gc.ca/controls-controles/systems-systemes/excol-ceed/notices-avis/113.aspx?lang=eng ，發布者：加拿大全球事務部｜只有二手來源（美國商務部新聞稿經轉載，Wassenaar 官網原文沒查到）。各方說法：美方稱「堵住漏洞」，德國經濟部稱放寬，隱私倡議者稱倒退，寫稿需分開寫
 - `12-06`｜法律與判決｜事件日期 2013-12-06｜JP｜日本參議院通過特定秘密保護法（同年 12-13 公布，法律第 108 號），可將防衛、外交等資訊指定為特定秘密，最長 5 年可續期至 30 年｜日本戰後第一部以洩漏罪名處罰公務員與取得者的保密法，引發知情權與採訪自由的爭論｜來源：參議院議案審議頁 https://www.sangiin.go.jp/japanese/joho1/kousei/gian/185/meisai/m18503185009.htm ，發布者：參議院，「特定秘密の保護に関する法律」e-Gov 法令 https://laws.e-gov.go.jp/law/425AC0000000108 ，發布者：デジタル庁（本文已存副本，只對到法律名稱與編號 平成二十五年法律第百八号）｜日期已對到來源（成立 12-06 來自參議院頁與 AFPBB 摘要，公布 12-13 來自衆議院法令資料庫頁，本地副本只對到法律本文，沒對到日期）
@@ -112,6 +113,7 @@
 ### 審查與防火長城
 - `11-29` 1934 戒嚴法的郵電與出版條款
 - `11-30` 1980 韓國言論統廢合與 TBC、DBS 停播
+- `12-01` 2010 Amazon 停止託管維基解密
 - `12-02` 1766 瑞典出版自由法令
 - `12-12` 1984 日本最高法院界定「檢閱」
 - `12-16` 1930 出版法
@@ -187,7 +189,7 @@
 
 - 1644 年《論出版自由》（Areopagitica）：常見寫法是 11-23，但找到的書目來源寫「[24 November]」（方括號推定），沒有一手來源對到 11-23，不列
 - Tor Project 成立：官方歷史頁只寫 2006 年，維基引公司登記為 12-22，沒有 12-20 的來源，不列。Tor alpha 2002-09-20 在範圍外
-- 12-01 韓國國家保安法：制定與施行 12-01，國會通過 11-19
+- 12-01 韓國國家保安法：制定與施行 12-01（2026-11-30 對到 law.go.kr），國會通過 11-19（二手）
 - 12-26 韓國言論基本法：12-26 或 12-31，法律編號沒查到
 - 12-03 瓦聖納：各方對放寬或收緊的說法不同，需分開寫
 - 11-28 維基解密：首批份數 220 或 291，沒對到維基解密自己的頁面
