@@ -50,6 +50,43 @@
 - 事實：論文在哈薩克只測試了 QUIC 與 TLS 兩種協定，QUIC 依 SNI 封鎖的方式與巴基斯坦相同（見 PK-1 的照錄）
 - 一手（論文的實測與描述）
 
+## 中國與烏茲別克（USENIX Security 2025 論文）
+
+下面兩條出自同一篇論文，寫 anoni-net/news 的 QUIC SNI 偽造封包那篇（2026-12-03）時補上。
+
+- 文件：Exposing and Circumventing SNI-based QUIC Censorship of the Great Firewall of China，GFW Report（USENIX Security 2025 論文），<https://gfw.report/publications/usenixsecurity25/en/>，2025-07-31
+- 查證日期 2026-11-30
+
+### CN-2　依 SNI 封鎖 QUIC 的國家（到 2025 年 6 月）
+
+- 事實：論文作者認為，到 2025 年 6 月為止，中國是第一個、也是唯一依 SNI 封鎖 QUIC 連線的國家，起點是 2024 年 4 月。哈薩克與巴基斯坦的情況見 PK-1、KZ-1（2026 年的論文）
+    - 照錄：「To our best knowledge, China initiated the blocking of QUIC connections based on the SNI field in April 2024, making it the first and only country being able to do so as of June 2025.」
+- 一手（論文作者的判斷）
+
+### UZ-1　烏茲別克封鎖帶 ECH 的 QUIC 連線（2024 年 12 月）
+
+- 事實：論文寫到烏茲別克在 2024 年 12 月封鎖帶有 ECH（Encrypted Client Hello）擴充的 QUIC 連線
+    - 照錄：「In December 2024, Uzbekistan blocked QUIC connections with Encrypted Client Hello (ECH) extensions [16].」
+- 二手：論文引用參考文獻 [16]，是 NTC Party 論壇 2024 年 12 月的一則回報（「QUIC streams with encrypted_client_hello extensions in QUIC initials are being blocked in Uzbekistan」，<https://ntc.party/t/13953>），回報本身沒有讀
+
+## 印度、伊朗、哈薩克的 HTTP/3 量測（2021）
+
+- 文件：Measuring HTTP/3 censorship with OONI Probe，OONI，<https://ooni.org/post/2022-http3-measurements-paper/>，2022-01-19。量測從 2021 年初開始，用 OONI Probe 的研究工具 urlgetter
+- 一手（OONI 的量測報告），查證日期 2026-11-30。資料年份是 2021，只代表當時受測網路的狀況
+
+### HTTP3-1　哈薩克與印度兩個網路沒有發現 HTTP/3 審查
+
+- 事實：哈薩克的一個觀測點（VPN，AS9198）與印度的兩個網路（AS14061、AS38266）沒有發現 HTTP/3 審查
+    - 照錄：「There was no indication of any HTTP/3 censorship at the vantage points in AS9198 (Kazakhstan), AS14061 and AS38266 (India).」
+- 事實：印度另一個網路（AS55836）的 HTTP/3 受到 IP 封鎖的附帶影響，約 12% 的 HTTP/3 與 15% 的 HTTPS 請求失敗
+    - 照錄：「In China (AS45090) and India (AS55836), we observed HTTP/3 impairment due to IP-blocklisting.」
+- 同一節另有涉及繞過的結果，不收錄
+
+### HTTP3-2　伊朗一個網路針對 HTTP/3 的封鎖
+
+- 事實：伊朗 AS62442 有一種對 HTTP/3 與 HTTPS 處理方式不同的封鎖，作者推測是針對 UDP 端點的過濾
+    - 照錄：「In Iran (AS62442), we identified the use of a blocking method which targets HTTP/3 traffic differently than HTTPS traffic. We assume that it is in fact a UDP endpoint filter.」
+
 ## 台灣、日本、新加坡、香港、南韓
 
 - 查不到 OONI 針對這幾個地方的 TLS 中間設備（middlebox）專門報告（2026-11-15）
@@ -58,3 +95,13 @@
 
 - 中國大陸的區域性 SNI 審查：gfw.report 的「A Wall Behind A Wall: Emerging Regional Censorship in China」（IEEE S&P 2025），<https://gfw.report/publications/sp25/en>。只讀過搜尋摘要，沒有讀全文，引用前要讀原文（2026-11-15）
 - 伊朗：OONI「Measuring SNI based blocking in Iran」（2020），<https://ooni.org/post/2020-iran-sni-blocking/>。只知道標題，沒有讀內文（2026-11-15）
+
+## 中國的 QUIC SNI 封鎖清單與副作用（2026-12-03 補）
+
+### CN-3　USENIX Security 2025 論文的清單規模與副作用
+
+- 事實：論文的三個中國觀測點都觀察到 QUIC SNI 封鎖，QUIC 封鎖清單的網域數量約為 DNS 封鎖清單的 60%，清單裡有不少網域本身不支援 QUIC
+    - 照錄：「blocklist is roughly 60% of the size of the DNS blocklist in terms of number of domains」、「a large number of these domains do not even support QUIC」
+- 事實：論文指出同一機制可被用來封鎖中國境內任意主機與境外之間的 UDP 流量，作者已向相關方通報。論文引用 Cloudflare 2024 年的估計，QUIC 占全球網頁請求 30% 以上
+- 文件：Exposing and Circumventing SNI-based QUIC Censorship of the Great Firewall of China，GFW Report，<https://gfw.report/publications/usenixsecurity25/en/>，2025-07-31
+- 一手（論文的描述與測量），查證日期 2026-11-30（取自該篇導讀的資料蒐集）

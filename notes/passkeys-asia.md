@@ -24,6 +24,13 @@
 - 事實：網路安全局的無密碼驗證說明把通行金鑰列為防釣魚，簡訊一次性密碼不是
     - 來源：Understanding Passwordless Authentication，CSA，<https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-011/>，2026-08-26（2026-09-18 更新）
 
+## 馬來西亞
+
+- 事實：馬來西亞中央銀行總裁 2022 年 9 月 26 日宣布，金融機構須把線上開戶、轉帳與付款、變更個人資料與帳戶設定這幾類操作，從簡訊一次性密碼改成更安全的驗證方式。講話同時寫到主要銀行已經開始轉換。講話沒有提到通行金鑰或 FIDO（查證日期 2026-11-30）
+    - 照錄：「First, financial institutions are required to migrate from SMS One Time Passwords (OTP) to more secure forms of authentication for online activities or transactions relating to account opening, fund transfers and payments, as well as changes to personal information and account settings. The major banks have already started this process of migrating to more secure forms of authentication;」
+    - 來源：Governor's Speech at the Launching of Financial Crime Exhibition，Bank Negara Malaysia，<https://www.bnm.gov.my/-/financial-crime-exhibition-speech-en>，2022-09-26
+- 查不到：轉換的完成期限與目前的完成情況，沒有取得一手資料。有二手報導寫完全合規的期限是 2026 年 6 月，也有搜尋摘要寫中央銀行 2025 年的年度報告提到簡訊一次性密碼仍留給部分使用者當備援，兩者都沒有對到中央銀行的原文（2026-11-30）
+
 ## 台灣
 
 - 事實：數位發展部 2023 年 1 月以政府會員身分加入 FIDO 聯盟，是內政部之後第二個加入的政府單位
