@@ -6,7 +6,107 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Tue, 01 Dec 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Offline editing in the Nextcloud Office desktop app and the licensing dispute behind it</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/nextcloud-office-desktop/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/nextcloud-office-desktop</guid>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>On 13 November Nextcloud made the free, open-source Nextcloud Office desktop app available for download. It edits files on your computer without a connection and connects to Nextcloud when you need to collaborate. As of 30 November, the only macOS build is for Apple Silicon. Its editors come from Euro-Office, a fork of ONLYOFFICE, and Nextcloud and ONLYOFFICE read the licence terms differently.</description>
+<content:encoded>&lt;p&gt;Based on 11 sources, including Nextcloud, GitHub, ONLYOFFICE&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;People who want to keep their documents on their own computers now have another free, open-source office suite that works without a connection. On 13 November Nextcloud made the Nextcloud Office desktop app available for download, with built-in editors for documents, spreadsheets, presentations and PDFs. To work on a file with others, users connect it to Nextcloud, a cloud file platform that can be self-hosted. Installers are available for Windows (x64 and ARM64), Debian, Ubuntu, Fedora and Apple Silicon Macs (M-series chips), and as of 30 November the GitHub releases page had no installer for Intel-based Macs.&lt;/p&gt;
+&lt;p&gt;Editing local files needs no network, so work can carry on when the connection drops or an online service goes down, and users decide which files go to the cloud. For real-time co-editing, users add a Nextcloud server&#39;s address in the app, sign in, and open files stored on that server. One app can connect to several Nextcloud servers at once, and ownCloud, Seafile and Moodle are among the other platforms listed in the project&#39;s description on GitHub.&lt;/p&gt;
+&lt;p&gt;The desktop app uses the fonts installed on the computer, and according to the announcement, collaborators who do not have the same fonts will see substitute fonts. A document laid out in a particular Chinese typeface may therefore look different on someone else&#39;s computer.&lt;/p&gt;
+&lt;p&gt;The Nextcloud install page offers digitally signed builds intended for production use, and organisations that need professional support can buy a separate subscription from Nextcloud. The unsigned community builds on GitHub are meant for testing and contributing.&lt;/p&gt;
+&lt;p&gt;The desktop app&#39;s editors come from Euro-Office, a project launched by European companies including IONOS and Nextcloud, whose first production-ready version came out on 9 June. Euro-Office started as a web editor embedded in file platforms such as Nextcloud, and the same project developed the desktop app separately. Euro-Office is a fork (a copy of the source code developed independently) of the open-source edition of ONLYOFFICE and keeps its AGPL v3 licence, which requires anyone who distributes a modified version, or offers one over a network, to publish its source code. The Euro-Office project page gives the reason for the fork as open collaboration with ONLYOFFICE not being possible, and ONLYOFFICE responded on its blog that working within a proper legal and licensing framework is the foundation of any real collaboration.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;The two sides disagree over how a modified version should credit its origin, with ONLYOFFICE asking for attribution and separate branding, and Nextcloud arguing that the relevant conditions can be removed under the AGPL. In March ONLYOFFICE publicly asserted that Euro-Office violated its licence, citing conditions it had added in 2021 under section 7 of AGPL v3: distributions must keep the original product&#39;s logo, and no right to use its trademarks is granted. Nextcloud argues that the two conditions contradict each other, since they require displaying a logo that one has no right to use, and that AGPL v3 allows such &#34;further restrictions&#34; to be removed, which is why Euro-Office dropped the logo clause. ONLYOFFICE&#39;s commercial director said the matter is about transparency over where the technology comes from and respect for the original developer, and the company&#39;s May licence guide sets two conditions: the interface must name ONLYOFFICE as the original developer, and modified versions must carry their own branding.&lt;/p&gt;
+&lt;p&gt;People who only use the app on their own computer have no evident need to deal with the dispute, because ONLYOFFICE&#39;s terms are written to apply on distribution, and the freedoms the AGPL gives users include running the software. On whether the matter has been settled, Nextcloud&#39;s CEO told Computerworld in late May that the conflict was resolved, while ONLYOFFICE&#39;s commercial director denied that the two sides had reached any agreement. Nextcloud updated its article in August, writing that ONLYOFFICE had shared a proposal and changed its licence, and that Euro-Office would update its code to match the new licence. As of 30 November this proposal appears only in Nextcloud&#39;s article, with no corresponding public document from ONLYOFFICE.&lt;/p&gt;
+&lt;p&gt;As of 30 November, Euro-Office&#39;s steering committee was still being set up, and in the meantime the project follows a &#34;who codes, decides&#34; model. Groups considering long-term adoption can add the date the committee is formed to their evaluation.&lt;/p&gt;
+&lt;p&gt;Other open-source options that edit offline include Collabora Office, which is based on LibreOffice, and Nextcloud&#39;s web-based Nextcloud Office also offers its existing Collabora-based version. Collabora Office 26.04 is free on Windows, macOS and Linux, and Collabora describes it on its blog as a preview that does not yet come with enterprise support. According to ONLYOFFICE&#39;s May licence guide, ONLYOFFICE&#39;s own Desktop Editors are available free under AGPL v3. For end-to-end encrypted online collaboration, CryptPad switched its office document editors from ONLYOFFICE to Euro-Office in October, a change we covered in our &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/10/weekly-brief-2026-w43/&#34;&gt;week 43 brief&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;In mainland China, GreatFire, a third-party monitor, found nextcloud.com, the domain of Nextcloud&#39;s install page, disrupted in its test on 23 September, though that was its only conclusive test of the site. The unsigned builds and the source code are on GitHub, where 64% of GreatFire&#39;s 56 conclusive tests of github.com in the 90 days to 11 October showed interference. Both figures are for hostnames, and GreatFire has no separate measurement of the install page or the GitHub download path.&lt;/p&gt;
+&lt;p&gt;People without a Nextcloud account can download the version for their platform from Nextcloud&#39;s install page and, once it is installed, edit DOCX, XLSX, ODT and other files on their computer. Once a user connects to Nextcloud, the server&#39;s administrator can read the files, which means the group&#39;s own administrator if it self-hosts, or the provider if it uses a hosted service. For collaboration where even the server&#39;s administrator cannot read the content, an end-to-end encrypted tool such as CryptPad is the alternative.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (11)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/&#34;&gt;Euro-Office comes to your desktop with the Nextcloud Office Desktop app&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Nextcloud&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-13&#34;&gt;13 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/Euro-Office&#34;&gt;Euro-Office&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/Euro-Office/DesktopEditors&#34;&gt;Euro-Office/DesktopEditors&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.onlyoffice.com/blog/2026/03/onlyoffice-flags-license-violations-in-euro-office-project-by-nextcloud-and-ionos&#34;&gt;ONLYOFFICE flags license violations in “Euro-Office” project by Nextcloud and IONOS&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;ONLYOFFICE&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-03-30&#34;&gt;30 March 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://nextcloud.com/blog/euro-office-license-compliance-and-what-open-source-means/&#34;&gt;Euro-Office: License compliance and what open source means&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Nextcloud&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-04-17&#34;&gt;17 April 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.onlyoffice.com/blog/2026/05/onlyoffice-license-and-trademark-policy&#34;&gt;Your guide to the ONLYOFFICE license and Trademark Policy&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;ONLYOFFICE&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-05-20&#34;&gt;20 May 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.computerworld.com/article/4178807/open-source-euro-office-productivity-suite-to-launch-june-9.html&#34;&gt;Open source Euro-Office productivity suite to launch June 9&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Computerworld&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-05-29&#34;&gt;29 May 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.collaboraonline.com/blog/collabora-office-26-04-release/&#34;&gt;Collabora Office 26.04 is here – even more native on your desktop&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Collabora&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-01&#34;&gt;1 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/cryptpad/cryptpad/releases/tag/2026.10.0&#34;&gt;🍂 Autumn Release (2026.10.0)&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-21&#34;&gt;21 October 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/nextcloud.com&#34;&gt;Is https://nextcloud.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/github.com&#34;&gt;Is https://github.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Encryption and the scope of voluntary scanning in the EU&#39;s Chat Control negotiations</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/eu-council-chat-control/</link>
@@ -1870,82 +1970,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;CPJ&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-03-09&#34;&gt;9 March 2021&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>CSWP 50, NIST&#39;s cybersecurity guide for one-person businesses</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/11/nist-solopreneur-guide/</link>
-<guid isPermaLink="false">anoni-news:en/2026/11/nist-solopreneur-guide</guid>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>On 2 November NIST published CSWP 50, a guide for one-person businesses with no employees that sets out actions such as multi-factor authentication, backups, updates and recognising phishing, written for readers with no security background. The guide is free to download, and as of 15 November we found only an English version. It is written for a US audience, though freelancers and self-employed people elsewhere can draw on its practices.</description>
-<content:encoded>&lt;p&gt;Based on 7 sources, including NIST, Administration for Cyber Security, Ministry of Digital Affairs (Taiwan), Information-technology Promotion Agency, Japan (IPA)&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;On 2 November the US National Institute of Standards and Technology (NIST) published CSWP 50, Small Business Cybersecurity: Non-Employer Firms, a guide for one-person businesses with no employees, where the owner is the only paid worker. According to the press release, the guide is written in lay language and assumes no prior cybersecurity knowledge. It is final and free to download, and as of 15 November we found only an English version.&lt;/p&gt;
-&lt;p&gt;According to the guide, it was developed for a US audience, though many small businesses engage in international commerce or collaborations and the content can be adapted to support that work. Freelancers and self-employed people outside the US can draw on its practices. We infer that the US laws and support programmes it mentions do not apply elsewhere, and readers will need to substitute local equivalents.&lt;/p&gt;
-&lt;p&gt;According to the press release, more than 28 million small businesses in the US are one-person businesses. In the guide&#39;s abstract, the audience is &#34;non-employer&#34; firms as defined by the US Small Business Administration (SBA), meaning businesses with no employees other than the owner, and the guide may also be useful to businesses with very few employees or minimal IT infrastructure. The section on audience covers sole proprietors, freelancers, single-member limited liability companies (LLCs), independent contractors and gig economy workers, and counts the consultants that many small businesses rely on as another key audience.&lt;/p&gt;
-&lt;p&gt;According to the press release, the earlier guide, NISTIR 7621, was aimed at small businesses of varying sizes, while the revised CSWP 50 concentrates on protecting digital systems from malicious attack. The guide is based on version 2.0 of the NIST Cybersecurity Framework (CSF 2.0, the structure NIST uses to organise an organisation&#39;s cybersecurity work) and is much more detailed than the CSF quick-start guide for small businesses. In the middle section, as the press release describes it, are actions a one-person business can take, each with the reason for it, how to get started and options once the business grows. The last part has a worksheet for inventorying assets, a table for tracking completed actions, and three hypothetical cases (a lawyer, an artisan and a business consultant), which are in a separate appendix file.&lt;/p&gt;
-&lt;p&gt;The guide&#39;s introduction has a list of nine actions that can significantly reduce risk. The first is to turn on phishing-resistant multi-factor authentication (MFA, which asks for a second form of verification besides the password at login) on accounts that offer it, especially email, banking, password managers and critical cloud services. Following NIST&#39;s guidance, passwords should be at least 15 characters long, a password manager is worth considering, and where possible passkeys can be used instead (a passkey is a login credential unlocked with a fingerprint, face or PIN on the device, with no username and password to type).&lt;/p&gt;
-&lt;p&gt;The other actions are learning to recognise phishing and ransomware, using a standard user account for routine work, inventorying important assets and the services the business depends on, setting up and testing backups, and keeping all devices and apps updated. The last two are listing the internal and external contacts to notify when an incident happens and keeping a printed copy, and listing the laws, regulations and contractual requirements that relate to cybersecurity. The ransomware section advises securing and isolating backups of important data, and the backup item in Chapter 3 also suggests considering at least one copy on a medium that is not connected to the device, such as an external hard drive or the cloud.&lt;/p&gt;
-&lt;p&gt;The guide&#39;s advice is to avoid mixing personal and business assets where possible, keeping personal devices separate from business devices. Where a device has to be shared with family members, each person should have their own account, and family members&#39; accounts should not have access to sensitive business data. Another point in the guide is that home, cafés and co-working spaces each carry different physical threats, and that devices should have location tracking and remote wipe turned on.&lt;/p&gt;
-&lt;p&gt;For requests to change bank account details, amend an invoice, make an urgent payment or buy gift cards, the guide advises confirming through known or public contact details rather than replying to the message itself. The phishing section also mentions that AI products and services can now be used to craft more convincing phishing messages, and the guide calls them &#34;Super Intelligence&#34; (SI).&lt;/p&gt;
-&lt;p&gt;A footnote in the guide explains that SI follows a US executive order of 29 September, which directed executive agencies to change their usage from &#34;artificial intelligence&#34; to &#34;super intelligence&#34;. A separate section on AI tools recommends taking stock of the AI tools in use and the AI features built into other software. Before entering sensitive information, users should check the settings for data retention, use for training and access permissions, and AI-generated content should be reviewed before it is used.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;In the guide&#39;s explanation of MFA, turning it on for every account that offers it is one of the most important steps for protecting a business. The same explanation mentions that some forms of MFA are susceptible to phishing, and gives passkeys as the phishing-resistant example. In common phishing techniques, a one-time code from a text message or an authenticator app can be captured by a fake site and passed on. A passkey is bound to the site where it was registered, so a fake site has difficulty obtaining a usable credential.&lt;/p&gt;
-&lt;p&gt;The press release quotes one of the authors as saying that many of the actions can be carried out on one&#39;s own with limited technical knowledge or minimal financial investment. The guide mentions only in passing that a password manager is a relatively inexpensive approach, and it does not estimate the cost of each action. Instead of doing the work themselves, owners can also hand it to a consultant or an outside provider, and the guide cautions that outsourcing does not transfer the responsibility for protecting systems and data.&lt;/p&gt;
-&lt;p&gt;Readers who want a Chinese-language counterpart can turn to the guidelines on basic cybersecurity protection for small and medium-sized enterprises, or SMEs (中小企業基本資安防護指引) from Taiwan&#39;s Administration for Cyber Security, part of the Ministry of Digital Affairs, which carries a cover date of March 2026. The 11-page PDF covers three areas (account management, device and data management, and security awareness) and comes with a self-assessment checklist. It is written for SMEs, with nothing separate for one-person businesses. Comparing the two documents, we found that the checklist&#39;s items on passwords of at least 15 characters, changing default passwords on connected devices, backups, automatic updates and an asset inventory all overlap with NIST&#39;s recommendations.&lt;/p&gt;
-&lt;p&gt;We, a community based in Taiwan, also looked at guidance from public bodies in Japan, Singapore and Hong Kong (checked on 15 November), and like Taiwan&#39;s, each is aimed at SMEs in general rather than at one-person businesses. Japan&#39;s Information-technology Promotion Agency (IPA) published version 4.0 of its guidelines on information security measures for SMEs (中小企業の情報セキュリティ対策ガイドライン) on 27 March 2026, a 70-page main volume in Japanese, while the English edition linked from that page is version 3.1. The Cyber Security Agency of Singapore (CSA) offers toolkits for enterprise leaders and SME owners, aimed at businesses that may not have dedicated IT staff and listed on its page as English PDFs. In Hong Kong, the Hong Kong Computer Emergency Response Team Coordination Centre (HKCERT) released Seven Habits of Cyber Security for SMEs, which includes a self-assessment checklist, in September 2018, and an Incident Response Guideline for SMEs, also written for non-technical readers, in July 2022.&lt;/p&gt;
-&lt;p&gt;People with no employees who look after all their own accounts and devices can start by checking their situation against the nine actions in the introduction, one at a time. The guide is a free 33-page English PDF on the NIST website, with the inventory worksheets and the three cases in a separate .xlsx file. The press release also quotes one of the authors as saying that the guide will not address all the needs of every one-person business. According to Chapter 3, the actions in its tables are not intended as a checklist or compliance criteria, and privacy is mostly outside the guide&#39;s scope apart from a few basic steps.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (7)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.nist.gov/news-events/news/2026/11/self-employed-solopreneur-nist-has-cybersecurity-guide-just-you&#34;&gt;Self-Employed? Solopreneur? NIST Has a Cybersecurity Guide Just for You&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;NIST&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-02&#34;&gt;2 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://csrc.nist.gov/pubs/cswp/50/small-business-cybersecurity-non-employer-firms/final&#34;&gt;CSWP 50, Small Business Cybersecurity: Non-Employer Firms&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;NIST&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-02&#34;&gt;2 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www-api.moda.gov.tw/File/Get/acs/zh-tw/1rpP5Mb1iyZwZUF&#34;&gt;中小企業基本資安防護指引&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Administration for Cyber Security, Ministry of Digital Affairs (Taiwan)&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ipa.go.jp/security/keihatsu/sme/guideline/&#34;&gt;中小企業の情報セキュリティ対策ガイドライン&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Information-technology Promotion Agency, Japan (IPA)&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.csa.gov.sg/our-programmes/support-for-enterprises/sg-cyber-safe-programme/cybersecurity-toolkits/enterprise-leaders-and-sme-owners&#34;&gt;Toolkits for enterprise leaders and SME owners&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cyber Security Agency of Singapore&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.hkcert.org/security-guideline/seven-habits-of-cyber-security-for-smes&#34;&gt;Seven Habits of Cyber Security for SMEs&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;HKCERT&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2018-09-11&#34;&gt;11 September 2018&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.hkcert.org/security-guideline/incident-response-guideline-for-smes&#34;&gt;Incident Response Guideline for SMEs&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;HKCERT&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2022-07-29&#34;&gt;29 July 2022&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

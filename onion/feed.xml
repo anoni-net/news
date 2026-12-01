@@ -6,7 +6,94 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Tue, 01 Dec 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Nextcloud Office 桌面版的離線編輯與授權爭議</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/nextcloud-office-desktop/</link>
+<guid isPermaLink="false">anoni-news:2026/12/nextcloud-office-desktop</guid>
+<pubDate>Wed, 02 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>Nextcloud 11 月 13 日開放下載免費開源的 Nextcloud Office 桌面版。不連網也能編輯電腦裡的文件，需要協作時再連上 Nextcloud。到 11 月 30 日，macOS 只有 Apple Silicon 的版本。編輯器 Euro-Office 是 ONLYOFFICE 的分支，Nextcloud 與 ONLYOFFICE 對授權條款的解讀不同。</description>
+<content:encoded>&lt;p&gt;整理 9 篇原文，來自 Nextcloud、GitHub、ONLYOFFICE 等 5 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;想把文件留在自己電腦上的人，多了一套免費、不連網也能編輯的開源辦公軟體。Nextcloud 在 11 月 13 日開放下載 Nextcloud Office 桌面版，內建文件、試算表、簡報與 PDF 四種編輯器，要跟別人一起改時再連上 Nextcloud（可以自架的雲端檔案平台）。安裝檔有 Windows（x64 與 ARM64）與 Debian、Ubuntu、Fedora 的版本。Mac 只支援 Apple Silicon（M 系列晶片），到 11 月 30 日，GitHub 的發行頁也沒有 Intel 處理器 Mac 的安裝檔。&lt;/p&gt;
+&lt;p&gt;編輯本機檔案不需要網路，斷線或線上服務停擺時仍可運作，哪些檔案放上雲端由使用者決定。要跟別人一起改時，在 App 裡加入 Nextcloud 伺服器的網址並登入，就能開啟伺服器上的檔案即時共同編輯。一個 App 可以同時連上好幾台 Nextcloud，專案在 GitHub 的說明也列出 ownCloud、Seafile 與 Moodle 等其他平台。&lt;/p&gt;
+&lt;p&gt;桌面版使用電腦上安裝的字型，公告裡寫，合作者沒有同一套字型時會看到替代字型。用特定中文字型排好的文件，到了別人的電腦上版面可能改變。&lt;/p&gt;
+&lt;p&gt;Nextcloud 安裝頁提供的是經過數位簽章、給正式使用的版本，需要專業支援的組織可以另外向 Nextcloud 付費訂閱。GitHub 上沒有簽章的社群版本，定位在測試與貢獻。&lt;/p&gt;
+&lt;p&gt;桌面版的編輯器來自 Euro-Office，這個專案由 IONOS、Nextcloud 等歐洲業者發起，第一個正式版在 6 月 9 日推出。Euro-Office 原本是嵌在 Nextcloud 這類檔案平台裡的網頁編輯器，桌面版由同一個專案另外開發。Euro-Office 是 ONLYOFFICE 開源版本的分支（fork，複製一份原始碼另外開發），沿用 AGPL v3 授權，這種授權要求散布或透過網路提供修改版的人公開原始碼。Euro-Office 專案首頁寫的分支原因是跟 ONLYOFFICE 無法公開協作，ONLYOFFICE 的部落格則回應，在合法的授權框架內合作才是協作的基礎。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;雙方的分歧在修改版要如何標示來源，ONLYOFFICE 要的是署名與品牌區隔，Nextcloud 則主張相關條件可以依 AGPL 移除。ONLYOFFICE 在 3 月公開主張 Euro-Office 違反授權，依據是它在 2021 年依 AGPL v3 第 7 條加進授權的條件：散布程式時保留原產品的標誌、不授予使用商標的權利。Nextcloud 主張兩項條件互相矛盾（要求放上沒有權利使用的商標標誌），AGPL v3 允許移除這類「進一步的限制」，Euro-Office 因此移除了標誌條款。ONLYOFFICE 的商務總監表示這件事關乎技術來源的透明與對原開發者的尊重，該公司 5 月的授權說明列出的條件是介面標明 ONLYOFFICE 是原開發者、修改版用自己的品牌。&lt;/p&gt;
+&lt;p&gt;只在自己電腦上使用的人看不出需要處理這場爭議，因為 ONLYOFFICE 的條款寫明在散布時適用，AGPL 給使用者的自由也包含執行軟體。對於是否已經談妥，Nextcloud 執行長在 5 月底的 Computerworld 報導表示衝突已經解決，ONLYOFFICE 的商務總監則否認雙方達成任何協議。Nextcloud 8 月更新文章，寫 ONLYOFFICE 提出了方案並修改授權，Euro-Office 會照新授權調整。到 11 月 30 日，這份方案只見於 Nextcloud 的文章，ONLYOFFICE 一方沒有對應的公開文件。&lt;/p&gt;
+&lt;p&gt;到 11 月 30 日，Euro-Office 的指導委員會還在籌備，目前採「誰寫程式誰決定」的做法。要長期採用的團體，可以把委員會的成立時間列進評估。&lt;/p&gt;
+&lt;p&gt;同樣能離線編輯的開源選擇，還有以 LibreOffice 為基礎的 Collabora Office，Nextcloud 的網頁版 Nextcloud Office 也提供以 Collabora 為基礎的既有版本。Collabora Office 26.04 版在 Windows、macOS 與 Linux 免費提供，Collabora 在部落格裡稱它為預覽版，還沒有企業支援。依 ONLYOFFICE 5 月的授權說明，ONLYOFFICE 自己的 Desktop Editors 以 AGPL v3 免費提供。想要端對端加密的線上協作，CryptPad 在 10 月把辦公文件編輯器從 ONLYOFFICE 換成 Euro-Office，本站在&lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/10/weekly-brief-2026-w43/&#34;&gt;第 43 週的短訊&lt;/a&gt;寫過這次更換。&lt;/p&gt;
+&lt;p&gt;沒有 Nextcloud 帳號的人，從 Nextcloud 的安裝頁下載對應平台的版本，安裝後即可編輯電腦裡的 DOCX、XLSX、ODT 等檔案。連上 Nextcloud 之後，伺服器的管理者能讀取檔案。自架時是團體自己的管理員，租用時是服務商。需要伺服器的管理者也無法讀取內容的協作，要改用 CryptPad 這類端對端加密的工具。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（9 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/&#34;&gt;Euro-Office comes to your desktop with the Nextcloud Office Desktop app&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Nextcloud&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-13&#34;&gt;2026 年 11 月 13 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/Euro-Office&#34;&gt;Euro-Office&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/Euro-Office/DesktopEditors&#34;&gt;Euro-Office/DesktopEditors&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.onlyoffice.com/blog/2026/03/onlyoffice-flags-license-violations-in-euro-office-project-by-nextcloud-and-ionos&#34;&gt;ONLYOFFICE flags license violations in “Euro-Office” project by Nextcloud and IONOS&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;ONLYOFFICE&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-03-30&#34;&gt;2026 年 3 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://nextcloud.com/blog/euro-office-license-compliance-and-what-open-source-means/&#34;&gt;Euro-Office: License compliance and what open source means&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Nextcloud&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-04-17&#34;&gt;2026 年 4 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.onlyoffice.com/blog/2026/05/onlyoffice-license-and-trademark-policy&#34;&gt;Your guide to the ONLYOFFICE license and Trademark Policy&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;ONLYOFFICE&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-05-20&#34;&gt;2026 年 5 月 20 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.computerworld.com/article/4178807/open-source-euro-office-productivity-suite-to-launch-june-9.html&#34;&gt;Open source Euro-Office productivity suite to launch June 9&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Computerworld&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-05-29&#34;&gt;2026 年 5 月 29 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.collaboraonline.com/blog/collabora-office-26-04-release/&#34;&gt;Collabora Office 26.04 is here – even more native on your desktop&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Collabora&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-01&#34;&gt;2026 年 7 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/cryptpad/cryptpad/releases/tag/2026.10.0&#34;&gt;🍂 Autumn Release (2026.10.0)&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-21&#34;&gt;2026 年 10 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>歐盟 Chat Control 協商裡的加密與自願掃描範圍</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/eu-council-chat-control/</link>
@@ -1533,55 +1620,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://explorer.ooni.org/country/EG&#34;&gt;Egypt&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;OONI Explorer&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>NIST 寫給一人事業的資安指南 CSWP 50</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/11/nist-solopreneur-guide/</link>
-<guid isPermaLink="false">anoni-news:2026/11/nist-solopreneur-guide</guid>
-<pubDate>Sun, 22 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>NIST 11 月 2 日發布 CSWP 50，寫給沒有雇員的一人事業，用不預設資安知識的寫法整理多因素驗證、備份、更新與釣魚辨識等行動。指南免費下載，到 11 月 15 日只查到英文版。內容以美國讀者為對象，其他地方的接案者與個人工作者可以參考其中的做法。</description>
-<content:encoded>&lt;p&gt;整理 3 篇原文，來自 NIST、數位發展部資通安全署&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;美國國家標準暨技術研究院（NIST）11 月 2 日發布 CSWP 50《Small Business Cybersecurity: Non-Employer Firms》，寫給沒有雇員、業主就是唯一有薪工作者的一人事業。依新聞稿，指南用一般人讀得懂的語言寫成，不預設讀者具備資安知識。指南已經定稿，可以免費下載，到 11 月 15 日只查到英文版。&lt;/p&gt;
-&lt;p&gt;指南以美國讀者為對象，也寫到許多小企業有跨國的業務與合作，內容可以調整後用在這些情境。美國以外的接案者與個人工作者可以參考其中的做法。本文的推論是，指南提到的美國法規與輔導方案在其他地方不適用，要換成當地的對應資源。&lt;/p&gt;
-&lt;p&gt;依新聞稿，美國有超過 2,800 萬家小企業屬於一人事業。指南的摘要寫到，對象是美國小型企業管理局定義的 non-employer firms，也就是業主以外沒有員工的事業。員工很少或 IT 設備很少的事業也可能適用。對象一節列出獨資業主、自由工作者、單一成員的有限責任公司、獨立承包商與零工經濟的工作者，也把小企業仰賴的顧問列為主要讀者之一。&lt;/p&gt;
-&lt;p&gt;依新聞稿，舊版指南 NISTIR 7621 寫給各種規模的小企業，更新後的 CSWP 50 集中在保護數位系統不受惡意攻擊。指南以 NIST 資安框架 2.0 版（CSF 2.0，NIST 用來整理組織資安工作的架構）為基礎，內容比 CSF 給小企業的快速入門指南詳細許多。新聞稿介紹的中段列出一人事業可以執行的行動，每項寫出理由、如何起步，以及事業成長之後的選項。最後是盤點資產的工作表、追蹤已完成行動的表格，以及律師、手工藝者與商業顧問三個假設案例，案例放在另外的附錄檔。&lt;/p&gt;
-&lt;p&gt;指南的導論列出九項可以大幅降低風險的行動。第一項是啟用防釣魚的多因素驗證（MFA，登入時除了密碼還要再提供一種驗證），對象是有提供 MFA 的帳號，尤其是電子郵件、銀行、密碼管理員與重要的雲端服務。密碼依 NIST 的建議至少 15 個字元，可以考慮用密碼管理員，可行時改用通行金鑰（passkey，用裝置上的指紋、臉部或 PIN 解鎖的登入憑證，不必輸入帳號密碼）。&lt;/p&gt;
-&lt;p&gt;其餘幾項是學會辨識釣魚與勒索軟體、日常工作用標準使用者帳號、盤點重要的資產與依賴的服務、建立並測試備份，以及讓所有裝置與 App 維持更新。最後兩項是列出事件發生時要通報的內外部聯絡人，並留一份紙本，以及列出跟資安有關的法律、法規與合約要求。指南在勒索軟體一節建議隔離保護重要資料的備份，第 3 章的備份項目另外建議考慮至少留一份在外接硬碟或雲端這類不連著裝置的媒介上。&lt;/p&gt;
-&lt;p&gt;指南建議盡量不要混用個人與業務的資產，讓個人裝置與業務裝置分開。裝置必須跟家人共用時，每個人要有自己的帳號，家人的帳號也不能存取敏感的業務資料。指南還提醒在家、咖啡店與共同工作空間各有不同的實體威脅，裝置要開啟定位追蹤與遠端清除。&lt;/p&gt;
-&lt;p&gt;遇到更改匯款帳號、修改發票、緊急付款或購買禮物卡這類要求時，指南建議用已知或公開的聯絡方式確認，不透過收到的訊息本身回覆。指南的釣魚一節也提到，AI 產品與服務現在可以用來製作更有說服力的釣魚訊息，指南把它們稱為「Super Intelligence」（SI）。&lt;/p&gt;
-&lt;p&gt;依指南的註腳，SI 是 9 月 29 日美國行政命令要求的改稱，命令要求行政機關把用語從「artificial intelligence」改成「super intelligence」。指南也為 AI 工具另立一節，建議盤點正在使用的 AI 工具與軟體內建的 AI 功能。輸入敏感資訊前先看過資料保留、是否用於訓練與存取權限的設定，AI 產生的內容在使用前也要先審閱。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;指南的 MFA 說明寫到，在所有提供 MFA 的帳號上啟用，是保護事業最重要的步驟之一。說明也提到有些 MFA 的形式容易被釣魚，防釣魚的例子是通行金鑰。依一般的釣魚手法，簡訊或驗證 App 的一次性密碼可能被假網站騙走後轉送出去。通行金鑰跟註冊時的網站綁在一起，假網站難以取得可用的憑證。&lt;/p&gt;
-&lt;p&gt;新聞稿引述作者之一的說法，許多行動只需有限的技術知識或很少的花費就能自行完成。指南只零星提到密碼管理員是相對便宜的做法，沒有逐項估算費用。自行處理之外也可以交給顧問或外包廠商，指南提醒外包之後，保護系統與資料的責任不會跟著轉移出去。&lt;/p&gt;
-&lt;p&gt;需要中文資料的讀者，可以參考台灣數位發展部資通安全署的《中小企業基本資安防護指引》，封面日期是 2026 年 3 月。PDF 共 11 頁，從帳號管理、設備和資料管理、資安意識培育三個面向著手，附一份自檢表。對象是中小企業，沒有針對一人事業另外寫。本文對照兩份文件，自檢表的密碼至少 15 碼、更改連網設備的預設密碼、備份、自動更新與資產清冊，都跟 NIST 指南的建議重疊。&lt;/p&gt;
-&lt;p&gt;沒有雇員、自己處理所有帳號與裝置的人，可以先用導論的九項行動逐一對照自己的狀況。指南可以從 NIST 官網免費下載，是 33 頁的英文 PDF，盤點用的工作表與三個案例另外放在 .xlsx 檔。新聞稿也引述作者的說法，指南沒有涵蓋每位一人事業的所有需求。依指南第 3 章的說明，表格列出的行動不是檢核清單或合規標準，隱私的保護也大多不在範圍內（只列了幾個基本步驟）。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（3 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.nist.gov/news-events/news/2026/11/self-employed-solopreneur-nist-has-cybersecurity-guide-just-you&#34;&gt;Self-Employed? Solopreneur? NIST Has a Cybersecurity Guide Just for You&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;NIST&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-02&#34;&gt;2026 年 11 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://csrc.nist.gov/pubs/cswp/50/small-business-cybersecurity-non-employer-firms/final&#34;&gt;CSWP 50, Small Business Cybersecurity: Non-Employer Firms&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;NIST&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-02&#34;&gt;2026 年 11 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www-api.moda.gov.tw/File/Get/acs/zh-tw/1rpP5Mb1iyZwZUF&#34;&gt;中小企業基本資安防護指引&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;數位發展部資通安全署&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
