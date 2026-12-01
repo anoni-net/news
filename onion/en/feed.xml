@@ -6,7 +6,130 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 02 Dec 2026 00:05:00 +0800</lastBuildDate>
+<item>
+<title>The Dutch data protection authority&#39;s tests of six AI camera glasses and a lawsuit in Germany</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/ai-smart-glasses-testing/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/ai-smart-glasses-testing</guid>
+<pubDate>Wed, 02 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>In September and October the Dutch Data Protection Authority (AP) tested six AI camera glasses sold in the Netherlands. On most of them the recording light was not noticeable enough, recording continued after the light was covered, and the AI features sent data to external servers. AP advises consumers not to buy general-purpose models for now and has not named the brands tested. In November a German consumer organisation sued Ray-Ban and started proceedings against Meta.</description>
+<content:encoded>&lt;p&gt;Based on 14 sources, including Autoriteit Persoonsgegevens, Verbraucherzentrale Bundesverband, Bundesrat&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;The Dutch Data Protection Authority (Autoriteit Persoonsgegevens, AP) advised consumers on 19 November not to buy general-purpose AI camera glasses for now. AP tested six pairs sold in the Netherlands in September and October and concluded that both the people filmed nearby and the wearers face serious risks. AP did not publish the brands or models, so readers cannot tell whether glasses they see around them were among those tested.&lt;/p&gt;
+&lt;p&gt;People nearby can hardly tell when the glasses are recording, and according to AP&#39;s report only one of the six has a recording light that stands out from some distance in everyday light. Most of the others use a white light, and some are too dim or do not blink. A sticker is enough to cover the light, and all but one pair kept recording once it was covered. AP&#39;s press release notes that, according to the manufacturers, recording should not be possible when the light is covered.&lt;/p&gt;
+&lt;p&gt;Wearers have a hard time finding out where their data goes. All the AI features AP tested process data on external servers, mostly outside the EU, and users are not told which AI models handle their data or which companies it ends up with. Those companies may use it to train new models. For one pair, traffic went to a server in China while the app&#39;s privacy statement named Singapore.&lt;/p&gt;
+&lt;p&gt;AP found a serious vulnerability in several of the glasses, through which someone nearby can connect to the glasses and take control without the user&#39;s login details. Whoever connects could use this to take photos and videos, or to retrieve photos and videos not yet imported to the phone. During testing one pair also made a recording without the user noticing, so wearers do not always know when their glasses are recording.&lt;/p&gt;
+&lt;p&gt;The Federation of German Consumer Organisations (vzbv) announced on 24 November that it had filed an injunction suit (a lawsuit demanding that specific conduct stop) against Ray-Ban (Luxottica) at the Kammergericht, Berlin&#39;s higher regional court. vzbv argues that Ray-Ban&#39;s online shop does not tell buyers before the sale is completed that, when the glasses collect data about other people, they themselves may be the party legally responsible. Proceedings against Meta have been initiated, with vzbv arguing that Meta&#39;s advertising is misleading and that a small blinking white light is not enough to let people in public spaces know their data is being collected. Neither company signed a cease-and-desist declaration after receiving a warning letter.&lt;/p&gt;
+&lt;p&gt;Germany&#39;s Telecommunications Digital Services Data Protection Act (TDDDG) bans devices that are especially suited to covert recording, judged by the device&#39;s design. As netzpolitik.org reports, the Federal Network Agency (Bundesnetzagentur), which oversees the market, considers glasses with an indicator light not to meet the conditions for a ban. The Bundesrat, made up of representatives of the state governments, commented on the federal government&#39;s draft law to strengthen protection against digital violence and asked for the ban to cover devices technically capable of recording unnoticed, while keeping their use as assistive technology for people with disabilities. The opinion is a request on the government&#39;s draft and not law in itself, and whether it is adopted will be decided later in the legislative process.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;Whether recording stops once the light is covered depends on whether the manufacturer has the glasses detect that the light is blocked, and AP&#39;s report says this is technically possible. Digital Trends, quoting a Meta announcement from July, reports that Meta will have its smart glasses disable the camera when they detect that the light has been physically tampered with or destroyed. Digital Trends also writes that Meta will remove ads and accounts on its platforms that sell modification services.&lt;/p&gt;
+&lt;p&gt;AP&#39;s September guidance also says that a light alone is not enough to let people nearby know their personal data is being processed. vzbv wants the federal government to push, in the reform of the EU&#39;s General Data Protection Regulation (GDPR), for manufacturers to provide data-minimising defaults and clearly recognisable recording functions, so that responsibility for data protection is not shifted onto consumers.&lt;/p&gt;
+&lt;p&gt;One tool for people being filmed is Nearby Glasses, which is open source under the AGPL-3.0 licence and available for Android and iPhone, though the iPhone version cannot keep scanning in the background. According to the project&#39;s documentation, the app scans Bluetooth advertisements for manufacturer identifiers (numbers the Bluetooth standards body assigns to each company) and device names, and matches them against Meta, Luxottica, Snap and other manufacturers. Brands outside the list are not detected, and a VR headset from the same manufacturer may be mistaken for glasses. Apps like this can only show that glasses are nearby, not whether anyone is recording, and &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/09/zuckoff-smart-glasses-detector/&#34;&gt;ZuckOff&lt;/a&gt;, which we covered in September, has the same limitation.&lt;/p&gt;
+&lt;p&gt;Wearers in the EU can refer to AP&#39;s September explanation of the GDPR, under which filming other people is almost always prohibited. The possible exception is strictly personal or household use, and it no longer applies once the footage is published or widely shared.&lt;/p&gt;
+&lt;p&gt;In South Korea, Newsis reported in early August that the Personal Information Protection Commission (PIPC) had met Samsung staff in late July about a light or sound that lets people nearby notice when the camera on Samsung&#39;s upcoming AI glasses is on. Newsis also reported Samsung&#39;s claim that covering or damaging the LED stops the camera immediately. Workers&#39; Daily reports that ten companies in mainland China signed a voluntary self-regulatory convention on AI glasses in June 2026 under the guidance of the Ministry of Industry and Information Technology, while Science and Technology Daily found stickers for covering the light sold online for 2 to 10 yuan. Singapore&#39;s Ministry of Digital Development and Information told parliament in May that photography and recording follow the same rules whatever the form of the device, and as of 29 October no indicator requirement had been announced (our &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/10/edpb-smart-glasses/&#34;&gt;article on the EDPB statement&lt;/a&gt; covers Singapore, Taiwan and Japan in more detail).&lt;/p&gt;
+&lt;p&gt;The Bundesrat wants to shift the test from whether people nearby can notice the recording to whether a device is technically able to record covertly. Next, watch whether vzbv formally sues Meta, and whether Germany&#39;s draft adopts the Bundesrat&#39;s opinion.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (14)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.autoriteitpersoonsgegevens.nl/actueel/ap-raadt-aankoop-ai-camerabrillen-af-ernstige-risicos-voor-gebruikers-en-omstanders&#34;&gt;AP raadt aankoop AI-camerabrillen af: ernstige risico&amp;#39;s voor gebruikers en omstanders&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Autoriteit Persoonsgegevens&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-19&#34;&gt;19 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.autoriteitpersoonsgegevens.nl/system/files?file=2026-11/RAN%20special%20AI-camerabrillen%20onder%20de%20loep.pdf&#34;&gt;RAN special: AI-camerabrillen onder de loep&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Autoriteit Persoonsgegevens&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-18&#34;&gt;18 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.autoriteitpersoonsgegevens.nl/actueel/ap-waarschuwt-gebruikers-camerabrillen-dat-filmen-van-anderen-vrijwel-altijd-verboden-is&#34;&gt;AP waarschuwt gebruikers camerabrillen dat filmen van anderen vrijwel altijd verboden is&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Autoriteit Persoonsgegevens&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-22&#34;&gt;22 September 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.vzbv.de/pressemitteilungen/smart-glasses-verbraucherzentrale-verklagt-meta-und-ray-ban&#34;&gt;Smart Glasses: Verbraucherzentrale verklagt Meta und Ray-Ban&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Verbraucherzentrale Bundesverband&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;24 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://dserver.bundestag.de/brd/2026/0590-26B.pdf&#34;&gt;Stellungnahme des Bundesrates: Entwurf eines Gesetzes zur Stärkung des zivilrechtlichen und strafrechtlichen Schutzes vor digitaler Gewalt&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Bundesrat&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-20&#34;&gt;20 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netzpolitik.org/2026/gesetz-gegen-digitale-gewalt-bundesrat-will-strengere-regeln-fuer-smart-glasses/&#34;&gt;Gesetz gegen digitale Gewalt: Bundesrat will strengere Regeln für Smart Glasses&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.digitaltrends.com/wearables/meta-will-disable-the-camera-on-ai-smart-glasses-if-you-tamper-or-cover-the-indicator-light&#34;&gt;Meta will disable the camera on AI smart glasses if you tamper or cover the indicator light&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Digital Trends&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-08&#34;&gt;8 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/yjeanrenaud/yj_nearbyglasses&#34;&gt;yjeanrenaud/yj_nearbyglasses&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&amp;amp;flno=315-1&#34;&gt;中華民國刑法&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&amp;amp;flno=51&#34;&gt;個人資料保護法&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.newsis.com/view/NISX20260803_0003734502&#34;&gt;&amp;#34;이러다 몰카 안경 될라&amp;#34;…개인정보위, 삼성 &amp;#39;AI 글래스&amp;#39; 사생활 방지대책 요구&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Newsis&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-03&#34;&gt;3 August 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.news.cn/legal/20260626/08d2d0ba3e9e4f5883bf33c23def59bd/c.html&#34;&gt;技术和法规双管齐下 防范智能眼镜偷拍&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Science and Technology Daily (via Xinhua)&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-26&#34;&gt;26 June 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.news.cn/legal/20260812/d5873938392b4a66836932d3d2dcf489/c.html&#34;&gt;当智能眼镜成为“行走的摄像头”，隐私边界如何守住？&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Workers&amp;#39; Daily (via Xinhua)&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-12&#34;&gt;12 August 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-regulating-smart-glasses-and-ai-wearables-to-prevent-covert-recording-and-unconsented-data-collection/&#34;&gt;MDDI&amp;#39;s Response to PQ on Regulating Smart Glasses and AI Wearables to Prevent Covert Recording and Unconsented Data Collection&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Ministry of Digital Development and Information, Singapore&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-05-06&#34;&gt;6 May 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Offline editing in the Nextcloud Office desktop app and the licensing dispute behind it</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/nextcloud-office-desktop/</link>
@@ -1878,98 +2001,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Laws &amp;amp; Regulations Database of Taiwan&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-07-31&#34;&gt;31 July 2024&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>The unlicensed-website conviction and closure order against Egypt&#39;s independent outlet Mada Masr</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/11/mada-masr-egypt/</link>
-<guid isPermaLink="false">anoni-news:en/2026/11/mada-masr-egypt</guid>
-<pubDate>Sun, 22 Nov 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>On 27 October, an Egyptian court fined the editor-in-chief of Mada Masr 3 million Egyptian pounds for running a news website without a licence, and ordered the site closed and its equipment confiscated. A hearing in a separate case against the editor-in-chief was set for 11 November, and as of 15 November we could not find its outcome. Readers outside Egypt do not need to change any settings.</description>
-<content:encoded>&lt;p&gt;Based on 9 sources, including EFF, Al Jazeera, The National&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;According to Al Jazeera, the New Cairo Misdemeanour Court in Egypt convicted the editor-in-chief of the independent news site Mada Masr on 27 October of running a news website without a licence, and imposed the maximum fine allowed by law, 3 million Egyptian pounds. The court also ordered the site closed and the outlet&#39;s equipment confiscated. A hearing in a separate case against the editor-in-chief was set for 11 November, and as of 15 November we could not find its outcome. The ruling was made in Egypt, and readers elsewhere are not directly affected.&lt;/p&gt;
-&lt;p&gt;An article by the Electronic Frontier Foundation (EFF) notes that Mada Masr has published only online since it was founded in 2013. EFF, Reporters Without Borders (RSF) and The National all report that the site has been blocked inside Egypt since 2017. According to a report at the time by the Committee to Protect Journalists (CPJ), the Supreme Council for Media Regulation (SCMR), which handles media licences, announced a further six-month block of the site in October 2023.&lt;/p&gt;
-&lt;p&gt;According to The National, the Supreme State Security Prosecution questioned the editor-in-chief for more than six hours on 21 October about a report Mada Masr had published, and she was released on bail of 100,000 Egyptian pounds. The next day prosecutors sent her to trial on the licensing charge, and EFF writes that the proceedings took a single hearing. Al Jazeera reports that she was taken into custody after the ruling and released several hours later once Mada Masr paid the fine in full, while EFF&#39;s article and a joint statement by several organisations put her detention at seven hours. The National also counts this as the sixth case against Mada Masr or its journalists in six years, and EFF&#39;s article cites CPJ&#39;s count of at least 25 journalists imprisoned in Egypt.&lt;/p&gt;
-&lt;p&gt;According to a Mada Masr editorial quoted by Al Jazeera, the court refused the defence&#39;s requests to examine the case file, present evidence and call witnesses. The editorial also says the judge appointed a separate lawyer to defend the editor-in-chief, although all eight of her lawyers were present and she objected. That joint statement, issued on 28 October by the Tahrir Institute for Middle East Policy (TIMEP) and other organisations, says Mada Masr&#39;s legal team plans to appeal. Al Jazeera also reports that the head of the Egyptian Journalists&#39; Syndicate said the union would take legal action.&lt;/p&gt;
-&lt;p&gt;EFF&#39;s article of 2 November describes the 11 November hearing as the second trial in two weeks, on a charge of spreading false news. Al Jazeera and the joint statement describe it as a hearing to review a 2024 conviction in absentia on charges of publishing false news and running an unlicensed website. According to both, the editor-in-chief learned while being processed for release on 27 October that she had been sentenced in absentia to one year in prison in 2024. Al Jazeera, citing Mada Masr, reports that her lawyers challenged that ruling and the court set a hearing for 11 November, which Al Jazeera calls a retrial.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;Al Jazeera reported no immediate official comment on the 27 October ruling. As of 15 November we could not find any public statement on the ruling from the Egyptian government or the SCMR, and the only accounts available come from Mada Masr and advocacy groups.&lt;/p&gt;
-&lt;p&gt;According to Al Jazeera, the ruling rests on Egypt&#39;s 2018 media law, which sets a fine of 1 million to 3 million Egyptian pounds for running an unlicensed website, along with closure of the site and confiscation of equipment. The same report says an administrative court in 2023 upheld the SCMR&#39;s rejection of Mada Masr&#39;s licence application, on the grounds that there was no proof the outlet&#39;s trademark had been registered. Mada Masr&#39;s account is that its applications in 2018 and 2020 went unanswered and that it learned of the rejection only from prosecutors during another case in 2022, and its lawyer said he had submitted a trademark registration certificate.&lt;/p&gt;
-&lt;p&gt;EFF&#39;s article argues that requiring news organisations to obtain government authorisation to operate creates a mechanism for restricting who gets to publish. The joint statement from TIMEP and other organisations, whose signatories include Access Now, Amnesty International and ARTICLE 19, calls on the government to grant licences to independent outlets without discrimination and to stop using the licensing provisions of the media law to criminalise journalism. A new application Mada Masr filed in June 2023 was still pending when Al Jazeera reported on the ruling.&lt;/p&gt;
-&lt;p&gt;According to CPJ&#39;s report, the SCMR gave two reasons for the 2023 block, &#34;practicing media activities without a license&#34; and &#34;publishing false news without checking its sources,&#34; and also referred that case to the prosecutor general. We could not find any public information on the basis of the charges in the 2024 conviction in absentia. On false news charges, EFF argues that governments should not decide which reporting may be published, especially when the reporting concerns their own conduct.&lt;/p&gt;
-&lt;p&gt;OONI (Open Observatory of Network Interference) publishes censorship measurements run by volunteers in many countries. Each time a probe tests a website, a control connection is also made from an uncensored network, and the measurement is flagged as an anomaly when the two results differ. OONI&#39;s public API shows 33 measurements of &lt;code&gt;madamasr.com&lt;/code&gt; recorded as Egypt between 16 October and 15 November (we queried on 15 November), of which 22 were flagged as anomalies, 2 failed and none was confirmed as blocked. Of the remaining 9 measurements with no anomaly, 6 came from Cloudflare&#39;s network rather than an ordinary Egyptian internet provider, so they do not reflect what typical users see.&lt;/p&gt;
-&lt;p&gt;In the two anomalous measurements we sampled, the Domain Name System (DNS) lookup matched the control, and the anomaly was an HTTP connection reset, meaning the connection was cut off after it was set up and the page did not load. Anomalous measurements have appeared every month since November 2025, with only 3 or 4 a month from July to September and 15 in October. The number of measurements is small and OONI only flags them as anomalies, so these data alone cannot show whether the site is still blocked in Egypt. Nor do the measurements show whether or how the 27 October closure order has been carried out (our inference).&lt;/p&gt;
-&lt;p&gt;Readers outside Egypt do not need to change any settings. Anyone who wants to check whether a site can be reached in different places can look up its public measurement records by URL in OONI Explorer. Developments worth following are the outcome of the 11 November hearing, the appeal against the 27 October ruling, and whether the site is actually closed under the order.&lt;/p&gt;
-&lt;p&gt;In mainland China, Article 5 of the Provisions on the Administration of Internet News Information Services, in force since June 2017, requires a permit to provide internet news information services through websites, apps, social media accounts and other channels. Under Article 22, providing such services without a permit leads to an order to stop and a fine of 10,000 to 30,000 yuan, according to the text published on the Cyberspace Administration of China&#39;s website (checked on 15 November). In Myanmar, CPJ reported, citing news reports, that the state broadcaster MRTV announced on 8 March 2021 that the military government had revoked the operating licences of five independent outlets, which were general operating licences rather than a permit specific to online news. CPJ also cited The New York Times as reporting that losing the licences could make reporting illegal for the five.&lt;/p&gt;
-&lt;p&gt;When comparing how different places regulate online media, one can ask whether licence decisions have a deadline, whether rejections come with reasons, whether applicants have a remedy, and whether operating without a licence is punished with a fine or with closure. Other questions are whether the authorities have published what the licensing regime and the false news offences are meant to achieve, and how much of that has been achieved since they took effect.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (9)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/deeplinks/2026/11/independent-digital-media-not-privilege-governments-can-revoke-fight-save-egypts&#34;&gt;Independent Digital Media Is Not a Privilege Governments Can Revoke: The Fight to Save Egypt’s Mada Masr&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-02&#34;&gt;2 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.aljazeera.com/news/2026/10/27/egypt-orders-closure-of-leading-independent-news-site-mada-masr&#34;&gt;Egypt orders closure of leading independent news site Mada Masr&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Al Jazeera&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-27&#34;&gt;27 October 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.thenationalnews.com/news/mena/2026/10/28/egyptian-court-orders-closure-of-news-website-and-fines-editor-in-chief/&#34;&gt;Egyptian court orders closure of news website and fines editor-in-chief&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The National&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-28&#34;&gt;28 October 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://rsf.org/en/declaration-war-against-independent-press-egypt-court-orders-closure-mada-masr-and-places-its&#34;&gt;&amp;#34;A declaration of war against the independent press”: In Egypt, court orders closure of Mada Masr and places its editor-in-chief in detention&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;RSF&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-27&#34;&gt;27 October 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://timep.org/2026/10/28/organizations-condemn-mada-masr-shutdown-stand-with-editor-in-chief-lina-attalah/&#34;&gt;Organizations Condemn Mada Masr Shutdown, Stand With [the] Editor-in-Chief&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;TIMEP&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-28&#34;&gt;28 October 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://cpj.org/2023/10/egypt-bans-mada-masr-website-for-6-months-over-report-on-israel-gaza-war/&#34;&gt;Egypt bans Mada Masr website for 6 months over report on Israel-Gaza war&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;CPJ&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-10-31&#34;&gt;31 October 2023&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://explorer.ooni.org/country/EG&#34;&gt;Egypt&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OONI Explorer&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cac.gov.cn/2017-05/02/c_1120902760.htm&#34;&gt;互联网新闻信息服务管理规定&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cyberspace Administration of China&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2017-05-02&#34;&gt;2 May 2017&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://cpj.org/2021/03/myanmar-military-raids-newsrooms-revokes-5-media-outlets-licenses/&#34;&gt;Myanmar military raids newsrooms, revokes 5 media outlets’ licenses&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;CPJ&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-03-09&#34;&gt;9 March 2021&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
