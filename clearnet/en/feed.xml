@@ -6,7 +6,90 @@
 <atom:link href="https://anoni.net/news/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 00:05:00 +0800</lastBuildDate>
+<item>
+<title>Site names in QUIC connections and a report of forged-packet blocking in China</title>
+<link>https://anoni.net/news/en/2026/12/quic-sni-injection/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/quic-sni-injection</guid>
+<pubDate>Thu, 03 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>Readers outside China are not affected by this blocking, but an encrypted connection can still let equipment along the network path read the name of the site being visited. On 23 November a user reported that HTTP/3 connections to x.com from China were failing and attributed this to two forged packets, and as of 30 November it was the only report. ECH, which can encrypt the site name, still depends on support from the website and on encrypted DNS.</description>
+<content:encoded>&lt;p&gt;Based on 9 sources, including GitHub, GFW Report, RFC Editor&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;Encrypting a connection with HTTPS or HTTP/3 (the newest version of the protocol that carries web pages) can still leave the name of the website visible to equipment along the network path. On 23 November a user posted on net4people, a forum for discussing internet censorship, that HTTP/3 connections to &lt;code&gt;x.com&lt;/code&gt; from China kept failing. From packet captures, the poster concluded that the Great Firewall (GFW, China&#39;s internet censorship system) had sent forged packets. The report concerns only networks in China, and readers elsewhere are not affected by this blocking.&lt;/p&gt;
+&lt;p&gt;When TLS (the encryption protocol behind HTTPS) sets up an encrypted connection, it sends the site&#39;s name, the Server Name Indication (SNI), in plaintext, and our piece on &lt;a href=&#34;https://anoni.net/news/en/2026/11/ooni-tls-middlebox/&#34;&gt;the TLS Middlebox experiment in OONI Probe&lt;/a&gt; covered equipment that intercepts connections based on SNI. HTTP/3 runs on a transport protocol called QUIC, which encrypts traffic from the very first packet, and that packet carries the SNI as well. Under RFC 9001, the QUIC standard, the keys for the first packet are derived from the connection ID and a fixed value published in the standard. Because the connection ID sits in an unencrypted field at the start of the packet, anyone passively watching the network can derive the keys and decrypt the packet&#39;s contents.&lt;/p&gt;
+&lt;p&gt;Since April 2024 Chinese censorship equipment has decrypted the first QUIC packet of connections at scale, read the site name and applied filtering rules to it, as researchers documented in a paper at USENIX Security 2025. When that packet names a domain on the blocklist, the equipment drops the client&#39;s subsequent packets to the server for three minutes, for the same combination of client address, server address and server port.&lt;/p&gt;
+&lt;p&gt;According to the poster, this time the censorship equipment injects two forged QUIC packets. One is a &lt;code&gt;CONNECTION_CLOSE&lt;/code&gt;, which asks for the connection to be closed, and the other is a Version Negotiation packet, which a server normally sends only when it does not support the QUIC version the client is using. The poster also observed the forged packets arriving before the server&#39;s genuine response, and described them as a newly added blocking method. As of 30 November this was the only report, with no other replies in the thread and no public independent measurements yet.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;The site name can be encrypted with ECH (Encrypted Client Hello), a published standard, which uses the website&#39;s public key to encrypt messages in the handshake (the exchange of settings before an encrypted connection is set up). According to Cloudflare&#39;s documentation, when a browser connects to a site on Cloudflare with ECH enabled, the name visible in the handshake is always &lt;code&gt;cloudflare-ech.com&lt;/code&gt;. Anyone watching from the middle of the network can therefore only work out that the user is connecting to Cloudflare, and as of 30 November ECH is on by default on Cloudflare&#39;s free plan. The poster did not test whether ECH avoids this round of forged packets.&lt;/p&gt;
+&lt;p&gt;The authors of a study presented at FOCI 2025 concluded that ECH&#39;s contribution to censorship circumvention was limited in 2025, when Cloudflare was the only major provider supporting it. Browsers obtain a site&#39;s ECH key through DNS (the lookup that turns domain names into IP addresses), and the authors considered ECH&#39;s dependence on encrypted DNS an especially difficult part. They also observed that China and Iran, by blocking encrypted DNS, were indirectly blocking ECH. According to Cloudflare&#39;s documentation, network administrators can also stop browsers such as Chrome and Firefox from using ECH from the DNS resolver side.&lt;/p&gt;
+&lt;p&gt;Public measurements elsewhere in Asia point in different directions. In a 2026 ACM CCS paper published by GFW Report, the paper&#39;s authors describe equipment in Kazakhstan and Pakistan that drops the first QUIC packet carrying a blocked site name and then blocks the connection, unlike in China, where that first packet gets through. According to the USENIX Security 2025 paper, which cites a forum report, Uzbekistan blocked QUIC connections carrying ECH in December 2024, and as of June 2025 that paper&#39;s authors knew of no country other than China blocking QUIC based on SNI. In measurements from 2021 (reported in January 2022), OONI found no sign of HTTP/3 censorship at its vantage point in Kazakhstan or on two networks in India, while on one network in Iran it found blocking aimed at HTTP/3 that OONI&#39;s researchers assumed to be a filter on UDP endpoints.&lt;/p&gt;
+&lt;p&gt;Firefox has offered ECH since version 119 in October 2023, but if DNS lookups are not encrypted, the site name is already exposed at the lookup stage. People who want to stop their network provider from reading site names can turn on encrypted DNS (DNS over HTTPS) in their browser, and how to choose a service and check that it is actually working is covered on the docs site&#39;s &lt;a href=&#34;https://anoni.net/docs/en/tools/encrypted-dns/&#34; target=&#34;_blank&#34;&gt;encrypted DNS page&lt;/a&gt;. If a site is not hosted with a provider that supports ECH, or the network blocks encrypted DNS, the site name can still be read. Even with ECH, the IP address and the provider being connected to remain visible to equipment along the path.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (9)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/net4people/bbs/issues/689&#34;&gt;Forged packet injection against QUIC SNI x.com, China, since 2026-11-17&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://gfw.report/publications/usenixsecurity25/en/&#34;&gt;Exposing and Circumventing SNI-based QUIC Censorship of the Great Firewall of China&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GFW Report&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-07-31&#34;&gt;31 July 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.rfc-editor.org/rfc/rfc9001.html&#34;&gt;Using TLS to Secure QUIC&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;RFC Editor&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.rfc-editor.org/rfc/rfc9849.html&#34;&gt;TLS Encrypted Client Hello&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;RFC Editor&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developers.cloudflare.com/ssl/edge-certificates/ech/&#34;&gt;ECH Protocol&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cloudflare&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://petsymposium.org/foci/2025/foci-2025-0016.php&#34;&gt;Encrypted Client Hello (ECH) in Censorship Circumvention&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;FOCI&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.firefox.com/en-US/firefox/119.0/releasenotes/&#34;&gt;Firefox 119.0, See All New Features, Updates and Fixes&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Mozilla&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-10-24&#34;&gt;24 October 2023&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://gfw.report/publications/ccs26/en/&#34;&gt;CircumVolve: Automated Discovery of Censorship Evasion Strategies Using Large Language Models&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GFW Report&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-16&#34;&gt;16 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ooni.org/post/2022-http3-measurements-paper/&#34;&gt;Measuring HTTP/3 censorship with OONI Probe&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OONI&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2022-01-19&#34;&gt;19 January 2022&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>An Android trojan in fake short-drama apps and online banking theft</title>
 <link>https://anoni.net/news/en/2026/12/android-drama-trojan/</link>
@@ -1859,120 +1942,6 @@
   &lt;/div&gt;
   &lt;div class=&#34;source-slip__item&#34;&gt;
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/vault.bitwarden.com&#34;&gt;Is https://vault.bitwarden.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>OONI measurements of the Telegram blocks in Iraq and Jordan</title>
-<link>https://anoni.net/news/en/2026/11/iraq-jordan-telegram-block/</link>
-<guid isPermaLink="false">anoni-news:en/2026/11/iraq-jordan-telegram-block</guid>
-<pubDate>Mon, 23 Nov 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Iraq and Jordan announced blocks on Telegram on 16 November. In OONI Probe measurements, Telegram tests in both countries turned anomalous between 15 and 16 November (UTC) and were all still anomalous on 20 November. Both orders apply only to networks inside each country, and readers elsewhere are not affected by these blocks.</description>
-<content:encoded>&lt;p&gt;Based on 14 sources, including net4people, OONI Explorer, OONI&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;A government that announces a block does not always state when it takes effect or which networks it covers, and people outside can check both against measurements taken on local networks. On 16 November Iraq&#39;s Communications and Media Commission announced a nationwide block on Telegram on the Prime Minister&#39;s instructions, and Jordan&#39;s Public Security Directorate announced a block the same day. In measurements from OONI Probe, open-source software from OONI (Open Observatory of Network Interference) for measuring network censorship, Telegram tests in both countries turned anomalous between 15 and 16 November (UTC) and were all still anomalous on the 20th. Both orders apply only to networks inside each country, and readers elsewhere are not affected by these blocks.&lt;/p&gt;
-&lt;p&gt;According to the commission&#39;s announcement, Telegram had not dealt with unlawful content on the platform or met its obligations under Iraqi law, and the operating company has 30 days to regularise its legal status. In the statement as Kurdistan24 reported it, there is no mention of which channels or posts the decision rested on, what steps must be taken within the 30 days, or what happens once they are up. According to Al Jazeera, Jordan&#39;s Public Security Directorate gave curbing illegal and extremist content as the reason for its block. Reuters reported that Telegram denies Iraq&#39;s accusations, and in the statement Telegram gave Reuters, its efforts to combat terrorism are described as going beyond what the law requires.&lt;/p&gt;
-&lt;p&gt;OONI Probe is run by users on their own networks, its results are published, and its dates are counted in Coordinated Universal Time (UTC). Before the block Iraq had 67 to 80 Telegram tests a day, with almost no anomalies. On the 16th, 33 of 72 tests were anomalous, and from the 17th every test was. According to a 19 November post compiling both countries&#39; measurements on net4people, a public forum for discussing internet censorship, WhatsApp and Signal tests in Iraq stayed at their usual level that same week.&lt;/p&gt;
-&lt;p&gt;Jordan has far fewer measurements, between 1 and 8 a day before the block, none of them anomalous. On the 15th, 7 of 13 were anomalous, and from the 16th all of them were. Since OONI counts days in UTC and Jordan&#39;s local time is three hours ahead, the last three hours of 15 November UTC already fell on the 16th in Jordan. From these figures it is not possible to tell whether the anomalies began before the announcement.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;In OONI&#39;s Telegram test, Probe connects from the user&#39;s network to the servers the Telegram app uses, and also loads the web version at &lt;code&gt;web.telegram.org&lt;/code&gt;. According to OONI&#39;s description of the test, Telegram is likely blocked when none of the app&#39;s servers can be reached or when the web version does not load properly. A measurement flagged as anomalous means its result matches one of these cases, and the reason the connection failed has to be worked out separately.&lt;/p&gt;
-&lt;p&gt;An AS (autonomous system) is a set of networks on the internet run by one operator or institution. Every measurement was anomalous on the 12 ASes in Iraq with data from 17 November onward, and on the 4 ASes in Jordan with data from the 16th onward. From these numbers it is not possible to tell what technique the blocks use or where in the network traffic is stopped. In general, the way traffic is intercepted affects whether other services are caught up as well.&lt;/p&gt;
-&lt;p&gt;The turning point is visible in both countries because normal daily measurements from before the blocks were already there to compare against. Measurements only cover networks where someone runs the test, and on networks like Jordan&#39;s, with single-digit tests a day, it is hard to pin down when the change happened. Anyone who wants to see the figures does not need to install anything, since OONI Explorer, OONI&#39;s public site for measurement results, can be searched by country and by the Telegram test.&lt;/p&gt;
-&lt;p&gt;Running Probe on your own network has a cost too. In OONI&#39;s FAQ, Probe is described as not a privacy tool, and anyone monitoring network activity (for example a government, an ISP or an employer) may be able to see that you are running it. On OONI&#39;s risks page, the potential risks of running Probe depend on the user&#39;s threat model (who they might face and what that party can do) and on the laws of the country they are in. On 20 November we covered choosing which tests to run in the app and not sending measurements, in &lt;a href=&#34;https://anoni.net/news/en/2026/11/ooni-tls-middlebox/&#34;&gt;the TLS Middlebox experiment in OONI Probe and a survey on data collection&lt;/a&gt;, and that even with those settings someone may still be able to see that Probe is running.&lt;/p&gt;
-&lt;p&gt;Between 22 August and 21 November, 2,231 of the 2,324 OONI Telegram tests in mainland China (about 96%) were flagged as anomalous, a label for signs of possible interference that on its own does not establish a block. Over the same period Taiwan had 177 anomalies in 11,530 tests (about 1.5%) and Hong Kong 15 in 2,485 (about 0.6%), so most tests in both places came back normal. GreatFire, which tests whether web addresses can be reached from mainland China, has recorded interference with &lt;code&gt;telegram.org&lt;/code&gt; since July 2015 and found the site 100% blocked in its last test, on 18 October, though that figure is for the website rather than the app&#39;s message connections. Because about 96% of the tests in mainland China over that period were already anomalous, our reading is that a new block there would not show up as a jump in the anomaly share, the way the blocks in Iraq and Jordan did against days of normal results.&lt;/p&gt;
-&lt;p&gt;Readers outside Iraq and Jordan do not need to change any settings. According to Reuters, Iraq also blocked Telegram in 2023 and restored the service a week later, after a government statement that the company had responded to the security authorities&#39; requirements. Once the two countries announce that the blocks are lifted, OONI Explorer is also where to check whether the Telegram tests return to normal.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (14)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/net4people/bbs/issues/686&#34;&gt;Iraq and Jordan block Telegram (16 Nov 2026): OONI measurements&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;net4people&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-19&#34;&gt;19 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://explorer.ooni.org/chart/mat?probe_cc=IQ&amp;amp;since=2026-11-01&amp;amp;until=2026-11-21&amp;amp;time_grain=day&amp;amp;axis_x=measurement_start_day&amp;amp;test_name=telegram&#34;&gt;Iraq&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OONI Explorer&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://explorer.ooni.org/chart/mat?probe_cc=JO&amp;amp;since=2026-11-01&amp;amp;until=2026-11-21&amp;amp;time_grain=day&amp;amp;axis_x=measurement_start_day&amp;amp;test_name=telegram&#34;&gt;Jordan&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OONI Explorer&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ooni.org/nettest/telegram/&#34;&gt;Telegram test&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OONI&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ooni.org/support/faq/&#34;&gt;Frequently Asked Questions (FAQ)&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OONI&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ooni.org/about/risks/&#34;&gt;Risks: Things you should know before running OONI Probe&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OONI&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/ooni/probe&#34;&gt;ooni/probe&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.kurdistan24.net/en/story/953424/iraqi-government-orders-telegram-ban-over-regulatory-violations&#34;&gt;Iraqi Government Orders Telegram Ban Over Regulatory Violations&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Kurdistan24&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-16&#34;&gt;16 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.al-monitor.com/originals/2026/11/jordan-and-iraq-block-telegram-app-over-national-security-concerns&#34;&gt;Jordan and Iraq block Telegram app over national security concerns&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Al-Monitor (via Reuters)&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-17&#34;&gt;17 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.aljazeera.com/news/2026/11/16/jordan-bans-telegram-messing-app-over-national-security-concerns&#34;&gt;Jordan and Iraq block Telegram over national security concerns&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Al Jazeera&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-16&#34;&gt;16 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://api.ooni.org/api/v1/aggregation?probe_cc=CN&amp;amp;test_name=telegram&amp;amp;since=2026-08-22&amp;amp;until=2026-11-21&#34;&gt;OONI API aggregation: telegram, CN&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OONI&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://api.ooni.org/api/v1/aggregation?probe_cc=TW&amp;amp;test_name=telegram&amp;amp;since=2026-08-22&amp;amp;until=2026-11-21&#34;&gt;OONI API aggregation: telegram, TW&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OONI&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://api.ooni.org/api/v1/aggregation?probe_cc=HK&amp;amp;test_name=telegram&amp;amp;since=2026-08-22&amp;amp;until=2026-11-21&#34;&gt;OONI API aggregation: telegram, HK&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OONI&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/telegram.org&#34;&gt;Is https://telegram.org blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;

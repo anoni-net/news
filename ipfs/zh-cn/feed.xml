@@ -6,7 +6,76 @@
 <atom:link href="https://anoni.net/news/zh-cn/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从科技与开源的角度，导读国际隐私、匿名网络与网络审查的新闻，每篇附上原文与导读观点。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 03 Dec 2026 00:05:00 +0800</lastBuildDate>
+<item>
+<title>QUIC 连接的网站名称与中国以伪造数据包封锁的报告</title>
+<link>https://anoni.net/news/zh-cn/2026/12/quic-sni-injection/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/12/quic-sni-injection</guid>
+<pubDate>Thu, 03 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>中国以外的读者不受这次的封锁影响，但加密连接仍可能让网络中间的设备读出要连的网站名称。11 月 23 日有用户报告在中国用 HTTP/3 连接 x.com 失败，判断是收到两个伪造数据包，到 11 月 30 日只有这一则报告。能把网站名称加密的 ECH，仍受网站与加密 DNS 两端的限制。</description>
+<content:encoded>&lt;p&gt;整理 7 篇原文，来自 GitHub、GFW Report、RFC Editor 等 6 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;连接用了 HTTPS 或 HTTP/3（新一代的网页传输协议）加密，网络中间的设备仍可能读出用户要连的网站名称。一位用户 11 月 23 日在讨论网络审查的论坛 net4people 报告，在中国用 HTTP/3 连接 &lt;code&gt;x.com&lt;/code&gt; 一再失败。报告者从抓包判断，是防火长城（GFW，中国的网络审查系统）送来伪造的数据包。报告只涉及中国的网络，其他地方的读者不受这次的封锁影响。&lt;/p&gt;
+&lt;p&gt;TLS（HTTPS 使用的加密协议）建立加密连接时以明文发送网站名称 SNI（Server Name Indication），本站介绍 &lt;a href=&#34;https://anoni.net/news/zh-cn/2026/11/ooni-tls-middlebox/&#34;&gt;OONI Probe 的 TLS Middlebox 实验&lt;/a&gt;时写过依 SNI 拦截连接的设备。HTTP/3 建立在 QUIC 这个传输协议上，QUIC 从第一个数据包就加密，这个数据包同样带着 SNI。依 QUIC 的标准 RFC 9001，第一个数据包的密钥由连接编号与标准公开的固定值算出。连接编号放在数据包开头不加密的字段，被动观察网络的人就能推导出密钥、解开数据包内容。&lt;/p&gt;
+&lt;p&gt;中国的审查设备从 2024 年 4 月起大规模解开 QUIC 的第一个数据包，读出网站名称再套用过滤规则，研究者在 USENIX Security 2025 的论文记录了这套做法。读出封锁清单上的域名之后，设备会把同一组客户端地址、服务器地址与服务器端口之间，客户端发往服务器的后续数据包丢弃 3 分钟。&lt;/p&gt;
+&lt;p&gt;依报告者的描述，这次审查设备会插入两个伪造的 QUIC 数据包。一个是要求关闭连接的 &lt;code&gt;CONNECTION_CLOSE&lt;/code&gt;，另一个是版本协商（Version Negotiation）数据包，正常情况下由服务器在不支持客户端所用的 QUIC 版本时发出。报告者也观察到伪造的数据包比服务器真正的响应更早到达，并把这次的伪造数据包称为新增的封锁方式。到 11 月 30 日只有这一则报告，帖子下没有其他人回复，也还没有看到公开的独立测量。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
+&lt;p&gt;能把网站名称加密的是 ECH（Encrypted Client Hello，加密的客户端问候），它用网站的公钥加密握手（建立加密连接前双方交换设置的步骤）里的消息，已经是正式标准。依 Cloudflare 的说明页，连往 Cloudflare 上启用 ECH 的网站时，握手里公开的名称都是 &lt;code&gt;cloudflare-ech.com&lt;/code&gt;。网络中间的设备因此只能分辨出用户连到 Cloudflare，而 Cloudflare 的免费方案到 11 月 30 日默认启用 ECH。这则报告没有测试 ECH 能否避开这次的伪造数据包。&lt;/p&gt;
+&lt;p&gt;研讨会 FOCI 2025 一篇研究的作者认为，ECH 在 2025 年对规避审查的帮助有限，当时大型服务商之中只有 Cloudflare 支持 ECH。浏览器要通过 DNS（把域名转成 IP 地址的查询）取得网站的 ECH 密钥，作者把 ECH 对加密 DNS 的依赖视为特别困难的一环。他们也观察到中国与伊朗封锁加密的 DNS，间接挡下了 ECH。依 Cloudflare 的说明页，网络管理者也可以从 DNS 解析器这一端，让 Chrome、Firefox 这类浏览器不使用 ECH。&lt;/p&gt;
+&lt;p&gt;中国 QUIC 封锁清单的域名数量约为 DNS 封锁清单的六成，清单里也有不少域名本身并不支持 QUIC。依 Cloudflare 2024 年的估计，QUIC 占全球网页请求的 30% 以上。&lt;/p&gt;
+&lt;p&gt;Firefox 从 2023 年 10 月的 119 版起提供 ECH，但 DNS 查询没有加密时，网站名称在查询这一步就已经公开。想让网络运营商无法读出网站名称的人，可以开启浏览器的加密 DNS（DNS over HTTPS），选择服务与确认是否真的生效的方式写在文档站的&lt;a href=&#34;https://anoni.net/docs/zh-cn/tools/encrypted-dns/&#34; target=&#34;_blank&#34;&gt;加密 DNS 页&lt;/a&gt;。网站不在支持 ECH 的服务商上，或所在的网络封锁加密 DNS 时，网站名称仍会被读出。即使用上了 ECH，连接的 IP 地址与服务商仍能被网络中间的设备读出。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（7 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/net4people/bbs/issues/689&#34;&gt;Forged packet injection against QUIC SNI x.com, China, since 2026-11-17&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;2026 年 11 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://gfw.report/publications/usenixsecurity25/en/&#34;&gt;Exposing and Circumventing SNI-based QUIC Censorship of the Great Firewall of China&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GFW Report&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-07-31&#34;&gt;2025 年 7 月 31 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.rfc-editor.org/rfc/rfc9001.html&#34;&gt;Using TLS to Secure QUIC&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;RFC Editor&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.rfc-editor.org/rfc/rfc9849.html&#34;&gt;TLS Encrypted Client Hello&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;RFC Editor&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developers.cloudflare.com/ssl/edge-certificates/ech/&#34;&gt;ECH Protocol&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Cloudflare&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://petsymposium.org/foci/2025/foci-2025-0016.php&#34;&gt;Encrypted Client Hello (ECH) in Censorship Circumvention&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;FOCI&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.firefox.com/en-US/firefox/119.0/releasenotes/&#34;&gt;Firefox 119.0, See All New Features, Updates and Fixes&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Mozilla&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-10-24&#34;&gt;2023 年 10 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>仿冒短剧 App 的 Android 木马与网银盗转</title>
 <link>https://anoni.net/news/zh-cn/2026/12/android-drama-trojan/</link>
@@ -1814,108 +1883,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/vault.bitwarden.com&#34;&gt;Is https://vault.bitwarden.com blocked in mainland China? — GreatFire&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>伊拉克与约旦的 Telegram 封锁与 OONI 测量</title>
-<link>https://anoni.net/news/zh-cn/2026/11/iraq-jordan-telegram-block/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/11/iraq-jordan-telegram-block</guid>
-<pubDate>Mon, 23 Nov 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>伊拉克与约旦 11 月 16 日宣布封锁 Telegram。依 OONI Probe 的测量，两国的 Telegram 测试在 11 月 15 日到 16 日之间（UTC）转为异常，到 11 月 20 日仍然全部异常。两国的命令只适用于各自境内的网络，其他地方的读者不受这次封锁影响。</description>
-<content:encoded>&lt;p&gt;整理 12 篇原文，来自 net4people、OONI Explorer、OONI 等 8 个出处&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;政府宣布封锁时，公告不一定交代何时生效、涵盖哪些网络，外界可以从当地网络上的测量确认。伊拉克通信与媒体委员会 11 月 16 日依总理的指令，宣布在全国封锁 Telegram，约旦的公共安全局同一天也宣布封锁。依 OONI Probe（测量网络封锁的开源软件）的测量，两国的 Telegram 测试在 11 月 15 日到 16 日之间（UTC）转为异常，到 20 日仍然全部异常。两国的命令只适用于各自境内的网络，其他地方的读者不受这次封锁影响。&lt;/p&gt;
-&lt;p&gt;伊拉克的委员会指 Telegram 没有处理平台上的违法内容、没有履行伊拉克法律规定的义务，给运营公司 30 天补正法律地位。Kurdistan24 报道的声明没有指出决定依据的是哪些频道或帖子，也没有说明期限内要完成哪些步骤、期限过后会如何处理。依 Al Jazeera 的报道，约旦的公共安全局以遏止违法内容与极端主义的内容为由宣布封锁。路透的报道写 Telegram 否认伊拉克的指控，Telegram 给路透的声明提到它打击恐怖主义的做法超出法律的要求。&lt;/p&gt;
-&lt;p&gt;OONI Probe 由用户在自己的网络上运行，测量结果公开，日期以协调世界时（UTC）计。伊拉克在封锁前每天有 67 到 80 笔 Telegram 测试，几乎没有异常。16 日的 72 笔有 33 笔异常，17 日起全部异常。讨论网络审查的公开论坛 net4people 上，一则 11 月 19 日整理两国测量的帖子提到，同一周伊拉克的 WhatsApp 与 Signal 测试维持平常的水平。&lt;/p&gt;
-&lt;p&gt;约旦的测量少得多，封锁前每天只有 1 到 8 笔，都没有异常。15 日的 13 笔有 7 笔异常，16 日起全部异常。OONI 以 UTC 计日，约旦当地时间比 UTC 快 3 小时。UTC 15 日的最后 3 小时在约旦已经是 16 日，从这些数字分不出异常是否早于公告。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;OONI 的 Telegram 测试在用户的网络上试着连上 Telegram App 使用的服务器，也试着打开网页版 &lt;code&gt;web.telegram.org&lt;/code&gt;。依 OONI 的测试说明，App 的服务器全部无法连接或网页版无法正常打开时，Telegram 可能遭到封锁。测量标为异常，代表结果符合其中一种情况，连接失败的原因要另外判断。&lt;/p&gt;
-&lt;p&gt;伊拉克 11 月 17 日以后有测量的 12 个 AS（互联网上由同一个运营商或机构管理的一组网络），以及约旦 16 日以后的 4 个 AS，每一笔测量都是异常。从这些数字看不出封锁用什么技术、在网络的哪一处拦下。一般而言，拦截的方式会影响其他服务是否一并受波及。&lt;/p&gt;
-&lt;p&gt;能看出两国的转折，是因为封锁前已经有每天正常的测量可以对照。测量只涵盖有人运行测试的网络，像约旦这样每天只有个位数测试的网络，很难判断转折发生在哪个时刻。想看数字的人不必安装，在 OONI 公开测量结果的网站 OONI Explorer 选择国家与 Telegram 测试就能查询。&lt;/p&gt;
-&lt;p&gt;在自己的网络上运行 Probe 也有代价。OONI 的常见问题写到 Probe 不是隐私工具，监控网络活动的人（例如政府、网络运营商、雇主）可能看到你在运行它。风险说明页则写到，运行 Probe 的潜在风险取决于用户的威胁模型（自己可能面对谁、对方有什么能力）与所在国家的法规。本站 11 月 20 日&lt;a href=&#34;https://anoni.net/news/zh-cn/2026/11/ooni-tls-middlebox/&#34;&gt;OONI Probe 的 TLS Middlebox 实验与数据收集问卷&lt;/a&gt;那篇写了 App 里可以选择运行哪些测试、不发送测量，以及做了这些设置，有人在运行 Probe 仍可能被看到。&lt;/p&gt;
-&lt;p&gt;依 OONI 公开的测量汇总，2026 年 8 月 22 日到 11 月 21 日中国大陆的 Telegram 测试共 2,324 笔，约 96% 标为异常。异常代表测试结果显示可能受到干扰，单凭这个标记还不能断定是封锁。GreatFire 对网址的测试显示，&lt;code&gt;telegram.org&lt;/code&gt; 在中国大陆到 2026 年 10 月 18 日的最后一次测试为止 100% 无法连上，自 2015 年 7 月起就有干扰记录。这两组数据量的是测试与网址的连通情况，不能直接当成 App 里消息连接的状况。&lt;/p&gt;
-&lt;p&gt;伊拉克与约旦以外的读者不必为这次封锁做任何设置。依路透的报道，伊拉克 2023 年也封锁过 Telegram，一周后在政府表示公司已回应安全部门的要求之后恢复服务。两国宣布解除之后，Telegram 测试有没有回到正常，同样可以在 OONI Explorer 对照。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（12 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/net4people/bbs/issues/686&#34;&gt;Iraq and Jordan block Telegram (16 Nov 2026): OONI measurements&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;net4people&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-19&#34;&gt;2026 年 11 月 19 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://explorer.ooni.org/chart/mat?probe_cc=IQ&amp;amp;since=2026-11-01&amp;amp;until=2026-11-21&amp;amp;time_grain=day&amp;amp;axis_x=measurement_start_day&amp;amp;test_name=telegram&#34;&gt;Iraq&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;OONI Explorer&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://explorer.ooni.org/chart/mat?probe_cc=JO&amp;amp;since=2026-11-01&amp;amp;until=2026-11-21&amp;amp;time_grain=day&amp;amp;axis_x=measurement_start_day&amp;amp;test_name=telegram&#34;&gt;Jordan&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;OONI Explorer&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ooni.org/nettest/telegram/&#34;&gt;Telegram test&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;OONI&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ooni.org/support/faq/&#34;&gt;Frequently Asked Questions (FAQ)&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;OONI&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ooni.org/about/risks/&#34;&gt;Risks: Things you should know before running OONI Probe&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;OONI&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/ooni/probe&#34;&gt;ooni/probe&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.kurdistan24.net/en/story/953424/iraqi-government-orders-telegram-ban-over-regulatory-violations&#34;&gt;Iraqi Government Orders Telegram Ban Over Regulatory Violations&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Kurdistan24&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-16&#34;&gt;2026 年 11 月 16 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.al-monitor.com/originals/2026/11/jordan-and-iraq-block-telegram-app-over-national-security-concerns&#34;&gt;Jordan and Iraq block Telegram app over national security concerns&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Al-Monitor（转载路透）&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-17&#34;&gt;2026 年 11 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.aljazeera.com/news/2026/11/16/jordan-bans-telegram-messing-app-over-national-security-concerns&#34;&gt;Jordan and Iraq block Telegram over national security concerns&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Al Jazeera&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-16&#34;&gt;2026 年 11 月 16 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/telegram.org&#34;&gt;Is https://telegram.org blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://api.ooni.org/api/v1/aggregation?probe_cc=CN&amp;amp;test_name=telegram&amp;amp;since=2026-08-22&amp;amp;until=2026-11-21&#34;&gt;OONI API aggregation: telegram, CN&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;OONI&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
