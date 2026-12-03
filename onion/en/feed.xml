@@ -6,7 +6,95 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Thu, 03 Dec 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>AI labels in Photoshop 2027 and The New York Times&#39; restriction on its freelance photographers</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/nyt-photoshop-ai-update/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/nyt-photoshop-ai-update</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>The New York Times is requiring the freelance photographers it works with not to use Photoshop 2027 for now, on the grounds that its AI features may leave labels in the photos&#39; metadata identifying them as AI-generated. According to Adobe, when qualifying generative AI tools are used, its apps automatically write C2PA labels required by law, and these labels cannot be turned off.</description>
+<content:encoded>&lt;p&gt;Based on 10 sources, including The Verge, Adobe, Adobe Community&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;When photo-editing software uses AI features, it may write a label into the image file saying the picture is AI-generated, and news organizations have started restricting which versions their photographers may use. The New York Times has emailed the freelance photographers it works with, requiring them to avoid Photoshop 2027 and later updates when working on assignment for the paper, and a Times spokesperson confirmed the requirement to The Verge. According to the email, features in this version use AI &#34;in ways that may not be apparent to users&#34; and can result in the photos&#39; metadata (the fields in a file that record how it was taken and edited) identifying them as AI-generated. The requirement binds only photographers working for the Times, but any other Photoshop user&#39;s files get AI labels too when what Adobe calls qualifying generative AI tools are used.&lt;/p&gt;
+&lt;p&gt;The report does not say which features are involved, and Adobe had not answered The Verge&#39;s questions by the time of its report on 24 November. Photoshop 2027 is version 28.0, released by Adobe in November 2026, while the previous annual release, Photoshop 2026, has version numbers beginning with 27. Version 28.0 adds several generative features, such as editing images with text prompts and generative recomposition and upscaling, and the existing Remove tool has been upgraded to detect and remove shadows and reflections along with the object.&lt;/p&gt;
+&lt;p&gt;The Verge quotes a 2025 explanation in which the Times says it does not &#34;retouch or digitally manipulate&#34; photos but may &#34;make minimal adjustments to color to ensure we are accurately reproducing the image.&#34; In The Verge&#39;s reading, the requirement is meant to keep AI labels from inadvertently appearing on the Times&#39; photos, because a single AI label is a blunt way of describing what happened in post-production. The Verge also argues that for a newsroom like the Times, where photo editing is kept to a minimum, labels like these risk losing readers&#39; trust.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;The C2PA labels Adobe writes into files come from an open standard for recording where content came from and how it was edited, and the label is embedded in the file without changing the image. C2PA is meant to let anyone who receives a file see where the content came from and what edits it went through, and third-party sites such as social media platforms can also read this data and decide for themselves whether to display a label. According to Adobe&#39;s labeling FAQ, the automatic labels stem from the California AI Transparency Act and the EU AI Act, which require providers of generative AI tools to attach machine-readable metadata to the content concerned. When qualifying generative AI tools are used in Adobe&#39;s apps, the label is written into the file automatically in the background, and according to Adobe it cannot be turned off.&lt;/p&gt;
+&lt;p&gt;The label may include the app and model used, when generative AI was used, and whether the content was wholly generated or modified. The layer users can switch on and off themselves is a separate one, Photoshop&#39;s optional Content Credentials, which record the editing history only once enabled in the settings. A moderator in the Adobe community replied to a report about Lightroom, another Adobe photo editor, in which photos edited with Generative Remove still carried the AI label on export even with Content Credentials turned off. The moderator explained that this is by design.&lt;/p&gt;
+&lt;p&gt;The automatic labels apply only to generative AI tools, not to traditional AI features. The Verge reports that it is not always clear which tools in Adobe&#39;s apps use AI, and that even older options such as automated selection may now count as part of the AI suite. Going by that description, photographers cannot easily tell while editing which action will leave a label. The Times&#39; requirement also covers the whole version instead of listing a few features.&lt;/p&gt;
+&lt;p&gt;According to Adobe&#39;s labeling FAQ, the label is attached only when generative tools are used. Not using generative tools while editing is therefore a way to reduce labels, and rolling back to an older version does not guarantee a file without them. Going by The Verge&#39;s description, though, even older features may count as AI, so it is still hard to be sure which tools leave no label. The Lightroom moderator suggested using the non-generative Heal tool instead for minor retouching, and the sources do not say whether this advice applies to Photoshop 2027.&lt;/p&gt;
+&lt;p&gt;Photographers on Times assignments who stay on Photoshop 2026 meet this requirement. By default, installing a new version through Adobe&#39;s Creative Cloud desktop app removes the older one, and to keep the 2026 version alongside the new one, deselect Remove older versions in the advanced auto-update settings. Those who have already updated can install the older version from More actions on the app&#39;s icon. Adobe has been adding C2PA metadata to its apps since August, and generative tools in the 2026 version may write labels as well.&lt;/p&gt;
+&lt;p&gt;In mainland China, writing an AI label into file metadata has been a legal duty for service providers since 1 September 2025. The Measures for Labeling AI-Generated and Synthetic Content, issued by the Cyberspace Administration of China and three other agencies, require covered providers to add an implicit label to the metadata of all generated or synthetic content. Platforms that distribute content must check for this label and show a notice, and no organization or individual may maliciously remove, alter, forge or conceal it. South Korea&#39;s AI Framework Act also requires a label on generative AI output, though the law and the ministry&#39;s guidance do not say whether the label goes into file metadata.&lt;/p&gt;
+&lt;p&gt;Before handing in files, you can check whether they carry C2PA labels with our &lt;a href=&#34;http://gears.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/verify/&#34; target=&#34;_blank&#34;&gt;file verification tool&lt;/a&gt;. The tool runs in the browser, and when a file carries a label, it verifies the signature with c2pa-rs, the official open-source C2PA library, and checks whether the content has been changed since it was signed.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (10)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features&#34;&gt;The New York Times warns photographers not to update Photoshop over AI features&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Verge&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;24 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://helpx.adobe.com/creative-cloud/apps/generative-ai/ai-content-labeling-faq.html&#34;&gt;Generative AI content labeling FAQ&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Adobe&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://helpx.adobe.com/photoshop/desktop/whats-new/photoshop-on-desktop-release-notes.html&#34;&gt;Adobe Photoshop on desktop release notes&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Adobe&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://helpx.adobe.com/photoshop/using/content-credentials.html&#34;&gt;Content Credentials in Adobe Photoshop&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Adobe&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://community.adobe.com/questions-680/c2pa-ai-metadata-persisting-despite-content-credentials-being-disabled-1652317&#34;&gt;C2PA AI Metadata Persisting Despite Content Credentials Being Disabled&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Adobe Community&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://helpx.adobe.com/download-install/using/install-previous-version.html&#34;&gt;Install older versions of Creative Cloud apps&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Adobe&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/contentauth/c2pa-rs&#34;&gt;contentauth/c2pa-rs&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.gov.cn/zhengce/zhengceku/202503/content_7014286.htm&#34;&gt;关于印发《人工智能生成合成内容标识办法》的通知&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中国政府网&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://elaw.klri.re.kr/eng_mobile/viewer.do?hseq=71019&amp;amp;key=&amp;amp;type=new&#34;&gt;Framework Act on the Development of Artificial Intelligence and the Creation of a Foundation for Trust&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Korea Legislation Research Institute&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-01-21&#34;&gt;21 January 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&amp;amp;mId=4&amp;amp;bbsSeqNo=42&amp;amp;nttSeqNo=1215&#34;&gt;MSIT Releases Guidelines on Ensuring AI Transparency&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Ministry of Science and ICT, South Korea&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Site names in QUIC connections and a report of forged-packet blocking in China</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/quic-sni-injection/</link>
@@ -1849,101 +1937,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-12-10&#34;&gt;10 December 2024&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Native passkey integration in the Bitwarden desktop app for Windows 11 and macOS</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/11/bitwarden-native-passkeys/</link>
-<guid isPermaLink="false">anoni-news:en/2026/11/bitwarden-native-passkeys</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Relevant to people already using Bitwarden on Windows 11 or macOS. On 18 November Bitwarden announced that its desktop app can be set as the system&#39;s passkey provider, so passkeys created on a computer can be saved to the Bitwarden vault and synced with the account. Windows 11 requires the version installed from the Microsoft Store, and according to Privacy Guides&#39; news brief, Linux users will not get the feature this time.</description>
-<content:encoded>&lt;p&gt;Based on 11 sources, including Bitwarden, Privacy Guides, Microsoft&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;On 18 November Bitwarden announced that its desktop app can be set as the passkey provider (the program on a computer that stores passkeys and supplies them at sign-in) in Windows 11 and macOS. Passkeys replace passwords with the device&#39;s screen lock: the site stores only a public key, and the private key used to sign in stays on the device or in a password manager. With the desktop app set as the provider, the system dialog that appears when a website or desktop application creates a passkey lists Bitwarden as a place to save it. Windows 11 requires the version installed from the Microsoft Store, and according to Privacy Guides&#39; news brief, Linux users will not get the feature this time.&lt;/p&gt;
-&lt;p&gt;Bitwarden began storing passkeys in its browser extension and mobile apps in early 2024. According to Privacy Guides&#39; news brief of 19 November, the extension works for websites, but signing in to a desktop application might mean falling back on a phone or a hardware security key. Passkeys created on a computer might also end up in the default Windows or macOS credential manager rather than in Bitwarden.&lt;/p&gt;
-&lt;p&gt;A passkey created through the system dialog becomes a login item in the vault and can be managed from any Bitwarden app. If the vault already holds a login item with the same username, the passkey is added to that item automatically. If that item already contains a passkey, an overwrite warning appears first.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;The integration matters to people already using Bitwarden on Windows 11 or macOS, and those who do not use Bitwarden are unaffected. Once it is set up, passkeys created on the computer can be saved to Bitwarden and synced with the account to other devices, rather than staying in the system&#39;s default tool. In our reading of how the announcement describes syncing, the private keys follow the Bitwarden account, so the way that account is protected and recovered also bears on these passkeys. For anyone who later wants to move them to another password manager, the protocol for direct transfer is still a draft.&lt;/p&gt;
-&lt;p&gt;The dialogs for creating a passkey and signing in come from Windows 11 and macOS, while the private keys are kept in the Bitwarden vault. According to Microsoft&#39;s documentation, when Windows 11 is used with a third-party provider, the passkeys are protected and managed by that provider.&lt;/p&gt;
-&lt;p&gt;To move or back up passkeys by exporting to a file, only the &lt;code&gt;.json&lt;/code&gt; format includes them, and Bitwarden recommends the encrypted option on its export page. Only a Password protected encrypted export can be imported into another Bitwarden account, while an Account restricted export can only go back into the account it came from. Passkeys created before Bitwarden 2024.3.1 carry a counter that increases with each use, and according to the export page, exports of passkeys that old should not be used as long-term backups.&lt;/p&gt;
-&lt;p&gt;On the same export page, direct transfer to another password manager is listed only for phones, with nothing on whether the desktop app can do it (which apps support it is covered in our 19 October piece on &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/10/passkey-attestation-debate/&#34;&gt;the passkey attestation debate&lt;/a&gt;). Direct transfer uses the FIDO Alliance&#39;s Credential Exchange Protocol (CXP), and as of 21 November the CXP listed on the FIDO Alliance&#39;s page was a working draft from October 2024.&lt;/p&gt;
-&lt;p&gt;To have new passkeys saved to the Bitwarden vault on Windows 11, use the desktop app from the Microsoft Store; the beta Bitwarden released in November 2025 was installed from GitHub instead. According to Microsoft&#39;s announcement, the capability arrived with the November 2025 security update. Next, under Passkey provider in the desktop app&#39;s settings, choose Manage in system settings and enable Bitwarden in the system dialog that follows; on macOS, the dialog asks whether to use AutoFill from Bitwarden. On its help page, Bitwarden recommends also turning off the passkey functions in the browser extension to prevent collisions between the two.&lt;/p&gt;
-&lt;p&gt;Bitwarden&#39;s cloud has two regions, the United States and the European Union, with none in mainland China, Hong Kong or Taiwan, and an account exists only in the region where it was created. In mainland China, GreatFire, a project that measures blocking by the Great Firewall, rated &lt;code&gt;vault.bitwarden.com&lt;/code&gt; as not blocked, last tested on 15 November, and all five of its recent conclusive tests of that address connected normally. GreatFire rated &lt;code&gt;bitwarden.com&lt;/code&gt; as sometimes accessible, with interference in one of its last four conclusive tests, the latest on 26 October. These tests check whether an address can be opened, which is not the same as whether the apps can sync, so in our reading they do not show whether the desktop app can sync passkeys with Bitwarden&#39;s servers from mainland China.&lt;/p&gt;
-&lt;p&gt;The passkey used to sign in to the Bitwarden account itself is not saved in the vault. Since the vault will not hold that key, people who sign in to Bitwarden with a passkey need to keep it somewhere else. Linux users, and Windows 11 users who would rather not switch to the Store version, can still store and use passkeys on websites through the browser extension, though that does not cover signing in to desktop applications.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (11)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://bitwarden.com/blog/integrate-bitwarden-native-passkeys/&#34;&gt;Integrate Bitwarden with Windows and macOS for native passkey creation and use&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Bitwarden&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-18&#34;&gt;18 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.privacyguides.org/news/2026/11/19/bitwarden-adds-native-passkey-support-for-windows-and-macos/&#34;&gt;Bitwarden Adds Native Passkey Support for Windows and macOS&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Privacy Guides&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-19&#34;&gt;19 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://bitwarden.com/help/storing-passkeys/&#34;&gt;Autofill Passkeys&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Bitwarden&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://bitwarden.com/blog/bitwarden-launches-passkey-management/&#34;&gt;Bitwarden launches passkey management&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Bitwarden&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://techcommunity.microsoft.com/blog/windows-itpro-blog/windows-11-expands-passkey-manager-support/4467572&#34;&gt;Windows 11 expands passkey manager support&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Microsoft&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-11-11&#34;&gt;11 November 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://learn.microsoft.com/en-us/windows/security/identity-protection/passkeys/&#34;&gt;Passkeys&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Microsoft&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://bitwarden.com/help/export-your-data/&#34;&gt;Export Vault Data&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Bitwarden&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://fidoalliance.org/specifications/download-credential-exchange-specifications/&#34;&gt;Download Credential Exchange Specifications&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;FIDO Alliance&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://bitwarden.com/help/server-geographies/&#34;&gt;Server Regions&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Bitwarden&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/bitwarden.com&#34;&gt;Is https://bitwarden.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/vault.bitwarden.com&#34;&gt;Is https://vault.bitwarden.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

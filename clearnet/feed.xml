@@ -6,7 +6,75 @@
 <atom:link href="https://anoni.net/news/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Thu, 03 Dec 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Photoshop 2027 的 AI 標記與紐約時報給接案攝影師的限制</title>
+<link>https://anoni.net/news/2026/12/nyt-photoshop-ai-update/</link>
+<guid isPermaLink="false">anoni-news:2026/12/nyt-photoshop-ai-update</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>紐約時報要求替它接案的攝影師暫時不要使用 Photoshop 2027，紐時的理由是 AI 功能可能讓照片的中繼資料出現 AI 生成的標記。依 Adobe 的說明，使用符合條件的生成式 AI 工具時，軟體會依法規自動寫入不能關閉的 C2PA 標記。</description>
+<content:encoded>&lt;p&gt;整理 7 篇原文，來自 The Verge、Adobe、Adobe Community 等 4 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;修圖軟體用到 AI 功能時，照片檔案可能被寫入 AI 生成的標記，新聞機構因此開始限制攝影師使用的版本。紐約時報（紐時）以電子郵件要求替它接案的攝影師在執行紐時的任務時，避免使用 Photoshop 2027 與之後的更新，紐時的發言人也向 The Verge 確認了這項要求。郵件裡寫，這一版的功能用到 AI 的方式使用者不一定察覺，可能讓照片的中繼資料（檔案裡記錄拍攝與編修資訊的欄位）出現 AI 生成的標記。要求只約束替紐時接案的攝影師，其他 Photoshop 使用者用到 Adobe 所說符合條件的生成式工具時，檔案同樣會被寫入 AI 標記。&lt;/p&gt;
+&lt;p&gt;報導裡沒有寫明是哪些功能，到 The Verge 11 月 24 日報導時，Adobe 也還沒有回覆詢問。Photoshop 2027 是 Adobe 在 2026 年 11 月推出的 28.0 版，前一個年度版本 Photoshop 2026 是 27 開頭的版本。28.0 加入了多項生成式功能，例如用提示詞編輯影像、生成式的重新構圖與放大，原本的移除工具也升級成會一併偵測並移除陰影與倒影。&lt;/p&gt;
+&lt;p&gt;紐時對照片的原則是不修飾、也不以數位方式竄改，可能為了忠實重現影像做最小幅度的色彩調整，這段說明出自 The Verge 引述的紐時 2025 年說明。The Verge 的解讀是紐時的要求是為了避免 AI 標記在不經意間出現在它的照片上，因為用一個 AI 標記描述後製經過很粗略。在 The Verge 的看法裡，對紐時這類編修維持在最少的新聞機構，這樣的標記可能讓讀者失去信任。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;Adobe 寫進檔案的 C2PA 標記出自一項記錄內容來源與編修歷程的開放標準，標記嵌在檔案裡，不改變畫面。C2PA 的用意是讓收到檔案的人可以查到內容從哪裡來、經過哪些編修，社群平台這類第三方網站也可以讀取這些資料，自行決定要不要顯示標示。Adobe 的標示說明寫明自動標記源自加州的《AI 透明法》（California AI Transparency Act）與歐盟的《人工智慧法》（AI Act），兩部法律要求生成式 AI 工具的提供者替相關內容附上機器可讀的中繼資料。在 Adobe 的軟體裡用到符合條件的生成式 AI 工具時，標記會在背景自動寫進檔案，依 Adobe 的說明不能關閉。&lt;/p&gt;
+&lt;p&gt;標記裡可能有使用的軟體與模型、使用的時間，以及內容是整張生成還是經過修改。使用者能自行開關的是另一層，也就是 Photoshop 選用的內容憑證（Content Credentials），要在設定裡開啟才會記錄編修過程。Adobe 社群的版主回覆過一則 Adobe 另一套修圖軟體 Lightroom 的回報，用過生成式移除（Generative Remove）的照片在匯出時即使關掉內容憑證，仍然帶著 AI 標記。版主表示這是設計上的行為。&lt;/p&gt;
+&lt;p&gt;自動標記只套用在生成式 AI 工具，傳統的 AI 功能不包含在內。The Verge 的報導裡寫，Adobe 軟體裡哪些工具用了 AI 並不總是清楚，連自動選取這類較舊的功能也可能被歸進 AI。照這個描述，攝影師在修圖當下不容易判斷哪一個動作會留下標記。紐時要求避開的也是整個版本，沒有只列出幾項功能。&lt;/p&gt;
+&lt;p&gt;Adobe 的標示說明寫的是使用生成式工具時才附上標記。所以修圖時不用生成式工具是減少標記的做法，降回舊版不保證沒有標記。只是照 The Verge 的描述，連較舊的功能也可能被歸進 AI，哪些工具不會留下標記仍不容易確定。Lightroom 的社群版主建議修小瑕疵時改用非生成式的修復工具（Heal），這項建議是否適用 Photoshop 2027，來源裡沒有寫。&lt;/p&gt;
+&lt;p&gt;替紐時接案的攝影師留在 Photoshop 2026 就符合這次的要求。Adobe 的 Creative Cloud 桌面程式安裝新版時預設會移除舊版，要讓 2026 版跟新版並存，在自動更新的進階設定裡取消勾選 Remove older versions。已經更新的人可以從 app 圖示的更多選項（More actions）安裝舊版。Adobe 從 8 月起就陸續在旗下軟體加入 C2PA 中繼資料，2026 版裡的生成式工具同樣可能寫入標記。&lt;/p&gt;
+&lt;p&gt;交出檔案之前，可以用社群的&lt;a href=&#34;https://anoni.net/gears/verify/&#34; target=&#34;_blank&#34;&gt;檔案驗證工具&lt;/a&gt;檢查檔案有沒有 C2PA 標記。這個工具在瀏覽器裡執行。檔案帶有標記時，工具以 C2PA 官方的開源函式庫 c2pa-rs 驗證簽章，並檢查內容在簽署之後是否被改過。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（7 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features&#34;&gt;The New York Times warns photographers not to update Photoshop over AI features&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The Verge&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;2026 年 11 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://helpx.adobe.com/creative-cloud/apps/generative-ai/ai-content-labeling-faq.html&#34;&gt;Generative AI content labeling FAQ&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Adobe&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://helpx.adobe.com/photoshop/desktop/whats-new/photoshop-on-desktop-release-notes.html&#34;&gt;Adobe Photoshop on desktop release notes&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Adobe&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://helpx.adobe.com/photoshop/using/content-credentials.html&#34;&gt;Content Credentials in Adobe Photoshop&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Adobe&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://community.adobe.com/questions-680/c2pa-ai-metadata-persisting-despite-content-credentials-being-disabled-1652317&#34;&gt;C2PA AI Metadata Persisting Despite Content Credentials Being Disabled&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Adobe Community&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://helpx.adobe.com/download-install/using/install-previous-version.html&#34;&gt;Install older versions of Creative Cloud apps&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Adobe&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/contentauth/c2pa-rs&#34;&gt;contentauth/c2pa-rs&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>QUIC 連線的網站名稱與中國以偽造封包封鎖的回報</title>
 <link>https://anoni.net/news/2026/12/quic-sni-injection/</link>
@@ -1529,82 +1597,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-04-24&#34;&gt;2026 年 4 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Bitwarden 桌面版與 Windows 11、macOS 的通行金鑰整合</title>
-<link>https://anoni.net/news/2026/11/bitwarden-native-passkeys/</link>
-<guid isPermaLink="false">anoni-news:2026/11/bitwarden-native-passkeys</guid>
-<pubDate>Tue, 24 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>與已經在 Windows 11 或 macOS 上使用 Bitwarden 的人有關。Bitwarden 11 月 18 日公告桌面版可以設成系統的通行金鑰提供者，電腦上建立的通行金鑰可以存進 Bitwarden 保管庫、跟著帳號同步。Windows 11 要用 Microsoft Store 安裝的版本，依 Privacy Guides 的新聞簡訊，Linux 使用者這次無法使用。</description>
-<content:encoded>&lt;p&gt;整理 8 篇原文，來自 Bitwarden、Privacy Guides、Microsoft 等 4 個出處&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;Bitwarden 11 月 18 日公告，桌面版可以設成 Windows 11 與 macOS 的通行金鑰提供者（電腦上負責保存通行金鑰、登入時交出來使用的程式）。通行金鑰（passkey）用裝置的螢幕鎖定取代密碼登入，網站只存公開金鑰，登入用的私鑰存在裝置或密碼管理器裡。桌面版設成提供者之後，網站或桌面應用程式建立通行金鑰時跳出的系統視窗會列出 Bitwarden 作為存放位置。Windows 11 要用從 Microsoft Store 安裝的版本，Privacy Guides 的新聞簡訊則提到 Linux 使用者這次無法使用。&lt;/p&gt;
-&lt;p&gt;Bitwarden 從 2024 年初開始在瀏覽器擴充套件與手機 App 保管通行金鑰。依 Privacy Guides 11 月 19 日的新聞簡訊，擴充套件適用網站，登入桌面應用程式時可能要改用手機或硬體安全金鑰。在電腦上建立的通行金鑰，也可能被存進 Windows 或 macOS 預設的憑證管理工具，沒有進到 Bitwarden。&lt;/p&gt;
-&lt;p&gt;透過系統視窗建立的通行金鑰會成為保管庫裡的一筆登入項目，任何一個 Bitwarden App 都能管理。保管庫裡已經有使用者名稱相同的登入項目時，通行金鑰會自動加到這筆項目。項目裡原本就存了通行金鑰時，會先跳出覆寫的警告。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;已經在 Windows 11 或 macOS 上使用 Bitwarden 的人才與這次的整合有關，沒有用 Bitwarden 的人不受影響。設定之後，電腦上建立的通行金鑰可以存進 Bitwarden 並跟著帳號同步到其他裝置，不必留在系統預設的工具裡。從公告描述的同步方式來看，私鑰跟著 Bitwarden 帳號走，帳號的保護與復原因此也牽動這些通行金鑰。之後要再搬到其他密碼管理器時，直接轉移用的協定還在草案階段。&lt;/p&gt;
-&lt;p&gt;建立與登入時的視窗由 Windows 11 與 macOS 提供，私鑰則存在 Bitwarden 保管庫。依 Microsoft 的說明，Windows 11 搭配第三方提供者時，通行金鑰由該提供者保護與管理。&lt;/p&gt;
-&lt;p&gt;要搬走或備份時，匯出成檔案只有 &lt;code&gt;.json&lt;/code&gt; 格式包含通行金鑰，Bitwarden 在匯出頁建議選加密的格式。密碼保護（Password protected）的加密匯出才能匯入其他 Bitwarden 帳號，限定原帳號的只能匯回同一個帳號。Bitwarden 2024.3.1 版以前建立的通行金鑰帶有每次使用都會增加的計數器，匯出頁寫了這類匯出檔不適合當長期備份。&lt;/p&gt;
-&lt;p&gt;桌面版能不能直接轉移到其他密碼管理器，匯出頁沒有寫，列出的直接轉移只有手機的做法（各家的支援範圍見本站 10 月 19 日的&lt;a href=&#34;https://anoni.net/news/2026/10/passkey-attestation-debate/&#34;&gt;通行金鑰證明機制導讀&lt;/a&gt;）。直接轉移用的是 FIDO 聯盟的憑證交換協定（CXP），到 11 月 21 日，FIDO 聯盟頁面列出的 CXP 是 2024 年 10 月的工作草案。&lt;/p&gt;
-&lt;p&gt;想讓建立的通行金鑰存進 Bitwarden 保管庫的人，在 Windows 11 上要用 Microsoft Store 版的桌面版，Bitwarden 2025 年 11 月的測試版則是從 GitHub 安裝。Microsoft 表示這項能力隨 2025 年 11 月的安全性更新提供。之後在桌面版設定的 Passkey provider 一項選 Manage in system settings，再照系統跳出的視窗啟用 Bitwarden，macOS 跳出的是詢問是否使用 Bitwarden 自動填入的視窗。Bitwarden 在說明頁建議同時關閉瀏覽器擴充套件的通行金鑰功能，以免兩邊衝突。&lt;/p&gt;
-&lt;p&gt;登入 Bitwarden 帳號本身用的通行金鑰不會存進保管庫。既然保管庫不收這把金鑰，用通行金鑰登入 Bitwarden 的人就要另外保存它。Linux 使用者與不想換安裝來源的 Windows 11 使用者，仍可以用瀏覽器擴充套件在網站上保管與使用通行金鑰，登入桌面應用程式則不在範圍內。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（8 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://bitwarden.com/blog/integrate-bitwarden-native-passkeys/&#34;&gt;Integrate Bitwarden with Windows and macOS for native passkey creation and use&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Bitwarden&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-18&#34;&gt;2026 年 11 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.privacyguides.org/news/2026/11/19/bitwarden-adds-native-passkey-support-for-windows-and-macos/&#34;&gt;Bitwarden Adds Native Passkey Support for Windows and macOS&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Privacy Guides&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-19&#34;&gt;2026 年 11 月 19 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://bitwarden.com/help/storing-passkeys/&#34;&gt;Autofill Passkeys&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Bitwarden&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://bitwarden.com/blog/bitwarden-launches-passkey-management/&#34;&gt;Bitwarden launches passkey management&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Bitwarden&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://techcommunity.microsoft.com/blog/windows-itpro-blog/windows-11-expands-passkey-manager-support/4467572&#34;&gt;Windows 11 expands passkey manager support&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Microsoft&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-11-11&#34;&gt;2025 年 11 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://learn.microsoft.com/en-us/windows/security/identity-protection/passkeys/&#34;&gt;Passkeys&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Microsoft&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://bitwarden.com/help/export-your-data/&#34;&gt;Export Vault Data&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Bitwarden&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://fidoalliance.org/specifications/download-credential-exchange-specifications/&#34;&gt;Download Credential Exchange Specifications&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;FIDO Alliance&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
