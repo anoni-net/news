@@ -1,0 +1,115 @@
+---
+title: AI 找到的格密码攻击与 NSA 加速后量子转换的要求
+description: Anthropic 公开 AI 模型找到的格密码攻击，NSA 要求国家安全系统加速转换到后量子密码，各种加密都不安全的传言跟着出现。到 12 月 4 日，公开资料里没有任何在用的加密被实际破解的记录，普通用户保持浏览器、Signal 与 Tor Browser 更新即可。
+date: 2026-12-07T00:00:00+08:00
+slug: nsa-pqc-lattice
+categories: [encryption]
+sources:
+  - title: formal-math/lattices
+    url: https://github.com/anthropics/formal-math/tree/main/lattices
+    publisher: Anthropic
+  - title: Initial Assessment of Anthropic’s Findings on Lattice Cryptography
+    url: https://cirg.org/statements/1/
+    publisher: CIRG
+    date: 2026-11-30
+  - title: Post-quantum cryptography is still safe
+    url: https://blog.cloudflare.com/pq-is-still-safe/
+    publisher: Cloudflare
+    date: 2026-12-01
+  - title: NSA urges faster encryption upgrades as AI discovery raises security risks
+    url: https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html
+    publisher: CNBC
+    date: 2026-12-02
+  - title: Post-quantum key exchange in Tailscale v1.106
+    url: https://tailscale.com/blog/pqc-key-exchange
+    publisher: Tailscale
+    date: 2026-12-03
+  - title: "The Post-Quantum Push: What the NSA Advisory Means, and What It Doesn't"
+    url: https://www.bitsight.com/blog/what-the-nsa-post-quantum-pqc-advisory-means-for-security-teams
+    publisher: Bitsight
+    date: 2026-12-03
+  - title: What to Make of the NSA Advisory
+    url: https://words.filippo.io/nsa-advisory/
+    publisher: words.filippo.io
+    date: 2026-12-02
+  - title: PQC support
+    url: https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/
+    publisher: Cloudflare
+  - title: Quantum Resistance and the Signal Protocol
+    url: https://signal.org/blog/pqxdh/
+    publisher: Signal
+    date: 2023-09-19
+  - title: Signal Protocol and Post-Quantum Ratchets
+    url: https://signal.org/blog/spqr/
+    publisher: Signal
+    date: 2025-10-02
+  - title: "[tor-relays] Post-Quantum Cryptography in Tor's TLS Layer: Help needed!"
+    url: https://forum.torproject.org/t/tor-relays-post-quantum-cryptography-in-tors-tls-layer-help-needed/21288
+    publisher: Tor Project Forum
+    date: 2026-02-27
+  - title: "age v1.3.0: post-quantum (and more)!"
+    url: https://github.com/FiloSottile/age/releases/tag/v1.3.0
+    publisher: GitHub
+    date: 2025-12-27
+  - title: 为应对量子计算威胁，我国征集新一代商用密码算法
+    url: https://www.ithome.com/0/829/621.htm
+    publisher: IT之家
+    date: 2025-02-09
+  - title: HKMA launches quantum preparedness whitepaper and index to support banking sector’s readiness for quantum era
+    url: https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/07/20260727-3/
+    publisher: 香港金融管理局
+    date: 2026-07-27
+  - title: HKMA and HKUST launch PQC Toolkit to support banks’ quantum preparedness
+    url: https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-6/
+    publisher: 香港金融管理局
+    date: 2026-11-02
+  - title: Singapore's monetary authority advises banks to get busy protecting against quantum decryption
+    url: https://www.theregister.com/2024/02/21/mas_warns_quantum_computing/
+    publisher: The Register
+    date: 2024-02-21
+related:
+  - title: 端对端加密的保护范围
+    url: https://anoni.net/docs/zh-cn/basics/e2ee/
+  - title: age 文件加密
+    url: https://anoni.net/docs/zh-cn/utils/age/
+authors:
+  - anoni-net
+---
+
+11 月 30 日 Anthropic 公开四篇格密码（lattice cryptography）的数学论文，两天后美国国家安全局（NSA）要求国家安全系统加速转换到后量子密码。CNBC 在报道里把两件事写在一起，用“crack”（破解）形容 Anthropic 的模型找到的方法，各种加密都不安全的传言跟着出现。NSA 的声明没有交代它指的发现是否就是这几篇论文，到 12 月 4 日，公开资料里也没有任何在用的加密被实际破解的记录。
+
+普通用户要留意今天的加密连接被录下、日后才被解密的风险。手边的 Signal 与浏览器多半已经用上对应的保护，浏览器要连到也支持的网站时才会生效。
+
+后量子密码是设计来抵抗未来量子计算机的加密，格密码是其中主要的一类，美国国家标准与技术研究院（NIST）的后量子标准 ML-KEM 与 ML-DSA 都以它为基础。依 Anthropic 公开的说明，四篇论文的结果由内部一个研究用的 Claude 模型找到，证明也由 AI 模型写成可以用计算机检查的形式。同一份说明写明，论文里的算法在 ML-KEM 与 ML-DSA 实际使用的参数下并不实用。
+
+Anthropic 事先把结果交给审查密码学事件的团体 CIRG（Cryptography Incident Review Group）的几位成员。在 CIRG 的评估里，Anthropic 最主要的结果是一个攻击部分格问题的量子算法，执行它需要大规模的量子计算机。套用到两项标准时，它需要的计算量远多于既有的最佳攻击，而既有的攻击本来就远远无法实际执行。CIRG 也预期新攻击近期会再被改进，关键在改进之后是否能降低破解两项标准的成本。
+
+Cloudflare 在 12 月 1 日的文章里估算，新算法需要至少数十亿个逻辑量子比特。逻辑量子比特是经过纠错、能稳定运算的量子比特，由许多物理量子比特组成。同一篇文章写当时的量子计算机约有数千个量子比特，差距至少在百万倍的量级。Cloudflare 的结论是 Anthropic 的研究纯属理论，不影响已经部署的加密系统。
+
+NSA 在 12 月 2 日要求国家安全系统的拥有者、运营者与供应商立即加速转换，这份要求的内容引自 Bitsight 的整理。同一天另有 NSA 的新闻稿，以及 NSA 与另外两个联邦机关的联合声明。依 Tailscale 与 Cloudflare 对两份文件的引述，开发最先进模型的 AI 实验室私下披露了一些会影响部分现行加密的发现，目前的评估是不构成立即而广泛的威胁。Bitsight 也写到，官方没有说明受影响的是哪些算法。
+
+## 导读观点 {#perspective}
+
+一位密码学家与信息安全公司 Bitsight 都从 NSA 要求盘点的算法清单解读声明。清单要检查的椭圆曲线不含 P-384、P-521，另外加上 EdDSA，浏览器与 SSH 常用的 P-256、X25519 都落在这个范围。密码学家在一篇注明匆忙写成的文章里推论，X25519 等 256 位的椭圆曲线很可能已被破解，或比原本认为的弱得多。
+
+他的依据是 NSA 在过渡期仍允许 P-384 与 RSA，被要求离开的只有 256 位的曲线。发现又是由 AI 公司披露，他因此判断这是经典计算机（普通的计算机，相对于量子计算机）的攻击。Bitsight 对同一份清单的读法不同，认为那是盘点用的检查表，不代表清单上的算法已被破解。
+
+普通用户这端能处理“现在录下、日后解密”（harvest now, decrypt later）的风险，也就是有人今天录下加密的连接，等找到方法再解开。浏览器采用的 X25519MLKEM768 是混合密钥交换，同时用经典的 X25519 与格密码的 ML-KEM 生成密钥。依 Bitsight 的说明，混合的做法只要其中一种算法仍然安全，连接就仍然安全。
+
+密码学家担心 X25519 那一半，另一半的 ML-KEM 依 CIRG 的评估，破解它需要的计算量比原本就无法实际执行的攻击还多。Signal 的 PQXDH 同样把 X25519 与后量子算法 CRYSTALS-Kyber 并用。依 Bitsight 与 Signal 的说明，用上混合密钥交换的连接要两半都被破解，录下的内容才会被解开。
+
+Chrome 与 Edge 从 131 版、桌面版 Firefox 从 132 版、Safari 从 26 版、Tor Browser 从 15.0 版起，都默认使用 X25519MLKEM768，Cloudflare 在开发者文档里整理了这份支持清单。浏览器要连到也支持的网站，才会用上这种密钥交换。新版的 Signal 支持新协议，保持 Signal 更新就会用上。
+
+Cloudflare 的文档注明 Tor Browser 以 Firefox ESR 为基础，据此推论，它的支持用在浏览器跟网站之间的 HTTPS。
+
+Tor 网络本身的中继节点（relay，转发 Tor 流量的服务器）在 TLS 连接上也支持同一种混合密钥交换，依 Tor 开发者 2026 年 2 月在论坛的说明，当时约三成支持。Tor Browser 连进 Tor 网络的这一段也已支持，连到的入口中继节点支持时才会用上。论坛文章把它描述为 Tor 协议最外层的加密，据此推论 2 月时 Tor 网络只有最外层的 TLS 开始转换、负责匿名的各层加密仍用传统的密钥交换。
+
+中国大陆的商用密码标准研究院在 2025 年 2 月 5 日发布公告，IT之家报道了公告的内容。为应对量子计算的威胁，研究院当时宣布将面向全球陆续征集新一代公钥密码算法、密码杂凑算法与分组密码算法，再评估遴选优胜算法并开展标准化工作。
+
+香港金融管理局（金管局）在 2026 年 7 月 27 日公布银行业的量子准备度指数，首次评分是满分 10 分里的 2.3 分，受访的银行约有一半还没有正式的后量子规划。金管局的目标是 2030 年让整体准备度达到 10 分，11 月 2 日又与香港科技大学推出协助银行规划转换的工具包。
+
+新加坡金融管理局（MAS）在 2024 年 2 月通告金融机构，依 The Register 的报道，内容包括盘点使用中的加密方案、保持日后采用后量子密码的弹性。这些要求针对金融机构，个人用户的做法不变。
+
+前面提到的密码学家给普通读者的建议是确保手边的东西都能更新。普通用户保持浏览器、操作系统、Signal 与 Tor Browser 更新，之后的连接就会用上这些保护。不必因为这波新闻换掉手边的工具。
+
+用 age（开源的文件加密工具）保存长期文件的人，可以更新到 1.3.0 版、用 `age-keygen -pq` 生成后量子的接收者密钥。旧文件用新密钥重新加密才有同样的保护，没在用 age 的人可以略过这一步。
