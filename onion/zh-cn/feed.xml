@@ -6,7 +6,95 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从科技与开源的角度，导读国际隐私、匿名网络与网络审查的新闻，每篇附上原文与导读观点。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 04 Dec 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>OpenRouter 背后推理供应商的数据处理事件</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/inference-provider-data-incidents/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/12/inference-provider-data-incidents</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>网络安全公司 Dragos 用含有假凭证的测试提示词追踪 AI 推理供应商，据它的说法，至少三家遭入侵。OpenRouter 收到报告后下架三家供应商。通过聚合平台调用模型的人，提示词会经过背后好几层供应商。</description>
+<content:encoded>&lt;p&gt;整理 9 篇原文，来自 OpenRouter、Dragos、MiniMax 等 6 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;OpenRouter 这类聚合平台用一个 API 把请求转给背后许多家推理供应商，也就是实际运行模型的服务商。通过它调用 AI 模型时，提示词会不会被记录、被谁读到，要看背后那几家如何处理。OpenRouter 在 11 月 22 日发布公告，称信息安全研究者报告部分推理供应商的数据遭到入侵，或有迹象显示没有遵守自己公布的数据政策。&lt;/p&gt;
+&lt;p&gt;OpenRouter 因此下架三家供应商，并取消 125 个端点（供应商提供某个模型的服务入口）的零留存（ZDR，处理完请求之后不例行保存提示词与响应）资格。到 12 月 1 日，OpenRouter 没有公布下架的是哪三家，公告写明这些发现没有显示 OpenRouter 本身遭入侵。公告也写已通知可能受影响的客户，并正在改用研究者的方法持续检测，被取消资格的端点要通过验证才能恢复。&lt;/p&gt;
+&lt;p&gt;报告问题的是网络安全公司 Dragos 的研究者。他们在几个月内对广泛使用的 AI 服务发送约两百万条提示词，每一条都放了独一无二的网址与一组金丝雀凭证（canary token）。金丝雀凭证是绑在空账号上的假 AWS 密钥，只要有人使用它登录，研究者就能反推是哪一条提示词被读过。&lt;/p&gt;
+&lt;p&gt;据 Dragos 的文章，至少三家 AI 供应商有数据外流的迹象，三家都在研究者通知之后才知道自己被入侵。Dragos 没有写出是哪几家。其中一起，研究者在几个短时段发给这一家的请求全部被取走，有些密钥在几个小时内就有人测试。另外两起之中，部分被取走的请求标记了 ZDR。&lt;/p&gt;
+&lt;p&gt;另一类情况不涉及入侵，发生在由出价最低的卖家接下请求的经销市场，卖家开启请求日志就能读取并留存客户的提示词。Dragos 的文章没有写出市场的名称，也没有说它属于 OpenRouter。研究者追到的卖家看起来是使用家庭网络的个人，会逐一尝试登录研究者搭建的测试服务器。&lt;/p&gt;
+&lt;p&gt;某家中国 AI 实验室的系统从研究者发给它的模型、超过半数的提示词里提取了网址，标记为不收集数据或 ZDR 的请求中约三分之二也是。Dragos 的文章把这件事列为供应商看起来没有遵守客户隐私设置的例子。&lt;/p&gt;
+&lt;p&gt;MiniMax 在 11 月 24 日发布公告回应 OpenRouter 的报告，说明它的安全监控系统从部分转发进来的请求中提取网址存进安全日志，并自动访问其中一部分。涉及的请求包括 OpenRouter 报告标为 ZDR 的请求。MiniMax 已在确认的转发路径上停用这套机制，并从安全日志删除记录的网址。MiniMax 在检查过的请求里，除了网址被访问之外，没有发现提示词或响应被披露给第三方。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
+&lt;p&gt;ZDR 这类隐私设置只约束收到请求的那一家，但据 Dragos 的文章，通过聚合平台发出的请求常经过不止一层转发才到运行模型的服务器。文章也写每一层都能看到完整的提示词与响应。供应商被入侵时，据 Dragos 的观察，部分标记 ZDR 的请求同样被取走。MiniMax 的情况是供应商自己的安全系统在 ZDR 请求上仍提取网址，它的公告写只记录网址与 IP，除网址之外没有发现内容外流。&lt;/p&gt;
+&lt;p&gt;用 OpenRouter 的人通过 API 调用时，可以在请求里把 &lt;code&gt;provider.zdr&lt;/code&gt; 设为 true，只走 ZDR 端点。也可以把 &lt;code&gt;provider.data_collection&lt;/code&gt; 从默认的 &lt;code&gt;allow&lt;/code&gt; 改成 &lt;code&gt;deny&lt;/code&gt;，排除可能保存数据的供应商。账号设置里关闭训练只会避开用数据训练的供应商，没有排除会保存数据的供应商。Dragos 也建议自行挑选上游供应商，确认隐私设置真的改变了请求的去向，并避开经销市场。&lt;/p&gt;
+&lt;p&gt;照 Dragos 对第一层供应商的建议推论，不写代码的人可以把敏感内容直接交给实际提供服务的那一家，不经过转售或聚合。Dragos 的文章写这是暴露最小的做法，仍可能因数据共享协议或供应商被入侵而外流。即使是大型的美国供应商，Dragos 的测试也记录到有的在请求之后再次提取网址。&lt;/p&gt;
+&lt;p&gt;另外，密码、API 密钥与私人网址不放进云端的提示词，可以降低外流时的损失。开发者可以照 Dragos 的建议，在自己发出的内容里放金丝雀凭证，一被使用就当成事件处理。转售 MiniMax 模型的 Atlas Cloud 建议，在它的平台用过 MiniMax M3、M2.7 或 M3.1 Flash 的人，把发给这些模型的机密信息当成已经泄露。Atlas Cloud 请他们检查提示词与输出里的密钥、密码与私人网址，撤销外流的部分。&lt;/p&gt;
+&lt;p&gt;在中国大陆，向境内公众提供服务的生成式 AI 提供者适用《生成式人工智能服务管理暂行办法》。第十一条规定提供者“不得非法留存能够识别使用者身份的输入信息和使用记录，不得非法向他人提供使用者的输入信息和使用记录”。条文限制的是非法留存，没有要求保存用户输入。办法只适用于向境内公众提供服务的情形（第二条）。&lt;/p&gt;
+&lt;p&gt;只有在自己的电脑运行模型，提示词才不会经过别人的服务器，开源的 Ollama 与 llama.cpp 都能在本地运行开源模型。两者都采用 MIT 许可证，到 11 月底仍持续更新。Ollama 也提供云端模式，选了云端就不在本地处理。Dragos 为自建列的整机例子，最低是 NVIDIA DGX Spark 的 6,950 美元，文章也写对多数团队只有最敏感的工作才适合自建。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（9 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/&#34;&gt;Data Processing Incidents on Inference Providers&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;OpenRouter&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-22&#34;&gt;2026 年 11 月 22 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens&#34;&gt;Three breaches, endless leaks: Your AI supply chain needs canaries&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Dragos&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-19&#34;&gt;2026 年 11 月 19 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.minimax.io/blog/update-on-url-access-in-forwarded-api-requests-20261124&#34;&gt;Update on URL Access in Forwarded API Requests&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;MiniMax&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;2026 年 11 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.atlascloud.ai/blog/ai-updates/security-and-privacy-commitment&#34;&gt;Security notice: MiniMax&amp;#39;s official API and how we protect your data&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Atlas Cloud&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;2026 年 11 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://openrouter.ai/docs/guides/privacy/logging&#34;&gt;Provider Logging&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;OpenRouter&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://openrouter.ai/docs/guides/routing/provider-selection&#34;&gt;Provider Routing&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;OpenRouter&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/ollama/ollama&#34;&gt;ollama/ollama&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/ggml-org/llama.cpp&#34;&gt;ggml-org/llama.cpp&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm&#34;&gt;生成式人工智能服务管理暂行办法&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中国网信网&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-07-13&#34;&gt;2023 年 7 月 13 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>FISA 702 条的恢复与美国人数据查询的令状争议</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/fisa-702-renewal/</link>
@@ -1796,75 +1884,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;扬子晚报网&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-29&#34;&gt;2026 年 9 月 29 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Windows 11 诊断数据里的 coding agent 与开发工具记录</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/11/windows-dev-tool-telemetry/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/11/windows-dev-tool-telemetry</guid>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>一位研究者在一台 Windows 11 虚拟机上实测，系统组件会记录运行过哪些 coding agent 与哪几类开发工具，记录归在可选诊断数据并排进了上传队列。可选诊断数据可以在设置里关闭，必需诊断数据的清单另列有一条判断是否为开发者的分群事件，Microsoft 没说明它与上述记录的关系。</description>
-<content:encoded>&lt;p&gt;整理 7 篇原文，来自 xusheng.dev、Microsoft、Computerworld&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;Windows 11 的诊断数据除了崩溃记录与硬件信息，还可能包括用户运行过哪些 coding agent（替用户编写、修改代码的 AI 工具）与开发工具。一位研究者 11 月 16 日在个人博客发表逆向工程（拆解程序、还原它如何运作）与实测的结果，在一个系统组件里找到 &lt;code&gt;codex.exe&lt;/code&gt;、&lt;code&gt;claude.exe&lt;/code&gt;、&lt;code&gt;copilot.exe&lt;/code&gt;、&lt;code&gt;cursor.exe&lt;/code&gt; 等 coding agent，以及 &lt;code&gt;python.exe&lt;/code&gt;、&lt;code&gt;gcc.exe&lt;/code&gt; 等开发工具的可执行文件名称。组件比对程序运行时的文件名，读者可以从自己平常运行哪些程序判断是否相关。coding agent 的检查只在研究者自己的一台虚拟机上实测，其他计算机是否开启，他没有验证。&lt;/p&gt;
-&lt;p&gt;依研究者的分析，名为 &lt;code&gt;MissionControlAggregator&lt;/code&gt; 的组件读取 Windows 原本就有的程序启动记录，比对成功就在一组位图（bitmap，每个位置只记有或没有）里标记。coding agent 逐一记录，开发工具只记到类别，例如 GCC 与 Clang 属于同一类。研究者的判读是，来源记录里的运行时间与交互次数看起来没有被保留。他没有在事件里找到提示词或源代码，但认为光是记录一个人用哪些工具，就有明显的隐私影响。&lt;/p&gt;
-&lt;p&gt;Windows 的诊断数据分成必需与可选两级，依 Microsoft 的支持页，用户第一次设置 Windows 时可以选择是否发送可选诊断数据。研究者另外用最新的官方镜像文件全新安装一台美国区域设置的 Windows 11 Home，在改任何隐私设置之前，可选数据的开关已经是开启的。新装的那台只用来看开关的默认值，他没有检查它是否启用 coding agent 的记录。&lt;/p&gt;
-&lt;p&gt;coding agent 的检查在研究者的虚拟机上已经启用，他没有手动开启。在允许可选数据的设置下，他在 Windows 的上传队列（等待发出的诊断数据暂存区）里找到工具使用的记录，记录标为可选数据。原文的结论是数据会上传到 Microsoft，他列出的证据到排进上传队列为止，没有实际发出的连接记录。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;Microsoft 给组织的设置说明里，可选诊断数据包括应用程序的使用情况，例如启动了哪些程序、运行多久。同一份说明把完全不发送诊断数据的选项只开放给 Windows Server、Enterprise 与 Education，照这份说明整理，Home 与 Pro 的用户无法关闭必需数据。Microsoft 公开的必需诊断数据清单里，另列有一条依应用程序的使用情况、回报用户是否为开发者（IsDeveloper）的分群事件 &lt;code&gt;Segments.Cohorts&lt;/code&gt;，跟研究者抓到、归在可选数据的记录是不同的事件。Microsoft 没有写判定方式，也没有说明两者是否相关。&lt;/p&gt;
-&lt;p&gt;在中国大陆，Windows 10 在 2017 年有过一个与中国电子科技集团（CETC）合作的中国政府版（Windows 10 China Government Edition）。依 Computerworld 引述的 Microsoft 博客，这个版本利用可管理性功能移除政府雇员不需要的功能（例如 OneDrive），也让政府在自己的计算机系统里使用自有的加密算法。同一句话还写到“manage all telemetry and updates”，研究者的实测也没有在中国版或政府版上进行。&lt;/p&gt;
-&lt;p&gt;想确认自己的计算机发出哪些诊断数据的人，可以从 Microsoft Store 安装诊断数据查看器（Diagnostic Data Viewer），再到“Settings &amp;gt; Privacy &amp;amp; security &amp;gt; Diagnostics &amp;amp; feedback”打开 Diagnostic Data Viewer（诊断数据查看器）的开关。开启之后 Windows 会把诊断数据存在本机、直到关闭为止，默认最多占用系统磁盘 1 GB，说明页上的建议因此是看完就关闭。说明页上也写了，开启后要照常使用几天再回来看，查看器列出的事件也不一定已经上传。研究者抓到的工具使用记录是否会列在查看器里，到 11 月 22 日还没有人公开验证。&lt;/p&gt;
-&lt;p&gt;平常在 Windows 11 运行开发工具或 coding agent、不想让工具记录成为诊断数据一部分的人，可以关闭“Diagnostic data”底下的 Send optional diagnostic data 开关。开关在同一个设置页，新安装时也可以在设置流程中拒绝，区域设置不是美国的读者可以直接到设置页看开关目前的状态。&lt;/p&gt;
-&lt;p&gt;研究者抓到的记录标为可选，依这个标记，关闭之后它应该不会再排进上传队列。Microsoft 的支持页写到，不发送可选数据的设备一样安全，也会正常运作。原文没有做关闭可选数据之后的对照实验，Microsoft 的公开页面也没有写工具使用记录的用途。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（7 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://xusheng.dev/posts/windows-coding-agent-telemetry/&#34;&gt;Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;xusheng.dev&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-16&#34;&gt;2026 年 11 月 16 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://learn.microsoft.com/en-us/windows/privacy/required-diagnostic-events-fields-windows-11-24h2&#34;&gt;Windows 11, versions 25H2 and 24H2 required diagnostic data events and fields&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Microsoft&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://learn.microsoft.com/en-us/windows/privacy/configure-windows-diagnostic-data-in-your-organization&#34;&gt;Configure Windows diagnostic data in your organization&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Microsoft&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.microsoft.com/en-us/windows/diagnostics-feedback-and-privacy-in-windows-28808a2b-a31b-dd73-dcd3-4559a5199319&#34;&gt;Diagnostics, feedback, and privacy in Windows&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Microsoft&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://learn.microsoft.com/en-us/windows/privacy/diagnostic-data-viewer-overview&#34;&gt;Diagnostic Data Viewer&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Microsoft&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://learn.microsoft.com/zh-tw/windows/privacy/diagnostic-data-viewer-overview&#34;&gt;診斷資料檢視器&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Microsoft&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.computerworld.com/article/3200375/microsoft-windows/for-real-windows-10-privacy-you-need-the-china-government-edition.html&#34;&gt;For real Windows 10 privacy, you need the China Government Edition&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Computerworld&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2017-06-12&#34;&gt;2017 年 6 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

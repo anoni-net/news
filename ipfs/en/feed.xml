@@ -6,7 +6,109 @@
 <atom:link href="https://anoni.net/news/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Fri, 04 Dec 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Data processing incidents at the inference providers behind OpenRouter</title>
+<link>https://anoni.net/news/en/2026/12/inference-provider-data-incidents/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/inference-provider-data-incidents</guid>
+<pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>The security company Dragos tracked AI inference providers with test prompts carrying fake credentials, and by its account at least three were breached. After the report, OpenRouter removed three providers. Anyone calling models through an aggregator sends prompts through several layers of providers behind it.</description>
+<content:encoded>&lt;p&gt;Based on 11 sources, including OpenRouter, Dragos, MiniMax&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;Aggregators such as OpenRouter take requests through a single API and pass them on to many inference providers, the companies that actually run the models. When you call an AI model through one, whether your prompts are logged, and who gets to read them, depends on how the providers behind it handle them. On 22 November OpenRouter announced that security researchers had reported that some inference providers had their data compromised, or showed evidence that they were not upholding their own published data policies.&lt;/p&gt;
+&lt;p&gt;OpenRouter removed three providers as a result, and withdrew Zero Data Retention (ZDR) eligibility from 125 endpoints, an endpoint being the entry point a provider offers for a particular model. ZDR means that prompts and responses are not routinely stored once a request has been processed. As of 1 December OpenRouter had not said which three providers it removed, and its announcement states that the findings showed no breach of OpenRouter itself. The announcement also says that potentially affected customers have been notified, that OpenRouter is adapting the researchers&#39; method so it can test on an ongoing basis, and that endpoints which lost eligibility have to pass validation before it is restored.&lt;/p&gt;
+&lt;p&gt;The problems were reported by researchers at the security company Dragos. Over several months they sent about two million prompts to widely used AI services, each containing a unique URL and a set of canary credentials (canary tokens). The canary credentials are fake AWS keys tied to an empty account, so whenever someone uses one to log in, the researchers can work out which prompt was read.&lt;/p&gt;
+&lt;p&gt;At least three AI providers showed signs of leaking customers&#39; data, according to Dragos, and none of the three knew about the breach until the researchers told them. Dragos does not name them. In one case, every request the researchers sent to that provider during a few short windows was taken, and some of the keys were being tested within hours. In the other two, some of the requests taken had been marked ZDR.&lt;/p&gt;
+&lt;p&gt;Another situation involves no breach at all. In an inference marketplace the request goes to the reseller offering the lowest price, and Dragos found that a seller who turns on request logging can read and keep customers&#39; prompts. Dragos does not name the marketplace, nor does it say that the marketplace belongs to OpenRouter. The sellers the researchers traced looked like individuals on home internet connections, trying to log in to the researchers&#39; test servers one attempt at a time.&lt;/p&gt;
+&lt;p&gt;Dragos also writes that some providers appeared not to honour customers&#39; privacy settings. In the case it describes, the systems of one Chinese AI lab fetched the URLs in more than half of the prompts the researchers sent to its models. That included about two-thirds of the requests the researchers had marked &#34;no data collection&#34; or ZDR.&lt;/p&gt;
+&lt;p&gt;MiniMax published a notice on 24 November in response to OpenRouter&#39;s report, explaining that its security monitoring system had extracted URLs from some forwarded requests, stored them in security logs, and automatically accessed some of them. The requests involved included ones identified in OpenRouter&#39;s report as ZDR. MiniMax has since disabled the mechanism on the forwarding paths it has confirmed. It has also deleted the recorded URLs from its security logs, and says that apart from the URLs being accessed, it found no sign in the requests it checked that prompts or responses had been disclosed to third parties.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;A privacy setting such as ZDR binds only the company that receives the request, yet requests sent through an aggregator often pass through more than one hop before they reach the server running the model, and Dragos&#39;s write-up says every hop can see the entire prompt and response. When a provider was breached, Dragos observed that some requests flagged ZDR were taken all the same. In MiniMax&#39;s case the provider&#39;s own security system extracted URLs from ZDR requests regardless, and its notice says that only URLs and IP addresses were recorded and that, apart from the URLs, no content was found to have leaked.&lt;/p&gt;
+&lt;p&gt;People using OpenRouter through its API can set &lt;code&gt;provider.zdr&lt;/code&gt; to true in a request so that it is routed only to ZDR endpoints. They can also change &lt;code&gt;provider.data_collection&lt;/code&gt; from the default &lt;code&gt;allow&lt;/code&gt; to &lt;code&gt;deny&lt;/code&gt;, which excludes providers that may store data. Turning off training in the account settings only avoids providers that train on data, and does not exclude providers that keep it. Dragos also recommends picking the upstream providers yourself, checking that your privacy settings really change where requests go, and staying away from reseller marketplaces.&lt;/p&gt;
+&lt;p&gt;Extending Dragos&#39;s advice about first-tier providers, people who do not write code can give sensitive material directly to the company that actually provides the service, rather than going through a reseller or an aggregator. Dragos&#39;s write-up calls this the smallest exposure available, though data can still leak through data-sharing agreements or a breach at the provider. Dragos&#39;s own tests also recorded large US providers coming back to fetch URLs after a request.&lt;/p&gt;
+&lt;p&gt;Separately, keeping passwords, API keys and private URLs out of prompts sent to the cloud limits the damage if those prompts leak. Developers can follow Dragos&#39;s advice and seed canary credentials in what they send, treating any use of one as an incident. Atlas Cloud, which resells MiniMax models, advises anyone who used MiniMax M3, M2.7 or M3.1 Flash on its platform to treat any secret sent to those models as exposed. Atlas Cloud asks them to check their prompts and outputs for keys, passwords and private URLs, and to revoke whatever leaked.&lt;/p&gt;
+&lt;p&gt;The Taiwanese and Hong Kong governments have each issued guidance on what staff may put into outside AI services. In Taiwan, the Executive Yuan&#39;s reference guidelines on generative AI, issued in October 2023, bar staff at the Executive Yuan and its agencies from giving generative AI confidential or personal information, or information not yet cleared for release, while closed models deployed on premises may be used according to classification level once the environment has been confirmed secure. Hong Kong&#39;s Digital Policy Office, in its July 2026 guide for government bureaux and departments, tells staff not to input classified or personal data into external or public AI platforms.&lt;/p&gt;
+&lt;p&gt;In mainland China, Article 11 of the Interim Measures for the Management of Generative Artificial Intelligence Services, in force since August 2023, sets obligations for the providers of such services. They may not unlawfully retain input and usage records that can identify a user, and may not unlawfully provide users&#39; input and usage records to others. The measures apply only to services offered to the public within mainland China.&lt;/p&gt;
+&lt;p&gt;Prompts stay off other people&#39;s servers only when the model runs on your own computer, and the open-source Ollama and llama.cpp, both under the MIT licence and still being updated as of late November, can run open models locally. Ollama also offers a cloud mode, and choosing the cloud means processing no longer happens on your machine. Among the complete machines Dragos lists for self-hosting, the cheapest is NVIDIA&#39;s DGX Spark at US$6,950, and the write-up adds that for most teams self-hosting only makes sense for the most sensitive work.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (11)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/&#34;&gt;Data Processing Incidents on Inference Providers&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OpenRouter&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-22&#34;&gt;22 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens&#34;&gt;Three breaches, endless leaks: Your AI supply chain needs canaries&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Dragos&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-19&#34;&gt;19 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.minimax.io/blog/update-on-url-access-in-forwarded-api-requests-20261124&#34;&gt;Update on URL Access in Forwarded API Requests&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;MiniMax&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;24 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.atlascloud.ai/blog/ai-updates/security-and-privacy-commitment&#34;&gt;Security notice: MiniMax&amp;#39;s official API and how we protect your data&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Atlas Cloud&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;24 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://openrouter.ai/docs/guides/privacy/logging&#34;&gt;Provider Logging&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OpenRouter&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://openrouter.ai/docs/guides/routing/provider-selection&#34;&gt;Provider Routing&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OpenRouter&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/ollama/ollama&#34;&gt;ollama/ollama&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/ggml-org/llama.cpp&#34;&gt;ggml-org/llama.cpp&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.sme.gov.tw/article-tw-2391-11626&#34;&gt;【資安宣導】行政院於112年10月3日函頒「行政院及所屬機關（構）使用生成式 AI 參考指引」，敬請參考&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Small and Medium Enterprise and Startup Administration, Ministry of Economic Affairs&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-01-31&#34;&gt;31 January 2024&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.smartlab.gov.hk/files/AI%20Adoption%20Guide-EN.pdf&#34;&gt;Artificial Intelligence Adoption Guide for Government Bureaux and Departments&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Digital Policy Office&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm&#34;&gt;生成式人工智能服务管理暂行办法&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cyberspace Administration of China&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-07-13&#34;&gt;13 July 2023&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>The restoration of FISA Section 702 and the warrant dispute over searching Americans&#39; data</title>
 <link>https://anoni.net/news/en/2026/12/fisa-702-renewal/</link>
@@ -1869,75 +1971,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;扬子晚报网&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-29&#34;&gt;29 September 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Coding agent and developer tool records in Windows 11 diagnostic data</title>
-<link>https://anoni.net/news/en/2026/11/windows-dev-tool-telemetry/</link>
-<guid isPermaLink="false">anoni-news:en/2026/11/windows-dev-tool-telemetry</guid>
-<pubDate>Wed, 25 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Testing on a Windows 11 virtual machine, a researcher found that a system component records which coding agents and which kinds of developer tools have been run, and that the record is classed as optional diagnostic data and placed in the upload queue. Optional diagnostic data can be turned off in Settings. Microsoft&#39;s list of required diagnostic data separately includes a cohort event that reports whether a user is a developer, and Microsoft has not explained how it relates to these records.</description>
-<content:encoded>&lt;p&gt;Based on 7 sources from xusheng.dev, Microsoft, Computerworld&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;Besides crash reports and hardware details, Windows 11 diagnostic data may also include which coding agents (AI tools that write and edit code for the user) and developer tools a person has run. In a post on his personal blog, a researcher used reverse engineering (taking a program apart to work out how it functions) and testing to show that one system component contains the executable names of coding agents such as &lt;code&gt;codex.exe&lt;/code&gt;, &lt;code&gt;claude.exe&lt;/code&gt;, &lt;code&gt;copilot.exe&lt;/code&gt; and &lt;code&gt;cursor.exe&lt;/code&gt;, and of developer tools such as &lt;code&gt;python.exe&lt;/code&gt; and &lt;code&gt;gcc.exe&lt;/code&gt;. The component matches the file name of a program when it runs, so readers can judge from the programs they normally run whether this concerns them. He tested the coding agent check on only one virtual machine of his own, and did not verify whether it is switched on for other computers.&lt;/p&gt;
-&lt;p&gt;According to the analysis he published on 16 November, a component called &lt;code&gt;MissionControlAggregator&lt;/code&gt; reads the program launch records that Windows already keeps, and when a name matches, it sets a mark in a bitmap (a row of positions, each holding only yes or no). Coding agents are recorded one by one, while developer tools are recorded only by category, so GCC and Clang, for example, fall into the same one. In the researcher&#39;s reading, the component &#34;appears to discard&#34; the run times and interaction counts in the source records. He found no prompts or source code in the event, but considers that &#34;collecting which agents and developer tools someone uses already has significant privacy implications.&#34;&lt;/p&gt;
-&lt;p&gt;Windows diagnostic data comes in two levels, required and optional, and according to Microsoft&#39;s support page, users can choose whether to send optional diagnostic data when they first set up Windows. The researcher also did a clean install of Windows 11 Home from the latest official image with the region set to the United States, and found the optional data switch already on before he changed any privacy setting. He used that installation only to check the switch&#39;s default, and did not check whether the coding agent records were enabled on it.&lt;/p&gt;
-&lt;p&gt;On the researcher&#39;s virtual machine, the coding agent check was already enabled, and he had not switched it on himself. With optional data allowed, he found a tool usage record in the Windows upload queue (where diagnostic data is held until it is sent), marked as optional data. His conclusion in the post is that the data is uploaded to Microsoft, but the evidence he lists stops at the record being queued, with no record of an actual outgoing connection.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;In Microsoft&#39;s guide for organizations on configuring diagnostic data, the contents of optional diagnostic data include &#34;App activity, such as which programs are launched on a device, how long they run&#34;. The same guide states that the setting that sends no diagnostic data at all &#34;is only available on Windows Server, Windows Enterprise, and Windows Education editions&#34;, so in our reading of the guide, Home and Pro users cannot turn off required data. Microsoft&#39;s published list of required diagnostic data includes a separate cohort event, &lt;code&gt;Segments.Cohorts&lt;/code&gt;, described as one that &#34;classifies users into Cohorts based on App usage&#34;, with the line &#34;IsDeveloper is the only cohort being reported&#34;. It is a different event from the record the researcher captured, which is classed as optional, and Microsoft has neither published how a user is judged to be a developer nor explained whether the two are connected.&lt;/p&gt;
-&lt;p&gt;In mainland China, Microsoft released Windows 10 China Government Edition in 2017, developed with the Chinese technology and defence company China Electronics Technology Group Corp (CETC). In a Microsoft blog post quoted in a Computerworld column, the plan for the edition was to use Windows manageability features to remove features Chinese government employees do not need, such as OneDrive, &#34;to manage all telemetry and updates&#34;, and to let the government use its own encryption algorithms. The researcher&#39;s tests ran on Windows 11 and did not cover this 2017 Windows 10 edition.&lt;/p&gt;
-&lt;p&gt;To see what diagnostic data your own computer sends, you can install the Diagnostic Data Viewer from the Microsoft Store, then go to Settings &amp;gt; Privacy &amp;amp; security &amp;gt; Diagnostics &amp;amp; feedback and switch on &#34;Turn on the Diagnostic Data Viewer&#34;. Once it is on, Windows stores diagnostic data on the device until you turn it off, using up to 1 GB of the system drive by default, and according to the viewer&#39;s documentation, &#34;We strongly recommend that you turn off data viewing when you&#39;re done&#34;. The instructions on the same page are to use the device as usual for a few days before coming back to look, and its wording on queued events is &#34;Seeing an event doesn&#39;t necessarily mean it has been uploaded yet.&#34; As of 22 November, no one had publicly checked whether the tool usage records the researcher found appear in the viewer.&lt;/p&gt;
-&lt;p&gt;If you run developer tools or coding agents on Windows 11 and do not want that record to become part of your diagnostic data, you can turn off Send optional diagnostic data under Diagnostic data. The switch is on the same Settings page, and on a new installation you can also decline optional data during setup. Readers outside the United States can go straight to the Settings page to see the switch&#39;s current state.&lt;/p&gt;
-&lt;p&gt;The records the researcher found are marked optional, so in our reading of that label, they should no longer be queued for upload once the switch is off. According to Microsoft&#39;s support page, &#34;Regardless of whether you choose to send Optional diagnostic data, your device will be just as secure and will operate normally.&#34; The researcher&#39;s post includes no comparison test with optional data turned off, and Microsoft has not published what the tool usage records are used for.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (7)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://xusheng.dev/posts/windows-coding-agent-telemetry/&#34;&gt;Windows 11 Is Collecting Data on Which Coding Agents and Developer Tools You Use&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;xusheng.dev&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-16&#34;&gt;16 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://learn.microsoft.com/en-us/windows/privacy/required-diagnostic-events-fields-windows-11-24h2&#34;&gt;Windows 11, versions 25H2 and 24H2 required diagnostic data events and fields&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Microsoft&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://learn.microsoft.com/en-us/windows/privacy/configure-windows-diagnostic-data-in-your-organization&#34;&gt;Configure Windows diagnostic data in your organization&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Microsoft&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.microsoft.com/en-us/windows/diagnostics-feedback-and-privacy-in-windows-28808a2b-a31b-dd73-dcd3-4559a5199319&#34;&gt;Diagnostics, feedback, and privacy in Windows&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Microsoft&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://learn.microsoft.com/en-us/windows/privacy/diagnostic-data-viewer-overview&#34;&gt;Diagnostic Data Viewer&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Microsoft&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://learn.microsoft.com/zh-tw/windows/privacy/diagnostic-data-viewer-overview&#34;&gt;診斷資料檢視器&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Microsoft&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.computerworld.com/article/3200375/microsoft-windows/for-real-windows-10-privacy-you-need-the-china-government-edition.html&#34;&gt;For real Windows 10 privacy, you need the China Government Edition&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Computerworld&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2017-06-12&#34;&gt;12 June 2017&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
