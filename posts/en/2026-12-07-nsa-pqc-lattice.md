@@ -49,6 +49,10 @@ sources:
     url: https://forum.torproject.org/t/tor-relays-post-quantum-cryptography-in-tors-tls-layer-help-needed/21288
     publisher: Tor Project Forum
     date: 2026-02-27
+  - title: Keeping HTTPS connections safe in Chrome
+    url: https://blog.google/security/keeping-https-connections-safe-in-chrome/
+    publisher: Google
+    date: 2026-12-03
   - title: "age v1.3.0: post-quantum (and more)!"
     url: https://github.com/FiloSottile/age/releases/tag/v1.3.0
     publisher: GitHub
@@ -80,7 +84,7 @@ Ordinary users should watch for the risk of today's encrypted connections being 
 
 Post-quantum cryptography is encryption designed to resist future quantum computers, and lattice cryptography is one of its main families. ML-KEM and ML-DSA, the post-quantum standards of the US National Institute of Standards and Technology (NIST), are both built on lattices. Anthropic's published description says the results in the four papers were found by an internal research Claude model. The same description states that the algorithms in the papers are not practical for the parameters ML-KEM and ML-DSA actually use.
 
-Anthropic shared the results in advance with several members of the Cryptography Incident Review Group (CIRG), a group that reviews cryptographic incidents. In CIRG's assessment, Anthropic's most prominent result is a quantum algorithm for attacking certain lattice problems, and running it requires large-scale quantum computers. Applied to the two standards, it needs vastly more computation than the best previously known attacks, which were already far beyond practical reach. CIRG also considers it reasonable to expect the new attack to be improved in the near future, and the key question is whether those improvements lower the cost of breaking the standards.
+Anthropic shared the results in advance with several members of the Cryptography Incident Review Group (CIRG), a group that reviews cryptographic incidents. In CIRG's assessment, Anthropic's most prominent result is a quantum algorithm for attacking certain lattice problems, and running it requires large-scale quantum computers. Applied to the two standards, it needs vastly more computation than the best previously known attacks, which were already far beyond practical reach. CIRG also expects the new attack to be improved.
 
 The new algorithms need at least billions of logical qubits, Cloudflare estimated in a post on 1 December. A logical qubit is an error-corrected qubit that can compute reliably, built from many physical qubits. Cloudflare put today's quantum computers at around thousands of qubits, a gap of at least a factor of a million. Cloudflare's conclusion is that Anthropic's research "is purely theoretical, and does not impact the security of deployed cryptosystems."
 
@@ -94,11 +98,11 @@ His reasoning is that the NSA still allows P-384 and RSA during the transition, 
 
 Ordinary users can deal with the "harvest now, decrypt later" risk, in which someone records encrypted connections today and decrypts them once they find a way. The X25519MLKEM768 key exchange used by browsers is a hybrid, generating keys with both the classical X25519 and the lattice-based ML-KEM. In Bitsight's explanation, with a hybrid "security holds as long as either one remains secure."
 
-The cryptographer's concern is the X25519 half; for the other half, ML-KEM, CIRG's assessment is that breaking it with the new attack takes more computation than attacks that were already impractical. Signal's PQXDH likewise pairs X25519 with the post-quantum algorithm CRYSTALS-Kyber. According to Bitsight and Signal, on a connection using a hybrid key exchange both halves have to be broken before recorded content can be decrypted. A hybrid key exchange protects the confidentiality of what is sent; authentication, such as website certificates and signatures, has mostly not moved to post-quantum algorithms yet, and the cryptographer counts it among the things to move sooner than planned.
+The cryptographer's concern is the X25519 half; for the other half, ML-KEM, CIRG's assessment is that breaking it with the new attack takes more computation than attacks that were already impractical. Signal's PQXDH likewise pairs X25519 with a post-quantum algorithm. According to Bitsight and Signal, on a connection using a hybrid key exchange both halves have to be broken before recorded content can be decrypted. A hybrid key exchange protects the confidentiality of what is sent; authentication, such as website certificates and signatures, has mostly not moved to post-quantum algorithms yet, and the cryptographer counts it among the things to move sooner than planned.
 
-X25519MLKEM768 is the default in Chrome and Edge from version 131, desktop Firefox from 132, Safari from 26, and Tor Browser (the browser for the Tor onion routing network) from 15.0, according to Cloudflare's developer documentation. The browser uses this key exchange only when the website it connects to supports it as well. The new protocol is supported in the latest versions of the Signal app, according to Signal, so keeping Signal updated is enough to use it.
+From 15 March 2027, Chrome users visiting a site that has not replaced its certificate will see a full-page warning. Chrome announced on 3 December that from that date it will stop trusting certificate authorities that use ECDSA P-256 keys. Post-quantum authentication will rely on Merkle Tree Certificates, which Chrome expects to support early in 2027. The announcement gives the reason as keeping traffic secure "from emerging attacks."
 
-Cloudflare's documentation notes that Tor Browser is based on Firefox ESR, from which we infer that its support applies to HTTPS between the browser and websites.
+X25519MLKEM768 is the default in Chrome and Edge from version 131, desktop Firefox from 132, Safari from 26, and Tor Browser (the browser for the Tor onion routing network) from 15.0. The browser uses this key exchange only when the website it connects to supports it as well. The new protocol is supported in the latest versions of the Signal app, according to Signal, so keeping Signal updated is enough to use it.
 
 Relays in the Tor network itself (servers that forward Tor traffic) also support the same hybrid key exchange on their TLS connections, and according to a Tor developer's updates in a thread on the project's forum, about 45 percent did as of June 2026. The link from Tor Browser into the Tor network is supported too, and is used when the entry relay it connects to supports it. In the thread's opening post, this is the outermost cryptographic layer of the Tor protocol, from which we infer that at that point only the outermost TLS layer had begun the transition, while the layers of encryption that provide anonymity still used conventional key exchange.
 

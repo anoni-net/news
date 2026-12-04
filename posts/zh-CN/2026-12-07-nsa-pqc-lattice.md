@@ -47,6 +47,10 @@ sources:
     url: https://forum.torproject.org/t/tor-relays-post-quantum-cryptography-in-tors-tls-layer-help-needed/21288
     publisher: Tor Project Forum
     date: 2026-02-27
+  - title: Keeping HTTPS connections safe in Chrome
+    url: https://blog.google/security/keeping-https-connections-safe-in-chrome/
+    publisher: Google
+    date: 2026-12-03
   - title: "age v1.3.0: post-quantum (and more)!"
     url: https://github.com/FiloSottile/age/releases/tag/v1.3.0
     publisher: GitHub
@@ -82,7 +86,7 @@ authors:
 
 后量子密码是设计来抵抗未来量子计算机的加密，格密码是其中主要的一类，美国国家标准与技术研究院（NIST）的后量子标准 ML-KEM 与 ML-DSA 都以它为基础。依 Anthropic 公开的说明，四篇论文的结果由内部一个研究用的 Claude 模型找到。同一份说明写明，论文里的算法在 ML-KEM 与 ML-DSA 实际使用的参数下并不实用。
 
-Anthropic 事先把结果交给审查密码学事件的团体 CIRG（Cryptography Incident Review Group）的几位成员。在 CIRG 的评估里，Anthropic 最主要的结果是一个攻击部分格问题的量子算法，执行它需要大规模的量子计算机。套用到两项标准时，它需要的计算量远多于既有的最佳攻击，而既有的攻击本来就远远无法实际执行。CIRG 也预期新攻击近期会再被改进，关键在改进之后是否能降低破解两项标准的成本。
+Anthropic 事先把结果交给审查密码学事件的团体 CIRG（Cryptography Incident Review Group）的几位成员。在 CIRG 的评估里，Anthropic 最主要的结果是一个攻击部分格问题的量子算法，执行它需要大规模的量子计算机。套用到两项标准时，它需要的计算量远多于既有的最佳攻击，而既有的攻击本来就远远无法实际执行。CIRG 也预期新攻击会再被改进。
 
 Cloudflare 在 12 月 1 日的文章里估算，新算法需要至少数十亿个逻辑量子比特。逻辑量子比特是经过纠错、能稳定运算的量子比特，由许多物理量子比特组成。同一篇文章写当时的量子计算机约有数千个量子比特，差距至少在百万倍的量级。Cloudflare 的结论是 Anthropic 的研究纯属理论，不影响已经部署的加密系统。
 
@@ -96,13 +100,13 @@ NSA 在 12 月 2 日要求国家安全系统的拥有者、运营者与供应商
 
 普通用户这端能处理“现在收集、未来解密”（harvest now, decrypt later）的风险，也就是有人今天录下加密的连接，等找到方法再解开。浏览器采用的 X25519MLKEM768 是混合密钥交换，同时用经典的 X25519 与格密码的 ML-KEM 生成密钥。依 Bitsight 的说明，混合的做法只要其中一种算法仍然安全，连接就仍然安全。
 
-密码学家担心 X25519 那一半，另一半的 ML-KEM 依 CIRG 的评估，破解它需要的计算量比原本就无法实际执行的攻击还多。Signal 的 PQXDH 同样把 X25519 与后量子算法 CRYSTALS-Kyber 并用。依 Bitsight 与 Signal 的说明，用上混合密钥交换的连接要两半都被破解，录下的内容才会被解开。
+密码学家担心 X25519 那一半，另一半的 ML-KEM 依 CIRG 的评估，破解它需要的计算量比原本就无法实际执行的攻击还多。Signal 的 PQXDH 同样并用 X25519 与后量子算法。依 Bitsight 与 Signal 的说明，用上混合密钥交换的连接要两半都被破解，录下的内容才会被解开。
 
 混合密钥交换保护连接内容不被读取。网站证书与签名等身份验证多半还没换成后量子算法，密码学家也建议身份验证提早转换。
 
-Chrome 与 Edge 从 131 版、桌面版 Firefox 从 132 版、Safari 从 26 版、Tor Browser 从 15.0 版起，都默认使用 X25519MLKEM768，Cloudflare 在开发者文档里整理了这份支持清单。浏览器要连到也支持的网站，才会用上这种密钥交换。新版的 Signal 支持新协议，保持 Signal 更新就会用上。
+2027 年 3 月 15 日后，网站没换证书，Chrome 用户会看到整页的警告。Chrome 在 12 月 3 日公告，届时不再信任使用 P-256 密钥的证书颁发机构。后量子的身份验证要靠 Merkle Tree Certificates，Chrome 预计 2027 年初提供。公告写的理由是应对新出现的攻击。
 
-Cloudflare 的文档注明 Tor Browser 以 Firefox ESR 为基础，据此推论，它的支持用在浏览器跟网站之间的 HTTPS。
+Chrome 与 Edge 从 131 版、桌面版 Firefox 从 132 版、Safari 从 26 版、Tor Browser 从 15.0 版起，都默认使用 X25519MLKEM768。浏览器要连到也支持的网站才会用上。新版的 Signal 支持新协议，保持 Signal 更新就会用上。
 
 Tor 网络本身的中继节点（relay，转发 Tor 流量的服务器）在 TLS 连接上也支持同一种混合密钥交换，依 Tor 开发者在论坛的说明，2026 年 6 月约有四成五支持。Tor Browser 连进 Tor 网络的这一段也已支持，连到的入口中继节点支持时才会用上。论坛文章把它描述为 Tor 协议最外层的加密，据此推论 Tor 网络当时只有最外层的 TLS 开始转换、负责匿名的各层加密仍用传统的密钥交换。
 
