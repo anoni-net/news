@@ -6,7 +6,160 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:10:00 +0800</lastBuildDate>
+<item>
+<title>每週短訊 2026 第 49 週</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/weekly-brief-2026-w49/</link>
+<guid isPermaLink="false">anoni-news:2026/12/weekly-brief-2026-w49</guid>
+<pubDate>Sat, 05 Dec 2026 00:10:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>11 月 11 日到 11 月 23 日的 5 則新聞，包括 Apache HTTP Server 2.4.71 修正的 HTTP/2 漏洞、GrapheneOS 的 RCS 訊息 App 概念驗證、Ladybird 瀏覽器的 alpha 版、Tor Browser 2026 年的使用者調查，以及 Stalwart 郵件伺服器的 Exchange 協定支援。</description>
+<content:encoded>&lt;p&gt;整理 8 篇原文，來自 The Apache HTTP Server Project、Cyber Security Agency of Singapore、GrapheneOS 等 7 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;第 49 週收 5 則，公告與文章的日期在 11 月 11 日到 11 月 23 日之間。&lt;/p&gt;
+&lt;h2 id=&#34;apache-http2-2-4-71&#34;&gt;Apache HTTP Server 2.4.71 修正的 HTTP/2 漏洞&lt;/h2&gt;
+&lt;p&gt;用 Apache HTTP Server 架站、而且啟用了 HTTP/2 模組 mod_http2 的人，需要更新到 11 月 11 日發布的 2.4.71。Apache 的安全公告把漏洞編號 &lt;code&gt;CVE-2026-119618&lt;/code&gt; 列為 critical 等級，影響範圍是 2.4.55 到 2.4.70。漏洞出在 mod_http2 的 &lt;code&gt;assign_headers()&lt;/code&gt; 函式，多個執行緒共用資源時沒有正確同步。公告寫到該缺陷會造成堆積記憶體損壞，可能讓攻擊者遠端執行程式碼。&lt;/p&gt;
+&lt;p&gt;新加坡網路安全局（CSA）11 月 17 日發布警告。警告的內文寫漏洞據報（reportedly）已遭積極利用，網路上也已經有公開的概念驗證攻擊程式，但沒有說明消息的來源與受害的範圍。CSA 建議立即更新。&lt;/p&gt;
+&lt;h2 id=&#34;grapheneos-rcs&#34;&gt;GrapheneOS 的 RCS 訊息 App 概念驗證&lt;/h2&gt;
+&lt;p&gt;GrapheneOS 是以 Android 開源程式碼為基礎、強化隱私與安全的手機作業系統。依專案 11 月 21 日在 Mastodon 的貼文，GrapheneOS 完成了一個 RCS（電信業者提供、用來取代簡訊與多媒體簡訊的訊息規格）訊息 App 的概念驗證。概念驗證的 App 已經支援端對端加密，採用的 MLS（Messaging Layer Security，多人通訊的加密協定）與 Google Messages、iOS 相容。GrapheneOS 打算用這次的經驗，把 RCS 整合進系統內建的 Messaging App。&lt;/p&gt;
+&lt;p&gt;依同一串的回覆，多數電信業者把 RCS 交給 Google 處理。因此初版仍依賴 sandboxed Google Play（GrapheneOS 讓 Google Play 服務像一般 App 一樣在沙盒裡執行的功能），只是收發 RCS 不必再使用 Google Messages。GrapheneOS 計畫之後在自行提供 RCS 的電信業者上，讓 App 不必經過 Google 的服務。依 Privacy Guides 同一天的報導，這套 RCS 實作需要作業系統的整合，只能在 GrapheneOS 上使用。&lt;/p&gt;
+&lt;h2 id=&#34;ladybird-alpha&#34;&gt;Ladybird 瀏覽器的 alpha 版&lt;/h2&gt;
+&lt;p&gt;Ladybird 是一個開源瀏覽器，引擎由專案從頭開發，沒有從既有的引擎分支出來。依專案 11 月 23 日的公告，Ladybird 進入 alpha 階段（功能還不完整的早期測試版），提供的下載版本只有 macOS 與 Linux。在此之前，想試用的人只能從原始碼自行編譯。alpha 版會定期推送自動更新。&lt;/p&gt;
+&lt;p&gt;依公告，部分網站在 alpha 版上無法正常運作，瀏覽器也偶爾會當機。公告也寫明新的瀏覽器會一再被攻破，這是過程的一部分，因此專案現階段不對安全性做任何保證。當機之後，使用者可以先讀過當機報告，再決定是否送出。&lt;/p&gt;
+&lt;h2 id=&#34;tor-browser-user-survey&#34;&gt;Tor Browser 2026 年的使用者調查&lt;/h2&gt;
+&lt;p&gt;Tor Project 11 月 23 日在部落格公布 Tor Browser 2026 年使用者調查的結果，超過 5 萬人填答，填答者回報的所在國家與地區至少有 251 個。填答者使用 Tor Browser 最常見的理由是避開網路服務供應商（ISP）的監控（53%），其次是不想讓線上活動被用來營利，約佔一半。超過五分之一的填答者表示，使用 Tor Browser 是因為自己的線上活動可能讓本人被入罪或遭受暴力。&lt;/p&gt;
+&lt;p&gt;調查結果裡，Android 使用者佔全部填答者的 44%，在新使用者當中佔 78%。不論平台、新舊使用者，也不論是否身在審查環境，最常遇到的問題都是網站無法正常使用（47%）與速度太慢（42%）。遇到網站問題的人當中，57% 曾被網站封鎖或被社群平台停權，51% 遇到太多 CAPTCHA（確認使用者是真人的驗證題）。&lt;/p&gt;
+&lt;p&gt;文章也寫明，自願填答的調查只反映選擇回答的人，不能代表所有使用 Tor 的人。Tor Project 把 Android 版 Tor Browser 視為最需要了解的地方之一，想知道哪些改變能幫助新使用者從認識 Tor 到放心、經常使用。&lt;/p&gt;
+&lt;h2 id=&#34;stalwart-exchange&#34;&gt;Stalwart 郵件伺服器的 Exchange 協定支援&lt;/h2&gt;
+&lt;p&gt;Stalwart 是可以自行架設的開源郵件伺服器。依 Stalwart 11 月 23 日的部落格文章，1.2.0 版實作了 Microsoft Exchange 用戶端使用的協定，Stalwart 形容自己因此成為 Exchange 的直接替代品（drop-in replacement）。組織可以繼續用 Windows 版的傳統 Outlook、iPhone 內建的郵件 App、Android 的 Gmail 這類用戶端，連上自己架設的 Stalwart。Exchange 支援放在開源的社群版裡。&lt;/p&gt;
+&lt;p&gt;依文章的說明，Exchange 協定預設關閉，官方建置的版本也要管理員自行開啟。不支援的項目包括公用資料夾、封存信箱、行動裝置管理、Outlook 2010 與更早版本使用的連線方式，以及 Windows 網域常用的 NTLM、Kerberos 登入。文章也寫到，新版 Outlook 不能連上 Stalwart，也不能連上包括 Exchange 在內的任何自架伺服器。&lt;/p&gt;
+&lt;p&gt;Stalwart 在文章裡把 Exchange 支援定位成組織從現況轉移到 Stalwart 的途徑。依同一篇文章，Exchange Online 的 Exchange Web Services（EWS，Exchange 用戶端使用的連線協定之一）從 2026 年 10 月開始關閉，2027 年 4 月會全部停用。Stalwart 另有帳號匯入工具 Vandelay，可以把資料從自架的 Exchange 或 Microsoft 365 匯入 Stalwart。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（8 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://httpd.apache.org/security/vulnerabilities_24.html&#34;&gt;Apache HTTP Server 2.4 vulnerabilities&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The Apache HTTP Server Project&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-11&#34;&gt;2026 年 11 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-164/&#34;&gt;Active Exploitation of Vulnerability in Apache HTTP Server&amp;#39;s mod_http2&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Cyber Security Agency of Singapore&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-17&#34;&gt;2026 年 11 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://grapheneos.social/@GrapheneOS/117655062915356333&#34;&gt;GrapheneOS: &amp;#34;We made a proof of concept RCS messaging app. It …&amp;#34; - GrapheneOS Mastodon&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GrapheneOS&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-21&#34;&gt;2026 年 11 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://grapheneos.social/@GrapheneOS/117655079083143127&#34;&gt;GrapheneOS: &amp;#34;Most carriers delegate RCS to Google and use prop…&amp;#34; - GrapheneOS Mastodon&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GrapheneOS&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-21&#34;&gt;2026 年 11 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.privacyguides.org/news/2026/11/21/grapheneos-made-a-proof-of-concept-rcs-messaging-app/&#34;&gt;GrapheneOS Made a Proof-of-Concept RCS Messaging App&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Privacy Guides&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-21&#34;&gt;2026 年 11 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ladybird.org/posts/alpha/&#34;&gt;Ladybird is now in alpha&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Ladybird&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;2026 年 11 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.torproject.org/the-future-of-private-browsing/&#34;&gt;The future of private browsing...according to Tor users!&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The Tor Project&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;2026 年 11 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://stalw.art/blog/microsoft-exchange-replacement/&#34;&gt;Stalwart is now a drop-in replacement for Microsoft Exchange&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Stalwart&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;2026 年 11 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
+<item>
+<title>iOS 瀏覽器引擎在歐盟的開放條件與聯署信</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/eu-dma-browser/</link>
+<guid isPermaLink="false">anoni-news:2026/12/eu-dma-browser</guid>
+<pubDate>Sat, 05 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>Apple 以安全與隱私為由，為歐盟訂了開放其他瀏覽器引擎的條件。倡議組織 Open Web Advocacy 發起、Mozilla 與 Tor Project 等聯署的公開信在 11 月 23 日發出，要求歐盟執委會依《數位市場法》啟動正式執法。依 11 月下旬的轉述，執委會稱正與 Apple 對話，尚未說明是否啟動正式程序。到 12 月 1 日，Apple 沒有公開回應，執委會的說法也沒有帶來新的規定。</description>
+<content:encoded>&lt;p&gt;整理 6 篇原文，來自 Open Web Advocacy、iThinkDifferent、MacRumors 等 5 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;倡議組織 Open Web Advocacy（OWA）在 11 月 23 日發起一封公開信，要求歐盟執委會對 iOS 瀏覽器啟動正式的執法程序，聯署者包括 Mozilla、Brave 與 Tor Project 等瀏覽器業者與數位權利團體。依轉述，執委會表示正與 Apple 對話。歐盟《數位市場法》（Digital Markets Act，DMA）要求 Apple 在歐盟的 iPhone 與 iPad 上開放 WebKit 以外的瀏覽器引擎（解析與顯示網頁的核心元件），Apple 以安全與隱私為由訂了條件（見本站&lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/11/ios-browser-engines/&#34;&gt;先前的導讀&lt;/a&gt;）。&lt;/p&gt;
+&lt;p&gt;公開信裡寫，DMA 生效兩年半多，沒有任何瀏覽器業者能把歐盟既有的使用者從 WebKit 換到自家的引擎。依 Mozilla 11 月 20 日的文章，到那時沒有任何開發者推出非 WebKit 的 iOS 瀏覽器。Mozilla 提到受保密條件限制而無法公開細節，舉的例子是已經在用 Firefox 的人無法靠更新原本的 App 改用 Gecko（Mozilla 開發的瀏覽器引擎），需要另裝第二個 Firefox。使用者因此要重新下載 App，再搬移書籤與密碼。&lt;/p&gt;
+&lt;p&gt;OWA 在 11 月 27 日轉述執委會對 Politico 的說法，執委會稱「browser competition is one of the priorities of the Digital Markets Act」（瀏覽器競爭是 DMA 的優先事項之一）。OWA 在同一篇文章要求執委會「move beyond dialogue」（不要停在對話）並啟動正式的執法程序，公開信裡也寫了不要求新的立法或額外的義務。依 iThinkDifferent 轉述 Politico 的 Fair Play 電子報，執委會正向聯署的團體詢問其他瀏覽器要如何跟 Safari 競爭，尚未表示是否對 Apple 啟動正式程序。到 12 月 1 日，執委會的說法沒有帶來新的規定，Apple 對公開信也沒有公開回應。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;依 Mozilla 的文章，Firefox 的許多功能實作在 Gecko 裡，所以 Mozilla 很難把完整的 Firefox 帶到 iPhone。iOS 上換一款瀏覽器，換到的是介面與設定，網頁仍然交給 WebKit 處理。本站 &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/11/ios-full-tor-browser/&#34;&gt;11 月 14 日的導讀&lt;/a&gt;整理過，以 Gecko 為基礎的 Tor Browser 沒有 iOS 版。依同一篇的整理，iPhone 上的 Onion Browser（經 Tor 連線的開源瀏覽器）受 WebKit 限制，瀏覽器指紋（網站用裝置與瀏覽器的細節辨識訪客的手法）能調整的地方很少。&lt;/p&gt;
+&lt;p&gt;聯署者以兩年半沒有業者能把使用者換到自家引擎為例，認為 Apple 設下的技術與法律障礙，讓瀏覽器業者改用自家引擎的權利無法實際行使。Apple 的開發者文件寫的理由是瀏覽器引擎經常處理不受信任、可能惡意的內容並接觸使用者的敏感資料，是最常見的攻擊途徑之一。Apple 因此只授權符合標準的開發者，要求包括及時修補已遭利用的漏洞。處理網頁內容的程式也要使用記憶體安全的語言（在設計上避免越界讀寫這類記憶體錯誤的程式語言），或在其他語言裡使用提高記憶體安全的功能。&lt;/p&gt;
+&lt;p&gt;讀者這一端目前沒有要做的事，在 iPhone 上用 Safari、Firefox 或其他瀏覽器的人不必調整設定。需要 Tor Browser 的完整防護，或想用 Firefox 擴充套件的人，仍要改用電腦或 Android 裝置。&lt;/p&gt;
+&lt;p&gt;依 Apple 的條件，使用替代引擎的瀏覽器只能在歐盟發行，日本另有一份條件。即使歐盟之後出現這類瀏覽器，台灣、香港這些歐盟與日本以外地區的使用者，從 App Store 取得的仍會是 WebKit 瀏覽器。&lt;/p&gt;
+&lt;p&gt;之後可以留意執委會是否從對話轉為正式程序，以及歐盟是否出現第一款使用 WebKit 以外引擎的 iOS 瀏覽器、既有的使用者能否直接更新換過去。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（6 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://open-web-advocacy.org/blog/commission-responds-declares-browser-competition-a-dma-priority/&#34;&gt;Commission Responds, Declares Browser Competition a Digital Markets Act Priority&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Open Web Advocacy&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-27&#34;&gt;2026 年 11 月 27 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://action.open-web-advocacy.org/&#34;&gt;A more open web · Sign the Joint Letter&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Open Web Advocacy&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.ithinkdiff.com/eu-apple-iphone-browser-engine-rules-talks/&#34;&gt;Apple Faces EU Talks Over iPhone Browser Engine Rules&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThinkDifferent&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;2026 年 11 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.macrumors.com/2026/11/23/coalition-of-eu-businesses-challenges-apple/&#34;&gt;Coalition of 55,000 EU Businesses Challenges Apple&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;MacRumors&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;2026 年 11 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.apple.com/support/alternative-browser-engines/&#34;&gt;Using alternative browser engines in the European Union&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/&#34;&gt;Why there are still no non-WebKit browsers on iOS&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Mozilla&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-20&#34;&gt;2026 年 11 月 20 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>OpenRouter 背後推論供應商的資料處理事件</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/inference-provider-data-incidents/</link>
@@ -1485,166 +1638,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;EasyList&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-21&#34;&gt;2026 年 11 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>iOS 瀏覽器引擎在歐盟與日本的開放條件與爭議</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/11/ios-browser-engines/</link>
-<guid isPermaLink="false">anoni-news:2026/11/ios-browser-engines</guid>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>歐盟與日本要求 Apple 在 iOS 開放 WebKit 以外的瀏覽器引擎，Apple 以安全與隱私為由訂了條件，Mozilla 則寫到這些條件讓它未能推出 Gecko 版的 Firefox。依 Mozilla 11 月 20 日的文章，到那時沒有開發者推出非 WebKit 的 iOS 瀏覽器。</description>
-<content:encoded>&lt;p&gt;整理 9 篇原文，來自 Mozilla、Apple、Japan Fair Trade Commission 等 5 個出處&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;iPhone 與 iPad 上的瀏覽器，不論是 Safari、Chrome、Firefox 還是標榜隱私的瀏覽器，都使用 Apple 的 WebKit 引擎（解析與顯示網頁的核心元件）。歐盟與日本的法規要求 Apple 開放其他引擎，Apple 以安全與隱私為由訂了兩地的條件。Mozilla 11 月 20 日的文章寫到，這些條件讓它至今未能推出以自家引擎為基礎的 Firefox，到發文時也沒有任何開發者推出非 WebKit 的 iOS 瀏覽器。依 Apple 的 App 審核指南，瀏覽網頁的 App 要使用 WebKit，申請例外的條件分別寫在歐盟與日本的兩份頁面。&lt;/p&gt;
-&lt;p&gt;依 Mozilla 的文章，主要平台裡只有 iPhone 與 iPad 有這項限制。在 Apple 自己的 macOS 上，使用者也能使用以 Gecko（Mozilla 開發的瀏覽器引擎）為基礎的 Firefox。Firefox 的許多功能實作在 Gecko 裡，Mozilla 因此很難把完整的 Firefox 帶到 iPhone 上。&lt;/p&gt;
-&lt;p&gt;依倡議組織 Open Web Advocacy（OWA）的整理，歐盟《數位市場法》（Digital Markets Act，DMA）要求被認定為守門人的大型平台開放其他瀏覽器引擎，Apple 從 2024 年 3 月起要遵守。日本的《智慧型手機軟體競爭促進法》（Mobile Software Competition Act，MSCA）也有類似的規定。日本公平交易委員會（JFTC）的法律概要寫到，規模達到門檻、由 JFTC 指定的業者，不得以只允許自家引擎這類條件妨礙其他開發者使用別的引擎。業者為了安全、隱私等正當理由時可以例外。&lt;/p&gt;
-&lt;p&gt;開發者要使用其他引擎，依 Apple 的開發者文件需先取得授權，App 也只能在歐盟或日本當地發行（日本的條件在 2025 年 12 月公布）。安全方面，已經遭到攻擊利用的漏洞要及時修補，文件舉的例子是最簡單的類別在 30 天內處置。隱私方面，引擎要預設封鎖第三方 cookie（可以用來跨網站追蹤的 cookie）。&lt;/p&gt;
-&lt;p&gt;依 Mozilla 的說法，要使用 Gecko 就不能直接更新使用者已經安裝的 Firefox，需要另做第二個 Firefox。使用者得下載新 App，搬移書籤、密碼與瀏覽紀錄，再手動切換。Mozilla 寫到相當比例的人會因此放棄，包括從歐盟的瀏覽器選擇畫面挑了 Firefox 的人。條件之一要求 Mozilla 不得揭露專案的非公開資訊，它仍舉了這個例子說明面對的難處。&lt;/p&gt;
-&lt;p&gt;瀏覽器引擎經常處理不受信任、可能惡意的內容，也能接觸使用者的敏感資料，依 Apple 的開發者文件是最常見的攻擊途徑之一。Apple 因此只授權符合標準、承諾持續遵守安全與隱私要求的開發者。依 OWA 的引述，Apple 的法務副總在 2025 年的 DMA 工作坊提到 Google、Mozilla 等第三方可以帶入自己的引擎，「for whatever reason, they have chosen not to do so」（不論出於什麼原因，它們選擇不這麼做）。&lt;/p&gt;
-&lt;p&gt;OWA 在 5 月的文章寫到沒有瀏覽器業者在歐盟推出自家引擎，並請歐盟執委會調查 Apple 是否確實遵守 DMA。到 11 月 22 日，我們沒有查到執委會針對 Apple 瀏覽器引擎條件的決定，也沒有查到 Apple 對 Mozilla 這篇文章的公開回應。&lt;/p&gt;
-&lt;p&gt;英國競爭與市場管理局（CMA）2025 年 10 月把 Apple 的行動平台認定為具有策略市場地位（strategic market status），範圍包括行動瀏覽器與瀏覽器引擎。認定之後，CMA 可以對 Apple 採取針對性的措施。到 11 月 22 日，CMA 的工作計畫頁把移除 Apple 要求瀏覽器使用 WebKit 的限制列為接下來預期推進的工作，頁面沒有寫時程。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;iOS 上換一款瀏覽器，介面、預設設定與附加功能會不同，引擎都是 WebKit。本站 &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/11/ios-full-tor-browser/&#34;&gt;11 月 14 日的導讀&lt;/a&gt;依 Tor Project 的說明整理過，Tor Browser 以 Firefox 的 Gecko 為基礎，iPhone 上的 Onion Browser（經 Tor 連線的開源瀏覽器）受 WebKit 限制而達不到同樣的保護。10 月整理的 &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/10/firefox-ios-ad-blocker/&#34;&gt;Firefox iOS 版廣告封鎖&lt;/a&gt;也是用 WebKit 的內容封鎖技術實作的，電腦版與 Android 版的 Firefox 則能直接安裝擴充套件。&lt;/p&gt;
-&lt;p&gt;照 Apple 只能在當地發行的條件推想，即使歐盟或日本之後出現使用其他引擎的瀏覽器，台灣、香港與其他地區的 iPhone 使用者從 App Store 取得的仍會是 WebKit 瀏覽器。例外是 Apple 另外許可，或當地的法規也要求開放。11 月 14 日那篇整理的 iOS 版 Tor Browser 開發計畫，經 App Store 發行時同樣受這項條件限制。&lt;/p&gt;
-&lt;p&gt;Apple 公開的兩份條件頁列了安全與隱私要求，也列了只能在當地發行的限制，其中沒有另做一個 App 的文字。Mozilla 則寫到自己受保密條件限制，無法公開細節。對於沒有瀏覽器上架，Mozilla 與 OWA 歸因於 Apple 的條件，Apple 的法務副總在 2025 年的工作坊上則歸因於業者自己的選擇。&lt;/p&gt;
-&lt;p&gt;在 iPhone 上需要經 Tor 瀏覽網頁的人，可以用 11 月 14 日那篇整理的 Onion Browser 搭配 Orbot（把手機連線送進 Tor 網路的 App）。網頁仍由 WebKit 處理，依同一篇整理的說明，瀏覽器指紋（網站用裝置與瀏覽器的細節辨識訪客的手法）能調整的地方很少。Tor Browser 只有電腦與 Android 版，需要它完整防護的人要改用這兩種裝置，想用 Firefox 擴充套件的人也一樣。只用 Safari 或其他瀏覽器上網的讀者現在不需要調整設定。&lt;/p&gt;
-&lt;p&gt;比較各地的做法時，安全方面可以用 Apple 舉的 30 天例子看開放之後漏洞能否及時處置，競爭方面可以用 Mozilla 描述的搬資料成本看使用者是否因此流失。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（9 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/&#34;&gt;Why there are still no non-WebKit browsers on iOS&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Mozilla&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-20&#34;&gt;2026 年 11 月 20 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.apple.com/support/alternative-browser-engines/&#34;&gt;Using alternative browser engines in the European Union&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.apple.com/support/alternative-browser-engines-jp/&#34;&gt;Using alternative browser engines in Japan&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.apple.com/app-store/review/guidelines/&#34;&gt;App Review Guidelines&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-16&#34;&gt;2026 年 10 月 16 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.apple.com/newsroom/2025/12/apple-announces-changes-to-ios-in-japan/&#34;&gt;Apple announces changes to iOS in Japan&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-17&#34;&gt;2025 年 12 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.japaneselawtranslation.go.jp/en/outlines/view/154&#34;&gt;Outline of the Act on Promotion of Competition for Specified Smartphone Software (Mobile Software Competition Act (MSCA))&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Japan Fair Trade Commission&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.gov.uk/guidance/the-cmas-programme-of-work-across-mobile-platforms&#34;&gt;The CMA&amp;#39;s programme of work across mobile platforms&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Competition and Markets Authority&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-02-10&#34;&gt;2026 年 2 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://open-web-advocacy.org/blog/the-digital-markets-act-is-delivering-real-wins-but-not-yet-for-browser-engines/&#34;&gt;The Digital Markets Act Is Delivering Real Wins, But Not Yet for Browser Engines&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Open Web Advocacy&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-05-15&#34;&gt;2026 年 5 月 15 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://open-web-advocacy.org/blog/how_apples_key_tactic_could_prevent_japans_smartphone_act_from_improving_browser_competition/&#34;&gt;How Apple’s Key Tactic Could Prevent Japan’s Smartphone Act from Improving Browser Competition&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Open Web Advocacy&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-01-06&#34;&gt;2026 年 1 月 6 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>香港麗港城的臉部辨識門禁與私隱專員公署的循規審查</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/11/hk-laguna-city-facial-recognition/</link>
-<guid isPermaLink="false">anoni-news:2026/11/hk-laguna-city-facial-recognition</guid>
-<pubDate>Wed, 25 Nov 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>香港個人資料私隱專員公署 11 月 13 日主動對藍田私人屋苑麗港城正在安裝的臉部辨識門禁進行循規審查，聲明寫可能涉及 8,000 多戶。物業管理公司表示啟用前會發通告、辦交流會向居民介紹，住戶能否繼續用門卡、臉部資料保存多久在公開的回應裡沒有答案，香港以外的讀者不受影響。</description>
-<content:encoded>&lt;p&gt;整理 7 篇原文，來自 am730、Hong Kong Free Press、點新聞 等 5 個出處&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;香港個人資料私隱專員公署（負責個人資料保護的法定機構，以下簡稱公署）11 月 13 日發出聲明，主動對麗港城的臉部辨識門禁系統進行循規審查。公署的循規審查是要求機構提供資料，檢查是否符合《個人資料（私隱）條例》。麗港城是藍田的私人屋苑（香港對大型住宅社區的稱呼），公署的聲明寫系統「可能涉及8,000多戶」。麗港城的住戶直接受影響，香港其他屋苑引入同類系統時同樣要遵守這部條例，香港以外的地方不受影響。&lt;/p&gt;
-&lt;p&gt;麗港城共有四期，物業管理公司正在第 1、2、4 期安裝臉部辨識閘門，星島頭條的記者 11 月 13 日在現場看到裝好的閘門仍用紙張遮著。點新聞轉述公司回應傳媒的內容，安裝是為了讓住戶出入更方便、改善物業管理服務，啟用前會舉辦茶聚交流會、發出通告向居民介紹。公司也表示收集的個人資料會依條例處理。Hong Kong Free Press（HKFP）報導一位觀塘區議員在香港電台的節目上說，系統預定 1 月啟用。&lt;/p&gt;
-&lt;p&gt;HKFP 的報導裡也寫，這位區議員接到支持與反對兩種意見，部分長者認為新系統比較方便。星島頭條訪問的住戶有人因為擔心資料外洩而不打算使用，也有人覺得感應門卡比臉部辨識方便快捷。另一位住戶打算先觀望，實行了會試用。&lt;/p&gt;
-&lt;p&gt;公署在聲明裡以臉部影像屬於敏感的個人資料為由，要求物業管理公司提供進一步資料。公署要確認物業管理公司收集、持有、處理與使用生物辨識資料時，有沒有遵守條例與保障資料原則，「特別是資料保安的規定」。保障資料原則是條例裡規範個人資料如何收集、保存、使用與保護的幾項基本原則。HKFP 報導物業管理公司 11 月 16 日回覆媒體時表示會配合審查。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;物業管理公司把出入方便列為安裝的理由，部分長者也這麼認為。公署 2015 年發布、2020 年修訂的生物辨識資料指引寫到，臉部影像這類生理資料大多無法更改。外洩的生物辨識資料可能讓人被重新識別、被冒用身分，甚至受到歧視。為了降低風險，指引裡建議盡快從原始影像產生特徵範本（從影像擷取、用來比對的數值）並安全刪除原始影像，範本也要存成技術上難以還原成影像的形式。&lt;/p&gt;
-&lt;p&gt;替代方式、同意與保存期限是我們依公署過去的指引與報導的空缺提出的問題，這次聲明寫的審查重點是資料保安。生物辨識資料指引的良好作業建議包括在可行的範圍內提供替代方式，例子是職場考勤用智慧卡取代按指紋打卡。照指引的標準，當事人有其他方式可選並自願登記時公署不會介入，門卡是否保留因此關係到麗港城住戶的登記算不算自願。香港房屋經理學會會長接受星島頭條訪問時認為生物特徵認證將是大勢所趨，但住宅使用臉部辨識必須取得住戶同意，也應該提供其他身分認證方式讓住戶選擇。&lt;/p&gt;
-&lt;p&gt;麗港城的住戶可以在登記臉部資料之前，向物業管理公司詢問能否繼續用門卡、登記時如何表示同意、資料保存多久，這幾項在報導與公司的回應裡都沒有答案。登記之後可以提出查閱資料要求，也就是要求機構提供它持有的、關於自己的個人資料副本，懷疑私隱受侵犯時則可以向公署投訴（電話 2827 2827）。我們判斷查閱資料要求只能取得機構承認持有的資料，臉部特徵範本算不算可查閱的資料、備份是否一併刪除，住戶仍難以確認。物業管理公司表示啟用前會發通告、辦交流會向居民介紹運作方式，這些問題可以在那時提出。&lt;/p&gt;
-&lt;p&gt;循規審查還不是對違規的認定，根據公署對條例的說明，公署收到投訴或有合理理由相信有人違反條例時會依事實與證據決定是否調查。調查認定違反之後，公署可以發出執行通知要求機構補救，不遵守通知屬於罪行。本站 11 月 9 日整理過&lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/11/hk-mall-facial-recognition/&#34;&gt;香港警方銳眼計劃加入臉部辨識的計畫&lt;/a&gt;，那是警方的閉路電視聯網，麗港城的系統則由私人屋苑的物業管理公司計畫引入。&lt;/p&gt;
-&lt;p&gt;之後可以留意公署是否公布審查結果，以及物業管理公司在啟用前的交流會與通告裡，如何說明門卡的替代方式與臉部資料的保存期限。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（7 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.am730.com.hk/article/1063667&#34;&gt;私隱公署對麗港城人臉識別門禁系統作循規審查　確保住戶資料獲保障&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;am730&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-13&#34;&gt;2026 年 11 月 13 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://hongkongfp.com/2026/11/17/hong-kong-privacy-watchdog-launches-compliance-check-over-facial-recognition-system-at-lam-tin-estate/&#34;&gt;Hong Kong privacy watchdog launches compliance check over facial recognition system at Lam Tin estate&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Hong Kong Free Press&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-17&#34;&gt;2026 年 11 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.dotdotnews.com/a/202611/13/AP6af6bed9e4b091a65a2f7fc6.html&#34;&gt;藍田麗港城引人臉識別涉31幢大廈　私隱公署主動審查確保住戶個資獲保障&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;點新聞&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-13&#34;&gt;2026 年 11 月 13 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.stheadline.com/society/3636888/&#34;&gt;麗港城擬引入人臉識別門禁系統  居民憂私隱安全斷言不會使用：資料洩漏問題防不勝防&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;星島頭條&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-13&#34;&gt;2026 年 11 月 13 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pcpd.org.hk/english/resources_centre/publications/files/GN_biometric_e.pdf&#34;&gt;Guidance on Collection and Use of Biometric Data&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Office of the Privacy Commissioner for Personal Data&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pcpd.org.hk/english/data_privacy_law/ordinance_at_a_Glance/ordinance.html&#34;&gt;The Ordinance at a Glance&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Office of the Privacy Commissioner for Personal Data&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pcpd.org.hk/english/resources_centre/publications/files/DAR_e.pdf&#34;&gt;Proper Handling of Data Access Request and Charging of Data Access Request Fee by Data Users&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Office of the Privacy Commissioner for Personal Data&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

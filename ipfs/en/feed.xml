@@ -6,7 +6,180 @@
 <atom:link href="https://anoni.net/news/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Sat, 05 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 05 Dec 2026 00:10:00 +0800</lastBuildDate>
+<item>
+<title>Weekly brief, 2026 week 49</title>
+<link>https://anoni.net/news/en/2026/12/weekly-brief-2026-w49/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/weekly-brief-2026-w49</guid>
+<pubDate>Sat, 05 Dec 2026 00:10:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>Five stories from 11 to 23 November: the HTTP/2 vulnerability fixed in Apache HTTP Server 2.4.71, GrapheneOS&#39;s proof-of-concept RCS messaging app, the alpha of the Ladybird browser, the Tor Browser 2026 user survey, and Exchange protocol support in the Stalwart mail server.</description>
+<content:encoded>&lt;p&gt;Based on 8 sources, including The Apache HTTP Server Project, Cyber Security Agency of Singapore, GrapheneOS&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;This week has five stories, from announcements and articles dated between 11 and 23 November.&lt;/p&gt;
+&lt;h2 id=&#34;apache-http2-2-4-71&#34;&gt;The HTTP/2 vulnerability fixed in Apache HTTP Server 2.4.71&lt;/h2&gt;
+&lt;p&gt;Anyone running Apache HTTP Server with mod_http2, the HTTP/2 module, enabled needs to update to version 2.4.71, released on 11 November. Apache&#39;s security advisory rates the vulnerability, &lt;code&gt;CVE-2026-119618&lt;/code&gt;, as critical, and it affects versions 2.4.55 to 2.4.70. The flaw is in the &lt;code&gt;assign_headers()&lt;/code&gt; function of mod_http2, where several threads share a resource without proper synchronisation. According to the advisory, the bug causes heap memory corruption and can lead to remote code execution by an attacker.&lt;/p&gt;
+&lt;p&gt;The Cyber Security Agency of Singapore (CSA) issued an alert on 17 November. The body of the alert says the vulnerability is &#34;reportedly being actively exploited&#34; and that a proof-of-concept exploit is publicly available, but it does not say where this information came from or how widely the bug has been exploited. The CSA recommends updating immediately.&lt;/p&gt;
+&lt;h2 id=&#34;grapheneos-rcs&#34;&gt;GrapheneOS&#39;s proof-of-concept RCS messaging app&lt;/h2&gt;
+&lt;p&gt;GrapheneOS is a privacy- and security-hardened mobile operating system based on the Android Open Source Project. According to the project&#39;s post on Mastodon on 21 November, GrapheneOS has built a proof-of-concept messaging app for RCS, the messaging standard that carriers offer as a replacement for SMS and MMS. The proof-of-concept app already supports end-to-end encryption, using MLS (Messaging Layer Security, an encryption protocol for group communication) in a way that is compatible with Google Messages and iOS. GrapheneOS plans to use what it learned to integrate RCS into the Messaging app built into the system.&lt;/p&gt;
+&lt;p&gt;According to a reply in the same thread, most carriers delegate RCS to Google. As a result, the initial version still depends on sandboxed Google Play, the GrapheneOS feature that runs Google Play services in a sandbox like an ordinary app, although sending and receiving RCS no longer requires Google Messages. GrapheneOS plans to eventually make the app work without Google&#39;s services for carriers that provide RCS themselves. According to a Privacy Guides report on the same day, this RCS implementation relies on integration with the operating system, so it will only work on GrapheneOS.&lt;/p&gt;
+&lt;h2 id=&#34;ladybird-alpha&#34;&gt;The alpha of the Ladybird browser&lt;/h2&gt;
+&lt;p&gt;Ladybird is an open-source browser whose engine the project has built from the ground up rather than forking an existing one. According to the project&#39;s announcement on 23 November, Ladybird has entered alpha, an early test release whose features are still incomplete, with downloads available only for macOS and Linux. Before this, anyone who wanted to try it had to build it from source. The alpha will receive automatic updates on a regular schedule.&lt;/p&gt;
+&lt;p&gt;The announcement acknowledges that some websites will not work in the alpha and that the browser will crash sometimes. It also says that a new browser gets hacked over and over as part of the process, so the project makes no promises about security at this stage. After a crash, users can read the crash report before deciding whether to send it.&lt;/p&gt;
+&lt;h2 id=&#34;tor-browser-user-survey&#34;&gt;The Tor Browser 2026 user survey&lt;/h2&gt;
+&lt;p&gt;The Tor Project published the results of its 2026 Tor Browser user survey on its blog on 23 November. More than 50,000 people responded, and respondents reported using Tor across at least 251 countries and regions. The most common reason respondents gave for using Tor Browser was avoiding monitoring by their internet service provider (ISP), at 53%, followed by not wanting their online activity to be monetised, at about half. More than one in five said they use Tor Browser because their online activity could expose them to criminalisation or violence.&lt;/p&gt;
+&lt;p&gt;Android users made up 44% of all respondents and 78% of new users. Across platforms, new and existing users, and people in censored and uncensored environments alike, the most common problems were websites not working properly (47%) and slow speeds (42%). Among those who ran into broken websites, 57% said websites had blocked them or social media platforms had suspended their accounts, and 51% faced too many CAPTCHAs (challenges that check whether the user is a human).&lt;/p&gt;
+&lt;p&gt;The post also acknowledges that a voluntary survey reflects only the people who chose to respond, not everyone who uses Tor. The Tor Project sees Tor Browser for Android as one of the most important places to learn what helps new users move from discovering Tor to using it confidently and regularly.&lt;/p&gt;
+&lt;h2 id=&#34;stalwart-exchange&#34;&gt;Exchange protocol support in the Stalwart mail server&lt;/h2&gt;
+&lt;p&gt;Stalwart is an open-source mail server that organisations can host themselves. According to a post on Stalwart&#39;s blog on 23 November, version 1.2.0 implements the protocols that Microsoft Exchange clients use, and Stalwart describes itself as a result as a drop-in replacement for Exchange. Organisations can keep using clients such as classic Outlook for Windows, the built-in Mail app on the iPhone and Gmail on Android, and connect them to their own Stalwart server. Exchange support is included in the open-source Community edition.&lt;/p&gt;
+&lt;p&gt;According to the post, the Exchange protocols are off by default, and even in the official builds an administrator has to enable them. Unsupported features include public folders, archive mailboxes, mobile device management, the connection method used by Outlook 2010 and earlier, and NTLM and Kerberos sign-in, which are common on Windows domains. The post also says that the new Outlook cannot connect to Stalwart, nor to any other self-hosted server, Exchange included.&lt;/p&gt;
+&lt;p&gt;In the post, Stalwart positions Exchange support as a migration path for organisations moving to Stalwart. According to the same post, Exchange Web Services (EWS, one of the connection protocols Exchange clients use) in Exchange Online started being switched off in October 2026 and will be gone entirely in April 2027. Stalwart also offers Vandelay, an account import tool that can bring data into Stalwart from a self-hosted Exchange server or from Microsoft 365.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (8)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://httpd.apache.org/security/vulnerabilities_24.html&#34;&gt;Apache HTTP Server 2.4 vulnerabilities&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Apache HTTP Server Project&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-11&#34;&gt;11 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-164/&#34;&gt;Active Exploitation of Vulnerability in Apache HTTP Server&amp;#39;s mod_http2&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cyber Security Agency of Singapore&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-17&#34;&gt;17 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://grapheneos.social/@GrapheneOS/117655062915356333&#34;&gt;GrapheneOS: &amp;#34;We made a proof of concept RCS messaging app. It …&amp;#34; - GrapheneOS Mastodon&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GrapheneOS&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-21&#34;&gt;21 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://grapheneos.social/@GrapheneOS/117655079083143127&#34;&gt;GrapheneOS: &amp;#34;Most carriers delegate RCS to Google and use prop…&amp;#34; - GrapheneOS Mastodon&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GrapheneOS&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-21&#34;&gt;21 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.privacyguides.org/news/2026/11/21/grapheneos-made-a-proof-of-concept-rcs-messaging-app/&#34;&gt;GrapheneOS Made a Proof-of-Concept RCS Messaging App&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Privacy Guides&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-21&#34;&gt;21 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ladybird.org/posts/alpha/&#34;&gt;Ladybird is now in alpha&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Ladybird&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.torproject.org/the-future-of-private-browsing/&#34;&gt;The future of private browsing...according to Tor users!&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Tor Project&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://stalw.art/blog/microsoft-exchange-replacement/&#34;&gt;Stalwart is now a drop-in replacement for Microsoft Exchange&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Stalwart&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
+<item>
+<title>Apple&#39;s conditions for other iOS browser engines in the EU and an open letter to the Commission</title>
+<link>https://anoni.net/news/en/2026/12/eu-dma-browser/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/eu-dma-browser</guid>
+<pubDate>Sat, 05 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>Apple has set conditions, on security and privacy grounds, for allowing other browser engines on iOS in the EU. An open letter started by the advocacy group Open Web Advocacy and co-signed by Mozilla, the Tor Project and others went out on 23 November, asking the European Commission to begin formal enforcement under the Digital Markets Act. According to reports in late November, the Commission said it was in talks with Apple, without saying whether it would open formal proceedings. As of 1 December, Apple had not responded publicly, and the Commission&#39;s statement had brought no new rules.</description>
+<content:encoded>&lt;p&gt;Based on 9 sources, including Open Web Advocacy, iThinkDifferent, MacRumors&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;In an open letter launched on 23 November by the advocacy group Open Web Advocacy (OWA), browser makers and digital rights groups including Mozilla, Brave and the Tor Project ask the European Commission to begin formal enforcement proceedings over browsers on iOS. According to reports of its response, the Commission says it is in talks with Apple. The EU&#39;s Digital Markets Act (DMA) requires Apple to allow browser engines other than WebKit (the core component that parses and displays web pages) on iPhones and iPads in the EU, and Apple has set conditions for this on security and privacy grounds, as covered in &lt;a href=&#34;https://anoni.net/news/en/2026/11/ios-browser-engines/&#34;&gt;our earlier article&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;The signatories write that more than two and a half years after the DMA took effect, not a single browser vendor has been able to move its existing EU users from WebKit to its own engine. According to Mozilla&#39;s post of 20 November, no developer had launched a non-WebKit browser on iOS by then. Mozilla writes that one of Apple&#39;s conditions keeps it from disclosing non-public details, and the example it gives is that people already using Firefox could not switch to Gecko (the browser engine Mozilla develops) by updating their current app, but would need to install a second Firefox. Users would then have to download a new app and move their bookmarks and passwords across.&lt;/p&gt;
+&lt;p&gt;On 27 November OWA relayed what the Commission had told Politico, that &#34;browser competition is one of the priorities of the Digital Markets Act&#34;, and that it is in talks with Apple. In the same post OWA asks the Commission to &#34;move beyond dialogue&#34; and begin formal enforcement proceedings, and the open letter states that the signatories are &#34;not asking for new legislation or additional obligations&#34;. According to iThinkDifferent&#39;s account of Politico&#39;s Fair Play newsletter, the Commission is asking the signatory groups how rival browsers can compete with Safari, and has not said whether it will open formal proceedings against Apple. As of 1 December, the Commission&#39;s statement had brought no new rules, and Apple had not responded publicly to the letter.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;Mozilla&#39;s post says many of Firefox&#39;s features are built into Gecko, which is why Mozilla cannot easily bring the full Firefox to the iPhone. Switching to another browser on iOS changes the interface and the settings, while web pages are still handled by WebKit. As our &lt;a href=&#34;https://anoni.net/news/en/2026/11/ios-full-tor-browser/&#34;&gt;14 November article&lt;/a&gt; set out, Tor Browser is built on Gecko and has no iOS version. According to the same article, Onion Browser on the iPhone (an open-source browser that connects through the Tor onion routing network) is limited by WebKit, leaving little that can be adjusted against browser fingerprinting (identifying visitors from details of their device and browser).&lt;/p&gt;
+&lt;p&gt;Pointing to the two and a half years in which no vendor has moved its users to its own engine, the signatories argue that Apple&#39;s technical and legal barriers make the right to switch to their own engines impossible to exercise in practice. The reason given in Apple&#39;s developer documentation is that browser engines constantly handle untrusted and potentially malicious content and have visibility of sensitive user data, which makes them &#34;one of the most common attack vectors for bad actors&#34;. Apple therefore authorises only developers who meet its criteria, with requirements that include mitigating vulnerabilities that are being exploited in a timely manner. Code that processes web content must also use memory-safe programming languages (languages designed to prevent memory errors such as out-of-bounds reads and writes), or features in other languages that improve memory safety.&lt;/p&gt;
+&lt;p&gt;Readers have nothing to do for now, and people using Safari, Firefox or another browser on an iPhone do not need to change any settings. Anyone who needs the full protection of Tor Browser, or wants Firefox extensions, still has to use a computer or an Android device.&lt;/p&gt;
+&lt;p&gt;Under Apple&#39;s conditions, browsers using an alternative engine can only be distributed in the EU, and Japan has a separate set of conditions. Even if such browsers appear in the EU later, iPhone users outside the EU and Japan, in places such as Taiwan and Hong Kong, would still get WebKit browsers from the App Store.&lt;/p&gt;
+&lt;p&gt;Japan is the only place in Asia where Apple allows other engines, from iOS 26.2 onwards, under conditions that match the EU page item by item apart from a few differences such as covering iOS only. Japan&#39;s Mobile Software Competition Act (MSCA) bars designated providers from preventing developers from using other browser engines, with exemptions allowed for justifiable reasons such as security and privacy. According to Mozilla&#39;s post, almost a year after Apple published its Japan conditions, no developer had launched a non-WebKit iOS browser there either. As of 22 November, Apple&#39;s App Review Guidelines, which require WebKit, listed exceptions only for the EU and Japan, with no separate exception for mainland China, Taiwan or Hong Kong.&lt;/p&gt;
+&lt;p&gt;From here, the things to watch are whether the Commission moves from talks to formal proceedings, whether the first iOS browser using an engine other than WebKit appears in the EU, and whether existing users can switch to it with a simple update.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (9)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://open-web-advocacy.org/blog/commission-responds-declares-browser-competition-a-dma-priority/&#34;&gt;Commission Responds, Declares Browser Competition a Digital Markets Act Priority&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Open Web Advocacy&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-27&#34;&gt;27 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://action.open-web-advocacy.org/&#34;&gt;A more open web · Sign the Joint Letter&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Open Web Advocacy&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.ithinkdiff.com/eu-apple-iphone-browser-engine-rules-talks/&#34;&gt;Apple Faces EU Talks Over iPhone Browser Engine Rules&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThinkDifferent&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;24 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.macrumors.com/2026/11/23/coalition-of-eu-businesses-challenges-apple/&#34;&gt;Coalition of 55,000 EU Businesses Challenges Apple&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;MacRumors&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.apple.com/support/alternative-browser-engines/&#34;&gt;Using alternative browser engines in the European Union&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/&#34;&gt;Why there are still no non-WebKit browsers on iOS&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Mozilla&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-20&#34;&gt;20 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.apple.com/support/alternative-browser-engines-jp/&#34;&gt;Using alternative browser engines in Japan&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.apple.com/app-store/review/guidelines/&#34;&gt;App Review Guidelines&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-16&#34;&gt;16 October 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.japaneselawtranslation.go.jp/en/outlines/view/154&#34;&gt;Outline of the Act on Promotion of Competition for Specified Smartphone Software (Mobile Software Competition Act (MSCA))&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Japan Fair Trade Commission&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Data processing incidents at the inference providers behind OpenRouter</title>
 <link>https://anoni.net/news/en/2026/12/inference-provider-data-incidents/</link>
@@ -1787,190 +1960,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中国人大网&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-08-20&#34;&gt;20 August 2021&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Conditions and disputes over alternative browser engines on iOS in the EU and Japan</title>
-<link>https://anoni.net/news/en/2026/11/ios-browser-engines/</link>
-<guid isPermaLink="false">anoni-news:en/2026/11/ios-browser-engines</guid>
-<pubDate>Thu, 26 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>The EU and Japan require Apple to allow browser engines other than WebKit on iOS, and Apple has set conditions on security and privacy grounds. Mozilla writes that these conditions have kept it from launching a Gecko-based Firefox, and according to its 20 November post no developer had launched a non-WebKit iOS browser by then.</description>
-<content:encoded>&lt;p&gt;Based on 9 sources, including Mozilla, Apple, Japan Fair Trade Commission&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;Every browser on the iPhone and iPad, whether Safari, Chrome, Firefox or one marketed on privacy, runs on Apple&#39;s WebKit engine (the core component that parses and displays web pages). Laws in the EU and Japan require Apple to allow other engines, and Apple has set conditions in both places on security and privacy grounds. In a post on 20 November, Mozilla writes that these conditions have so far kept it from launching a Firefox built on its own engine, and that not one developer had launched a non-WebKit browser on iOS by the time of the post. Apple&#39;s App Review Guidelines require apps that browse the web to use WebKit, and the conditions for an exception are set out on two separate pages, one for the EU and one for Japan.&lt;/p&gt;
-&lt;p&gt;According to Mozilla&#39;s post, iPhones and iPads are the only major platforms with this restriction. On Apple&#39;s own macOS, people can use the version of Firefox built on Gecko, the browser engine Mozilla develops. Many of Firefox&#39;s features are built into Gecko, which is why Mozilla cannot easily bring the full Firefox to the iPhone.&lt;/p&gt;
-&lt;p&gt;According to a summary by the advocacy group Open Web Advocacy (OWA), the EU&#39;s Digital Markets Act (DMA) requires large platforms designated as gatekeepers to allow other browser engines, an obligation Apple has had to meet since March 2024. Japan&#39;s Act on Promotion of Competition for Specified Smartphone Software (Mobile Software Competition Act, MSCA) has a similar provision. In the outline of the act published by the Japan Fair Trade Commission (JFTC), providers that exceed a size threshold and are designated by the JFTC &#34;must not prevent other application developers from using other browser engines, for example, by imposing conditions that only allow the use of designated providers&#39; proprietary browser engines&#34;. Exceptions are allowed where there are justifiable reasons such as security and privacy.&lt;/p&gt;
-&lt;p&gt;Under Apple&#39;s developer documentation, a developer who wants to use another engine must first be authorised by Apple, and the app can only be distributed in the EU or in Japan (the Japan conditions were published in December 2025). On security, vulnerabilities that are already being exploited must be mitigated &#34;in a timely manner&#34;, and the example given in the documentation is &#34;30 days for the simplest classes of vulnerabilities being actively exploited&#34;. On privacy, the engine must block third-party cookies (cookies that can be used to track people across websites) by default.&lt;/p&gt;
-&lt;p&gt;According to Mozilla, using Gecko would mean it could not simply update the Firefox app people already have, and would instead have to build &#34;a whole separate app, a second Firefox&#34;. Users would then have to download the new app, move their bookmarks, passwords and history across, and switch over by hand. Mozilla writes that &#34;[a] significant proportion of people would understandably give up, including many who picked Firefox from the EU&#39;s choice screen&#34;. One of the conditions bars Mozilla from disclosing non-public information about the project, but it still gave this example of what it is up against.&lt;/p&gt;
-&lt;p&gt;Browser engines constantly handle untrusted and potentially malicious content and have visibility of sensitive user data, which, according to Apple&#39;s developer documentation, makes them &#34;one of the most common attack vectors for bad actors&#34;. Apple therefore only authorises developers who meet specific criteria and commit to ongoing security and privacy requirements. As quoted by OWA, Apple&#39;s vice president for legal said at a 2025 DMA workshop that third parties such as Google and Mozilla are able to bring their own engines, adding, &#34;for whatever reason, they have chosen not to do so&#34;.&lt;/p&gt;
-&lt;p&gt;In a May post, OWA wrote that no browser vendor had brought its own engine to iOS in the EU, and asked the European Commission to investigate whether Apple is complying with the DMA in practice. As of 22 November we had found no Commission decision on Apple&#39;s browser engine conditions, and no public response from Apple to Mozilla&#39;s post.&lt;/p&gt;
-&lt;p&gt;The UK&#39;s Competition and Markets Authority (CMA) designated Apple&#39;s mobile platform as having strategic market status in October 2025, with the designation covering mobile browsers and browser engines. Following the designation, the CMA can impose targeted measures on Apple. On the CMA&#39;s programme of work page as of 22 November, work on Apple &#34;concerning browsers (removal of the WebKit restriction)&#34; is among the things the CMA expects to progress next, with no timetable given.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;Switching to another browser on iOS changes the interface, the default settings and the extra features, but the engine is WebKit every time. As this site&#39;s &lt;a href=&#34;https://anoni.net/news/en/2026/11/ios-full-tor-browser/&#34;&gt;14 November article on Tor options for the iPhone&lt;/a&gt; set out from the Tor Project&#39;s documentation, Tor Browser is built on Firefox&#39;s Gecko, and Onion Browser on the iPhone (an open-source browser that connects through the Tor onion routing network) cannot offer the same protection because of WebKit&#39;s limits. The &lt;a href=&#34;https://anoni.net/news/en/2026/10/firefox-ios-ad-blocker/&#34;&gt;built-in ad blocker in Firefox for iOS&lt;/a&gt;, covered in October, is likewise built on WebKit&#39;s content blocking technology, while Firefox on desktop and Android can install extensions directly.&lt;/p&gt;
-&lt;p&gt;Our reading of the local-distribution condition is that even if browsers with other engines appear in the EU or Japan, iPhone users in Taiwan, Hong Kong and elsewhere would still get WebKit browsers from the App Store. The exceptions would be separate permission from Apple, or a local law that also requires other engines to be allowed. The plan for an iOS Tor Browser covered in the 14 November article would face the same condition if it were distributed through the App Store.&lt;/p&gt;
-&lt;p&gt;Japan is the only place in Asia covered by Apple&#39;s alternative engine programmes, from iOS 26.2 onwards. According to Mozilla, no developer had launched a non-WebKit browser there either, almost a year after Apple published its Japan conditions. The conditions on Apple&#39;s Japan page match the EU page item by item, except that they cover iOS only, not iPadOS, allow distribution elsewhere only where &#34;expressly permitted by Apple&#34;, and limit embedded engines for in-app browsing to browser engine stewards (organisations primarily responsible for operating an engine). Everywhere else, the App Review Guidelines require WebKit and list exceptions only for the EU and Japan, so going by the text of the guidelines, the same rule applies in mainland China, Taiwan and Hong Kong, and as of 22 November no local law requiring Apple to allow other engines could be found in any of the three.&lt;/p&gt;
-&lt;p&gt;Apple&#39;s two public pages of conditions include security and privacy requirements and the local-distribution limit, but no wording about building a separate app. Mozilla, for its part, writes that a confidentiality condition prevents it from disclosing the details. On why no browser has launched, Mozilla and OWA point to Apple&#39;s conditions, while Apple&#39;s vice president for legal, at the 2025 workshop, pointed to the vendors&#39; own choice.&lt;/p&gt;
-&lt;p&gt;Anyone who needs to browse through Tor on an iPhone can use Onion Browser, covered in the 14 November article, together with Orbot (an app that sends the phone&#39;s connections into the Tor network). Pages are handled by WebKit in this setup too, and according to the same article, very little can be adjusted against browser fingerprinting (identifying visitors from details of their device and browser). Tor Browser exists only for desktop and Android, so anyone who needs its full protection has to use one of those devices, and the same goes for anyone who wants Firefox extensions. Readers who only use Safari or another browser have nothing to change now.&lt;/p&gt;
-&lt;p&gt;In comparing how different places handle this, Apple&#39;s 30-day example offers a security test, whether vulnerabilities can still be dealt with in time once other engines are allowed, and the migration cost Mozilla describes offers a competition test, whether users drop away when they have to switch apps.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (9)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/&#34;&gt;Why there are still no non-WebKit browsers on iOS&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Mozilla&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-20&#34;&gt;20 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.apple.com/support/alternative-browser-engines/&#34;&gt;Using alternative browser engines in the European Union&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.apple.com/support/alternative-browser-engines-jp/&#34;&gt;Using alternative browser engines in Japan&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.apple.com/app-store/review/guidelines/&#34;&gt;App Review Guidelines&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-16&#34;&gt;16 October 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.apple.com/newsroom/2025/12/apple-announces-changes-to-ios-in-japan/&#34;&gt;Apple announces changes to iOS in Japan&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-17&#34;&gt;17 December 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.japaneselawtranslation.go.jp/en/outlines/view/154&#34;&gt;Outline of the Act on Promotion of Competition for Specified Smartphone Software (Mobile Software Competition Act (MSCA))&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Japan Fair Trade Commission&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.gov.uk/guidance/the-cmas-programme-of-work-across-mobile-platforms&#34;&gt;The CMA&amp;#39;s programme of work across mobile platforms&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Competition and Markets Authority&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-02-10&#34;&gt;10 February 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://open-web-advocacy.org/blog/the-digital-markets-act-is-delivering-real-wins-but-not-yet-for-browser-engines/&#34;&gt;The Digital Markets Act Is Delivering Real Wins, But Not Yet for Browser Engines&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Open Web Advocacy&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-05-15&#34;&gt;15 May 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://open-web-advocacy.org/blog/how_apples_key_tactic_could_prevent_japans_smartphone_act_from_improving_browser_competition/&#34;&gt;How Apple’s Key Tactic Could Prevent Japan’s Smartphone Act from Improving Browser Competition&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Open Web Advocacy&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-01-06&#34;&gt;6 January 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Facial recognition gates at Hong Kong&#39;s Laguna City and the privacy commissioner&#39;s compliance check</title>
-<link>https://anoni.net/news/en/2026/11/hk-laguna-city-facial-recognition/</link>
-<guid isPermaLink="false">anoni-news:en/2026/11/hk-laguna-city-facial-recognition</guid>
-<pubDate>Wed, 25 Nov 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>On 13 November, Hong Kong&#39;s Office of the Privacy Commissioner for Personal Data began a compliance check, on its own initiative, into the facial recognition access gates being installed at Laguna City, a private housing estate in Lam Tin, saying more than 8,000 households may be involved. The property management company said it would issue notices and hold sessions to introduce the system before launch, but its public responses do not say whether residents can keep using door cards or how long facial data will be kept. Readers outside Hong Kong are not affected.</description>
-<content:encoded>&lt;p&gt;Based on 10 sources, including am730, Hong Kong Free Press, 點新聞&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;On 13 November, Hong Kong&#39;s Office of the Privacy Commissioner for Personal Data (PCPD, the statutory body responsible for personal data protection) said it had begun a compliance check, on its own initiative, into the facial recognition access system at Laguna City. In a compliance check, the PCPD asks an organisation for information to see whether it is complying with the Personal Data (Privacy) Ordinance. Laguna City is a private housing estate (the Hong Kong term for a large residential development) in Lam Tin, and according to the PCPD&#39;s statement more than 8,000 households may be involved. Laguna City residents are directly affected, other Hong Kong estates that bring in similar systems are bound by the same ordinance, and places outside Hong Kong are not affected.&lt;/p&gt;
-&lt;p&gt;Laguna City has four phases, and the property management company is installing facial recognition gates in phases 1, 2 and 4. A Sing Tao Headline reporter at the estate on 13 November saw installed gates still covered with paper. According to Dot Dot News, which relayed the company&#39;s response to the media, the gates are meant to make coming and going easier for residents and to improve management services, and before launch the company will hold tea gatherings and issue notices to introduce the system to residents. The company also said the personal data it collects will be handled in accordance with the ordinance, and Hong Kong Free Press (HKFP) reported that a Kwun Tong district councillor said on an RTHK programme that the system is due to go live in January.&lt;/p&gt;
-&lt;p&gt;HKFP also reported that the councillor had heard views both for and against, with some elderly residents finding the new system more convenient. Of the residents Sing Tao Headline interviewed, some said they would not use it because they worried about data leaks, and one found tapping a door card quicker and easier than facial recognition. Another planned to wait and see, and to try it once it is in use.&lt;/p&gt;
-&lt;p&gt;According to the PCPD&#39;s statement as quoted by HKFP, &#34;facial images constitute sensitive personal data&#34;, and on that basis the PCPD asked the property management company for further information. According to the statement, the check is to make sure the company follows the ordinance and its data protection principles in collecting, holding, processing and using biometric data, in particular the requirements on data security. The data protection principles are the ordinance&#39;s basic rules on how personal data is collected, kept, used and protected. HKFP reported that the company told the media on 16 November that it would cooperate with the check.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;The property management company gave convenience as its reason for the gates, and some elderly residents see it the same way. The PCPD&#39;s Guidance on Collection and Use of Biometric Data, first published in 2015 and revised in 2020, lists facial images among physiological data, most of which cannot be changed. Among the consequences of wrongful disclosure of biometric data set out in the guidance are re-identification, impersonation and even discrimination. Its recommendations for reducing the risk include deriving templates (numerical values extracted from an image and used for matching) from the original images as soon as possible, safely discarding the originals, and storing templates in a form that is technically infeasible or difficult to convert back into images.&lt;/p&gt;
-&lt;p&gt;On our reading, alternatives, consent and how long data is kept are the questions that follow from the PCPD&#39;s earlier guidance and the gaps in the reports, while the focus of the check given in the statement is data security. The good practices in the biometric guidance include offering an alternative where practicable, and its example is a smartcard in place of fingerprint-based attendance at work. In the guidance&#39;s workplace example, the Privacy Commissioner will not interfere where people have another option and choose to register voluntarily, and if the same standard is applied here, whether door cards are kept bears on whether Laguna City residents&#39; registration counts as voluntary. The president of the Hong Kong Institute of Housing told Sing Tao Headline that biometric authentication would become the norm, but that residential facial recognition must have residents&#39; consent and should come with other ways of verifying identity for residents to choose from.&lt;/p&gt;
-&lt;p&gt;Before registering their faces, Laguna City residents can ask the property management company whether they can keep using door cards, how consent will be given at registration and how long the data will be kept, since none of these appears in the reports or the company&#39;s responses. After registering, residents can make a data access request, asking the organisation for a copy of the personal data it holds about them, and anyone who suspects their privacy has been infringed can complain to the PCPD (telephone 2827 2827). Our reading is that, in answering a data access request, an organisation supplies only the data it acknowledges holding, so residents would still find it hard to confirm whether facial templates count as data they can request, or whether backups are deleted too. The company has said it will issue notices and hold sessions to explain how the system works before launch, and residents can raise these questions there.&lt;/p&gt;
-&lt;p&gt;A compliance check is not a finding of a breach. According to the PCPD&#39;s explanation of the ordinance, when the Privacy Commissioner receives a complaint or has reasonable grounds to believe the ordinance has been contravened, the decision whether to investigate depends on the facts and evidence. If an investigation finds a contravention, the Privacy Commissioner can issue an enforcement notice directing the organisation to take remedial steps, and failing to comply with the notice is an offence. This site&#39;s 9 November article covered &lt;a href=&#34;https://anoni.net/news/en/2026/11/hk-mall-facial-recognition/&#34;&gt;the plan to add facial recognition to the Hong Kong police&#39;s SmartView programme&lt;/a&gt;, a police CCTV network, whereas the Laguna City system is being brought in by the management company of a private estate.&lt;/p&gt;
-&lt;p&gt;In mainland China, under a 2021 judicial interpretation by the Supreme People&#39;s Court, where a property management company makes facial recognition the only way for owners or occupants to enter the area it manages, courts will support those who do not agree and ask for another reasonable means of verification. The Measures for the Security Management of Facial Recognition Technology Applications (人脸识别技术应用安全管理办法), in force since 1 June 2025, apply to facial recognition in general and do not address residential estates specifically. Under these measures, facial recognition may not be the only means of verification where other non-facial-recognition methods can achieve the same purpose or meet the same business requirements, and people who do not consent must be offered another reasonable and convenient way. Facial data may also be kept no longer than the shortest time needed for the purpose of processing.&lt;/p&gt;
-&lt;p&gt;According to a September 2026 report in Yangtse Evening Post, a court in Chongqing&#39;s Yuzhong District ordered a property company that had installed facial recognition gates at an estate&#39;s only entrance to delete an owner&#39;s facial and ID card data and to provide another reasonable way in, and neither side appealed. In Hong Kong, the alternative appears in the PCPD&#39;s guidance as a recommended good practice, to be offered as far as practicable.&lt;/p&gt;
-&lt;p&gt;Next, it is worth watching whether the PCPD publishes the result of the check, and how the property management company explains door-card alternatives and the retention period for facial data in its sessions and notices before launch.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (10)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.am730.com.hk/article/1063667&#34;&gt;私隱公署對麗港城人臉識別門禁系統作循規審查　確保住戶資料獲保障&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;am730&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-13&#34;&gt;13 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://hongkongfp.com/2026/11/17/hong-kong-privacy-watchdog-launches-compliance-check-over-facial-recognition-system-at-lam-tin-estate/&#34;&gt;Hong Kong privacy watchdog launches compliance check over facial recognition system at Lam Tin estate&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Hong Kong Free Press&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-17&#34;&gt;17 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.dotdotnews.com/a/202611/13/AP6af6bed9e4b091a65a2f7fc6.html&#34;&gt;藍田麗港城引人臉識別涉31幢大廈　私隱公署主動審查確保住戶個資獲保障&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;點新聞&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-13&#34;&gt;13 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.stheadline.com/society/3636888/&#34;&gt;麗港城擬引入人臉識別門禁系統  居民憂私隱安全斷言不會使用：資料洩漏問題防不勝防&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;星島頭條&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-13&#34;&gt;13 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pcpd.org.hk/english/resources_centre/publications/files/GN_biometric_e.pdf&#34;&gt;Guidance on Collection and Use of Biometric Data&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Office of the Privacy Commissioner for Personal Data&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pcpd.org.hk/english/data_privacy_law/ordinance_at_a_Glance/ordinance.html&#34;&gt;The Ordinance at a Glance&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Office of the Privacy Commissioner for Personal Data&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pcpd.org.hk/english/resources_centre/publications/files/DAR_e.pdf&#34;&gt;Proper Handling of Data Access Request and Charging of Data Access Request Fee by Data Users&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Office of the Privacy Commissioner for Personal Data&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm&#34;&gt;人脸识别技术应用安全管理办法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cyberspace Administration of China&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-03-21&#34;&gt;21 March 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.elawcn.com/rule/2021/0809/899.html&#34;&gt;《关于审理使用人脸识别技术处理个人信息相关民事案件适用法律若干问题的规定》解读&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中国互联网法务网&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-08-09&#34;&gt;9 August 2021&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.yzwb.net/news/sh/202609/t20260929_398197.html&#34;&gt;小区强制“刷脸”进门，业主将物业告上法庭！法院：你的“脸”你做主，物业需提供其他进入小区验证方式&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;扬子晚报网&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-29&#34;&gt;29 September 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
