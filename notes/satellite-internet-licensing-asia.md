@@ -1,6 +1,6 @@
 # 亞洲各地低軌衛星網路的業者許可與個人終端的規定
 
-範圍是五個地方（台灣、中國大陸、南韓、日本、印度）對低軌衛星網路業者（Starlink、OneWeb 等）的許可，以及個人持有或使用終端的規定。只寫法規、主管機關與業者公開的內容，不寫哪個地區、哪個族群的人在用什麼工具，也不寫人名（來源裡的官員與業者主管一律用職稱）。
+範圍是六個地方（台灣、中國大陸、南韓、日本、印度、孟加拉）對低軌衛星網路業者（Starlink、OneWeb 等）的許可，以及個人持有或使用終端的規定。只寫法規、主管機關與業者公開的內容，不寫哪個地區、哪個族群的人在用什麼工具，也不寫人名（來源裡的官員與業者主管一律用職稱）。
 
 第一次整理是寫 anoni-net/news 的伊朗網路過濾與 Starlink 反制那篇導讀的時候，查證日期 2026-10-29，下面每一條都是這天查到的內容。這次沒有取得任何一地的法規原文或主管機關公告，除了 KDDI 的新聞稿之外都是二手來源，引用前先回原文確認。
 
@@ -164,4 +164,30 @@
 
 - 2026 年 6 月以後的進展：查不到
 - 電信部或內政部的官方公告：查不到
+- 個人持有或使用終端的規定：查不到
+
+## 孟加拉
+
+2026-12-06 寫 anoni-net/news 的伊朗斷網同儕支援那篇導讀 en 版時補上，查證日期 2026-12-06。
+
+### BD-1　執照準則要求 Starlink 開始服務前在境內設置至少一座閘道，Starlink 已設置四座（二手）
+
+- 事實：The Daily Star 2025 年 9 月 9 日報導，依孟加拉電信監管委員會（BTRC）的檢查，Starlink Services Bangladesh Ltd 已在 Gazipur 設置兩座、Rajshahi 與 Jashore 各一座本地閘道。報導寫到依執照準則，業者在開始服務前必須在孟加拉境內設置至少一座閘道系統，BTRC 先前給了三個月的特別豁免，讓 Starlink 在沒有閘道的情況下先開始營運。適用範圍是業者，報導沒有寫到個人持有或使用終端
+- 照錄：「Under the licensing guidelines, the company is obligated to establish at least one gateway system within Bangladesh before commencing its service.」
+- 照錄：「The establishment of the four gateways came after the BTRC granted an extraordinary three-month waiver allowing Starlink to begin operations without a gateway, which is mandatory under the guidelines.」
+- 文件：Starlink establishes four local gateways，The Daily Star，2025-09-09（頁面另標 2025-09-10 更新）
+- 網址：<https://www.thedailystar.net/business/news/starlink-establishes-four-local-gateways-3982116>
+- 二手（媒體轉述監管機關的文件）。BTRC 的執照準則原文沒有取得
+
+### BD-2　評論對閘道要求的說法（二手）
+
+- 事實：Rest of World 2026 年 12 月 3 日刊出的評論（作者是一個人權組織的兩位研究者）寫到，2024 年學生抗議期間的斷網之後，臨時政府與 Starlink 達成協議，監管機關定案的準則要求衛星流量經過設在孟加拉境內的閘道。這是評論作者的說法
+- 照錄：「Satellite internet arrived in the country – but it did so with a built-in kill switch.」
+- 文件：Satellite internet is no safeguard against shutdowns，Rest of World，2026-12-03
+- 網址：<https://restofworld.org/2026/satellite-internet-starlink-shutdown/>
+- 二手（評論）
+
+### BD-3　查不到的部分
+
+- Starlink 在孟加拉目前的商業服務狀態：查不到。有搜尋摘要寫尚未取得商業執照，與 2025 年的執照報導衝突，原文沒有讀，不寫成已確認
 - 個人持有或使用終端的規定：查不到
