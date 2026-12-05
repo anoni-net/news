@@ -51,10 +51,10 @@ sources:
     url: https://blog.google/security/keeping-https-connections-safe-in-chrome/
     publisher: Google
     date: 2026-12-03
-  - title: "age v1.3.0: post-quantum (and more)!"
-    url: https://github.com/FiloSottile/age/releases/tag/v1.3.0
+  - title: "age v1.4.0: post-quantum by default"
+    url: https://github.com/FiloSottile/age/releases/tag/v1.4.0
     publisher: GitHub
-    date: 2025-12-27
+    date: 2026-12-01
 related:
   - title: 端對端加密的保護範圍
     url: https://anoni.net/docs/basics/e2ee/
@@ -99,4 +99,4 @@ Tor 網路本身的中繼節點（relay，轉送 Tor 流量的伺服器）在 TL
 
 那位密碼學家給一般讀者的建議是確保手邊的東西都能更新。一般使用者保持瀏覽器、作業系統、Signal 與 Tor Browser 更新，之後的連線就會用上這些保護。不必因為這波新聞換掉手邊的工具。
 
-用 age（開源的檔案加密工具）保存長期檔案的人，可以更新到 1.3.0 版、用 `age-keygen -pq` 產生後量子的收件金鑰。舊檔案用新金鑰重新加密才有同樣的保護，沒在用 age 的人可以略過這一步。
+用 age（開源的檔案加密工具）保存長期檔案的人，可以更新到 1.4.0 版，`age-keygen` 預設會產生後量子的收件金鑰。舊檔案用新金鑰重新加密才有同樣的保護，沒在用 age 的人可以略過這一步。
