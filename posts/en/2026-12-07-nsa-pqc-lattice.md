@@ -53,10 +53,10 @@ sources:
     url: https://blog.google/security/keeping-https-connections-safe-in-chrome/
     publisher: Google
     date: 2026-12-03
-  - title: "age v1.3.0: post-quantum (and more)!"
-    url: https://github.com/FiloSottile/age/releases/tag/v1.3.0
+  - title: "age v1.4.0: post-quantum by default"
+    url: https://github.com/FiloSottile/age/releases/tag/v1.4.0
     publisher: GitHub
-    date: 2025-12-27
+    date: 2026-12-01
   - title: 日本政府、2035年までに耐量子計算機暗号（PQC）に移行する方針　重要インフラ・民間事業者にも波及か：内閣官房国家サイバー統括室の中間とりまとめ (Japanese government plans to move to post-quantum cryptography by 2035)
     url: https://atmarkit.itmedia.co.jp/ait/articles/2512/08/news045.html
     publisher: ＠IT
@@ -112,4 +112,4 @@ In mainland China, the Commercial Cryptography Standards Research Institute open
 
 The cryptographer's advice for readers who are not cryptography engineers is, "as usual, make sure you can update things." Keeping your browser, operating system, Signal and Tor Browser up to date means later connections will use these protections. There is no need to replace the tools you use because of this news.
 
-If you use age (an open-source file encryption tool) for files you keep long term, you can update to version 1.3.0 and generate a post-quantum recipient key with `age-keygen -pq`. Old files get the same protection only once they are re-encrypted to the new key, and if you do not use age you can skip this step.
+If you use age (an open-source file encryption tool) for files you keep long term, you can update to version 1.4.0, where `age-keygen` generates a post-quantum recipient key by default. Old files get the same protection only once they are re-encrypted to the new key, and if you do not use age you can skip this step.

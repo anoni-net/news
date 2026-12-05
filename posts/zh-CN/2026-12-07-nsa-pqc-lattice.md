@@ -51,10 +51,10 @@ sources:
     url: https://blog.google/security/keeping-https-connections-safe-in-chrome/
     publisher: Google
     date: 2026-12-03
-  - title: "age v1.3.0: post-quantum (and more)!"
-    url: https://github.com/FiloSottile/age/releases/tag/v1.3.0
+  - title: "age v1.4.0: post-quantum by default"
+    url: https://github.com/FiloSottile/age/releases/tag/v1.4.0
     publisher: GitHub
-    date: 2025-12-27
+    date: 2026-12-01
   - title: 为应对量子计算威胁，我国征集新一代商用密码算法
     url: https://www.ithome.com/0/829/621.htm
     publisher: IT之家
@@ -118,4 +118,4 @@ Tor 网络本身的中继节点（relay，转发 Tor 流量的服务器）在 TL
 
 前面提到的密码学家给普通读者的建议是确保手边的东西都能更新。普通用户保持浏览器、操作系统、Signal 与 Tor Browser 更新，之后的连接就会用上这些保护。不必因为这波新闻换掉手边的工具。
 
-用 age（开源的文件加密工具）保存长期文件的人，可以更新到 1.3.0 版、用 `age-keygen -pq` 生成后量子的接收者密钥。旧文件用新密钥重新加密才有同样的保护，没在用 age 的人可以略过这一步。
+用 age（开源的文件加密工具）保存长期文件的人，可以更新到 1.4.0 版，`age-keygen` 默认会生成后量子的接收者密钥。旧文件用新密钥重新加密才有同样的保护，没在用 age 的人可以略过这一步。
