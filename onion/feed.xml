@@ -6,7 +6,91 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 00:05:00 +0800</lastBuildDate>
+<item>
+<title>台灣電商與發票服務商的資安事件與帶真實訂單資料的假訂單詐騙</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/tw-ecommerce-vendors/</link>
+<guid isPermaLink="false">anoni-news:2026/12/tw-ecommerce-vendors</guid>
+<pubDate>Sun, 06 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>10 月到 11 月下旬，台灣多家電商開店平台、訂單管理與物流整合服務、電子發票服務商接連發生資安事件，同一段時間也出現冒用品牌名義、寫著真實姓名與訂單資料的詐騙信。曾在台灣品牌官網購物的人收到訂單異常的通知時，可以從官方 App 或自行輸入的網址查訂單，再撥 165 查證。</description>
+<content:encoded>&lt;p&gt;整理 9 篇原文，來自 iThome、內政部警政署刑事警察局、聯合報 等 4 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;收到的訂單通知寫對了姓名、電話與訂購的商品，信仍然可能是假的。10 月到 11 月下旬，台灣多家電商開店平台、替品牌處理訂單與出貨的物流整合服務與電子發票服務商接連發生資安事件。使用這些服務的品牌陸續通知會員個資可能外洩，冒用品牌名義、帶著真實訂單資料的詐騙信也在同一段時間出現。沒有向台灣品牌網購、也沒有向這些商家索取電子發票的讀者，與這一波的關係較小。&lt;/p&gt;
+&lt;p&gt;網路開店平台 BVShop 偵測到異常存取的隔天，就有商家反映顧客收到冒用訂單資料的詐騙信，比 BVShop 開始通知商家早了一天。依 iThome 轉述，BVShop 在 11 月 17 日發布公告時開始陸續通知商家。替商家開立電子發票的服務商 PayNow 的事件裡，使用它的一事製菓從 11 月 22 日起發現冒名詐騙訊息。一事製菓隔天向開店平台反映後，查出源頭是 PayNow。&lt;/p&gt;
+&lt;p&gt;公布外洩欄位的幾家都寫了不含信用卡號，但姓名、電話、地址與訂購內容已經足以寫出一封像真的訂單通知。一家服務商同時替上百家商家處理資料，發生事件時這些商家的顧客都可能受影響。依 PayNow 向 iThome 說明的初步調查，約 500 家商家受影響，外洩的有買受人的姓名、地址、手機號碼與發票明細。91APP 的事件在 iThome 11 月 6 日的週報裡已寫到波及上千家品牌。&lt;/p&gt;
+&lt;p&gt;冒名的來信或來電會說訂單異常、重複扣款或要退款，再要求操作 ATM 或網路銀行，這是 PayNow 針對此次事件提醒消費者留意的詐騙話術。刑事局 10 月整理第三季冒名業者的案件時，把冒用業者客服的手法稱為「假消費異常」，話術還包括誤設分期付款或連續扣款。歹徒接著假冒銀行人員，要求網路銀行匯款或購買遊戲點數來解除設定。行政院打擊詐欺指揮中心也提醒，對方能說出身分證字號或住址時不要驚慌，掛斷電話後撥 165 求證。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;提供電商訂單管理與物流整合的立富康遭盜用一組內部管理帳號密碼。依 iThome 轉述，攻擊者用這組有效的帳密登入，讓相關操作「看似正常行為」。91APP 與 PayNow 外流的則是金鑰（系統之間用來證明身分、取得資料的一串密碼），前者是攻擊者經第三方工具沒有修補的漏洞進入內部網路後取得，後者出自遭入侵的發票主機。&lt;/p&gt;
+&lt;p&gt;要確認自己有沒有受影響，需留意購物品牌的公告，行政院也函請各部會督促企業通知當事人、在官網首頁或 App 張貼公告。立富康回覆 iThome 時表示，基於契約與保密義務不會代替合作品牌公布受影響的名單。立富康也說明正在導入出貨後的個資去識別，也就是在商品寄出後，把訂單裡的個資處理成認不出本人的形式。&lt;/p&gt;
+&lt;p&gt;替每家商店用不同的電子郵件別名，之後的假訂單信寄到哪一個別名，就能看出外洩來自哪一家。SimpleLogin 與 addy.io 都是提供這類轉寄地址的服務，原始碼公開在 GitHub 上。別名只對設定之後的訂單有用，已經外洩的電子郵件不會因此改變，手機號碼與住址也一樣留在訂單裡。&lt;/p&gt;
+&lt;p&gt;曾在台灣品牌官網購物或向這些商家索取電子發票的人，之後收到訂單異常的通知時，第一步是從品牌的官方 App 或自行輸入的網址登入查訂單。打擊詐欺指揮中心建議留意品牌官網首頁與 App 的公告。使用 BVShop 的幾個商家也提醒，不點信裡的不明連結、不加入陌生的 LINE 帳號，也不提供驗證碼與付款資訊。有疑慮時撥 165 查證，可以在照對方指示匯款或操作 ATM 之前先確認，已經外洩的姓名、電話與住址則無法收回。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（9 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180833&#34;&gt;香帥蛋糕、一事製菓揭露資安事件，電子發票服務商PayNow對外API遭異常存取，波及500商家&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;2026 年 11 月 26 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180724&#34;&gt;電商開店平臺BVShop揭露遭異常自動化存取，已通知多個品牌與主管機關&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;2026 年 11 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/179923&#34;&gt;91APP遭駭事件查出ARTEX攻擊痕跡，顯示不只日韓，臺灣也出現相關攻擊案例&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-23&#34;&gt;2026 年 10 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180755&#34;&gt;電商資訊服務業者再傳資安事件，立富康內部管理帳密遭盜用&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;2026 年 11 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180291&#34;&gt;【資安週報】1102～1106，電商服務供應鏈資安風波多家同時延燒、永豐銀行異常轉帳確認為資安事件&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-06&#34;&gt;2026 年 11 月 6 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ey.gov.tw/File/9EDBBCB7A596C225&#34;&gt;115 年第三季遭冒名之高風險業者排名 請消費者慎防詐騙&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;內政部警政署刑事警察局&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://udn.com/news/story/6656/9886069&#34;&gt;逾800萬個資外流 政院令部會督促企業、機構通知受害人&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;聯合報&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-18&#34;&gt;2026 年 11 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/simple-login/app&#34;&gt;simple-login/app&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/anonaddy/anonaddy&#34;&gt;anonaddy/anonaddy&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>伴侶與家人之間的數位暴力與手機內建的檢查</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/tech-abuse/</link>
@@ -1591,65 +1675,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-19&#34;&gt;2025 年 12 月 19 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>用大型語言模型搜尋審查規避策略的 CircumVolve 研究</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/11/circumvolve/</link>
-<guid isPermaLink="false">anoni-news:2026/11/circumvolve</guid>
-<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>研究者讓大型語言模型反覆改寫規避程式，在中國、伊朗、巴基斯坦、哈薩克的網路找到 47 個繞過審查設備的策略，同一個策略不一定在每個國家都有效。策略要經過工具開發者整合才會到使用者手上，一般讀者不需要做任何設定。</description>
-<content:encoded>&lt;p&gt;整理 5 篇原文，來自 GFW Report、GitHub&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;審查方換了新的封鎖方式之後，繞過的方法多半要靠研究者人工找出來。研究者要分析封鎖事件、猜測觸發的條件、手寫規避方式再實際測試，論文寫到這個循環往往要數週到數月。GFW Report 網站 11 月 16 日公開一篇資安研討會 ACM CCS 2026 的論文 CircumVolve，研究者讓大型語言模型（LLM）反覆改寫規避程式，在模擬環境與中國、伊朗、巴基斯坦、哈薩克的網路實際測試。論文把它定位成給規避研究者與工具開發者的發現工具，一般讀者不需要做任何設定。&lt;/p&gt;
-&lt;p&gt;規避策略指改動封包或協定的寫法，讓審查設備無法比對出連線要去被封鎖的網站，伺服器仍能正常回應。研究者把每個策略寫成可執行的 Python 程式，交給 LLM 反覆產生變體，再留下測試表現好的版本繼續修改。整套流程沿用開源的程式演化框架 OpenEvolve，LLM 每一回合依分數、轉成文字的封包與錯誤訊息提出修改。策略要同時躲過審查、從目的伺服器取得正確回應才會得到高分，避免 LLM 用刪掉被封鎖網域這類方式取巧。&lt;/p&gt;
-&lt;p&gt;既有的自動化工具也能搜尋規避策略，例如 2019 年發表的 Geneva。依論文的描述，這類工具用固定的規則組合封包操作，改不了 TLS（HTTPS 使用的加密協定）與 QUIC（新一代的網頁傳輸協定）這類加密協定裡的內容。LLM 寫出的是一般的 Python 程式，可以在程式裡處理加密，改動加密協定的內容。&lt;/p&gt;
-&lt;p&gt;在真實的網路上，研究者只能知道繞過成功或失敗。模擬環境改用開源的審查模擬軟體 OpenGFW 扮演審查設備，研究者可以追查策略為什麼有效。策略也送到受審查地區、研究者自己控制的資料中心 VPS（租用的虛擬主機）實測，測試涵蓋 DNS（把網域名稱轉成 IP 位址的查詢）、TCP/IP、HTTP、TLS 與 QUIC 五種協定。每種協定依各國實際的封鎖方式，在其中兩到三國測試，伊朗的實驗都在 2026 年 2 月 28 日全國斷網之前完成。&lt;/p&gt;
-&lt;p&gt;研究者用 CircumVolve 在五種協定共找到 47 個不同的策略，其中 27 個就作者所知沒有出現在先前的研究。每個國家受測的每種協定都至少找到一種繞過方式，同一個策略則不一定在每個國家都有效。依論文，有找到繞過方式的執行在第一次繞過之前，LLM API 的費用中位數不到 1 美元。論文自述的限制包括全部實驗只用 GPT-5.1 一個模型，QUIC 與 TLS 也只改寫連線的第一個封包。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;論文在倫理段提出的看法是，審查方要正確解析所有協定，規避的一方只要找到一個被忽略的邊角情況就可能繞過。研究者用 CircumVolve 把尋找邊角情況的大量嘗試交給 LLM，LLM 可以依審查設備的反應調整下一輪的修改。論文認為部分 DNS 策略單靠隨機變化輸入的模糊測試（fuzzing）可能很難找到。&lt;/p&gt;
-&lt;p&gt;系統要靠熟悉審查的研究者定義評估標準、設計提示，論文把自動部署列為未來的工作。想自行執行的研究者要準備自己的 VPS 與 LLM API 金鑰，論文也提醒測試會從測試點送出畸形的封包，測試活動本身可能被審查方辨識出來。&lt;/p&gt;
-&lt;p&gt;論文寫到已公開程式碼、提示與成功的策略。到 11 月 22 日，CircumVolve 程式碼庫的根目錄沒有授權檔，只有內含的 &lt;code&gt;openevolve/&lt;/code&gt; 目錄採 Apache-2.0。別的專案要直接沿用其餘的程式碼，條件並不明確。&lt;/p&gt;
-&lt;p&gt;另一個研究團隊 11 月 18 日在 GitHub 的 net4people 討論區介紹的 obfsgen 同樣用上生成式模型，改的是加密通道流量的封包大小與時序，讓它接近一般的流量。obfsgen 採 MIT 授權，README 寫明還不能用在正式環境。&lt;/p&gt;
-&lt;p&gt;論文的倫理段寫到，公開可能讓審查方在規避工具採用之前，先找出並修補這些策略。作者發表的理由是資源充足的審查方本來就能自行找出這些手法，而且依論文引用的先前研究，審查方把新技術放進正式系統會延遲一段時間（例如數個月）。從論文提到的低成本、程式碼與提示都已公開來看，我們判斷審查方用同樣的方法測試自家設備並不困難。&lt;/p&gt;
-&lt;p&gt;依論文的說明，研究者找出策略之後要由工具開發者整合進實際的規避工具，使用者在工具更新後才會用上。在那之前，正在使用規避工具的讀者不需要做任何設定。研究針對的是依規則比對標準協定的審查設備，沒有測試完全加密、整條連線看起來像隨機資料的協定，也沒有測試專有協定。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（5 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://gfw.report/publications/ccs26/en/&#34;&gt;CircumVolve: Automated Discovery of Censorship Evasion Strategies Using Large Language Models&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GFW Report&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-16&#34;&gt;2026 年 11 月 16 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/alizohaib/ccs26-circumvolve&#34;&gt;alizohaib/ccs26-circumvolve&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/Kkevsterrr/geneva&#34;&gt;Kkevsterrr/geneva&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/net4people/bbs/issues/684&#34;&gt;obfsgen: a generative approach towards tunnel obfuscation&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-18&#34;&gt;2026 年 11 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/goose-lab-cuhk/obfsgen&#34;&gt;goose-lab-cuhk/obfsgen&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

@@ -6,7 +6,104 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Sun, 06 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Sun, 06 Dec 2026 00:05:00 +0800</lastBuildDate>
+<item>
+<title>Security incidents at Taiwanese e-commerce and e-invoicing providers, and fake order scams carrying real order data</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/tw-ecommerce-vendors/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/tw-ecommerce-vendors</guid>
+<pubDate>Sun, 06 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>From October to late November, several Taiwanese online store platforms, order management and logistics integration services, and e-invoicing providers were hit by security incidents one after another, and over the same period scam emails appeared that impersonated brands and carried people&#39;s real names and order data. People who have shopped on Taiwanese brands&#39; official websites and receive a notice about a problem with an order can check the order through the official app or a web address they type themselves, and then call 165 to verify.</description>
+<content:encoded>&lt;p&gt;Based on 11 sources, including iThome, 內政部警政署刑事警察局, 聯合報&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;An order notice can show your real name, phone number and purchases and still be fake. From October to late November, several Taiwanese online store platforms, logistics integration services that handle orders and shipping for brands, and providers that issue e-invoices were hit by security incidents one after another. Brands using these services have been telling members that their personal data may have leaked, and over the same period scam emails appeared that impersonated the brands and carried real order data. Readers who have not bought online from Taiwanese brands, and have not requested e-invoices from these merchants, are less affected by this wave.&lt;/p&gt;
+&lt;p&gt;Merchants on the online store platform BVShop reported that customers had received scam emails using their order data the day after BVShop detected abnormal access, a day before BVShop began notifying merchants. According to iThome, BVShop began notifying merchants in stages when it published its announcement on 17 November. In the incident at PayNow, a provider that issues e-invoices on merchants&#39; behalf, the brand 一事製菓, one of its users, found impersonation scam messages from 22 November onward. After the brand raised them with its store platform the next day, the source was traced to PayNow.&lt;/p&gt;
+&lt;p&gt;Every company that published the leaked fields said credit card numbers were not among them, but names, phone numbers, addresses and order contents are already enough to write an order notification that looks real. A single provider handles data for hundreds of merchants at once, so when it is breached, the customers of all those merchants can be affected. According to PayNow&#39;s preliminary investigation as explained to iThome, about 500 merchants were affected, and the leaked data includes buyers&#39; names, addresses, mobile phone numbers and invoice details. iThome&#39;s weekly roundup of 6 November had already reported that the 91APP incident affected more than a thousand brands.&lt;/p&gt;
+&lt;p&gt;In these messages and calls, scammers claim that an order has a problem, a payment was taken twice or a refund is due, and then ask the recipient to use an ATM or online banking; these are the scam lines PayNow warned consumers to watch for in connection with this incident. When Taiwan&#39;s Criminal Investigation Bureau (CIB) compiled third-quarter cases of impersonated businesses in October, it called the tactic of posing as a company&#39;s customer service a &#34;fake purchase anomaly&#34; (假消費異常) scam, with lines that also include an instalment plan or recurring charge supposedly set up by mistake. The scammers then pose as bank staff and ask victims to transfer money through online banking or buy game points to cancel the setting. The Executive Yuan&#39;s (Taiwan&#39;s cabinet) Anti-Fraud Command Center has also advised people not to panic when a caller can recite their national ID number or address, and to hang up and call the 165 anti-fraud hotline to check.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;LifeCOM (立富康), which provides order management and logistics integration for online shops, had a set of internal admin credentials stolen. According to iThome&#39;s account of the company&#39;s statement, the attacker logged in with these valid credentials, so the related activity looked like normal behaviour. What leaked at 91APP and PayNow were keys (strings of characters that systems use to prove who they are to each other and to retrieve data). At 91APP the attacker obtained them after entering the internal network through an unpatched vulnerability in a third-party tool, and at PayNow they came from a compromised invoicing server.&lt;/p&gt;
+&lt;p&gt;To find out whether you are affected, you need to watch for notices from the brands you have bought from, and the Executive Yuan has asked ministries to press companies to notify the people concerned and post notices on the home page of their official website or in their app. LifeCOM told iThome that, because of its contracts and confidentiality obligations, it will not publish the list of affected brands on their behalf. The company also said it is introducing de-identification of personal data after shipment, meaning that once the goods are sent out, the personal data in the order is processed into a form that no longer identifies the person.&lt;/p&gt;
+&lt;p&gt;Japan and Singapore both set out in law how a provider tells the businesses whose data it handles about a breach. Under Article 26 of Japan&#39;s Act on the Protection of Personal Information, as in force on 9 October 2026, a contractor that notifies the entrusting business as the Personal Information Protection Commission&#39;s rules require does not have to report the breach to the commission or notify the people affected. Under section 26C of Singapore&#39;s Personal Data Protection Act 2012, a data intermediary must notify the organisation it works for without undue delay, and that organisation then assesses whether the breach must be reported to the regulator.&lt;/p&gt;
+&lt;p&gt;Using a different email alias for each shop means that when a fake order email later arrives at one alias, you can tell which shop the leak came from. SimpleLogin and addy.io both provide such forwarding addresses, and their source code is public on GitHub. An alias only helps with orders placed after you set it up: an email address that has already leaked does not change, and the mobile number and home address also stay in the order.&lt;/p&gt;
+&lt;p&gt;People who have shopped on Taiwanese brands&#39; official websites, or requested e-invoices from these merchants, can start by logging in through the brand&#39;s official app or a web address they type themselves to check the order whenever a notice about an order problem arrives. The Anti-Fraud Command Center advises watching for notices on brands&#39; official home pages and apps. Several merchants that use BVShop have also reminded customers not to click unknown links in messages, not to add unfamiliar accounts on the messaging app LINE, and not to give out verification codes or payment details. If in doubt, calling 165 lets you check before transferring money or using an ATM as the other party instructs, though names, phone numbers and addresses that have already leaked cannot be taken back.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (11)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180833&#34;&gt;香帥蛋糕、一事製菓揭露資安事件，電子發票服務商PayNow對外API遭異常存取，波及500商家&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;26 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180724&#34;&gt;電商開店平臺BVShop揭露遭異常自動化存取，已通知多個品牌與主管機關&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/179923&#34;&gt;91APP遭駭事件查出ARTEX攻擊痕跡，顯示不只日韓，臺灣也出現相關攻擊案例&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-23&#34;&gt;23 October 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180755&#34;&gt;電商資訊服務業者再傳資安事件，立富康內部管理帳密遭盜用&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;24 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180291&#34;&gt;【資安週報】1102～1106，電商服務供應鏈資安風波多家同時延燒、永豐銀行異常轉帳確認為資安事件&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-06&#34;&gt;6 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ey.gov.tw/File/9EDBBCB7A596C225&#34;&gt;115 年第三季遭冒名之高風險業者排名 請消費者慎防詐騙&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;內政部警政署刑事警察局&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://udn.com/news/story/6656/9886069&#34;&gt;逾800萬個資外流 政院令部會督促企業、機構通知受害人&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;聯合報&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-18&#34;&gt;18 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/simple-login/app&#34;&gt;simple-login/app&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/anonaddy/anonaddy&#34;&gt;anonaddy/anonaddy&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://laws.e-gov.go.jp/law/415AC0000000057&#34;&gt;個人情報の保護に関する法律&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;e-Gov法令検索&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P16A-&#34;&gt;Personal Data Protection Act 2012, Part 6A&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Singapore Statutes Online&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Digital abuse by partners and family members, and the checks built into phones</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/tech-abuse/</link>
@@ -1911,66 +2008,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ppc.go.jp/personalinfo/legal/r8kaiseihogohou/&#34;&gt;令和８年 改正個人情報保護法について&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;個人情報保護委員会&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>CircumVolve, a study using large language models to search for censorship evasion strategies</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/11/circumvolve/</link>
-<guid isPermaLink="false">anoni-news:en/2026/11/circumvolve</guid>
-<pubDate>Fri, 27 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Researchers had a large language model repeatedly rewrite circumvention programs and, testing on networks in China, Iran, Pakistan and Kazakhstan, found 47 strategies that get past censorship equipment, though a strategy that works in one country does not necessarily work in another. The strategies reach users only after tool developers build them into their tools, and ordinary readers do not need to change any settings.</description>
-<content:encoded>&lt;p&gt;Based on 5 sources from GFW Report, GitHub&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;When a censor switches to a new way of blocking, the ways around it are still mostly found by researchers working by hand. They analyse blocking incidents, guess at what triggers them, hand-craft an evasion and test it, a cycle that, according to the paper, often takes weeks or months. On 16 November the GFW Report website published CircumVolve, a paper for the ACM CCS 2026 security conference, in which researchers had a large language model (LLM) repeatedly rewrite circumvention programs and tested the results in a simulated environment and on networks in China, Iran, Pakistan and Kazakhstan. According to the paper, it is meant as a discovery tool for circumvention researchers and tool developers, and ordinary readers do not need to change any settings.&lt;/p&gt;
-&lt;p&gt;A circumvention strategy is a change to the way packets or a protocol are written, so that censorship equipment cannot match a connection to a blocked site while the server still responds normally. The researchers write each strategy as an executable Python program, have the LLM produce variants over and over, and keep the versions that test well for further rounds of changes. The process is built on OpenEvolve, an open-source framework for evolving programs, and in each round the LLM proposes changes based on the score, the packets decoded into text, and any error messages. A strategy scores highly only if it both evades the censor and gets a correct response from the destination server, which stops the LLM from taking shortcuts such as deleting the blocked domain.&lt;/p&gt;
-&lt;p&gt;Existing automated tools can also search for circumvention strategies, for example Geneva, published in 2019. As the paper describes them, these tools combine packet operations according to fixed rules and cannot change what is inside encrypted protocols such as TLS (the encryption protocol HTTPS uses) and QUIC (a newer transport protocol for the web). The LLM writes ordinary Python code, which can handle the encryption within the program and so change the contents of encrypted protocols.&lt;/p&gt;
-&lt;p&gt;On a real network, researchers only learn whether a bypass succeeded or failed. The simulated environment uses OpenGFW, open-source software that simulates a censor, in place of real censorship equipment, so the researchers can trace why a strategy works. Strategies were also tested on datacenter VPSs (rented virtual servers) under the researchers&#39; own control in censored regions, across five protocols: DNS (the lookup that turns domain names into IP addresses), TCP/IP, HTTP, TLS and QUIC. Each protocol was tested in two or three of the countries, chosen by how each country actually blocks it, and all experiments in Iran were completed before the nationwide internet shutdown there on 28 February 2026.&lt;/p&gt;
-&lt;p&gt;The researchers used CircumVolve to find 47 distinct strategies across the five protocols, 27 of which are, to the authors&#39; knowledge, not documented in earlier work. At least one bypass was found for every protocol tested in every country, but a strategy does not necessarily work everywhere, and the authors &#34;did not expect any strategy to work universally&#34;. In runs that did find a bypass, the median LLM API cost before the first successful evasion was less than US$1. The limitations the authors acknowledge include using a single model, GPT-5.1, for all experiments, and rewriting only the first packet of a connection for QUIC and TLS.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;In the ethics section, the authors argue that &#34;censors must perfectly parse all protocols while evaders need only one overlooked edge case.&#34; With CircumVolve, the researchers hand the large number of attempts needed to find such edge cases to an LLM, which can adjust the next round of changes to how the censorship equipment responded. The authors suggest that some of the DNS strategies could be difficult to discover through fuzzing (testing with randomly varied inputs) alone.&lt;/p&gt;
-&lt;p&gt;The system relies on researchers who know censorship well to define the evaluation criteria and design the prompts, and automated deployment is listed in the paper as future work. Researchers who want to run it themselves have to supply their own VPS and LLM API keys. The authors also warn that testing sends malformed packets from the vantage point, so the testing activity itself may be recognised by the censor.&lt;/p&gt;
-&lt;p&gt;The authors have released the code, prompts and successful strategies, but as of 22 November the root of the CircumVolve repository had no license file, and only the bundled &lt;code&gt;openevolve/&lt;/code&gt; directory is under Apache-2.0. The terms for other projects that want to reuse the rest of the code directly are unclear.&lt;/p&gt;
-&lt;p&gt;On 18 November another research team introduced obfsgen on net4people, a discussion forum hosted on GitHub. obfsgen also uses a generative model, in this case to reshape the packet sizes and timing of encrypted tunnel traffic so that it resembles ordinary traffic. It is released under the MIT license, and it is marked in its README as not yet ready for production use.&lt;/p&gt;
-&lt;p&gt;In the ethics section the authors acknowledge that publication &#34;may help censors identify and mitigate discovered strategies before circumvention tools deploy them.&#34; They publish anyway because &#34;well-resourced censors can independently identify these techniques&#34;, and because, according to earlier research the paper cites, censors take some time (for example several months) to bring new techniques into their production systems. Given the low cost the paper reports and the release of the code and prompts, our reading is that a censor could test its own equipment the same way without much difficulty.&lt;/p&gt;
-&lt;p&gt;China, Pakistan and Kazakhstan all block QUIC connections by SNI (the name of the site being requested, carried in the first message of a TLS or QUIC connection), though not all in the same way. China began decrypting and inspecting the SNI of QUIC connections at scale in April 2024, and there the offending packet is allowed through while the packets that follow are dropped, according to the paper. Kazakhstan and Pakistan are, in the paper&#39;s words, &#34;both consumers of China&#39;s censorship equipment exports&#34;. In both countries the equipment sits in the path of traffic, drops the offending packet and keeps blocking the connection afterwards.&lt;/p&gt;
-&lt;p&gt;According to the paper, researchers uncover evasion techniques &#34;that developers subsequently deploy in the wild&#34;, so users get the new strategies only after their circumvention tools are updated. Until then, readers who use circumvention tools do not need to change any settings. The study targets censorship equipment that matches standard protocols against rules, and it did not test fully encrypted protocols, where the whole connection looks like random data, or proprietary protocols.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (5)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://gfw.report/publications/ccs26/en/&#34;&gt;CircumVolve: Automated Discovery of Censorship Evasion Strategies Using Large Language Models&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GFW Report&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-16&#34;&gt;16 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/alizohaib/ccs26-circumvolve&#34;&gt;alizohaib/ccs26-circumvolve&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/Kkevsterrr/geneva&#34;&gt;Kkevsterrr/geneva&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/net4people/bbs/issues/684&#34;&gt;obfsgen: a generative approach towards tunnel obfuscation&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-18&#34;&gt;18 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/goose-lab-cuhk/obfsgen&#34;&gt;goose-lab-cuhk/obfsgen&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
