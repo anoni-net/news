@@ -6,7 +6,167 @@
 <atom:link href="https://anoni.net/news/zh-cn/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从科技与开源的角度，导读国际隐私、匿名网络与网络审查的新闻，每篇附上原文与导读观点。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sun, 06 Dec 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 07 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>AI 找到的格密码攻击与 NSA 加速后量子转换的要求</title>
+<link>https://anoni.net/news/zh-cn/2026/12/nsa-pqc-lattice/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/12/nsa-pqc-lattice</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>Anthropic 公开 AI 模型找到的格密码攻击，NSA 要求国家安全系统加速转换到后量子密码，各种加密都不安全的传言跟着出现。Anthropic 与 OpenAI 的联合声明写明 NSA 提到的发现是两家公司的研究人员另外找到的，与论文无关。到 12 月 5 日，公开资料里没有任何在用的加密被实际破解的记录，普通用户可以先保持浏览器、Signal 与 Tor Browser 更新。</description>
+<content:encoded>&lt;p&gt;整理 18 篇原文，来自 Anthropic、CIRG、Cloudflare 等 14 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;11 月 30 日 Anthropic 公开四篇格密码（lattice cryptography）的数学论文，两天后美国国家安全局（NSA）要求国家安全系统加速转换到后量子密码。CNBC 在报道里把两件事写在一起，用“crack”（破解）形容模型找到的方法，各种加密都不安全的传言跟着出现。根据 12 月 5 日 Anthropic 与 OpenAI 的联合声明，NSA 提到的发现是两家的研究人员另外找到的弱点，与这几篇论文无关。到 12 月 5 日，公开资料里仍没有任何在用的加密被实际破解的记录。&lt;/p&gt;
+&lt;p&gt;普通用户要留意今天的加密连接被录下、日后才被解密的风险。手边的 Signal 与浏览器多半已经用上对应的保护。&lt;/p&gt;
+&lt;p&gt;后量子密码是设计来抵抗未来量子计算机的加密，格密码是其中主要的一类，美国国家标准与技术研究院（NIST）的后量子标准 ML-KEM 与 ML-DSA 都以它为基础。依 Anthropic 公开的说明，四篇论文的结果由内部一个研究用的 Claude 模型找到。&lt;/p&gt;
+&lt;p&gt;Anthropic 事先把结果交给审查密码学事件的团体 CIRG（Cryptography Incident Review Group）的几位成员。在 CIRG 的评估里，Anthropic 最主要的结果是一个攻击部分格问题的量子算法，执行它需要大规模的量子计算机。套用到两项标准时，它需要的计算量远多于既有的最佳攻击，而既有的攻击本来就远远无法实际执行。CIRG 也预期新攻击会再被改进。&lt;/p&gt;
+&lt;p&gt;Cloudflare 在 12 月 1 日的文章里估算，新算法需要至少数十亿个经过纠错、能稳定运算的逻辑量子比特，而当时的量子计算机只有约数千个量子比特。Cloudflare 的结论是 Anthropic 的研究纯属理论，不影响已经部署的加密系统。&lt;/p&gt;
+&lt;p&gt;NSA 在 12 月 2 日要求国家安全系统的拥有者、运营者与供应商立即加速转换，Bitsight 整理了这份要求的内容。同一天 NSA 也发布新闻稿，并与另外两个联邦机关发表联合声明。根据 Tailscale 与 Cloudflare 的引述，AI 实验室私下披露了会影响部分现行加密的发现，官方目前的评估是不构成立即而广泛的威胁。&lt;/p&gt;
+&lt;p&gt;Anthropic 与 OpenAI 的联合声明里写，两家的研究人员测试未发布的模型时，各自发现部分保护互联网的密码学有弱点。弱点在底层数学里一直存在，不影响 NIST 的后量子标准，对公众也不是立即的威胁。两家不公开方法与发现的确切时间，并把自己系统的转换从数年后提前到 2027 年上半年，关键系统更早完成。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
+&lt;p&gt;一位密码学家与信息安全公司 Bitsight 都从 NSA 要求盘点的算法清单推测受影响的范围。清单要检查的椭圆曲线不含 P-384、P-521，另外加上 EdDSA，浏览器与 SSH 常用的 P-256、X25519 都落在这个范围。密码学家在一篇注明匆忙写成的文章里推论，X25519 等 256 位的椭圆曲线很可能已被破解，或比原本认为的弱得多。&lt;/p&gt;
+&lt;p&gt;他的依据是 NSA 在过渡期仍允许 P-384 与 RSA，被要求离开的只有 256 位的曲线。发现又是由 AI 公司披露，他因此判断这是经典计算机（普通的计算机，相对于量子计算机）的攻击。Bitsight 对同一份清单的读法不同，认为那是盘点用的检查表，不代表清单上的算法已被破解。Anthropic 与 OpenAI 的联合声明也没有指名算法，密码学家与 Bitsight 的读法都还是推论。&lt;/p&gt;
+&lt;p&gt;普通用户这端能处理“现在收集、未来解密”（harvest now, decrypt later）的风险，也就是有人今天录下加密的连接，等找到方法再解开。浏览器采用的 X25519MLKEM768 是混合密钥交换，同时用经典的 X25519 与格密码的 ML-KEM 生成密钥。依 Bitsight 的说明，混合的做法只要其中一种算法仍然安全，连接就仍然安全。&lt;/p&gt;
+&lt;p&gt;密码学家担心 X25519 那一半，根据 Anthropic 与 OpenAI 的联合声明，另一半的 ML-KEM 不受这些发现影响。Signal 的 PQXDH 同样并用 X25519 与后量子算法。依 Bitsight 与 Signal 的说明，用上混合密钥交换的连接要两半都被破解，录下的内容才会被解开。&lt;/p&gt;
+&lt;p&gt;混合密钥交换保护连接内容不被读取。网站证书与签名等身份验证多半还没换成后量子算法，密码学家也建议身份验证提早转换。&lt;/p&gt;
+&lt;p&gt;2027 年 3 月 15 日后，网站没换证书，Chrome 用户会看到整页的警告。Chrome 在 12 月 3 日公告，届时不再信任使用 P-256 密钥的证书颁发机构。&lt;/p&gt;
+&lt;p&gt;Chrome 与 Edge 从 131 版、桌面版 Firefox 从 132 版、Safari 从 26 版、Tor Browser 从 15.0 版起，都默认使用 X25519MLKEM768。浏览器要连到也支持的网站才会用上。新版的 Signal 支持新协议，保持 Signal 更新就会用上。&lt;/p&gt;
+&lt;p&gt;Tor 网络本身的中继节点（relay，转发 Tor 流量的服务器）在 TLS 连接上也支持同一种混合密钥交换，依 Tor 开发者在论坛的说明，2026 年 6 月约有四成五支持。Tor Browser 连进 Tor 网络的这一段也已支持，连到的入口中继节点支持时才会用上。论坛文章把它描述为 Tor 协议最外层的加密，依这个描述推论，负责匿名的各层加密当时仍用传统的密钥交换。&lt;/p&gt;
+&lt;p&gt;中国大陆的商用密码标准研究院在 2025 年 2 月 5 日发布公告，IT之家报道了公告的内容。为应对量子计算的威胁，研究院当时宣布将面向全球陆续征集新一代公钥密码算法、密码杂凑算法与分组密码算法，再评估遴选优胜算法并开展标准化工作。&lt;/p&gt;
+&lt;p&gt;香港金融管理局（金管局）在 2026 年 7 月 27 日公布银行业的量子准备度指数，首次评分是满分 10 分里的 2.3 分，受访的银行约有一半还没有正式的后量子规划。金管局的目标是 2030 年让整体准备度达到 10 分，11 月 2 日又与香港科技大学推出协助银行规划转换的工具包。&lt;/p&gt;
+&lt;p&gt;新加坡金融管理局（MAS）在 2024 年 2 月通告金融机构，依 The Register 的报道，内容包括盘点使用中的加密方案、保持日后采用后量子密码的弹性。这些要求针对金融机构，个人用户的做法不变。&lt;/p&gt;
+&lt;p&gt;前面提到的密码学家给普通读者的建议是确保手边的东西都能更新。普通用户保持浏览器、操作系统、Signal 与 Tor Browser 更新，之后的连接就会用上这些保护。不必因为这波新闻换掉手边的工具。&lt;/p&gt;
+&lt;p&gt;用 age（开源的文件加密工具）保存长期文件的人，可以更新到 1.4.0 版，&lt;code&gt;age-keygen&lt;/code&gt; 默认会生成后量子的接收者密钥。旧文件用新密钥重新加密才有同样的保护。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（18 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/anthropics/formal-math/tree/main/lattices&#34;&gt;formal-math/lattices&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Anthropic&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://cirg.org/statements/1/&#34;&gt;Initial Assessment of Anthropic’s Findings on Lattice Cryptography&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;CIRG&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.cloudflare.com/pq-is-still-safe/&#34;&gt;Post-quantum cryptography is still safe&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Cloudflare&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;2026 年 12 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html&#34;&gt;NSA urges faster encryption upgrades as AI discovery raises security risks&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;CNBC&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.anthropic.com/news/joint-statement-cryptography&#34;&gt;Joint statement from Anthropic and OpenAI on recent advances in cryptography&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Anthropic&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-05&#34;&gt;2026 年 12 月 5 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/blog/pqc-key-exchange&#34;&gt;Post-quantum key exchange in Tailscale v1.106&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.bitsight.com/blog/what-the-nsa-post-quantum-pqc-advisory-means-for-security-teams&#34;&gt;The Post-Quantum Push: What the NSA Advisory Means, and What It Doesn&amp;#39;t&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Bitsight&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://words.filippo.io/nsa-advisory/&#34;&gt;What to Make of the NSA Advisory&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;words.filippo.io&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/&#34;&gt;PQC support&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Cloudflare&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://signal.org/blog/pqxdh/&#34;&gt;Quantum Resistance and the Signal Protocol&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Signal&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-09-19&#34;&gt;2023 年 9 月 19 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://signal.org/blog/spqr/&#34;&gt;Signal Protocol and Post-Quantum Ratchets&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Signal&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-10-02&#34;&gt;2025 年 10 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://forum.torproject.org/t/tor-relays-post-quantum-cryptography-in-tors-tls-layer-help-needed/21288&#34;&gt;[tor-relays] Post-Quantum Cryptography in Tor&amp;#39;s TLS Layer: Help needed!&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Tor Project Forum&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-02-27&#34;&gt;2026 年 2 月 27 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.google/security/keeping-https-connections-safe-in-chrome/&#34;&gt;Keeping HTTPS connections safe in Chrome&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/FiloSottile/age/releases/tag/v1.4.0&#34;&gt;age v1.4.0: post-quantum by default&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;2026 年 12 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com/0/829/621.htm&#34;&gt;为应对量子计算威胁，我国征集新一代商用密码算法&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;IT之家&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-02-09&#34;&gt;2025 年 2 月 9 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/07/20260727-3/&#34;&gt;HKMA launches quantum preparedness whitepaper and index to support banking sector’s readiness for quantum era&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;香港金融管理局&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-27&#34;&gt;2026 年 7 月 27 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-6/&#34;&gt;HKMA and HKUST launch PQC Toolkit to support banks’ quantum preparedness&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;香港金融管理局&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-02&#34;&gt;2026 年 11 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.theregister.com/2024/02/21/mas_warns_quantum_computing/&#34;&gt;Singapore&amp;#39;s monetary authority advises banks to get busy protecting against quantum decryption&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;The Register&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-02-21&#34;&gt;2024 年 2 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>台湾电商与发票服务商的网络安全事件与带真实订单数据的假订单诈骗</title>
 <link>https://anoni.net/news/zh-cn/2026/12/tw-ecommerce-vendors/</link>
@@ -1792,112 +1952,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.waizi.org.cn/doc/227732.html&#34;&gt;业余无线电台管理办法（工业和信息化部令第 67 号）&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;waizi.org.cn（转载）&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>韩国国会的生物数据法案与健康数据研究利用的争议</title>
-<link>https://anoni.net/news/zh-cn/2026/11/korea-health-data-bill/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/11/korea-health-data-bill</guid>
-<pubDate>Fri, 27 Nov 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>韩国国会到 11 月 22 日仍在审议的生物数据法案，让研究机构与研究者可以把假名处理后的部分基因与临床数据，不经本人同意用于 AI 生物技术研究。推动方的理由是研究者取得数据最长要等一年六个月，六个医疗、病友与社会福利团体则担心不经同意使用与整合审议，11 月 18 日发表声明要求废弃。保健福祉委员会同时在审议政府提出的另一部健康数据法案。</description>
-<content:encoded>&lt;p&gt;整理 11 篇原文，来自 국회입법예고、디지털정의네트워크、대한민국 정책브리핑 等 10 个出处&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;韩国国会的科学技术信息广播通信委员会（科技委）正在审议两部生物数据法案，保健福祉委员会也在审议保健福祉部提出的《数字健康照护法》政府版法案（保健福祉委员会审议的政府提案）。议员 2025 年 12 月提出的《生物数据利用与 AI 生物技术研发促进法案》（以下称生物数据法案），到 11 月 22 日还没有通过，仍在等待科技委的法案审查小组审查。法案若通过，研究机构与研究者可以把假名处理后的部分基因与临床数据用于 AI 生物技术研究，不必取得本人同意。&lt;/p&gt;
-&lt;p&gt;推动方的理由是取得数据太慢，韩国《电子新闻》报道推动立法的讨论会时写到，罕见病患者的数据用于研究最长要等一年六个月。六个医疗、病友与社会福利团体则担心不经同意使用与整合审议，11 月 18 日发表声明，要求废弃两部生物数据法案。&lt;/p&gt;
-&lt;p&gt;生物数据法案让科学技术信息通信部（科技部）部长可以建设国家生物数据整合系统，向国民健康保险公团等公共机关请求数据。提供前要先做假名处理，把姓名这类字段换成代号，跟完全认不出本人的匿名化不同。第 23 条列出可不经本人同意使用的范围，包括单独无法认出个人的部分基因信息，以及不特定个人或多数人的临床、环境等数据。总统令（行政命令）还可以再增加项目，容易结合其他信息认出本人的数据除外。&lt;/p&gt;
-&lt;p&gt;第 21 条设研究审议委员会整合审议，委员 20 人以内，由科技部部长任命或委托。委员中包含保健福祉部部长与个人信息保护委员会（PIPC，韩国的个人信息主管机关）委员长推荐的人。经它审议的事项，视为已受《生命伦理及安全法》规定的审议，也就是各机构的机构审查委员会（IRB）所做的研究伦理审查。第 21、23 条只在 2025 年 12 月提出的那一部，声明写到另一部已删去这些条文。&lt;/p&gt;
-&lt;p&gt;第 4 条规定，生物数据的利用与 AI 生物技术研发除了其他法律另有特别规定，都适用这部法律。依声明转述，PIPC 担心这部法律若优先于个人信息保护法适用，既有的保护体系会受损。&lt;/p&gt;
-&lt;p&gt;团体在声明里也批评政府版法案不经同意使用假名数据，但主张健康数据至少应在保健医疗的法律体系内讨论。韩国医疗媒体 Medigate 报道，保健福祉部与共同民主党的目标是让政府版法案在 2026 年底前通过。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;假名处理拿掉的是直接识别的字段，同一个人的记录仍然串在一起。研究需要这一点，重新识别的风险也来自这里。韩国 NoCut 新闻 10 月报道，保健福祉部的官员谈到生物数据法案时表示，很难说只靠假名处理就能消除所有识别风险。&lt;/p&gt;
-&lt;p&gt;《电子新闻》10 月 19 日的报道写到，保健福祉部对集中诊疗信息、与既有 IRB 及数据审议委员会（DRB，审核数据提供的委员会）功能重叠的问题持审慎立场。科技部则表示为了促进 AI 研究需要立法，会持续跟保健福祉部沟通。&lt;/p&gt;
-&lt;p&gt;生物数据法案第 23 条只规定使用范围，退出机制（opt-out，数据默认纳入、本人可以申请排除）的争论集中在政府版法案。大法院 2025 年 7 月判决，为科学研究、统计与公益记录保存所做的假名处理，本人不能要求停止。保健福祉部据此说明政府版法案沿用现行个人信息保护法的体系，罕见病等重新识别风险高的信息则另外要求同意。&lt;/p&gt;
-&lt;p&gt;11 月 2 日针对政府版法案的国会讨论会上，公共卫生领域的研究团体研究员主张保障退出，保健福祉部的科长则表示退出机制有必要研究。韩国医师协会的代表在《数字健康照护法》听证会上也提到，医疗数据一旦用于 AI 训练就很难收回。&lt;/p&gt;
-&lt;p&gt;生物数据法案由第 21 条的委员会整合审议，声明写到保健福祉部曾以可能妨碍生命伦理把关为由反对。政府版法案则由各机关的审议委员会审议，保健福祉部说明委员包含信息主体代表与外部委员。《电子新闻》的记者写到，研究延误的原因是 IRB 免审与 DRB 审议要分别申请，两边作风保守、一再要求补交材料。&lt;/p&gt;
-&lt;p&gt;英国的 OpenSAFELY 依官方文档让数据留在原本的持有者那一端，研究者把分析程序送进那里的安全区运行，结果经审核才能带出。生物数据法案的做法则是把数据先集中到整合系统。&lt;/p&gt;
-&lt;p&gt;这两部法案仍在审议中，读者目前不必做任何事。可以留意科技委的法案审查小组何时审查，以及政府版法案能否在 2026 年底前通过。&lt;/p&gt;
-&lt;p&gt;比较各地的制度时，可以问谁能取得数据、数据是否集中、本人能不能拒绝、已经用掉的数据如何处理。也可以问审查委员由谁任命、制度能否缩短研究者等待数据的时间。台湾在宪法法庭 111 年（2022 年）宪判字第 13 号判决之后，2025 年 12 月公布的《全民健康保险资料管理条例》规定当事人可以请求停止超出原目的的使用。停止的效力不溯及既往，请求之前已经发生的超出原目的的使用不受影响。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（11 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://pal.assembly.go.kr/napal/lgsltpa/lgsltpaDone/view.do?lgsltPaId=PRC_F2D5E1C2D2B4Q1R0P4P7O0P3N7N2V3&#34;&gt;[2215618] 바이오데이터 활용 및 인공지능바이오 연구개발 촉진에 관한 법률안&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;국회입법예고&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-31&#34;&gt;2025 年 12 月 31 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://digitaljustice.kr/54604/&#34;&gt;[성명] 국회 과학기술정보방송통신위원회는 국민 건강정보 법안에서 손을 떼라&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;디지털정의네트워크&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-18&#34;&gt;2026 年 11 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://pal.assembly.go.kr/napal/lgsltpa/lgsltpaDone/view.do?lgsltPaId=PRC_0752EC0CD0F4441997ABF69D53A75F&#34;&gt;[2222563] 인공지능 바이오 연구개발을 위한 바이오데이터·보건의료정보 활용 및 인공지능 바이오 연구개발 촉진에 관한 법률안&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;국회입법예고&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-09&#34;&gt;2026 年 11 月 9 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.korea.kr/briefing/actuallyView.do?newsId=148975831&#34;&gt;[보도설명자료][11.16.월 경향신문]내 의료정보 동의 없이 AI 연구에 활용 디지털헬스케어법 논란 관련&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;대한민국 정책브리핑&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-16&#34;&gt;2026 年 11 月 16 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.etnews.com/20261019000220&#34;&gt;“바이오데이터 연구 활용…美는 일주일, 한국은 최소 1년”&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;전자신문&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-19&#34;&gt;2026 年 10 月 19 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.nocutnews.co.kr/news/6596475&#34;&gt;병원에 남긴 진료기록이 신약의 단서가 된다면?&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;노컷뉴스&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-25&#34;&gt;2026 年 10 月 25 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://medigatenews.com/news/2572099134&#34;&gt;디지털헬스케어법 속도 내는 정부에 제동…환자 정보, 기업의 산업자원 아냐&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;메디게이트뉴스&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-02&#34;&gt;2026 年 11 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://news.mtn.co.kr/news-detail/2026062216501591102&#34;&gt;의료데이터 사업 길 열릴까…의료계 &amp;#34;정보보호 우선&amp;#34;&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;MTN 머니투데이방송&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-22&#34;&gt;2026 年 6 月 22 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://docs.opensafely.org/how-opensafely-works/&#34;&gt;A high level overview of how OpenSAFELY works&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;OpenSAFELY documentation&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://laws.gov.taipei/law/Judge/ConstitutionalJudgeContent/CJ00000872&#34;&gt;憲法法庭 111年憲判字第13號判決&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;臺北市法規查詢系統&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2022-08-12&#34;&gt;2022 年 8 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0060042&#34;&gt;全民健康保險資料管理條例&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-19&#34;&gt;2025 年 12 月 19 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

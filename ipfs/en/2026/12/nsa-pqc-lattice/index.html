@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI lattice attack and the NSA PQC advisory | anoni.net News</title>
+<meta name="description" content="Rumours that encryption is broken followed an AI-found lattice attack and an NSA advisory. As of 5 December, no practical break is on public record.">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="https://anoni.net/news/en/2026/12/nsa-pqc-lattice/">
+<link rel="alternate" hreflang="zh-Hant" href="https://anoni.net/news/2026/12/nsa-pqc-lattice/">
+<link rel="alternate" hreflang="zh-Hans" href="https://anoni.net/news/zh-cn/2026/12/nsa-pqc-lattice/">
+<link rel="alternate" hreflang="en" href="https://anoni.net/news/en/2026/12/nsa-pqc-lattice/">
+<link rel="alternate" hreflang="x-default" href="https://anoni.net/news/2026/12/nsa-pqc-lattice/">
+<meta http-equiv="onion-location" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/nsa-pqc-lattice/">
+<link rel="stylesheet" href="/news/css/news.css?v=00cad8f024">
+<link rel="icon" href="/news/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="anoni.net News" href="https://anoni.net/news/en/feed.xml">
+<meta property="og:site_name" content="anoni.net News">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:title" content="An AI-found attack on lattice cryptography and the NSA&#39;s call to speed up the post-quantum transition">
+<meta property="og:description" content="Rumours that encryption is broken followed an AI-found lattice attack and an NSA advisory. As of 5 December, no practical break is on public record.">
+<meta property="og:url" content="https://anoni.net/news/en/2026/12/nsa-pqc-lattice/">
+<meta property="og:image" content="https://assets.anoni.net/news/og/2026/12/nsa-pqc-lattice-en-ea46b1c4.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="An AI-found attack on lattice cryptography and the NSA&#39;s call to speed up the post-quantum transition">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="An AI-found attack on lattice cryptography and the NSA&#39;s call to speed up the post-quantum transition">
+<meta property="article:published_time" content="2026-12-07T00:00:00+08:00">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "An AI-found attack on lattice cryptography and the NSA's call to speed up the post-quantum transition",
+  "description": "Anthropic published attacks on lattice cryptography found by an AI model, the NSA asked those running US national security systems to speed up their move to post-quantum cryptography, and rumours followed that no encryption is safe. A joint statement from Anthropic and OpenAI says the discoveries the NSA referred to are separate from the papers. As of 5 December there is no public record of any encryption in use being broken in practice, and a first step for ordinary users is to keep their browser, Signal and Tor Browser up to date.",
+  "datePublished": "2026-12-07T00:00:00+08:00",
+  "url": "https://anoni.net/news/en/2026/12/nsa-pqc-lattice/",
+  "mainEntityOfPage": "https://anoni.net/news/en/2026/12/nsa-pqc-lattice/",
+  "image": "https://assets.anoni.net/news/og/2026/12/nsa-pqc-lattice-en-ea46b1c4.png",
+  "inLanguage": "en",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "anoni.net",
+      "url": "https://anoni.net/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://anoni.net/news/logo-512.png",
+        "width": 512,
+        "height": 512
+      }
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "anoni.net",
+    "url": "https://anoni.net/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "https://anoni.net/news/logo-512.png",
+      "width": 512,
+      "height": 512
+    }
+  },
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "formal-math/lattices",
+      "url": "https://github.com/anthropics/formal-math/tree/main/lattices"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Initial Assessment of Anthropic’s Findings on Lattice Cryptography",
+      "url": "https://cirg.org/statements/1/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Post-quantum cryptography is still safe",
+      "url": "https://blog.cloudflare.com/pq-is-still-safe/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+      "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "The Post-Quantum Push: What the NSA Advisory Means, and What It Doesn't",
+      "url": "https://www.bitsight.com/blog/what-the-nsa-post-quantum-pqc-advisory-means-for-security-teams"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "What to Make of the NSA Advisory",
+      "url": "https://words.filippo.io/nsa-advisory/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "PQC support",
+      "url": "https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Quantum Resistance and the Signal Protocol",
+      "url": "https://signal.org/blog/pqxdh/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Signal Protocol and Post-Quantum Ratchets",
+      "url": "https://signal.org/blog/spqr/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "[tor-relays] Post-Quantum Cryptography in Tor's TLS Layer: Help needed!",
+      "url": "https://forum.torproject.org/t/tor-relays-post-quantum-cryptography-in-tors-tls-layer-help-needed/21288"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Keeping HTTPS connections safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "age v1.4.0: post-quantum by default",
+      "url": "https://github.com/FiloSottile/age/releases/tag/v1.4.0"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "日本政府、2035年までに耐量子計算機暗号（PQC）に移行する方針　重要インフラ・民間事業者にも波及か：内閣官房国家サイバー統括室の中間とりまとめ (Japanese government plans to move to post-quantum cryptography by 2035)",
+      "url": "https://atmarkit.itmedia.co.jp/ait/articles/2512/08/news045.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "South Korea Moves Quantum-Safe Encryption Deadline Up to 2031",
+      "url": "https://www.eweek.com/news/south-korea-post-quantum-cryptography-2031-apac/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "为应对量子计算威胁，我国征集新一代商用密码算法 (China calls for new-generation commercial cryptographic algorithms to counter the quantum computing threat)",
+      "url": "https://www.ithome.com/0/829/621.htm"
+    }
+  ],
+  "articleSection": "Encryption & Messaging"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "News",
+      "item": "https://anoni.net/news/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Encryption & Messaging",
+      "item": "https://anoni.net/news/en/category/encryption/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "An AI-found attack on lattice cryptography and the NSA's call to speed up the post-quantum transition"
+    }
+  ]
+}
+</script>
+<script defer src="/news/js/read-aloud.js?v=e0dabe595f" data-anoni="read-aloud"></script>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__home" href="/news/en/"><img class="site-header__logo" src="/news/logo-wordmark-white.svg?v=debd9394d0" alt="anoni.net" width="116" height="28"> <span class="site-header__product">News</span></a>
+  </div>
+</header>
+<main class="story-wrap">
+<article class="story" data-print-label="From anoni.net News: " data-print-url="https://anoni.net/news/en/2026/12/nsa-pqc-lattice/">
+  <header class="story__head">
+    <p class="story__date"><a class="cat cat--encryption" href="/news/en/category/encryption/">Encryption &amp; Messaging</a>
+ <span aria-hidden="true">·</span> <time datetime="2026-12-07T00:00:00+08:00">Monday, 7 December 2026</time></p>
+    <h1 class="story__title">An AI-found attack on lattice cryptography and the NSA&#39;s call to speed up the post-quantum transition</h1>
+    <p class="story__dek">Anthropic published attacks on lattice cryptography found by an AI model, the NSA asked those running US national security systems to speed up their move to post-quantum cryptography, and rumours followed that no encryption is safe. A joint statement from Anthropic and OpenAI says the discoveries the NSA referred to are separate from the papers. As of 5 December there is no public record of any encryption in use being broken in practice, and a first step for ordinary users is to keep their browser, Signal and Tor Browser up to date.</p>
+    <p class="story__byline">
+      <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/news/assets/favicons/github.com-90043607.png" width="16" height="16" alt="" decoding="async"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.36,14C16.44,13.34 16.5,12.68 16.5,12C16.5,11.32 16.44,10.66 16.36,10H19.74C19.9,10.64 20,11.31 20,12C20,12.69 19.9,13.36 19.74,14M14.59,19.56C15.19,18.45 15.65,17.25 15.97,16H18.92C17.96,17.65 16.43,18.93 14.59,19.56M14.34,14H9.66C9.56,13.34 9.5,12.68 9.5,12C9.5,11.32 9.56,10.65 9.66,10H14.34C14.43,10.65 14.5,11.32 14.5,12C14.5,12.68 14.43,13.34 14.34,14M12,19.96C11.17,18.76 10.5,17.43 10.09,16H13.91C13.5,17.43 12.83,18.76 12,19.96M8,8H5.08C6.03,6.34 7.57,5.06 9.4,4.44C8.8,5.55 8.35,6.75 8,8M5.08,16H8C8.35,17.25 8.8,18.45 9.4,19.56C7.57,18.93 6.03,17.65 5.08,16M4.26,14C4.1,13.36 4,12.69 4,12C4,11.31 4.1,10.64 4.26,10H7.64C7.56,10.66 7.5,11.32 7.5,12C7.5,12.68 7.56,13.34 7.64,14M12,4.03C12.83,5.23 13.5,6.57 13.91,8H10.09C10.5,6.57 11.17,5.23 12,4.03M18.92,8H15.97C15.65,6.75 15.19,5.55 14.59,4.44C16.43,5.07 17.96,6.34 18.92,8M12,2C6.47,2 2,6.5 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z" /></svg><img src="/news/assets/favicons/blog.cloudflare.com-71ae303d.png" width="16" height="16" alt="" decoding="async"></span> <span>Based on 17 sources, including Anthropic, CIRG, Cloudflare</span></a></span>
+      <span>By anoni.net community</span>
+    </p>
+<nav class="story__langs" role="navigation" aria-label="Other languages"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.87,15.07L10.33,12.56L10.36,12.53C12.1,10.59 13.34,8.36 14.07,6H17V4H10V2H8V4H1V6H12.17C11.5,7.92 10.44,9.75 9,11.35C8.07,10.32 7.3,9.19 6.69,8H4.69C5.42,9.63 6.42,11.17 7.67,12.56L2.58,17.58L4,19L9,14L12.11,17.11L12.87,15.07M18.5,10H16.5L12,22H14L15.12,19H19.87L21,22H23L18.5,10M15.88,17L17.5,12.67L19.12,17H15.88Z" /></svg> Also in <a href="/news/2026/12/nsa-pqc-lattice/" hreflang="zh-Hant" lang="zh-Hant">正體中文</a>, <a href="/news/zh-cn/2026/12/nsa-pqc-lattice/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav>
+    <aside class="listen" data-read-aloud hidden>
+      <div class="listen__bar">
+        <button type="button" class="listen__button" data-listen-play data-state="idle" data-label-idle="Listen" data-label-playing="Pause" data-label-paused="Resume"><span class="listen__play"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14,3.23V5.29C16.89,6.15 19,8.83 19,12C19,15.17 16.89,17.84 14,18.7V20.77C18,19.86 21,16.28 21,12C21,7.72 18,4.14 14,3.23M16.5,12C16.5,10.23 15.5,8.71 14,7.97V16C15.5,15.29 16.5,13.76 16.5,12M3,9V15H7L12,20V4L7,9H3Z" /></svg></span><span class="listen__pause"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14,19H18V5H14M6,19H10V5H6V19Z" /></svg></span> <span data-label>Listen</span></button>
+        <button type="button" class="listen__toggle" data-listen-toggle aria-expanded="false" aria-controls="listen-panel"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 13C6.14 13 4.59 14.28 4.14 16H2V18H4.14C4.59 19.72 6.14 21 8 21S11.41 19.72 11.86 18H22V16H11.86C11.41 14.28 9.86 13 8 13M8 19C6.9 19 6 18.1 6 17C6 15.9 6.9 15 8 15S10 15.9 10 17C10 18.1 9.1 19 8 19M19.86 6C19.41 4.28 17.86 3 16 3S12.59 4.28 12.14 6H2V8H12.14C12.59 9.72 14.14 11 16 11S19.41 9.72 19.86 8H22V6H19.86M16 9C14.9 9 14 8.1 14 7C14 5.9 14.9 5 16 5S18 5.9 18 7C18 8.1 17.1 9 16 9Z" /></svg> <span>Options</span></button>
+      </div>
+      <div class="listen__panel" id="listen-panel" hidden>
+        <div class="listen__options">
+          <label class="listen__field" data-voice-field hidden><span>Voice</span> <select class="listen__select" data-voice data-group-tw="Mandarin (Taiwan)" data-group-cn="Mandarin (China)" data-group-zh="Mandarin" data-group-yue="Cantonese"></select></label>
+          <label class="listen__field"><span>Speed</span> <select class="listen__select" data-rate><option value="0.8">0.8×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select></label>
+        </div>
+        <p class="listen__note">Read aloud with a voice built into this device. The text is not sent to any server, and your voice and speed choices stay in this browser. <a href="/news/en/reading/#listening">More about listening</a></p>
+      </div>
+    </aside>
+  </header>
+  <div class="story__body content">
+<p>On 30 November Anthropic published four mathematical papers on lattice cryptography, and two days later the US National Security Agency (NSA) asked those running national security systems to speed up their move to post-quantum cryptography. CNBC reported the two together and used the word "crack" for the method Anthropic's model had found, and rumours followed that no form of encryption is safe. A joint statement from Anthropic and OpenAI on 5 December says the discoveries the NSA referred to are separate weaknesses found by researchers at the two companies, unrelated to these papers. As of 5 December there is still no public record of any encryption in use being broken in practice.</p>
+<p>Ordinary users should watch for the risk of today's encrypted connections being recorded and decrypted later. The Signal app and the browsers they already use mostly protect against it.</p>
+<p>Post-quantum cryptography is encryption designed to resist future quantum computers, and lattice cryptography is one of its main families. ML-KEM and ML-DSA, the post-quantum standards of the US National Institute of Standards and Technology (NIST), are both built on lattices. Anthropic's published description says the results in the four papers were found by an internal research Claude model.</p>
+<p>Anthropic shared the results in advance with several members of the Cryptography Incident Review Group (CIRG), a group that reviews cryptographic incidents. In CIRG's assessment, Anthropic's most prominent result is a quantum algorithm for attacking certain lattice problems, and running it requires large-scale quantum computers. Applied to the two standards, it needs vastly more computation than the best previously known attacks, which were already far beyond practical reach. CIRG also expects the new attack to be improved.</p>
+<p>Cloudflare estimated in a post on 1 December that the new algorithms need at least billions of logical qubits (error-corrected qubits that can compute reliably), while today's quantum computers have only around thousands of qubits. Cloudflare's conclusion is that Anthropic's research "is purely theoretical, and does not impact the security of deployed cryptosystems."</p>
+<p>On 2 December the NSA advised owners, operators and vendors of national security systems to immediately accelerate their transition, according to a summary by Bitsight. The NSA also issued a press release the same day, and a joint statement with two other federal agencies. As Tailscale and Cloudflare quote them, frontier AI labs privately disclosed discoveries that affect some cryptography currently in use, and the current assessment is that they do not present an immediate and widespread threat.</p>
+<p>In their joint statement, Anthropic and OpenAI say that researchers at the two companies, while testing unreleased models, separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed, and according to the statement they do not affect NIST's post-quantum standards and are not an immediate threat to the public. The two companies are not publishing their methods or exact discovery timelines. Both are bringing forward the migration of their own systems from several years out to the first half of 2027, with critical systems finishing earlier.</p>
+<h2 id="perspective">Perspective</h2>
+<p>A cryptographer and the security firm Bitsight both looked to the list of algorithms the NSA wants inventoried to work out what might be affected. The list calls for checks on elliptic curves other than P-384 and P-521, and on EdDSA. That range takes in P-256 and X25519, both common in browsers and SSH. In a post he describes as "hastily drafted", the cryptographer infers that 256-bit elliptic curves, X25519 among them, are "likely broken or significantly weaker than we thought."</p>
+<p>His reasoning is that the NSA still allows P-384 and RSA during the transition, and only 256-bit curves are being moved away from. Because the discovery was disclosed by AI companies, he reads it as a classical attack, one run on ordinary computers rather than quantum ones. Bitsight's post describes the same list differently, as "a checklist for the inventory, not a claim that any of them are broken." The joint statement from Anthropic and OpenAI does not name any algorithms either, so both readings remain inferences.</p>
+<p>Ordinary users can deal with the "harvest now, decrypt later" risk, in which someone records encrypted connections today and decrypts them once they find a way. The X25519MLKEM768 key exchange used by browsers is a hybrid, generating keys with both the classical X25519 and the lattice-based ML-KEM. In Bitsight's explanation, with a hybrid "security holds as long as either one remains secure."</p>
+<p>The cryptographer's concern is the X25519 half; the other half, ML-KEM, is unaffected by these discoveries according to the joint statement from Anthropic and OpenAI. Signal's PQXDH likewise pairs X25519 with a post-quantum algorithm. According to Bitsight and Signal, on a connection using a hybrid key exchange both halves have to be broken before recorded content can be decrypted. A hybrid key exchange protects the confidentiality of what is sent; authentication, such as website certificates and signatures, has mostly not moved to post-quantum algorithms yet, and the cryptographer counts it among the things to move sooner than planned.</p>
+<p>From 15 March 2027, Chrome users visiting a site that has not replaced its certificate will see a full-page warning. Chrome announced on 3 December that from that date it will stop trusting certificate authorities that use ECDSA P-256 keys.</p>
+<p>X25519MLKEM768 is the default in Chrome and Edge from version 131, desktop Firefox from 132, Safari from 26, and Tor Browser (the browser for the Tor onion routing network) from 15.0. The browser uses this key exchange only when the website it connects to supports it as well. The new protocol is supported in the latest versions of the Signal app, according to Signal, so keeping Signal updated is enough to use it.</p>
+<p>Relays in the Tor network itself (servers that forward Tor traffic) also support the same hybrid key exchange on their TLS connections, and according to a Tor developer's updates in a thread on the project's forum, about 45 percent did as of June 2026. The link from Tor Browser into the Tor network is supported too, and is used when the entry relay it connects to supports it. In the thread's opening post, this is the outermost cryptographic layer of the Tor protocol, from which we infer that the layers of encryption that provide anonymity still used conventional key exchange at that point.</p>
+<p>Several governments in Asia had already set post-quantum plans or targets before the NSA statement. According to the Japanese IT news site ＠IT, Japan's National Cybersecurity Office in the Cabinet Secretariat published an interim report on 20 November 2025 that sets 2035 as the target, in principle, for moving government agencies to post-quantum cryptography, with a roadmap due in fiscal 2026. eWeek reported that on 16 November 2026, South Korea's National Intelligence Service and National Security Research Institute published draft cryptographic standards and a migration guidebook, with final versions due in the first half of 2027. At the same time, the intelligence service announced that the government had moved the target for critical systems, such as those handling state secrets and key infrastructure, from 2035 to 2031.</p>
+<p>In mainland China, the Commercial Cryptography Standards Research Institute opened a worldwide call in February 2025 for new-generation public-key, hash and block cipher algorithms, according to the Chinese tech site IT之家 (IThome). The aim is to standardise them in response to the threat from quantum computing. These plans concern government systems, critical infrastructure and national standards, and none of them asks individual users to do anything.</p>
+<p>The cryptographer's advice for readers who are not cryptography engineers is, "as usual, make sure you can update things." Keeping your browser, operating system, Signal and Tor Browser up to date means later connections will use these protections. There is no need to replace the tools you use because of this news.</p>
+<p>If you use age (an open-source file encryption tool) for files you keep long term, you can update to version 1.4.0, where <code>age-keygen</code> generates a post-quantum recipient key by default. Old files get the same protection only once they are re-encrypted to the new key.</p>
+  </div>
+<aside class="source-slip" id="sources" aria-labelledby="source-slip-heading">
+  <h2 class="source-slip__heading" id="source-slip-heading">Sources (17)</h2>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://github.com/anthropics/formal-math/tree/main/lattices"><img class="source-slip__icon" src="/news/assets/favicons/github.com-90043607.png" width="16" height="16" alt="" loading="lazy" decoding="async">formal-math/lattices</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Anthropic</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://cirg.org/statements/1/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.36,14C16.44,13.34 16.5,12.68 16.5,12C16.5,11.32 16.44,10.66 16.36,10H19.74C19.9,10.64 20,11.31 20,12C20,12.69 19.9,13.36 19.74,14M14.59,19.56C15.19,18.45 15.65,17.25 15.97,16H18.92C17.96,17.65 16.43,18.93 14.59,19.56M14.34,14H9.66C9.56,13.34 9.5,12.68 9.5,12C9.5,11.32 9.56,10.65 9.66,10H14.34C14.43,10.65 14.5,11.32 14.5,12C14.5,12.68 14.43,13.34 14.34,14M12,19.96C11.17,18.76 10.5,17.43 10.09,16H13.91C13.5,17.43 12.83,18.76 12,19.96M8,8H5.08C6.03,6.34 7.57,5.06 9.4,4.44C8.8,5.55 8.35,6.75 8,8M5.08,16H8C8.35,17.25 8.8,18.45 9.4,19.56C7.57,18.93 6.03,17.65 5.08,16M4.26,14C4.1,13.36 4,12.69 4,12C4,11.31 4.1,10.64 4.26,10H7.64C7.56,10.66 7.5,11.32 7.5,12C7.5,12.68 7.56,13.34 7.64,14M12,4.03C12.83,5.23 13.5,6.57 13.91,8H10.09C10.5,6.57 11.17,5.23 12,4.03M18.92,8H15.97C15.65,6.75 15.19,5.55 14.59,4.44C16.43,5.07 17.96,6.34 18.92,8M12,2C6.47,2 2,6.5 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z" /></svg>Initial Assessment of Anthropic’s Findings on Lattice Cryptography</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>CIRG</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-11-30">30 November 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://blog.cloudflare.com/pq-is-still-safe/"><img class="source-slip__icon" src="/news/assets/favicons/blog.cloudflare.com-71ae303d.png" width="16" height="16" alt="" loading="lazy" decoding="async">Post-quantum cryptography is still safe</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Cloudflare</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-12-01">1 December 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html"><img class="source-slip__icon" src="/news/assets/favicons/cnbc.com-f77120b6.png" width="16" height="16" alt="" loading="lazy" decoding="async">NSA urges faster encryption upgrades as AI discovery raises security risks</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>CNBC</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-12-02">2 December 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.anthropic.com/news/joint-statement-cryptography"><img class="source-slip__icon" src="/news/assets/favicons/anthropic.com-c45fad63.png" width="16" height="16" alt="" loading="lazy" decoding="async">Joint statement from Anthropic and OpenAI on recent advances in cryptography</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Anthropic</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-12-05">5 December 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://tailscale.com/blog/pqc-key-exchange"><img class="source-slip__icon" src="/news/assets/favicons/tailscale.com-f3f7e549.png" width="16" height="16" alt="" loading="lazy" decoding="async">Post-quantum key exchange in Tailscale v1.106</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Tailscale</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-12-03">3 December 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.bitsight.com/blog/what-the-nsa-post-quantum-pqc-advisory-means-for-security-teams"><img class="source-slip__icon" src="/news/assets/favicons/bitsight.com-2510d6b9.png" width="16" height="16" alt="" loading="lazy" decoding="async">The Post-Quantum Push: What the NSA Advisory Means, and What It Doesn&#39;t</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Bitsight</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-12-03">3 December 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://words.filippo.io/nsa-advisory/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.36,14C16.44,13.34 16.5,12.68 16.5,12C16.5,11.32 16.44,10.66 16.36,10H19.74C19.9,10.64 20,11.31 20,12C20,12.69 19.9,13.36 19.74,14M14.59,19.56C15.19,18.45 15.65,17.25 15.97,16H18.92C17.96,17.65 16.43,18.93 14.59,19.56M14.34,14H9.66C9.56,13.34 9.5,12.68 9.5,12C9.5,11.32 9.56,10.65 9.66,10H14.34C14.43,10.65 14.5,11.32 14.5,12C14.5,12.68 14.43,13.34 14.34,14M12,19.96C11.17,18.76 10.5,17.43 10.09,16H13.91C13.5,17.43 12.83,18.76 12,19.96M8,8H5.08C6.03,6.34 7.57,5.06 9.4,4.44C8.8,5.55 8.35,6.75 8,8M5.08,16H8C8.35,17.25 8.8,18.45 9.4,19.56C7.57,18.93 6.03,17.65 5.08,16M4.26,14C4.1,13.36 4,12.69 4,12C4,11.31 4.1,10.64 4.26,10H7.64C7.56,10.66 7.5,11.32 7.5,12C7.5,12.68 7.56,13.34 7.64,14M12,4.03C12.83,5.23 13.5,6.57 13.91,8H10.09C10.5,6.57 11.17,5.23 12,4.03M18.92,8H15.97C15.65,6.75 15.19,5.55 14.59,4.44C16.43,5.07 17.96,6.34 18.92,8M12,2C6.47,2 2,6.5 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z" /></svg>What to Make of the NSA Advisory</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>words.filippo.io</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-12-02">2 December 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/"><img class="source-slip__icon" src="/news/assets/favicons/developers.cloudflare.com-20b93244.png" width="16" height="16" alt="" loading="lazy" decoding="async">PQC support</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Cloudflare</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://signal.org/blog/pqxdh/"><img class="source-slip__icon" src="/news/assets/favicons/signal.org-c81c8229.png" width="16" height="16" alt="" loading="lazy" decoding="async">Quantum Resistance and the Signal Protocol</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Signal</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2023-09-19">19 September 2023</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://signal.org/blog/spqr/"><img class="source-slip__icon" src="/news/assets/favicons/signal.org-c81c8229.png" width="16" height="16" alt="" loading="lazy" decoding="async">Signal Protocol and Post-Quantum Ratchets</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Signal</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2025-10-02">2 October 2025</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://forum.torproject.org/t/tor-relays-post-quantum-cryptography-in-tors-tls-layer-help-needed/21288"><img class="source-slip__icon" src="/news/assets/favicons/forum.torproject.org-b958972b.png" width="16" height="16" alt="" loading="lazy" decoding="async">[tor-relays] Post-Quantum Cryptography in Tor&#39;s TLS Layer: Help needed!</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Tor Project Forum</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-02-27">27 February 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/"><img class="source-slip__icon" src="/news/assets/favicons/blog.google-328dadd5.png" width="16" height="16" alt="" loading="lazy" decoding="async">Keeping HTTPS connections safe in Chrome</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Google</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-12-03">3 December 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://github.com/FiloSottile/age/releases/tag/v1.4.0"><img class="source-slip__icon" src="/news/assets/favicons/github.com-90043607.png" width="16" height="16" alt="" loading="lazy" decoding="async">age v1.4.0: post-quantum by default</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>GitHub</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-12-01">1 December 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="zh-Hant"><a href="https://atmarkit.itmedia.co.jp/ait/articles/2512/08/news045.html"><img class="source-slip__icon" src="/news/assets/favicons/atmarkit.itmedia.co.jp-49bcc7de.png" width="16" height="16" alt="" loading="lazy" decoding="async">日本政府、2035年までに耐量子計算機暗号（PQC）に移行する方針　重要インフラ・民間事業者にも波及か：内閣官房国家サイバー統括室の中間とりまとめ (Japanese government plans to move to post-quantum cryptography by 2035)</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>＠IT</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2025-12-08">8 December 2025</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.eweek.com/news/south-korea-post-quantum-cryptography-2031-apac/"><img class="source-slip__icon" src="/news/assets/favicons/eweek.com-cdc24b2a.png" width="16" height="16" alt="" loading="lazy" decoding="async">South Korea Moves Quantum-Safe Encryption Deadline Up to 2031</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>eWeek</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-11-20">20 November 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="zh-Hant"><a href="https://www.ithome.com/0/829/621.htm"><img class="source-slip__icon" src="/news/assets/favicons/ithome.com-fdc8873e.png" width="16" height="16" alt="" loading="lazy" decoding="async">为应对量子计算威胁，我国征集新一代商用密码算法 (China calls for new-generation commercial cryptographic algorithms to counter the quantum computing threat)</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>IT之家</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2025-02-09">9 February 2025</time></dd></div>
+    </dl>
+  </div>
+</aside>
+</article>
+<nav class="tools" role="navigation" aria-labelledby="tools-heading">
+  <h2 class="thread__heading" id="tools-heading">Related guides and tools</h2>
+  <ul class="thread__list">
+    <li class="thread__item">
+      <span class="thread__date">Docs</span>
+      <a class="thread__title" href="/docs/en/basics/e2ee/">The Scope of End-to-End Encryption</a>
+    </li>
+    <li class="thread__item">
+      <span class="thread__date">Docs</span>
+      <a class="thread__title" href="/docs/en/utils/age/">Local file encryption with age</a>
+    </li>
+  </ul>
+</nav>
+<nav class="related cat--encryption" role="navigation" aria-labelledby="related-heading">
+  <h2 class="thread__heading" id="related-heading">More in this category</h2>
+  <p class="brief__category"><a class="cat cat--encryption" href="/news/en/category/encryption/">Encryption &amp; Messaging</a>
+</p>
+  <ol class="thread__list">
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-12-01T00:05:00+08:00">1 December 2026</time>
+      <a class="thread__title" href="/news/en/2026/12/eu-council-chat-control/">Encryption and the scope of voluntary scanning in the EU&#39;s Chat Control negotiations</a>
+    </li>
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-11-30T00:00:00+08:00">30 November 2026</time>
+      <a class="thread__title" href="/news/en/2026/11/signal-ai-agent-screenshots/">Signal&#39;s screenshot blocking against operating system AI assistants, and its limits</a>
+    </li>
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-11-24T00:05:00+08:00">24 November 2026</time>
+      <a class="thread__title" href="/news/en/2026/11/uk-apple-encryption-order/">UK secrecy over the Apple technical capability notice and the Investigatory Powers Tribunal ruling</a>
+    </li>
+  </ol>
+  <p class="related__all"><a href="/news/en/category/encryption/">All 17 stories in Encryption &amp; Messaging</a></p>
+</nav>
+<p class="subscribe">Get new stories by <a href="/news/en/subscribe/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.18,15.64A2.18,2.18 0 0,1 8.36,17.82C8.36,19 7.38,20 6.18,20C5,20 4,19 4,17.82A2.18,2.18 0 0,1 6.18,15.64M4,4.44A15.56,15.56 0 0,1 19.56,20H16.73A12.73,12.73 0 0,0 4,7.27V4.44M4,10.1A9.9,9.9 0 0,1 13.9,20H11.07A7.07,7.07 0 0,0 4,12.93V10.1Z" /></svg> <span>RSS</span></a>, <a href="https://form.anoni.net/s/w21855zpca072rvgp0s2govj"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 6C22 4.9 21.1 4 20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6M20 6L12 11L4 6H20M20 18H4V8L12 13L20 8V18Z" /></svg> <span>newsletter</span></a> or <a href="https://bsky.app/profile/news.anoni.net"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg> <span>Bluesky</span></a></p>
+<nav class="pager pager--story" aria-label="Story navigation">
+  <a class="pager__item pager__item--older" href="/news/en/2026/12/tw-ecommerce-vendors/"><span class="pager__label">Older story <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z" /></svg></span> <span class="pager__title">Security incidents at Taiwanese e-commerce and e-invoicing providers, and fake order scams carrying real order data</span></a>
+  <a class="pager__all" href="/news/en/">All stories</a>
+</nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="site-footer__links" aria-label="Footer">
+      <a href="/news/en/subscribe/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.18,15.64A2.18,2.18 0 0,1 8.36,17.82C8.36,19 7.38,20 6.18,20C5,20 4,19 4,17.82A2.18,2.18 0 0,1 6.18,15.64M4,4.44A15.56,15.56 0 0,1 19.56,20H16.73A12.73,12.73 0 0,0 4,7.27V4.44M4,10.1A9.9,9.9 0 0,1 13.9,20H11.07A7.07,7.07 0 0,0 4,12.93V10.1Z" /></svg> RSS</a>
+      <a href="https://form.anoni.net/s/w21855zpca072rvgp0s2govj"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 6C22 4.9 21.1 4 20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6M20 6L12 11L4 6H20M20 18H4V8L12 13L20 8V18Z" /></svg> Newsletter</a>
+      <a href="https://bsky.app/profile/news.anoni.net"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg> Follow on Bluesky</a>
+      <a href="/news/en/history/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.5,8H12V13L16.28,15.54L17,14.33L13.5,12.25V8M13,3A9,9 0 0,0 4,12H1L4.96,16.03L9,12H6A7,7 0 0,1 13,5A7,7 0 0,1 20,12A7,7 0 0,1 13,19C11.07,19 9.32,18.21 8.06,16.94L6.64,18.36C8.27,20 10.5,21 13,21A9,9 0 0,0 22,12A9,9 0 0,0 13,3" /></svg> Same Day, Years Apart</a>
+      <a href="/news/en/contribute/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14.06,9L15,9.94L5.92,19H5V18.08L14.06,9M17.66,3C17.41,3 17.15,3.1 16.96,3.29L15.13,5.12L18.88,8.87L20.71,7.04C21.1,6.65 21.1,6 20.71,5.63L18.37,3.29C18.17,3.09 17.92,3 17.66,3M14.06,6.19L3,17.25V21H6.75L17.81,9.94L14.06,6.19Z" /></svg> Write a column</a>
+      <a href="/news/en/about/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M11,9H13V7H11M12,20C7.59,20 4,16.41 4,12C4,7.59 7.59,4 12,4C16.41,4 20,7.59 20,12C20,16.41 16.41,20 12,20M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M11,17H13V11H11V17Z" /></svg> About</a>
+      <a href="/news/en/reading/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M21,4H3A2,2 0 0,0 1,6V19A2,2 0 0,0 3,21H21A2,2 0 0,0 23,19V6A2,2 0 0,0 21,4M3,19V6H11V19H3M21,19H13V6H21V19M14,9.5H20V11H14V9.5M14,12H20V13.5H14V12M14,14.5H20V16H14V14.5Z" /></svg> Reading options</a>
+      <a href="https://github.com/anoni-net/news/issues/new"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13,10H11V6H13V10M13,12H11V14H13V12M22,4V16A2,2 0 0,1 20,18H6L2,22V4A2,2 0 0,1 4,2H20A2,2 0 0,1 22,4M20,4H4V17.2L5.2,16H20V4Z" /></svg> Report an error</a>
+      <a href="/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 5.69L17 10.19V18H15V12H9V18H7V10.19L12 5.69M12 3L2 12H5V20H11V14H13V20H19V12H22" /></svg> anoni.net home</a>
+      <a href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/nsa-pqc-lattice/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M11.9124 17.1581zM17.9817 1.14a8.419 8.419 0 00-4.4695 3.1196A21.4277 21.4277 0 0116.512 0a12.4187 12.4187 0 00-3.9996 4.3595l.64-2.5497a14.6284 14.6284 0 00-1.8998 5.3494l1.1198.48a33.1264 33.1264 0 015.6094-6.4993zm.82 13.0686c-.82-1.5199-2.9197-3.0097-5.1295-4.3896-.51-.3-.61-1.4098-.53-1.8898l-.5099-.24a6.3693 6.3693 0 00.16 2.3898c.24.75.9999 1.5998 1.5198 2.7997a18.158 18.158 0 01.72 2.9197 13.1686 13.1686 0 01-.54 6.1193 4.2595 4.2595 0 01-1.4298 1.9198l-.24.16c4.1595.13 8.829-4.6295 5.9793-9.789zm-5.3995 4.7894a6.6193 6.6193 0 00-.42-1.9997 12.4087 12.4087 0 00-.7498-1.4399 6.2293 6.2293 0 01-.16-2.0698 6.9992 6.9992 0 00.32 1.9398 11.0788 11.0788 0 01.6899 1.2999 8.999 8.999 0 01.5899 2.2697 10.4289 10.4289 0 01-.35 2.9997 5.1094 5.1094 0 01-.4 1 4.8495 4.8495 0 00.7-1.52 12.4187 12.4187 0 00.36-4.4794 11.6087 11.6087 0 00-.46-1.8898c-.44-1.2-1.0699-2.2298-1.1499-2.4698a16.2082 16.2082 0 01-.39-3.3596 14.3084 14.3084 0 00.44 3.1197c.08.24.8 1.3798 1.2999 2.5797a7.4692 7.4692 0 01.48 1.7298 10.7188 10.7188 0 01-.53 5.1594 3.9996 3.9996 0 01-.35.82 3.7196 3.7196 0 00.8-1.41 16.1382 16.1382 0 000-8.109c-.42-1.2799-1.4099-2.3998-1.6499-3.1697a7.6792 7.6792 0 01-.08-2.3897l-2.1497-1c.56 1.44.6599 2.5598.08 2.9998-2.2598 1.8698-5.9994 3.9995-5.9994 7.1092 0 3.3196 1.9998 6.9092 7.0492 7.1792a12.9986 12.9986 0 01-1.6998-.56 3.4496 3.4496 0 01-1.3098-.8998l-.13-.14A9.339 9.339 0 016.233 18.658a2.7097 2.7097 0 01-.08-1.5199 6.6793 6.6793 0 013.2797-3.9995 10.099 10.099 0 00.9999-.61c.4699-.29.7699-1.5298 1.0798-2.5297-.16.77-.34 2.2598-1.0599 2.8197-.29.22-.6099.43-.9299.64-1.2798.8798-2.5397 1.6998-3.1696 3.8095a2.8197 2.8197 0 00.08 1.3799 9.319 9.319 0 001.9498 3.5096s.13.13.13.16a2.9997 2.9997 0 001.9397 1.1499c-.29-.16-.5299-.35-.7399-.48a4.3595 4.3595 0 01-1.9998-3.5996 3.6996 3.6996 0 012.1798-3.3896 3.5796 3.5796 0 001.6798-2.3798 3.1197 3.1197 0 01-1.5898 2.4998 3.9996 3.9996 0 00-2.0998 3.1696 5.6594 5.6594 0 001.8898 3.3996 4.0796 4.0796 0 001.5898.72 2.8897 2.8897 0 01-.4799-.5 4.9995 4.9995 0 01-.45-.9999 2.9997 2.9997 0 01-.27-.9999 3.5996 3.5996 0 01.64-2.3697 2.8397 2.8397 0 00.9-1.3499 2.8697 2.8697 0 01-.72 1.5099 2.9997 2.9997 0 00-.56 2.2397 4.0596 4.0596 0 00.29.93 3.9996 3.9996 0 00.51.9998c.18.21.26.37.5499.48a6.4793 6.4793 0 00.49-2.3498 9.519 9.519 0 000-1.7598c-.13-.7999-.4-1.5998-.4-2.2397.12.5899.43 1.3798.61 2.2097a5.6294 5.6294 0 01.11 1.7298c0 .56-.08 1-.16 1.4899a1.9998 1.9998 0 01-.45.9299 3.2097 3.2097 0 001.1099-1.9998 7.8991 7.8991 0 00.32-2.3598z"/></svg> Onion version</a>
+    </nav>
+<nav class="site-footer__langs" role="navigation" aria-label="Other languages (footer)"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.87,15.07L10.33,12.56L10.36,12.53C12.1,10.59 13.34,8.36 14.07,6H17V4H10V2H8V4H1V6H12.17C11.5,7.92 10.44,9.75 9,11.35C8.07,10.32 7.3,9.19 6.69,8H4.69C5.42,9.63 6.42,11.17 7.67,12.56L2.58,17.58L4,19L9,14L12.11,17.11L12.87,15.07M18.5,10H16.5L12,22H14L15.12,19H19.87L21,22H23L18.5,10M15.88,17L17.5,12.67L19.12,17H15.88Z" /></svg> Also in <a href="/news/2026/12/nsa-pqc-lattice/" hreflang="zh-Hant" lang="zh-Hant">正體中文</a>, <a href="/news/zh-cn/2026/12/nsa-pqc-lattice/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav>
+    <p>Stories are licensed under <a href="https://creativecommons.org/licenses/by/4.0/deed.en">CC-BY 4.0</a>. Copyright in the quoted sources stays with their authors.</p>
+  </div>
+</footer>
+</body>
+</html>
