@@ -26,3 +26,14 @@
     - 照錄：「the trusted system credential selector framework (on Android devices with Google Play services, "com.google.android.gms")」
     - 來源：Credential transfer，Android Developers，<https://developer.android.com/identity/sign-in/credential-transfer>，頁尾寫 Last updated 2026-10-16
 - 查不到：Google 官方文件直接寫「中國大陸銷售的 Android 手機沒有 Google Play 服務」的頁面。找到的只有 2021 年的二手報導，描述特定廠商，也有說法指部分機型內建，所以不寫「中國大陸的 Android 手機都沒有 Google Play 服務」
+
+## Google 搜尋
+
+查證日期 2026-12-06，寫 anoni-net/news 的 Google 搜尋服務記錄與 AI 訓練核取方塊那篇時補上。
+
+- 事實：GreatFire 到 2026 年 11 月 20 日的最後一次測試，`https://www.google.com` 在中國大陸 100% 被封鎖，從 2017 年 8 月 1 日起就有干擾紀錄。`https://google.com` 到 12 月 3 日的測試同樣 100% 被封鎖，干擾紀錄始於 2020 年 12 月 17 日。這是第三方的量測，量的是網址能不能連線
+    - 照錄：「As of the last test on 2026-11-20, https://www.google.com is 100% blocked in mainland China, based on GreatFire's live Great Firewall measurements.」
+    - 照錄：「GreatFire has recorded interference with https://www.google.com from mainland China since 2017-08-01.」
+    - 照錄：「As of the last test on 2026-12-03, https://google.com is 100% blocked in mainland China」
+    - 來源：GreatFire，<https://en.greatfire.org/https/www.google.com>、<https://en.greatfire.org/https/google.com>
+- 事實（二手）：2014 年 12 月底的報導已寫 Gmail 與 Google 搜尋在中國被封鎖，見上方 Gmail 一節的 PBS NewsHour 來源（標題含 Google Search）
