@@ -6,7 +6,69 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Tue, 08 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Tue, 08 Dec 2026 00:05:00 +0800</lastBuildDate>
+<item>
+<title>美國國防授權法案協商中的 STOP CSAM Act 與端對端加密</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/ndaa-encryption/</link>
+<guid isPermaLink="false">anoni-news:2026/12/ndaa-encryption</guid>
+<pubDate>Tue, 08 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>美國參議院版國防授權法案（NDAA）擬議的主席修正案收進 STOP CSAM Act，讓兒少性剝削的被害人可以對網路服務提起民事訴訟，截至 2026 年 12 月 5 日兩院協商的版本還沒公布。訴訟在美國聯邦法院提起，美國以外的使用者會不會受影響，要看業者是否因此調整端對端加密的設計。</description>
+<content:encoded>&lt;p&gt;整理 5 篇原文，來自 Congressional Record、U.S. Government Publishing Office、EFF 等 4 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;參議院版國防授權法案（NDAA）擬議的主席修正案（主管委員會整合多項修正後一次提出的修正案）收進了 STOP CSAM Act。法案其中一部分讓兒少性剝削的被害人可以對網路服務與 App 商店提起民事訴訟。支持團體期待訴訟讓業者改變做法，EFF 等公民自由與隱私倡議團體則擔心業者會為了降低被起訴的風險而削弱端對端加密。眾議院通過的版本沒有這部分，兩院協商的最終版本截至 2026 年 12 月 5 日還沒公布。&lt;/p&gt;
+&lt;p&gt;訴訟在美國聯邦法院提起，被告是提供網路服務或 App 商店的業者，條文沒有限定業者所在的國家。如果業者在各地用同一套加密設計，因訴訟風險調整時，美國以外的使用者也會受影響。&lt;/p&gt;
+&lt;p&gt;依提案人 6 月公開的修正案文本，被害人可以在兩種情況下起訴業者：一是業者故意、明知或輕率地促進或協助兒少性剝削犯罪，二是故意、明知或輕率地託管、儲存兒少性侵害素材（CSAM）或提供給他人。輕率（reckless）在法律上通常指知道有重大風險卻不理會，門檻低於明知。賠償在實際損害與 30 萬美元的法定賠償之間擇一，另可請求律師費，法院也可以加判懲罰性賠償。起訴沒有時效限制，最後通過的文字也可能跟這份文本不同。&lt;/p&gt;
+&lt;p&gt;條文針對加密另有規定，法院不能只憑下列任何一項就判定業者要負責：使用端對端加密或裝置加密、未持有解密所需的資訊、沒有採取會削弱加密的措施。不過在符合聯邦證據規則的前提下，這些情形仍可以當成證據，用來證明動機、意圖或反駁對方的主張。指控明知或輕率地託管素材的訴訟另列了三項抗辯：知情後在期限內移除、已善意努力但無法移除，以及不損及加密技術就無法移除。抗辯要由業者在審判中以證據優勢證明。&lt;/p&gt;
+&lt;p&gt;支持方的重點是讓被害人可以直接向平台求償，條文也寫明美國平台對使用者內容的免責規定（《通訊端正法》第 230 條）不能用來限制這類訴訟。超過 100 個打擊兒少剝削與人口販運的組織 10 月底寫信給兩院領袖，要求把法案保留在國防授權法案裡。一個反人口販運非營利組織的政策主管受訪時表示，科技業者不太願意看到任何要求業者正視自身業務問題（包括兒少性剝削）的做法往前推進。共和黨籍提案人的發言人回應媒體時引用一則先前的貼文，寫國會需要通過這項法案，讓父母與被害人有能力追究大型科技公司的責任。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;端對端加密的訊息只在收發雙方的裝置上解開，業者手上只有無法讀取的密文。業者因此無法在伺服器上掃描內容，也無從得知裡面有沒有違法素材。依 EFF 的解讀，爭議在於這類服務是否會因此在「輕率」的標準下被告。&lt;/p&gt;
+&lt;p&gt;EFF 從上一版法案的輕率標準推論，法院可能判定業者即使不知道素材存在也要為託管素材負責，加密通訊 App 也包括在內。照這個解讀，加密通訊 App 可能因為自己無法讀取的訊息被告，業者也可能為了掃描私人訊息而削弱或放棄加密。ACLU 與 CDT 在 2025 年 6 月也曾跟 EFF 一起去信表達疑慮。提案的條文則明定，使用加密不能單獨成為判定責任的理由。&lt;/p&gt;
+&lt;p&gt;依 EFF 的文章，技術上無法移除的抗辯保護不足，因為業者要到被起訴之後才能提出。小型服務尤其可能在說明加密之前，就因訴訟費用與聲譽損失而降低保護。支持團體在信中寫道，打開法院的大門能讓被害人透過判決取得正義，共謀的公司也終於會改變行為。&lt;/p&gt;
+&lt;p&gt;EFF 主張國會不該通過目前的版本，放進國防法案更會大幅限制辯論與修改。民主黨籍的主要共同提案人則在 10 月與 11 月先後表示，歡迎任何讓法案在跛腳會期（期中選舉之後、新國會就任之前）通過的管道，並以保護兒童為由鼓勵國會在會期最後幾天通過國防授權法案。&lt;/p&gt;
+&lt;p&gt;讀者這一端目前不必調整任何設定。依 EFF 12 月 4 日的文章，國會在 12 月 7 日起的那一週可能表決。屆時可以留意協商版本有沒有收進 STOP CSAM Act，加密的排除與抗辯的文字有沒有改變。如果成為法律，再看提供端對端加密的服務有沒有公告調整加密。&lt;/p&gt;
+&lt;p&gt;看待 STOP CSAM Act 時，被害人這一端可以問民事訴訟是否能讓求償更容易，以及平台是否會因此更快處理素材。加密這一端可以問無法讀取內容的服務在什麼情況下會被認定輕率，以及只能在審判時提出的抗辯對小型服務的負擔有多大。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（5 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.govinfo.gov/link/crec/172/s/2940&#34;&gt;TEXT OF AMENDMENTS&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Congressional Record&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-18&#34;&gt;2026 年 6 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.govinfo.gov/app/details/BILLS-119s1829rs&#34;&gt;S. 1829 (RS) - Strengthening Transparency and Obligations to Protect Children Suffering from Abuse and Mistreatment Act of 2025&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;U.S. Government Publishing Office&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-06-26&#34;&gt;2025 年 6 月 26 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/deeplinks/2026/12/congress-could-put-encrypted-messaging-risk-next-weeks-defense-vote&#34;&gt;Congress Could Put Encrypted Messaging at Risk in Next Week’s Defense Vote&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-04&#34;&gt;2026 年 12 月 4 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.rollcall.com/2026/10/29/online-exploitation-bill-backers-gear-up-for-lame-duck-push&#34;&gt;Online exploitation bill backers gear up for lame-duck push&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Roll Call&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-29&#34;&gt;2026 年 10 月 29 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://rollcall.com/2026/11/17/senators-still-see-ndaa-as-chance-for-online-safety-legislation&#34;&gt;Senators still see NDAA as chance for online safety legislation&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Roll Call&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-17&#34;&gt;2026 年 11 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>App Store 上架約半年的間諜軟體 UltraMob 與 iPhone 的權限授權</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/appstore-spyware/</link>
@@ -1589,61 +1651,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://iipc.github.io/warc-specifications/specifications/warc-format/warc-1.1/&#34;&gt;The WARC Format 1.1&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;IIPC&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>轉接境外詐騙電話的 Android 手機與來電號碼</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/11/android-sim-relay/</link>
-<guid isPermaLink="false">anoni-news:2026/11/android-sim-relay</guid>
-<pubDate>Sun, 29 Nov 2026 09:55:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>刑事局 11 月 19 日公布一組案件，詐團用插著國內 SIM 卡的 Android 手機替境外機房撥出詐騙電話。來電顯示台灣門號不代表對方人在台灣，接到自稱機關的電話，可以掛斷改撥官方號碼或 165 查證。</description>
-<content:encoded>&lt;p&gt;整理 5 篇原文，來自 內政部警政署刑事警察局、iThome、Google 等 4 個出處&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;用台灣門號接電話的人，看到來電顯示是國內號碼，打電話的人仍可能在境外。刑事警察局 11 月 19 日公布的一組案件裡，詐團用一般的 Android 手機加上 App 與周邊配件，組成能雙向轉接話務的設備。設備插入國內電信的 SIM 卡之後，境外的詐欺機房就能遠端連線發話，假冒公務機關、醫院或電信客服打給民眾。警方在 7 到 9 月查扣以手機組成的轉接設備等 18 組。&lt;/p&gt;
-&lt;p&gt;電信業者全面推動國際電話語音警示（接聽境外來電前先播放提醒的語音）之後，境外詐團為了避開警示，改在台灣架設 DMT（數位行動電話節費設備）。DMT 把經網路傳來的境外通話，改從插在設備裡的國內 SIM 卡以行動電話撥出。依 iThome 的報導，這樣撥出的電話看似一般國內來電，號碼前面沒有境外來電通常會有的「+」與國碼。傳統 DMT 這類專用設備遭警方大量查緝之後，詐團改用 Android 手機。&lt;/p&gt;
-&lt;p&gt;詐團會以居家兼職、代管設備、借貸或假冒檢警要求配合辦案為名，請民眾接收設備、插入本人名下的 SIM 卡，來電顯示的號碼因此可能是被招募的民眾自己的門號。有人要你把 SIM 卡插進對方給的設備或在家代管設備，就是這類招募。答應的人可能被收取高額通話費，也可能涉及刑事責任與民事求償。依刑事局的提醒，政府機關、警察與檢察官不會要求民眾申辦門號、提供 SIM 卡、安裝不明 App 或代為架設通訊設備。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;從來電顯示的號碼只能知道是哪一張 SIM 卡在台灣撥出電話。刑事局把以手機組成的設備也歸為 DMT 轉接設備，iThome 又寫 DMT 撥出的電話顯示為國內來電。從這兩點推想，Android 手機轉接的電話，來電顯示的也是那張 SIM 卡的國內號碼。打電話的人是誰、在哪裡，從號碼都無法判斷。&lt;/p&gt;
-&lt;p&gt;接到自稱公務機關、醫院或電信客服的電話，可以先掛斷，再從官網、帳單或卡片背面這類可以自行找到的管道查號碼撥過去。來電顯示的號碼與對方給的號碼都不要回撥。設備能雙向轉接話務，照這點推想，撥回那個國內門號的電話可能會被轉回境外機房。不確定時也可以撥 165 反詐騙諮詢專線。&lt;/p&gt;
-&lt;p&gt;到 11 月 29 日為止，Google「電話」App 的詐騙偵測與接聽前過濾來電都還沒有在台灣提供，詐騙偵測也只限 Pixel。用 Android 手機的人在台灣接到這類電話，仍要靠掛斷再查證。&lt;/p&gt;
-&lt;p&gt;iPhone 在「設定」的「App」→「電話」裡，可以把未知號碼的來電設成「詢問致電原因」或「靜音」。選前者時 iPhone 響鈴前會先要求來電者說明來意，選後者時來電會設為靜音並轉接語音信箱。兩個選項都依號碼是否存在通訊錄判斷，只能減少陌生來電的打擾，無法辨識從國內門號撥出的詐騙電話。很少需要接陌生電話的人可以考慮改用這兩個選項，代價是可能漏接醫院、物流這類正當的陌生來電。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（5 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cib.npa.gov.tw/ch/app/news/view?module=news&amp;amp;id=1885&amp;amp;serno=eb9d97b0-d3e4-4d7e-a916-4dbe55bde20d&#34;&gt;刑事局攜手NCC與三大電信業者公私聯防 全面查緝DMT詐欺話務轉接機房阻斷詐欺犯罪源頭&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;內政部警政署刑事警察局&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-19&#34;&gt;2026 年 11 月 19 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180687&#34;&gt;Android手機變詐騙話務中繼站、泡芙箱藏上百張SIM卡！刑事局揭露詐團電話轉接新手法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-20&#34;&gt;2026 年 11 月 20 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.google.com/phoneapp/answer/15654065?hl=zh-TW&#34;&gt;使用詐騙偵測功能&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.google.com/phoneapp/answer/9118387?hl=zh-TW&#34;&gt;在接聽電話前先過濾來電&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.apple.com/zh-tw/guide/iphone/iphe4b3f7823/ios&#34;&gt;在 iPhone 上篩選和封鎖通話&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
