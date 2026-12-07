@@ -19,6 +19,7 @@
 - 事實：同一份新聞稿寫到泰國與中國的主管機關進行過跨境斷網，影響緬甸與柬埔寨的連線。新聞稿沒有寫是哪些地點、哪些日期
 - 照錄：「actors including Thai and Chinese authorities carried out cross-border shutdowns affecting connectivity in Myanmar and Cambodia」
 - 文件、網址與查證日期同 AP-1
+- 2026-12-08 重新查證：新聞稿仍有同一句
 
 ## 緬甸
 
@@ -27,7 +28,17 @@
 - 事實：依 AP-1 的新聞稿，緬甸 2025 年至少 95 次斷網，連續第二年是記錄到最多的國家，其中 76 次由軍政府實施，其餘來自多個武裝團體、泰國與中國的主管機關等
 - 照錄：「For the second year in a row, millions of people in Myanmar lived through the highest number of recorded shutdowns」，接著寫「at least 95」
 - 文件、網址與查證日期同 AP-1
+- 2026-12-08 重新查證：新聞稿仍寫「at least 95」與「Myanmar (95, including 76 imposed by the military junta …)」
 - 緬甸的 VPN 許可制見 `vpn-and-site-blocking.md` 的 MM-1
+
+### MM-S2　2021 年 2 月 1 日政變當天的網路與語音中斷
+
+- 事實：依 Access Now 引述的多方說法，2021-02-01 軍方奪權當天，仰光、奈比多、曼德勒省、實皆省、撣邦與克欽邦的網路與語音通訊中斷。新聞稿寫的是各方的說法，不是全國性的確認，2-3 的更新寫多數地區的網路似乎恢復
+- 照錄：「Multiple reports of internet shutdowns across Myanmar are emerging today, February 1, as the nation’s military attempts to seize control from the incoming second civilian government.」、「According to several accounts, both internet and voice connectivity in Yangon and Nay Pyi Taw, Mandalay and Sagaing regions, and Shan and Kachin states have been disrupted.」
+- 文件：Access Now condemns Myanmar’s internet shutdown during military coup，Access Now 新聞稿，2021-02-01（頁面標 LAST UPDATED 2023-08-02，內文各次更新的年份誤寫成 2020）
+- 網址：<https://www.accessnow.org/myanmar-internet-shutdown-military-coup/>
+- 一手（發表的組織自己的新聞稿），斷網本身是轉述的多方說法
+- 查證日期：2026-12-08
 
 ## 印度與巴基斯坦
 

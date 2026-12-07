@@ -16,6 +16,15 @@
 - 與台灣《戒嚴法》第 11 條第 4 款的「拆閱郵信電報」措辭不同，兩者是不同的法律，引用時不要寫成同一部法的延續
 - 查證日期：2026-11-21
 
+### CN-2　2009 年新疆的斷網與簡訊、國際電話限制（二手）
+
+- 事實：美國國會與行政部門的中國委員會（CECC）2010-08-07 的分析，轉述烏魯木齊市委書記 2009-07-07 的宣布，當局在該市切斷網路，目的是「quench the riot quickly and prevent violence from spreading to other places」。同一份分析寫新疆全區之後約 10 個月限制上網，並限制簡訊與國際電話，當局 2010 年 5 月宣布完全恢復。這是 CECC 的轉述與分析，不是中方原文
+- 照錄：「Following 10 months of restricted Internet access in the Xinjiang Uyghur Autonomous Region (XUAR) after demonstrations and rioting in the region in July 2009, authorities announced in May that they had fully restored Internet access in the region.」、「Authorities also instituted Internet restrictions across the region and imposed curbs on text messaging and international phone calls.」
+- 文件：Internet Available in Xinjiang, But Controls Over Information Remain，CECC，2010-08-07
+- 網址：<https://www.cecc.gov/publications/commission-analysis/internet-available-in-xinjiang-but-controls-over-information-remain>
+- 二手。CECC 的分析沒有提到戒嚴，不要寫成戒嚴下的措施。恢復日期只有搜尋摘要，沒有取得一手頁面。2025 年的次數見 `internet-shutdowns-asia.md` CN-S1
+- 查證日期：2026-12-08
+
 ## 韓國
 
 ### KR-1　2024 年 12 月 3 日戒嚴司令部布告令第 1 號（二手）
