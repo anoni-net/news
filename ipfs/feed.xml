@@ -6,7 +6,96 @@
 <atom:link href="https://anoni.net/news/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Tue, 08 Dec 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Google 陸續推出的搜尋服務記錄 AI 訓練核取方塊</title>
+<link>https://anoni.net/news/2026/12/google-search-history/</link>
+<guid isPermaLink="false">anoni-news:2026/12/google-search-history</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>Google 公告在搜尋服務記錄加上一個核取方塊，使用者可以保留記錄，同時讓日後的活動不用於訓練生成式 AI 模型。設定在接下來幾個月於全球陸續推出。依 12 月 6 日查閱的說明頁，已有搜尋服務記錄設定、還看不到核取方塊的人，關閉記錄後新的活動不會用於訓練（提供意見回饋或基於安全目的需要時除外）。新設定只管日後的活動，已選進訓練資料集的資料最多保留 4 年。</description>
+<content:encoded>&lt;p&gt;整理 10 篇原文，來自 Google、The Record、TechCrunch 等 5 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;「搜尋服務記錄」開著時，在 Google 搜尋、地圖或購物留下的活動可能用於訓練 Google 的生成式 AI 模型，想退出只能把記錄整個關閉。Google 在 11 月 30 日公告新增一項設定，使用者可以保留記錄，同時讓日後的活動不用於訓練。公告寫的是接下來幾個月在全球陸續推出，沒有給各地的日期，英文說明頁也註明設定可能還沒推出到使用者的帳戶。&lt;/p&gt;
+&lt;p&gt;搜尋服務記錄（Search Services History）是 Google 從「網路和應用程式活動」拆出來的設定，管搜尋、地圖、購物、航班、飯店、翻譯與新聞這七項服務的活動是否存進 Google 帳戶。記錄開著時，使用者可以查看過去的搜尋，也可以接續之前在 AI Mode（Google 搜尋裡用對話方式回答問題的 AI 功能）的對話。依說明頁，關掉記錄之後新的活動不會存進帳戶，也不會用於訓練生成式 AI 模型（提供意見回饋或基於安全目的需要時除外）。依賴過去活動的功能則可能變得不那麼貼近個人，或無法使用。&lt;/p&gt;
+&lt;p&gt;在這次調整之前，使用者必須在保留記錄與退出訓練之間二選一。Google 在 6 月寄信通知使用者，搜尋服務記錄與儲存的圖片、錄音等媒體會用於開發與改善包括 AI 模型在內的服務，信的內容出自 TechCrunch 7 月的報導。The Record 的報導寫到許多人沒有注意到這封主旨不含 AI 的信。&lt;/p&gt;
+&lt;p&gt;新設定放在「我的 Google 活動」的搜尋服務記錄頁，管訓練的核取方塊叫「Allow model training with your Search Services History」（允許用搜尋服務記錄訓練模型）。正體中文的說明頁到 12 月 6 日還沒有這個核取方塊。取消勾選之後，日後的記錄不會用於訓練 Google 的生成式 AI 模型，提交意見回饋或基於安全目的需要時例外。另一個需要自行開啟的核取方塊管人工審查儲存的圖片與錄音，關著時這些媒體仍可能用於訓練，只是不交給人工審查。&lt;/p&gt;
+&lt;p&gt;兩個核取方塊只管上面七項服務，Gemini 與 YouTube 的活動由各自的設定管理（Gemini 的設定見本站的&lt;a href=&#34;https://anoni.net/news/2026/11/gemini-chat-training/&#34; target=&#34;_blank&#34;&gt;Gemini 個人帳戶對話用於模型訓練的範圍與關閉方式&lt;/a&gt;）。新設定只管日後的活動，核取方塊勾選期間存下的記錄之後仍可能用於訓練，除非使用者把它從搜尋服務記錄刪掉。已經被選進訓練資料集的部分，即使刪除記錄也不會從資料集移除，說明頁寫到這些資料已經和帳戶切開。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;核取方塊已經出現的人，確認記錄維持開啟之後就可以取消勾選，還沒出現的人目前只有關閉記錄這個辦法。仍用舊版「網路和應用程式活動」的帳戶，依說明頁由該項設定控制。時間軸上個別活動的詳細資料會標出「This activity is eligible for model training」（這筆活動可以用於模型訓練），刪除單筆記錄可以避免它日後被選進訓練資料，已選進資料集的部分則仍會保留最多 4 年。透過學校取得的 Google 帳戶，搜尋服務記錄本來就不會用於訓練生成式 AI 模型，公司帳戶則先看管理員是否已經停用訓練。&lt;/p&gt;
+&lt;p&gt;核取方塊管的是生成式 AI 模型，也就是會產生新內容的模型。依說明頁，訓練以外，回應意見回饋、除錯、維護安全與遵守法律義務仍可使用記錄。拼字檢查、搜尋排序這類不產生新內容的傳統機器學習模型，也不在核取方塊的範圍。用於訓練的記錄可能由人工審查，Google 寫的保護措施是在訓練或交給審查人員之前把資料和帳戶切開，也使用設計用來自動移除多種識別資訊與敏感個資的過濾器。&lt;/p&gt;
+&lt;p&gt;不想讓搜尋留在 Google 帳戶的人可以登出再搜尋，Google 的說明寫到登出時的搜尋活動不和任何帳戶關聯，但仍可能用於訓練 Google 的生成式 AI 模型。改用 DuckDuckGo 時，它的隱私權政策寫明不儲存搜尋記錄，只保存和 IP 位址等識別碼切開的匿名查詢。開源的 SearXNG 是元搜尋引擎（把查詢轉給其他搜尋引擎、彙整結果的工具），在意日誌的人可以取得原始碼自行架設。用別人架設的公開網站時，查詢會經過那個網站的伺服器，是否留日誌由營運者決定。&lt;/p&gt;
+&lt;p&gt;依賴搜尋記錄、又不想讓它用於生成式 AI 訓練的人，新核取方塊是最直接的選項，取捨是記錄仍留在帳戶裡。不需要記錄的人，關閉記錄或改用其他搜尋引擎，都能讓日後的活動不進 Google 帳戶。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（10 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.google/products-and-platforms/products/search/search-services-history-controls/&#34;&gt;Opt out of AI training for Google Search history&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/websearch/answer/18989250?hl=en&#34;&gt;Manage how your Search Services History is used to train Google generative AI models&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/websearch/answer/17024959?hl=en&#34;&gt;Find &amp;amp; manage Search Services History&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.google.com/websearch/answer/17024959?hl=zh-Hant&#34;&gt;尋找及管理搜尋服務記錄&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://policies.google.com/privacy?hl=en&#34;&gt;Privacy Policy – Privacy &amp;amp; Terms – Google&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/websearch/answer/17025248?hl=en&#34;&gt;Get started with Search Services History &amp;amp; Search Services Personalization&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/google-allows-search-history-users-opt-out-ai-training&#34;&gt;Google to stop blocking search history for users who opt not to share it for AI training&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://techcrunch.com/2026/07/06/if-you-use-google-youre-training-its-ai-heres-how-to-opt-out/&#34;&gt;If you use Google, you&amp;#39;re training its AI. Here&amp;#39;s how to opt out.&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;TechCrunch&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-06&#34;&gt;2026 年 7 月 6 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://duckduckgo.com/privacy&#34;&gt;DuckDuckGo Privacy Policy&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;DuckDuckGo&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://docs.searxng.org/user/about.html&#34;&gt;About SearXNG&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;SearXNG&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>美國國防授權法案協商中的 STOP CSAM Act 與端對端加密</title>
 <link>https://anoni.net/news/2026/12/ndaa-encryption/</link>
@@ -1577,80 +1666,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;2026 年 11 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Salon 停刊與 Wayback Machine 裡的 25 萬篇文章</title>
-<link>https://anoni.net/news/2026/11/salon-archive/</link>
-<guid isPermaLink="false">anoni-news:2026/11/salon-archive</guid>
-<pubDate>Sun, 29 Nov 2026 09:56:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>美國網路媒體 Salon 11 月 5 日宣布停刊，Internet Archive 用 Wayback Machine 近三十年的存檔，推出可以依作者與年份查找的實驗性介面 Salon Explorer。讀者在意的報導，也可以趁還在線上時自行送存或存在自己手上。</description>
-<content:encoded>&lt;p&gt;整理 8 篇原文，來自 Internet Archive、Salon、GitHub 等 4 個出處&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;美國網路媒體 Salon 在 11 月 5 日宣布停刊，結束 1995 年 11 月創刊以來 31 年的出刊。Internet Archive 一週後在部落格公告，透過 Wayback Machine 可以找到超過 25 萬篇 Salon 的文章，同時推出實驗性的查找介面 Salon Explorer。讀過、引用過 Salon 報導的人，停刊之後仍有地方找回原文。&lt;/p&gt;
-&lt;p&gt;Salon 的告別公告寫到，獨立數位新聞的經營環境多年來改變很大，Salon 自己的出版模式已經無法維持。到 11 月 29 日，Salon 的舊文章會在 &lt;code&gt;salon.com&lt;/code&gt; 留多久還不確定。一家媒體停止出刊之後，網站可能繼續上線，也可能在主機或網域停止續約時消失。網站消失之後，舊報導還能不能找到，取決於當初有沒有人存過檔。&lt;/p&gt;
-&lt;p&gt;依公告，Internet Archive 用 Wayback Machine 保存 Salon 的頁面已將近三十年。在 Salon Explorer 上，超過 2 萬名作者的文章可以依作者、年份與時期篩選，也能用關鍵字搜尋全文。習慣用 Wayback Machine 的人，也可以直接輸入 &lt;code&gt;salon.com&lt;/code&gt; 的網址，依日期瀏覽各時期的頁面。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;網頁典藏服務多半用爬蟲，也就是自動造訪網頁、下載內容的程式，定期存下頁面當下的副本並標上時間。網站關閉之後才想到要存，已經沒有頁面可以存。&lt;/p&gt;
-&lt;p&gt;讀者自己在意的報導，可以趁還在線上時用 Wayback Machine 的 Save Page Now 送存。依 Internet Archive 的說明頁，在表單貼上網址、按下按鈕，就會存下這一頁並取得一個永久的網址。Chrome、Firefox、Safari 都有擴充套件，iOS 與 Android 也有 App。少數禁止爬取或 SSL（網站的加密連線）設定特殊的網站會送存失敗，Internet Archive 也不保留送存者的 IP 位址。&lt;/p&gt;
-&lt;p&gt;要把存檔留在自己手上，本站在&lt;a href=&#34;https://anoni.net/news/2026/09/spain-blocks-archive-today/&#34;&gt;西班牙封鎖 archive.today&lt;/a&gt;那篇介紹過 SingleFile 與 ArchiveBox。SingleFile 是把整頁存成一個 HTML 檔的瀏覽器擴充套件，ArchiveBox 是自架的網頁典藏工具。另一種做法是 Webrecorder 的開源工具 ArchiveWeb.page，有 Chrome 與 Chromium 系瀏覽器的擴充套件與桌面版，可以在瀏覽的同時把頁面存下來。ArchiveBox 與 ArchiveWeb.page 都能存成網頁典藏的標準格式 WARC，WARC 把網址、取得的時間與伺服器回應的內容一起存下，之後可以用典藏工具照原樣重播頁面。&lt;/p&gt;
-&lt;p&gt;送進 Wayback Machine 的頁面要靠 Internet Archive 的服務持續運作才能開啟。存在自己電腦裡的檔案要自行備份，檔案只在自己手上，別人也無從確認存下之後有沒有被改過。&lt;/p&gt;
-&lt;p&gt;要讓別人查證與引用的頁面適合送 Save Page Now，想自行保管的頁面用 ArchiveWeb.page 或 ArchiveBox。以 Chrome 的 Wayback Machine 擴充套件為例，裝好之後在頁面上按工具列的圖示、選 Save Page Now 即可送出。Save Page Now 只存送出的那一頁，報導的其他分頁與文中連出去的頁面要另外送存。Wayback Machine 的存檔任何人都能查詢，登入後才能看到或含有個人資料的頁面不適合送存。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（8 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/&#34;&gt;Preserving 30 Years of Salon Journalism&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Internet Archive&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-12&#34;&gt;2026 年 11 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.salon.com/2026/11/05/goodbye-from-salon/&#34;&gt;Goodbye from Salon&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Salon&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-05&#34;&gt;2026 年 11 月 5 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://wayback-labs.sf.archive.org/salon-explorer/&#34;&gt;Salon.com Article Explorer&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Internet Archive&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://help.archive.org/help/save-pages-in-the-wayback-machine/&#34;&gt;Save Pages in the Wayback Machine&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Internet Archive&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/webrecorder/archiveweb.page&#34;&gt;ArchiveWeb.page&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/ArchiveBox/ArchiveBox&#34;&gt;ArchiveBox&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netpreserve.org/web-archiving/tools-and-software/&#34;&gt;Tools &amp;amp; software&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;IIPC&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://iipc.github.io/warc-specifications/specifications/warc-format/warc-1.1/&#34;&gt;The WARC Format 1.1&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;IIPC&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

@@ -6,7 +6,103 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从科技与开源的角度，导读国际隐私、匿名网络与网络审查的新闻，每篇附上原文与导读观点。</description>
 <language>zh-CN</language>
-<lastBuildDate>Tue, 08 Dec 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Google 陆续推出的搜索服务记录 AI 训练复选框</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/google-search-history/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/12/google-search-history</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>Google 公告在搜索服务记录加上一个复选框，用户可以保留记录，同时让日后的活动不用于训练生成式 AI 模型。设置在接下来几个月于全球陆续推出。依 12 月 6 日查阅的说明页，已有搜索服务记录设置、还看不到复选框的人，关闭记录后新的活动不会用于训练（提供意见反馈或基于安全目的需要时除外）。新设置只管日后的活动，已选进训练数据集的数据最多保留 4 年。</description>
+<content:encoded>&lt;p&gt;整理 11 篇原文，来自 Google、The Record、TechCrunch 等 6 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;“搜索服务记录”开着时，在 Google 搜索、地图或购物留下的活动可能用于训练 Google 的生成式 AI 模型，想退出只能把记录整个关闭。Google 在 11 月 30 日公告新增一项设置，用户可以保留记录，同时让日后的活动不用于训练。公告写的是接下来几个月在全球陆续推出，没有给各地的日期，英文说明页也注明设置可能还没推出到用户的账号。&lt;/p&gt;
+&lt;p&gt;搜索服务记录（Search Services History）是 Google 从“网络和应用活动”拆出来的设置，管搜索、地图、购物、航班、酒店、翻译与新闻这七项服务的活动是否存进 Google 账号。记录开着时，用户可以查看过去的搜索，也可以接续之前在 AI Mode（Google 搜索里用对话方式回答问题的 AI 功能）的对话。依说明页，关掉记录之后新的活动不会存进账号，也不会用于训练生成式 AI 模型（提供意见反馈或基于安全目的需要时除外）。依赖过去活动的功能则可能变得不那么贴近个人，或无法使用。&lt;/p&gt;
+&lt;p&gt;在这次调整之前，用户必须在保留记录与退出训练之间二选一。Google 在 6 月发信通知用户，搜索服务记录与保存的图片、录音等媒体会用于开发与改善包括 AI 模型在内的服务，信的内容出自 TechCrunch 7 月的报道。The Record 的报道写到许多人没有注意到这封主题不含 AI 的信。&lt;/p&gt;
+&lt;p&gt;新设置放在“我的 Google 活动”的搜索服务记录页，管训练的复选框叫“Allow model training with your Search Services History”（允许用搜索服务记录训练模型）。正体中文的说明页到 12 月 6 日还没有这个复选框。取消勾选之后，日后的记录不会用于训练 Google 的生成式 AI 模型，提交意见反馈或基于安全目的需要时例外。另一个需要自行开启的复选框管人工审查保存的图片与录音，关着时这些媒体仍可能用于训练，只是不交给人工审查。&lt;/p&gt;
+&lt;p&gt;两个复选框只管上面七项服务，Gemini 与 YouTube 的活动由各自的设置管理（Gemini 的设置见本站的&lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/11/gemini-chat-training/&#34; target=&#34;_blank&#34;&gt;Gemini 个人账号对话用于模型训练的范围与关闭方式&lt;/a&gt;）。新设置只管日后的活动，复选框勾选期间存下的记录之后仍可能用于训练，除非用户把它从搜索服务记录删掉。已经被选进训练数据集的部分，即使删除记录也不会从数据集移除，说明页写到这些数据已经和账号切开。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
+&lt;p&gt;复选框已经出现的人，确认记录保持开启之后就可以取消勾选，还没出现的人目前只有关闭记录这个办法。仍用旧版“网络和应用活动”的账号，依说明页由该项设置控制。时间轴上个别活动的详细信息会标出“This activity is eligible for model training”（这条活动可以用于模型训练），删除单条记录可以避免它日后被选进训练数据，已选进数据集的部分则仍会保留最多 4 年。通过学校取得的 Google 账号，搜索服务记录本来就不会用于训练生成式 AI 模型，公司账号则先看管理员是否已经停用训练。&lt;/p&gt;
+&lt;p&gt;复选框管的是生成式 AI 模型，也就是会产生新内容的模型。依说明页，训练以外，回应意见反馈、调试、维护安全与遵守法律义务仍可使用记录。拼写检查、搜索排序这类不产生新内容的传统机器学习模型，也不在复选框的范围。用于训练的记录可能由人工审查，Google 写的保护措施是在训练或交给审查人员之前把数据和账号切开，也使用设计用来自动移除多种识别信息与敏感个人信息的过滤器。&lt;/p&gt;
+&lt;p&gt;不想让搜索留在 Google 账号的人可以退出登录再搜索，Google 的说明写到退出登录时的搜索活动不和任何账号关联，但仍可能用于训练 Google 的生成式 AI 模型。改用 DuckDuckGo 时，它的隐私政策写明不保存搜索记录，只保存和 IP 地址等标识符切开的匿名查询。开源的 SearXNG 是元搜索引擎（把查询转给其他搜索引擎、汇总结果的工具），在意日志的人可以取得源代码自行架设。用别人架设的公开网站时，查询会经过那个网站的服务器，是否留日志由运营者决定。&lt;/p&gt;
+&lt;p&gt;第三方监测机构 GreatFire 对 &lt;code&gt;https://www.google.com&lt;/code&gt; 的最后一次测试在 2026 年 11 月 20 日，结果是 100% 被封锁，自 2017 年 8 月 1 日起就有干扰记录（检测的是网址能否连接）。Google 搜索在中国大陆无法直接使用。身在海外的读者照上文的做法即可，复选框还没出现时可以先关闭记录。&lt;/p&gt;
+&lt;p&gt;依赖搜索记录、又不想让它用于生成式 AI 训练的人，新复选框是最直接的选项，取舍是记录仍留在账号里。不需要记录的人，关闭记录或改用其他搜索引擎，都能让日后的活动不进 Google 账号。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（11 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.google/products-and-platforms/products/search/search-services-history-controls/&#34;&gt;Opt out of AI training for Google Search history&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/websearch/answer/18989250?hl=en&#34;&gt;Manage how your Search Services History is used to train Google generative AI models&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/websearch/answer/17024959?hl=en&#34;&gt;Find &amp;amp; manage Search Services History&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.google.com/websearch/answer/17024959?hl=zh-Hant&#34;&gt;尋找及管理搜尋服務記錄&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://policies.google.com/privacy?hl=en&#34;&gt;Privacy Policy – Privacy &amp;amp; Terms – Google&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/websearch/answer/17025248?hl=en&#34;&gt;Get started with Search Services History &amp;amp; Search Services Personalization&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/google-allows-search-history-users-opt-out-ai-training&#34;&gt;Google to stop blocking search history for users who opt not to share it for AI training&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://techcrunch.com/2026/07/06/if-you-use-google-youre-training-its-ai-heres-how-to-opt-out/&#34;&gt;If you use Google, you&amp;#39;re training its AI. Here&amp;#39;s how to opt out.&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;TechCrunch&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-06&#34;&gt;2026 年 7 月 6 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://duckduckgo.com/privacy&#34;&gt;DuckDuckGo Privacy Policy&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;DuckDuckGo&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://docs.searxng.org/user/about.html&#34;&gt;About SearXNG&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;SearXNG&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/www.google.com&#34;&gt;Is https://www.google.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>美国国防授权法案协商中的 STOP CSAM Act 与端到端加密</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/ndaa-encryption/</link>
@@ -1805,100 +1901,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/gemini/answer/14579026?hl=en&#34;&gt;Gemini mobile app availability&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Salon 停刊与 Wayback Machine 里的 25 万篇文章</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/11/salon-archive/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/11/salon-archive</guid>
-<pubDate>Sun, 29 Nov 2026 09:56:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>美国网络媒体 Salon 11 月 5 日宣布停刊，Internet Archive 用 Wayback Machine 近三十年的存档，推出可以按作者与年份查找的实验性界面 Salon Explorer。读者在意的报道，也可以趁还在线上时自行提交存档或保存在自己手上。</description>
-<content:encoded>&lt;p&gt;整理 11 篇原文，来自 Internet Archive、Salon、GitHub 等 6 个出处&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;美国网络媒体 Salon 在 11 月 5 日宣布停刊，结束 1995 年 11 月创刊以来 31 年的出刊。Internet Archive 一周后在博客发布公告，通过 Wayback Machine 可以找到超过 25 万篇 Salon 的文章，同时推出实验性的查找界面 Salon Explorer。读过、引用过 Salon 报道的人，停刊之后仍有地方找回原文。&lt;/p&gt;
-&lt;p&gt;Salon 的告别公告写到，独立数字新闻的经营环境多年来改变很大，Salon 自己的出版模式已经无法维持。到 11 月 29 日，Salon 的旧文章会在 &lt;code&gt;salon.com&lt;/code&gt; 留多久还不确定。一家媒体停止出刊之后，网站可能继续上线，也可能在主机或域名停止续约时消失。网站消失之后，旧报道还能不能找到，取决于当初有没有人存过档。&lt;/p&gt;
-&lt;p&gt;依公告，Internet Archive 用 Wayback Machine 保存 Salon 的页面已将近三十年。在 Salon Explorer 上，超过 2 万名作者的文章可以按作者、年份与时期筛选，也能用关键词搜索全文。习惯用 Wayback Machine 的人，也可以直接输入 &lt;code&gt;salon.com&lt;/code&gt; 的网址，按日期浏览各时期的页面。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;网页存档服务多半用爬虫，也就是自动访问网页、下载内容的程序，定期存下页面当下的副本并标上时间。网站关闭之后才想到要存，已经没有页面可以存。&lt;/p&gt;
-&lt;p&gt;读者自己在意的报道，可以趁还在线上时用 Wayback Machine 的 Save Page Now 提交存档。依 Internet Archive 的说明页，在表单粘贴网址、点击按钮，就会存下这一页并得到一个永久的网址。Chrome、Firefox、Safari 都有扩展，iOS 与 Android 也有 App。少数禁止爬取或 SSL（网站的加密连接）设置特殊的网站会提交失败，Internet Archive 也不保留提交者的 IP 地址。&lt;/p&gt;
-&lt;p&gt;要把存档留在自己手上，本站在&lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/09/spain-blocks-archive-today/&#34;&gt;西班牙封锁 archive.today&lt;/a&gt;那篇介绍过 SingleFile 与 ArchiveBox。SingleFile 是把整页存成一个 HTML 文件的浏览器扩展，ArchiveBox 是自建的网页存档工具。另一种做法是 Webrecorder 的开源工具 ArchiveWeb.page，有 Chrome 与 Chromium 系浏览器的扩展与桌面版，可以在浏览的同时把页面存下来。ArchiveBox 与 ArchiveWeb.page 都能存成网页存档的标准格式 WARC，WARC 把网址、获取的时间与服务器响应的内容一起存下，之后可以用存档工具照原样重放页面。&lt;/p&gt;
-&lt;p&gt;送进 Wayback Machine 的页面要靠 Internet Archive 的服务持续运行才能打开。存在自己电脑里的文件要自行备份，文件只在自己手上，别人也无从确认存下之后有没有被改过。&lt;/p&gt;
-&lt;p&gt;监测中国大陆网络审查的 GreatFire 在页面上记录，从 2012 年 4 月 14 日起观察到对 Wayback Machine 网址 &lt;code&gt;web.archive.org&lt;/code&gt; 的干扰。截至 11 月 29 日，最近一次有结论的测试在 11 月 7 日，结果是无法连上。有结论的测试只有这 1 次。因此 Save Page Now 与 Wayback Machine 在大陆境内可能无法连上，提交前先确认。&lt;/p&gt;
-&lt;p&gt;媒体被迫关站时，网站可能当晚就下架，之后能读到多少要看先前有没有人存过档。2021 年 12 月 29 日，超过 200 名香港警务处人员搜查立场新闻，网站与社交媒体当晚关闭。志愿者团体 Archive Team 的维基记录，立场新闻整体的存档状态是部分保存（Partially saved）。主站的 ArchiveBot 记录是已保存，网站地图在 6 月与关站前的 12 月各送去存档一次。&lt;/p&gt;
-&lt;p&gt;要让别人查证与引用的页面适合提交 Save Page Now，想自行保管的页面用 ArchiveWeb.page 或 ArchiveBox。以 Chrome 的 Wayback Machine 扩展为例，装好之后在页面上点工具栏的图标、选 Save Page Now 即可提交。Save Page Now 只存提交的那一页，报道的其他分页与文中链接出去的页面要另外提交。Wayback Machine 的存档任何人都能查询，登录后才能看到或含有个人资料的页面不适合提交存档。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（11 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.archive.org/2026/11/12/preserving-30-years-of-salon-journalism/&#34;&gt;Preserving 30 Years of Salon Journalism&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Internet Archive&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-12&#34;&gt;2026 年 11 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.salon.com/2026/11/05/goodbye-from-salon/&#34;&gt;Goodbye from Salon&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Salon&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-05&#34;&gt;2026 年 11 月 5 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://wayback-labs.sf.archive.org/salon-explorer/&#34;&gt;Salon.com Article Explorer&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Internet Archive&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://help.archive.org/help/save-pages-in-the-wayback-machine/&#34;&gt;Save Pages in the Wayback Machine&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Internet Archive&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/webrecorder/archiveweb.page&#34;&gt;ArchiveWeb.page&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/ArchiveBox/ArchiveBox&#34;&gt;ArchiveBox&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netpreserve.org/web-archiving/tools-and-software/&#34;&gt;Tools &amp;amp; software&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;IIPC&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://iipc.github.io/warc-specifications/specifications/warc-format/warc-1.1/&#34;&gt;The WARC Format 1.1&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;IIPC&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/web.archive.org&#34;&gt;Is http://web.archive.org blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://wiki.archiveteam.org/index.php/Stand_News&#34;&gt;Stand News&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Archive Team&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://wiki.archiveteam.org/index.php/Hong_Kong_media&#34;&gt;Hong Kong media&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Archive Team&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
