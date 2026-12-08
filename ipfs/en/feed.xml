@@ -6,7 +6,87 @@
 <atom:link href="https://anoni.net/news/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 00:05:00 +0800</lastBuildDate>
+<item>
+<title>Chinese police contact with members of an overseas WeChat group and a researcher&#39;s surveillance hypothesis</title>
+<link>https://anoni.net/news/en/2026/12/wechat-group-police/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/wechat-group-police</guid>
+<pubDate>Wed, 09 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>For people using WeChat outside China, a single group member registered with a mainland Chinese number could put the whole group&#39;s conversations under the watch of Chinese authorities. A Citizen Lab researcher put forward this hypothesis in an interview with the Guardian, after members of an overseas group were contacted by Chinese police. Earlier Citizen Lab experiments confirmed that messages sent or received by +86 accounts are filtered for keywords, and that files passed between overseas accounts are analysed and used to extend censorship, but this research did not show that data was handed to the police.</description>
+<content:encoded>&lt;p&gt;Based on 8 sources, including Citizen Lab, WeChat, Signal&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;For people using WeChat outside China, a single group member registered with a mainland Chinese phone number (country code +86) could put the whole group&#39;s conversations under the watch of Chinese authorities. Citizen Lab summarised this hypothesis on a page published on 2 December. One of its researchers put it forward in an interview with the Guardian after members of an overseas WeChat group discussing a vigil were contacted by Chinese police. The hypothesis also covers the other members of such a group, even when all of them use overseas accounts registered with phone numbers from outside mainland China.&lt;/p&gt;
+&lt;p&gt;In the sequence the researcher suggested, WeChat may have reported the group to some Chinese government body, which then identified the members and instructed local public security organs to contact them.&lt;/p&gt;
+&lt;p&gt;Under WeChat&#39;s privacy policy, data from overseas accounts is stored on servers in Singapore and Malaysia, and data from users in Hong Kong and Macao is stored in Hong Kong. When an overseas account chats with a +86 account, information is shared with Weixin, the mainland Chinese version of the app, and processed in mainland China to the extent needed for the two to work together. Under the same policy, WeChat may provide data to authorities with jurisdiction when directed by a court or an authority, or when compelled by law.&lt;/p&gt;
+&lt;p&gt;Messages sent or received by +86 accounts are checked against a keyword list on WeChat&#39;s servers, and a message containing a blocked keyword is never delivered, without the user being told. This filtering is documented in a report cited on that Citizen Lab page, and it still applies after such an account is switched to an international number. In the tests for that report, more keywords were blocked in group chats than in one-to-one chats.&lt;/p&gt;
+&lt;p&gt;Files and images sent in a group made up entirely of overseas accounts are still analysed. In an experiment for another report, Citizen Lab first sent sensitive documents that had never circulated before to a group containing only overseas accounts. When the same documents were later sent to a +86 account they were blocked on the spot, while documents that had not first passed between overseas accounts were not blocked in real time. The report&#39;s conclusion was that the documents had been analysed during the earlier transmission and added to the censorship list used to filter +86 accounts, while the transmission between overseas accounts was not itself blocked.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;Judging from the scope of the two reports, the parts of the researcher&#39;s hypothesis backed by experiments are that messages sent or received by +86 accounts are checked against keywords on the server, and that files passed between overseas accounts are analysed. The experiment in the second report tested only files, not text messages between overseas accounts. Neither report shows that data was handed to law enforcement, and the step from the group being reported to public security organs contacting its members lies outside what the reports covered.&lt;/p&gt;
+&lt;p&gt;Mainland Chinese law does place a general duty on platforms to assist public security and state security organs. Article 30 of the Cybersecurity Law, as amended in October 2025, requires network operators to provide technical support and assistance to these organs in their lawful work of safeguarding national security and investigating crime (text checked on 6 December 2026). The article sets out an obligation for operators in general, and does not refer to this case or to accounts registered outside mainland China.&lt;/p&gt;
+&lt;p&gt;Files passed between overseas accounts end up on the censorship list used to filter +86 accounts, and from this we infer that those files are not protected by end-to-end encryption while they pass through WeChat&#39;s servers. With end-to-end encryption, messages are encrypted and decrypted only on the sender&#39;s and recipient&#39;s devices, so the servers relaying them hold nothing but encrypted data and the operator cannot read the content.&lt;/p&gt;
+&lt;p&gt;Signal and SimpleX are both messaging apps that use end-to-end encryption, and under both apps&#39; privacy policies the operator cannot read message content. Registering a Signal account requires a phone number, while SimpleX delivers messages without identifiers such as phone numbers, email addresses or usernames.&lt;/p&gt;
+&lt;p&gt;Surveillance Self-Defense, the digital security guide from the Electronic Frontier Foundation (EFF), says end-to-end encryption protects only content. Metadata such as who you are in contact with and when falls outside that protection. A group conversation appears in full on every member&#39;s device, and any member can take a screenshot or forward it. If someone else gets hold of a member&#39;s phone or account, the conversation goes with it.&lt;/p&gt;
+&lt;p&gt;A group that needs to discuss topics Chinese authorities might regard as sensitive can agree to move to an end-to-end encrypted messaging app. That requires every member to install the same app. Once the group has switched, the operator cannot read message content, but metadata and leaks from members&#39; own devices remain risks that a change of app cannot remove.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (8)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://citizenlab.ca/chinese-police-contacted-members-of-wechat-group-discussing-melbourne-vigil/&#34;&gt;Chinese Police Contacted Members of WeChat Group Discussing Melbourne Vigil&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Citizen Lab&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://citizenlab.ca/2016/11/wechat-china-censorship-one-app-two-systems/&#34;&gt;One App, Two Systems: How WeChat uses one censorship policy in China and another internationally&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Citizen Lab&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2016-11-30&#34;&gt;30 November 2016&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://citizenlab.ca/2020/05/we-chat-they-watch/&#34;&gt;We Chat, They Watch: How International Users Unwittingly Build up WeChat’s Chinese Censorship Apparatus&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Citizen Lab&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2020-05-07&#34;&gt;7 May 2020&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.wechat.com/en/privacy_policy.html&#34;&gt;WECHAT PRIVACY POLICY&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;WeChat&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-06&#34;&gt;6 August 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://signal.org/legal/&#34;&gt;Terms of Service &amp;amp; Privacy Policy&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Signal&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://simplex.chat/privacy/&#34;&gt;SimpleX Privacy Policy&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;SimpleX Chat&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ssd.eff.org/module/communicating-others&#34;&gt;Communicating With Others&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;EFF Surveillance Self-Defense&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cac.gov.cn/2025-12/29/c_1768735112911946.htm&#34;&gt;中华人民共和国网络安全法 (Cybersecurity Law of the People&amp;#39;s Republic of China)&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cyberspace Administration of China&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-29&#34;&gt;29 December 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Google&#39;s staged rollout of an AI training checkbox for Search Services History</title>
 <link>https://anoni.net/news/en/2026/12/google-search-history/</link>
@@ -1923,119 +2003,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中国政府网&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-08-30&#34;&gt;30 August 2021&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Signal&#39;s screenshot blocking against operating system AI assistants, and its limits</title>
-<link>https://anoni.net/news/en/2026/11/signal-ai-agent-screenshots/</link>
-<guid isPermaLink="false">anoni-news:en/2026/11/signal-ai-agent-screenshots</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Signal now restricts the AI assistants built into iOS and Android from capturing its chats, but the Mac app has no such protection, so Mac users have to exclude Signal in Siri&#39;s settings themselves. As of 29 November, Siri AI does not support Chinese, and screen context, Gemini&#39;s automatic screen reading, works only in English. If the person on the other end of a chat has these features on, your messages can still be read.</description>
-<content:encoded>&lt;p&gt;Based on 13 sources, including Signal, Signal-iOS (GitHub), Signal-Android (GitHub)&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;Signal has announced that on iPhone and Android it is restricting the AI agents built into the operating system (AI assistants that can read the screen and operate apps on the user&#39;s behalf) from capturing chats, while the Mac app gets no such protection. As of 29 November, Apple&#39;s Siri AI (the new Siri introduced in iOS 27) does not support Chinese, and screen context, the feature that lets Google&#39;s Gemini read the screen automatically, is limited to English. According to Signal&#39;s blog, captured data puts everyone in the conversation at risk, including when it is the person on the other end who has these features on.&lt;/p&gt;
-&lt;p&gt;Operating system AI agents get their information by scanning the screen, and Signal&#39;s blog post of 20 November says that Google and Apple are integrating agentic features such as Gemini and Siri AI deep into their operating systems, and that Signal chats are being captured as a result. In Signal&#39;s account, the captured content goes into whatever local database or remote server the agent is using at that moment, after which it is outside Signal&#39;s control. Signal dealt with a similar problem in May 2025, when it turned on Screen security (a setting that stops the Signal window from being screenshotted) by default on Windows 11 to block Microsoft Recall.&lt;/p&gt;
-&lt;p&gt;On iPhone, Signal blocks screenshots outright on iOS 27, both inside the app and in the App Switcher (the thumbnails shown when switching between apps). The setting is called Block Siri AI and sits in Signal&#39;s privacy settings, a name taken from the Signal-iOS source code. People who want to take screenshots can turn it off, and a 24 November post by the Electronic Frontier Foundation (EFF) states that it is on by default.&lt;/p&gt;
-&lt;p&gt;The Android app turns on Screen security automatically only when it detects an AI assistant asking to read the screen, after which nothing in Signal can be screenshotted until the user turns it off. Signal&#39;s blog says that on many vendors&#39; versions of Android other than Pixel, Signal has no reliable way to tell that a user tried to take a screenshot once screenshots are disabled. Disabling screenshots outright would make them fail silently and confuse users, so Signal chose to detect AI assistants instead. When the setting switches on automatically, a prompt lets the user turn it back off, and according to the Signal-Android source code, the prompt will not appear again for 90 days after that.&lt;/p&gt;
-&lt;p&gt;In the same post, Signal asks operating system vendors to give developers an easy, documented way to opt their apps out of AI reading and processing. The Record reports that Apple did not immediately respond, and that Microsoft and Google declined to comment.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;End-to-end encryption protects messages in transit and on the server, so only the devices of the people in the conversation can decrypt them. By the time a message is on screen it has already been decrypted, and the screen content the operating system can access is the same as what the user sees, so a built-in AI reading the screen does not need to break any encryption. Signal&#39;s blog says that the operating system&#39;s AI features weaken Signal&#39;s ability to guarantee privacy on its own.&lt;/p&gt;
-&lt;p&gt;Blocking screenshots does not deal with other possible routes, such as an AI agent reading content already on the device through the file system, and Signal calls the remedy incomplete in the same post. According to Signal, the Mac app does not block Siri AI because Signal has found no API that can reliably block screenshots. Most agents read app data precisely through screenshots, yet macOS only protects against continuous screen recording. So for Mac users, Signal&#39;s advice is about the system settings instead.&lt;/p&gt;
-&lt;p&gt;When a member of a group has turned the protection off, uses a Mac, or has an Android model on which Signal cannot detect the AI assistant, the conversation may still be read by AI from that person&#39;s device. Signal&#39;s blog says that turning the protection off may expose both your own and your contacts&#39; Signal content to AI agents.&lt;/p&gt;
-&lt;p&gt;Siri AI cannot yet be used in Chinese, and in mainland China a region rule adds a further limit. As of 29 November, Siri AI does not work if the Apple Account region is in mainland China, and it needs the device language and the Siri language set to the same supported language. Apple lists six such languages, Japanese and Korean among them but not Chinese, and Apple&#39;s feature availability pages for Hong Kong and Taiwan show the same six. As of 20 October, the Gemini mobile app was offered in Hong Kong, Japan, Macau, Singapore, South Korea and Taiwan, and mainland China was not on its list.&lt;/p&gt;
-&lt;p&gt;The operating system settings matter only to people who have turned on Siri AI or Gemini&#39;s screen context, while everyone who uses Signal should check Signal&#39;s own setting once. After updating the app, iPhone users can go to Signal&#39;s privacy settings to check whether Block Siri AI is on, and Android users can choose to keep Screen security when the prompt appears. According to the Signal-Android source code, what switches on when an assistant is detected is the same Screen security setting, so you can turn it on yourself without waiting for the prompt, at the cost of not being able to take screenshots in Signal.&lt;/p&gt;
-&lt;p&gt;On the Apple side, iOS 27.2 already adds a setting users can change, Excluded Apps under Siri in Settings, for choosing apps that Siri, Search and suggestions may not read. macOS 27 has the same item in System Settings, and Signal&#39;s only recommendation for Mac users is to add Signal to it, to keep Siri AI from proactively reading message content. EFF&#39;s October post says that once Signal is excluded, you cannot even call up Siri to ask about what is on the Signal screen. Signal&#39;s Block Siri AI stops screenshots inside Signal, which is a separate mechanism, so iPhone users can turn on both.&lt;/p&gt;
-&lt;p&gt;Android users with Gemini can turn off screen context, the feature that reads the screen automatically, under Screen context in Gemini&#39;s settings, where it is split into two options, Use text from screen and Use screenshot. Google&#39;s help page lists no per-app option and EFF&#39;s October post states that there is none, so as of 29 November screen context can only be turned off for all apps at once. Asking about the screen manually with &#34;Ask about…&#34; is not affected by these two options.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (13)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://signal.org/blog/protecting-your-privacy/&#34;&gt;Signal is Serious About Protecting Your Privacy&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Signal&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-20&#34;&gt;20 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://signal.org/blog/signal-doesnt-recall/&#34;&gt;By Default, Signal Doesn&amp;#39;t Recall&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Signal&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-05-21&#34;&gt;21 May 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/signalapp/Signal-iOS/commit/9256c9583&#34;&gt;Add &amp;#39;Block Siri AI&amp;#39; setting to Settings &amp;gt; Privacy&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Signal-iOS (GitHub)&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-02&#34;&gt;2 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/signalapp/Signal-Android/blob/main/app/src/main/java/org/thoughtcrime/securesms/components/AssistantScreenSecurityObserver.kt&#34;&gt;AssistantScreenSecurityObserver.kt&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Signal-Android (GitHub)&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/deeplinks/2026/11/signal-now-blocks-ai-agents&#34;&gt;Signal Moves to Block AI Agents&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;24 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/deeplinks/2026/10/victory-you-can-now-exclude-apps-siri-ai&#34;&gt;Victory! You Can Now Exclude Apps from Siri AI&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-28&#34;&gt;28 October 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/149076&#34;&gt;About iOS 27 Updates&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/127893&#34;&gt;How to get Siri AI&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-12&#34;&gt;12 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/gemini/answer/15850607?hl=en&#34;&gt;Use screen actions to chat with the Gemini mobile app&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/signal-no-screenshots-by-apple-google-operating-systems&#34;&gt;Signal blocks screenshots by Apple, Google operating systems to protect data from AI agents&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.apple.com/hk/ios/feature-availability/&#34;&gt;iOS 和 iPadOS 27 - 功能的供應狀況 - Apple (香港)&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.apple.com/tw/ios/feature-availability/&#34;&gt;iOS 和 iPadOS 27 - 功能特色適用範圍 - Apple (台灣)&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/gemini/answer/14579026?hl=en&#34;&gt;Gemini mobile app availability&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

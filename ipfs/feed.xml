@@ -6,7 +6,79 @@
 <atom:link href="https://anoni.net/news/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Wed, 09 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 00:05:00 +0800</lastBuildDate>
+<item>
+<title>海外 WeChat 群組成員遭中國警方聯繫事件與研究員的監控推測</title>
+<link>https://anoni.net/news/2026/12/wechat-group-police/</link>
+<guid isPermaLink="false">anoni-news:2026/12/wechat-group-police</guid>
+<pubDate>Wed, 09 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>在中國以外使用 WeChat 的人，群組裡只要有一位成員用中國大陸號碼註冊，整個群組的對話就可能被中國當局監控。Citizen Lab 的研究員接受《衛報》訪問時提出這項推測，起因是一個海外群組有成員被中國警方聯繫。Citizen Lab 過去的實驗證實 +86 帳號收發的訊息會被過濾關鍵字，海外帳號之間傳送的檔案也會被分析、用來擴充審查，這些研究沒有證明資料被交給警方。</description>
+<content:encoded>&lt;p&gt;整理 7 篇原文，來自 Citizen Lab、WeChat、Signal 等 5 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;在中國以外使用 WeChat 的人，群組裡只要有一位成員用中國大陸號碼（國碼 +86）註冊，整個群組的對話就可能被中國當局監控。Citizen Lab 在 12 月 2 日發布的頁面整理了研究員接受《衛報》訪問時的這項推測，起因是一個討論悼念活動的海外 WeChat 群組有成員被中國警方聯繫。群組裡其他成員即使都是用中國大陸以外的手機號碼註冊的海外帳號，也在這項推測的範圍內。&lt;/p&gt;
+&lt;p&gt;研究員推測的經過是，WeChat 可能把這個群組通報給中國的某個政府單位，再由該單位查出成員的資料、指示地方的公安機關聯繫他們。&lt;/p&gt;
+&lt;p&gt;WeChat 的隱私政策寫明，海外帳號的資料存放在新加坡與馬來西亞的伺服器，香港與澳門使用者的資料存放在香港。海外帳號與 +86 帳號聊天時，資訊會分享給中國大陸版的微信並在中國大陸處理，範圍以兩邊互通所需為限。政策也寫到，WeChat 在法院或機關指示、或依法被強制時，可能把資料提供給具有管轄權的機關。&lt;/p&gt;
+&lt;p&gt;+86 帳號收發的訊息會在 WeChat 的伺服器上比對關鍵字，含封鎖關鍵字的訊息送不出去，使用者不會收到通知。這種過濾寫在 Citizen Lab 那一頁引用的一份報告裡，帳號之後改綁國際號碼仍然會被過濾。同一份報告的測試發現，群組對話擋下的關鍵字比一對一的對話多。&lt;/p&gt;
+&lt;p&gt;群組裡全是海外帳號時，傳送的文件與圖片仍會被分析。Citizen Lab 在另一份報告的實驗裡，先在只有海外帳號的群組傳送從沒出現過的敏感文件。之後把同一份文件傳給 +86 帳號，文件當場被擋下，沒先在海外帳號之間傳過的文件則不會被即時擋下。報告的結論是先前那次傳送時文件已被分析並列進用來攔截 +86 帳號的審查清單，海外帳號之間的傳送本身則沒有被攔截。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;從兩份報告的範圍來看，研究員的推測裡有實驗依據的部分是 +86 帳號收發的訊息會在伺服器端比對關鍵字，以及海外帳號之間傳送的檔案會被分析。另一份報告的實驗只測了檔案，沒有測海外帳號之間的文字訊息。兩份報告也都沒有證明資料被交給執法機關，從群組被通報到公安機關聯繫成員的那一段不在報告的範圍內。&lt;/p&gt;
+&lt;p&gt;海外帳號之間傳送的檔案會被列進用來攔截 +86 帳號的審查清單，從這一點推想，海外帳號的檔案在經過 WeChat 的伺服器時沒有受到端對端加密的保護。端對端加密只在收發雙方的裝置上加密與解密，負責轉送的伺服器上只有加密過的資料，營運者無法讀取內容。&lt;/p&gt;
+&lt;p&gt;Signal 與 SimpleX 都是採用端對端加密的通訊 App，兩者的隱私政策都寫明營運者無法讀取訊息內容。註冊 Signal 帳號需要手機號碼，SimpleX 傳送訊息時則不使用電話號碼、電子郵件或使用者名稱這類識別資料。&lt;/p&gt;
+&lt;p&gt;EFF 的數位安全指南 Surveillance Self-Defense 寫到，端對端加密只保護內容，跟誰聯絡、在什麼時候聯絡這類中繼資料（metadata）不在保護範圍內。群組的對話會完整出現在每位成員的裝置上，任何一位成員都能截圖或轉傳。成員的手機或帳號被他人取得時，對話也會跟著外流。&lt;/p&gt;
+&lt;p&gt;需要在群組裡討論可能被中國當局視為敏感話題的人，可以跟成員商量改用端對端加密的通訊軟體，門檻是每位成員都要安裝同一個 App。換了軟體之後，營運者無法讀取訊息內容，中繼資料與成員端的外流則是換軟體也無法避免的風險。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（7 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://citizenlab.ca/chinese-police-contacted-members-of-wechat-group-discussing-melbourne-vigil/&#34;&gt;Chinese Police Contacted Members of WeChat Group Discussing Melbourne Vigil&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Citizen Lab&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://citizenlab.ca/2016/11/wechat-china-censorship-one-app-two-systems/&#34;&gt;One App, Two Systems: How WeChat uses one censorship policy in China and another internationally&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Citizen Lab&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2016-11-30&#34;&gt;2016 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://citizenlab.ca/2020/05/we-chat-they-watch/&#34;&gt;We Chat, They Watch: How International Users Unwittingly Build up WeChat’s Chinese Censorship Apparatus&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Citizen Lab&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2020-05-07&#34;&gt;2020 年 5 月 7 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.wechat.com/en/privacy_policy.html&#34;&gt;WECHAT PRIVACY POLICY&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;WeChat&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-06&#34;&gt;2026 年 8 月 6 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://signal.org/legal/&#34;&gt;Terms of Service &amp;amp; Privacy Policy&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Signal&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://simplex.chat/privacy/&#34;&gt;SimpleX Privacy Policy&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;SimpleX Chat&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ssd.eff.org/module/communicating-others&#34;&gt;Communicating With Others&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;EFF Surveillance Self-Defense&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Google 陸續推出的搜尋服務記錄 AI 訓練核取方塊</title>
 <link>https://anoni.net/news/2026/12/google-search-history/</link>
@@ -1572,100 +1644,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/longfellow-zk/longfellow-zk&#34;&gt;longfellow-zk&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Signal 對作業系統 AI 助理的截圖封鎖與限制</title>
-<link>https://anoni.net/news/2026/11/signal-ai-agent-screenshots/</link>
-<guid isPermaLink="false">anoni-news:2026/11/signal-ai-agent-screenshots</guid>
-<pubDate>Mon, 30 Nov 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>Signal 在 iOS 與 Android 版限制作業系統內建的 AI 助理擷取對話，Mac 版沒有這項保護，Mac 使用者要自行在 Siri 設定排除 Signal。到 11 月 29 日，Siri AI 不支援中文，Gemini 自動讀取畫面的螢幕情境限用英文。對話另一端的人開了這些功能時，自己的訊息一樣可能被讀取。</description>
-<content:encoded>&lt;p&gt;整理 10 篇原文，來自 Signal、Signal-iOS（GitHub）、Signal-Android（GitHub） 等 7 個出處&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;Signal 宣布在 iPhone 與 Android 版限制作業系統內建的 AI 代理（能替使用者讀取畫面、操作 App 的 AI 助理）擷取對話，Mac 版沒有這項保護。到 11 月 29 日，Apple 的 Siri AI（iOS 27 推出的新版 Siri）不支援中文，Google 的 Gemini 自動讀取畫面的螢幕情境也限用英文。依 Signal 的部落格，資料被擷取之後受影響的是對話裡的所有人，包含另一端開了這些功能的人。&lt;/p&gt;
-&lt;p&gt;作業系統的 AI 代理靠掃描螢幕取得資訊，Signal 11 月 20 日的部落格提到 Google 與 Apple 把 Gemini 與 Siri AI 這類代理功能深度整合進作業系統，Signal 的對話因此被擷取。依 Signal 的說法，擷取的內容會存進代理當下使用的本機資料庫或遠端伺服器，之後就不在 Signal 的控制範圍內。Signal 在 2025 年 5 月處理過類似的問題，當時在 Windows 11 預設開啟 Screen security（讓 Signal 畫面無法被截圖的設定），擋下 Microsoft Recall。&lt;/p&gt;
-&lt;p&gt;iPhone 上的 Signal 在 iOS 27 直接擋下截圖，App 內與 App Switcher（切換 App 時顯示的縮圖畫面）都包括在內。設定叫 Block Siri AI（封鎖 Siri AI），位在 Signal 的隱私設定裡，名稱出自 Signal-iOS 的原始碼。想截圖的人可以關掉這項設定，電子前哨基金會（EFF）11 月 24 日的文章寫明它預設開啟。&lt;/p&gt;
-&lt;p&gt;Android 版在偵測到 AI 助理要求讀取畫面時才自動打開 Screen security，之後 Signal 裡的畫面都不能截圖，直到使用者關掉。Signal 的部落格提到，在 Pixel 以外許多廠商的 Android 上，Signal 停用截圖之後就無法可靠地得知使用者試過截圖。直接停用截圖會讓截圖無聲失效、讓使用者困惑，所以 Signal 改成偵測 AI 助理。自動打開時會跳出提示讓使用者再關閉，Signal-Android 的原始碼寫明關閉之後 90 天內不會再提示。&lt;/p&gt;
-&lt;p&gt;Signal 在部落格要求作業系統廠商提供開發者簡單、有文件的方式，讓 App 退出 AI 的讀取與處理。The Record 的報導寫到，Apple 沒有立即回應，Microsoft 與 Google 拒絕評論。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;端對端加密保護的是訊息在傳輸途中與伺服器上的內容，只有對話雙方的裝置能解開。訊息顯示在螢幕上時已經解密，作業系統能取得的畫面內容跟使用者看到的相同，所以內建的 AI 讀取畫面不需要破解任何加密。Signal 的部落格把這件事寫成作業系統的 AI 功能削弱了 Signal 獨立保證隱私的能力。&lt;/p&gt;
-&lt;p&gt;擋下截圖無法涵蓋其他可能的途徑，例如 AI 代理可能透過檔案系統讀取裝置上已有的內容，Signal 在部落格裡也稱這次補救不完整。依 Signal 的說明，Mac 版沒有封鎖 Siri AI 是因為找不到可靠擋下截圖的 API（應用程式介面）。多數代理正是用截圖讀取 App 的資料，macOS 卻只對持續的螢幕錄製有防護。Signal 給 Mac 使用者的建議因此改從系統設定著手。&lt;/p&gt;
-&lt;p&gt;群組裡有成員關掉保護、使用 Mac，或用的是無法偵測到 AI 助理的 Android 機型時，對話內容仍可能從那個人的裝置被 AI 讀取。Signal 的部落格提到，關掉保護可能讓自己與聯絡人的 Signal 內容都暴露給 AI 代理。&lt;/p&gt;
-&lt;p&gt;作業系統的設定只跟開了 Siri AI 或 Gemini 螢幕情境的人有關，Signal 的設定則每個用 Signal 的人都該看一次。更新 App 之後，iPhone 使用者可以到 Signal 的隱私設定確認 Block Siri AI 是否開啟，Android 使用者看到提示時可以選擇保留 Screen security。Signal-Android 的原始碼顯示偵測到助理時打開的就是同一個 Screen security，所以不必等提示就能自行打開，代價是 Signal 裡無法截圖。&lt;/p&gt;
-&lt;p&gt;Apple 這一側已有使用者能調整的設定，iOS 27.2 在「設定」的 Siri 加入 Excluded Apps（排除的 App 清單），可以選定不讓 Siri、搜尋與建議讀取的 App。macOS 27 的「系統設定」也有同一項，Signal 給 Mac 使用者的唯一建議就是把 Signal 加入清單，防止 Siri AI 主動讀取訊息內容。依 EFF 10 月的文章，排除 Signal 之後，連呼叫 Siri 詢問 Signal 畫面上的內容也無法取得回答。Signal 的 Block Siri AI 是讓 Signal 裡無法截圖，屬於另一種機制，iPhone 使用者可以兩項都開。&lt;/p&gt;
-&lt;p&gt;Android 上用 Gemini 的人可以關閉自動讀取畫面的螢幕情境，位置在 Gemini 設定的 Screen context，分成 Use text from screen（使用畫面上的文字）與 Use screenshot（使用截圖）兩項。Google 的說明頁沒有依 App 個別設定的選項，EFF 10 月的文章也寫明沒有，到 11 月 29 日只能對所有 App 一起關閉。手動點「Ask about…」詢問畫面內容的功能不受這兩項影響。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（10 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://signal.org/blog/protecting-your-privacy/&#34;&gt;Signal is Serious About Protecting Your Privacy&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Signal&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-20&#34;&gt;2026 年 11 月 20 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://signal.org/blog/signal-doesnt-recall/&#34;&gt;By Default, Signal Doesn&amp;#39;t Recall&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Signal&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-05-21&#34;&gt;2025 年 5 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/signalapp/Signal-iOS/commit/9256c9583&#34;&gt;Add &amp;#39;Block Siri AI&amp;#39; setting to Settings &amp;gt; Privacy&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Signal-iOS（GitHub）&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-02&#34;&gt;2026 年 11 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/signalapp/Signal-Android/blob/main/app/src/main/java/org/thoughtcrime/securesms/components/AssistantScreenSecurityObserver.kt&#34;&gt;AssistantScreenSecurityObserver.kt&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Signal-Android（GitHub）&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/deeplinks/2026/11/signal-now-blocks-ai-agents&#34;&gt;Signal Moves to Block AI Agents&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;2026 年 11 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/deeplinks/2026/10/victory-you-can-now-exclude-apps-siri-ai&#34;&gt;Victory! You Can Now Exclude Apps from Siri AI&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-28&#34;&gt;2026 年 10 月 28 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/149076&#34;&gt;About iOS 27 Updates&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/127893&#34;&gt;How to get Siri AI&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-12&#34;&gt;2026 年 11 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/gemini/answer/15850607?hl=en&#34;&gt;Use screen actions to chat with the Gemini mobile app&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/signal-no-screenshots-by-apple-google-operating-systems&#34;&gt;Signal blocks screenshots by Apple, Google operating systems to protect data from AI agents&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;2026 年 11 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
