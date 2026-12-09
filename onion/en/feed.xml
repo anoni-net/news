@@ -6,7 +6,89 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 00:05:00 +0800</lastBuildDate>
+<item>
+<title>Peer support during Iran&#39;s internet shutdown and the limits of satellite internet</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/iran-shutdown-peer-support/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/iran-shutdown-peer-support</guid>
+<pubDate>Thu, 10 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>A survey by ASL19 and Gazzetta of Iran&#39;s June 2025 internet shutdown found that most respondents learned about circumvention tools from friends, family and online groups, and that about three quarters of those who knew of such tools had helped someone else. A commentary by two human rights researchers argues that satellite internet can be restricted by governments and operators just the same, and can only serve as a supplement.</description>
+<content:encoded>&lt;p&gt;Based on 8 sources, including Gazzetta, Rest of World, Access Now&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;During an internet shutdown, many people find out which tools to use from the people around them. ASL19, a technology and exiled media organisation, and the research lab Gazzetta published a report in June 2026 on Iran&#39;s June 2025 shutdown, in which four in ten respondents said they had learned about circumvention tools from friends and family, about a quarter from online groups. In a commentary published in Rest of World on 3 December, two researchers at a human rights organisation argue that satellite internet, often presented as a way out, can be restricted by governments and operators just the same. The report&#39;s recommendations centre on the time before a shutdown, when people can install tools that work in different ways and get to know someone who can help set them up.&lt;/p&gt;
+&lt;p&gt;The shutdown cut off most international traffic. The government deployed deep packet inspection (DPI, which analyses connections one by one to decide whether to let them through) and other measures at the international gateways, and international traffic fell by about 90% at its peak. The National Information Network, a domestic network that connects only to services inside the country and hosts banks, government services and the main domestic platforms, kept running. The report&#39;s data come from an online survey conducted after the shutdown, and both recruitment and the sample are skewed, so its percentages describe only people who could still get online intermittently during the shutdown.&lt;/p&gt;
+&lt;p&gt;In the survey, 76% of respondents who knew about circumvention tools had helped someone else in at least one way, most commonly by recommending a tool. The people helping were not necessarily technical; it might be someone telling a relative to &#34;try this VPN&#34;, or forwarding a configuration file they did not fully understand. Respondents also worried that free VPNs were traps or that tools had been planted with malware, and their fear of surveillance shaped which tools they were willing to consider.&lt;/p&gt;
+&lt;p&gt;When it came to setting tools up, 71% of respondents who succeeded did so by trial and error on their own, and only 1% to 3% read documentation. The pressure of the crisis made setup harder still; one respondent wrote, &#34;I don&#39;t know how to set it up so I deleted it.&#34;&lt;/p&gt;
+&lt;p&gt;Satellite internet depends on spectrum, licences and gateways (the points where satellites connect to terrestrial networks), and in the commentary&#39;s analysis all of these are within reach of the people who order or carry out shutdowns. In Bangladesh, the regulator&#39;s guidelines require satellite traffic to pass through gateways inside the country, which in the authors&#39; words means satellite internet arrived &#34;with a built-in kill switch&#34;. According to Access Now&#39;s annual report, low Earth orbit satellite internet was shut down 14 times in 7 countries in 2025.&lt;/p&gt;
+&lt;p&gt;Satellites are of more use when an outage is caused by an accident. The commentary&#39;s example is the 2022 volcanic eruption in Tonga, which severed the country&#39;s only undersea cable; a satellite link was able to route around the damage. That link, however, carried far less than the damaged cable had. Users also have little recourse and no easy way to switch when an operator changes its terms of access, updates its software or adjusts its payment plans.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;People living where shutdowns may happen can use the time while the internet still works to install tools that work in different ways and check that they connect. One kind disguises traffic as an ordinary web connection, for example, while another relays it through volunteers&#39; proxies. It also helps to learn how to set tools up for family members, and to check with someone you know where a configuration file forwarded by others came from. In the report&#39;s observations, people who stayed connected usually had more than one tool installed and switched between them as conditions changed.&lt;/p&gt;
+&lt;p&gt;Even with these preparations, tools can still be blocked, servers taken down, and new protocols detected and throttled. Getting connected does not mean needs are met either: only 38% of respondents who wanted to reach family and friends said that need was met. The report&#39;s explanation is that the same VPN can load a news page but cannot sustain a call, which needs a continuous low-latency connection.&lt;/p&gt;
+&lt;p&gt;According to a section the authors added before publication, the networks of people who help each other are harder to break up than any tool and regroup after each round of repression. That resilience has limits too, and it is unevenly distributed by gender, income and where people live.&lt;/p&gt;
+&lt;p&gt;The report&#39;s recommendations to developers also include automating the switch between protocols and adding one-tap configuration import and QR code transfer of settings, so that helpers can pass configurations on more easily. According to Psiphon&#39;s website, the software adapts automatically when one protocol is blocked.&lt;/p&gt;
+&lt;p&gt;The commentary&#39;s authors conclude that satellite internet can only be a &#34;supplementary channel&#34;, and cannot replace open and pluralistic internet infrastructure. Their reasoning is that spectrum, gateways and terms of service are all decided by governments and operators. We covered the Iranian government&#39;s jamming of Starlink signals and confiscation of equipment in &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/10/iran-filtering-starlink/&#34;&gt;our October article on Iran&#39;s internet filtering and Starlink&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;In several places in Asia, the gateways and licences that satellite internet relies on are likewise in the hands of governments. Bangladesh&#39;s licensing guidelines require at least one local gateway before service starts, and Starlink had set up four by September 2025. In Taiwan, an amendment to the Telecommunications Management Act passed in July 2026 allows operators building satellite-based public telecom networks to be exempted from the chairperson-nationality requirement and the foreign-ownership cap, but only with approval from the competent authority after it weighs national security and other matters. In India, Starlink received a Unified License in June 2025, but as of June 2026 SpaceX said its final licence had still not been granted.&lt;/p&gt;
+&lt;p&gt;When Tor Browser cannot connect to the Tor network, you can switch to Snowflake, which relays the connection through volunteer proxies in uncensored countries. Readers whose own connection is not censored can become one of these proxies by installing and enabling the Snowflake browser extension; before doing so, read the risk notes for different locations on the docs site&#39;s Snowflake page. Help at the level of recommending tools and passing on configurations still depends on people the affected users know.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (8)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.gazzetta.xyz/iran-shutdown-report/&#34;&gt;Resilience runs through people: read the full report&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Gazzetta&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-01&#34;&gt;1 June 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://restofworld.org/2026/satellite-internet-starlink-shutdown/&#34;&gt;Satellite internet is no safeguard against shutdowns&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Rest of World&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.accessnow.org/wp-content/uploads/2026/03/KeepItOn-Internet-Shutdowns-2025-Annual-Report.pdf&#34;&gt;Rising repression meets global resistance: Internet shutdowns in 2025&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Access Now&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://psiphon.ca/en/about.html&#34;&gt;About Us&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Psiphon&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://snowflake.torproject.org/&#34;&gt;Snowflake&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Tor Project&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.thedailystar.net/business/news/starlink-establishes-four-local-gateways-3982116&#34;&gt;Starlink establishes four local gateways&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Daily Star&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-09-09&#34;&gt;9 September 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.businesstoday.com.tw/article/category/183015/post/202607210017/&#34;&gt;星鏈Starlink能無痛落地？台灣海纜被切斷成孤島有解？電信管理法三讀通過、外資持股放寬影響多大&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;今周刊&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-23&#34;&gt;23 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.advanced-television.com/2026/06/11/confusion-over-starlink-in-india/&#34;&gt;Confusion over Starlink in India&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Advanced Television&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-11&#34;&gt;11 June 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>A second-hand 5G router with a stranger&#39;s Tailscale login still active</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/second-hand-router-tailscale/</link>
@@ -1877,103 +1959,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;National People&amp;#39;s Congress&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2018-06-12&#34;&gt;12 June 2018&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>The breach of 1Password&#39;s backend systems and the account data taken</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/1password-backend-incident/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/1password-backend-incident</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Relevant to anyone who uses 1Password. On 25 November, 1Password announced that an attacker had used an employee&#39;s GitHub account to plant malicious code in its backend services and taken some users&#39; names, email addresses and account administration data. The announcement says vault contents were not accessed and users do not need to change anything. As of 30 November the investigation is still under way, and neither how the account was compromised nor how many people were affected has been disclosed.</description>
-<content:encoded>&lt;p&gt;Based on 11 sources, including 1Password, SecurityWeek, The Register&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;1Password announced on 25 November that an attacker had gained access to an employee&#39;s corporate GitHub account and used it to push malicious code to its backend services. The malicious code downloaded the names, email addresses and other account data of a subset of users. The announcement says the attacker at no time accessed vault contents, and that users do not need to change anything in their accounts. As of 30 November the full investigation is not finished, and how the account was compromised and how many people were affected have not been disclosed.&lt;/p&gt;
-&lt;p&gt;Of the data taken, names, email addresses and the tokens in invitation and account recovery emails matter most to readers. The attacker also took SRP parameters (data used to verify a user&#39;s identity at sign-in) and public keys. 1Password explains that the SRP parameters cannot be used to sign in to an account, and that public keys are public by design. According to replies from 1Password&#39;s official X account compiled by the security blog piyolog, 1Password was still emailing affected customers on 26 November.&lt;/p&gt;
-&lt;p&gt;A token is a credential attached to the link in an invitation or account recovery email, and the small number of users who were in the middle of either process during the incident have been notified separately. A token alone cannot get into an account; it has to be combined with single sign-on (SSO) through an organisation&#39;s account, or a code sent to the registered email address. 1Password&#39;s internal checks found no evidence of accounts being taken over with a leaked token. The codes have also been lengthened from six digits to ten letters and numbers, making them harder to guess.&lt;/p&gt;
-&lt;p&gt;The attacker also copied source code from private repositories and got into 1Password&#39;s CI/CD system (the pipeline that builds, tests and deploys software automatically). CI/CD holds internal credentials the products need to run, and all that may have been exposed have been rotated; the announcement says services and product security were not affected. The Register argues that the attacker&#39;s access to CI/CD may be the more troubling part. Its report notes that 1Password has not explained how an employee&#39;s GitHub account let the attacker deploy code to its backend services, nor how far the attacker&#39;s access to its software build and distribution infrastructure extended.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;The keys that encrypt a vault are derived from the account password the user remembers together with the Secret Key, and 1Password&#39;s announcement and support page both say the company holds neither. The Secret Key is 34 letters and numbers, kept only on devices the user has signed in on and in the Emergency Kit (a backup document that contains the Secret Key), and the support page says that without it, a brute-force attack on 1Password&#39;s servers cannot decrypt the data. The SRP parameters taken in the breach are also derived from these two, and SecurityWeek cites a 1Password representative on the company&#39;s community forum explaining that the account password cannot be brute-forced from them without the Secret Key. All of these security explanations come from 1Password&#39;s own documents and staff, and the full investigation is not yet complete.&lt;/p&gt;
-&lt;p&gt;1Password&#39;s announcement says vault contents were not obtained this time, whereas in LastPass&#39;s 2022 incident, a backup of customer vault data was copied by the attacker. The Register writes that the breach resembles the first stage of the LastPass breach, when the attacker stole source code from the development environment. According to LastPass, the attacker then used that source code and technical information to target another employee, and only after that copied the backup. Fields such as website usernames and passwords in that backup were encrypted, and LastPass&#39;s notice said the attacker may attempt to brute-force master passwords to decrypt them.&lt;/p&gt;
-&lt;p&gt;Encryption cannot protect the data a provider has to keep on its servers anyway in order to send email and manage accounts, such as names, email addresses and sign-in times. That is mostly what was taken here, and The Register points out that a list of email addresses belonging to people known to use a particular password manager is useful to a phisher. The same report adds that a password manager that has just been breached gives the sender a plausible reason to get in touch.&lt;/p&gt;
-&lt;p&gt;KeePassXC, an open-source password manager, stores passwords in an encrypted file on the user&#39;s own device, and its website says no data is stored on remote servers and there is no cloud service or subscription. Keeping the file only on your own devices means not leaving a name and email address with a provider. The trade-off is that syncing and backing up the file across devices is up to the user.&lt;/p&gt;
-&lt;p&gt;1Password&#39;s announcement advises caution with unexpected emails, texts and calls that mention 1Password, invitations or account recovery. 1Password will never contact users to ask for their account password or Secret Key, and the announcement advises entering them only in the official app you opened yourself, or on the official website at an address you typed yourself. Per that advice, do not enter either on a page opened from a link in an email or text message that asks for them. Names and email addresses that have already leaked cannot be recalled by changing the account password, so when a message mentioning 1Password arrives later, it is safer to check through the app or an address you type yourself.&lt;/p&gt;
-&lt;p&gt;As of 9 October 2026, Japan&#39;s Act on the Protection of Personal Information and Singapore&#39;s Personal Data Protection Act required the organisations they cover to report certain breaches to the regulator. Reporting in Hong Kong was voluntary, and an amendment to Taiwan&#39;s Personal Data Protection Act adding a duty to report to a regulator had not yet taken effect. Notifying the people affected is not always required either, as Singapore&#39;s law requires it only where significant harm is likely. Not receiving a notice therefore does not in itself show that a person&#39;s data was untouched.&lt;/p&gt;
-&lt;p&gt;As of 30 November, 1Password has not explained how the GitHub account was compromised. An update note on the announcement says a root cause analysis (a report on how the incident started and unfolded) will be published in the coming weeks, once the full investigation is complete.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (11)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://1password.com/blog/update-on-nov-2026-security-incident&#34;&gt;Update on a security incident involving 1Password&amp;#39;s backend systems&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-25&#34;&gt;25 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.1password.com/secret-key-security/&#34;&gt;About your Secret Key&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/&#34;&gt;1Password Breach Exposes Customer Data, Internal Source Code&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;SecurityWeek&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;26 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317&#34;&gt;Hackers help themselves to 1Password&amp;#39;s source code and customer data&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Register&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;26 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://piyolog.hatenadiary.jp/entry/2026/11/26/153937&#34;&gt;1Passwordへの不正アクセスについてまとめてみた&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;piyolog&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;26 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.lastpass.com/posts/notice-of-recent-security-incident&#34;&gt;Notice of Recent Security Incident&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;LastPass&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://keepassxc.org/&#34;&gt;KeePassXC Password Manager&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;KeePassXC&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://laws.e-gov.go.jp/law/415AC0000000057&#34;&gt;個人情報の保護に関する法律&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;e-Gov 法令検索&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P16A-&#34;&gt;Personal Data Protection Act 2012, Part 6A&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Singapore Statutes Online&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pcpd.org.hk/english/enforcement/data_breach_notification/dbn.html&#34;&gt;Data Breach Notification&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;個人資料私隱專員公署&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021&#34;&gt;個人資料保護法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

@@ -6,7 +6,74 @@
 <atom:link href="https://anoni.net/news/zh-cn/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从科技与开源的角度，导读国际隐私、匿名网络与网络审查的新闻，每篇附上原文与导读观点。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 00:05:00 +0800</lastBuildDate>
+<item>
+<title>伊朗断网时的同伴支持与卫星网络的限制</title>
+<link>https://anoni.net/news/zh-cn/2026/12/iran-shutdown-peer-support/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/12/iran-shutdown-peer-support</guid>
+<pubDate>Thu, 10 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>ASL19 与 Gazzetta 调查伊朗 2025 年 6 月的断网，受访者多半从亲友与线上群组得知规避工具，知道有工具的人约四分之三帮过别人。人权组织研究者的评论则认为，卫星网络一样会被政府与运营商限制，只能当补充。</description>
+<content:encoded>&lt;p&gt;整理 6 篇原文，来自 Gazzetta、Rest of World、Access Now 等 5 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;断网时，很多人是从身边的人那里知道该用什么工具。科技与流亡媒体组织 ASL19 与研究机构 Gazzetta 2026 年 6 月公布的报告调查伊朗 2025 年 6 月的断网，受访者得知规避工具的渠道有四成是朋友与家人，约四分之一是线上群组。人权组织的两位研究者 12 月 3 日在 Rest of World 发表评论，认为常被当成出路的卫星网络一样会被政府与运营商限制。报告的建议集中在断网之前，先装好原理不同的工具，也先认识能帮忙设置的人。&lt;/p&gt;
+&lt;p&gt;2025 年 6 月的断网切断了大部分的国际流量，政府在国际出口部署深度包检测（DPI，逐条分析连接、判断要不要放行的技术）等手段，国际流量在高峰时下降约 90%。银行、政府服务与主要国内平台所在的国家信息网络（只连国内服务的境内网络）则照常运作。报告的数据来自断网后的在线问卷，招募渠道与样本都有偏差，比例只描述断网中仍能断续上网的人。&lt;/p&gt;
+&lt;p&gt;在这份调查里，知道有规避工具的受访者有 76% 至少以一种方式帮过别人，最常见的是推荐工具。帮忙的人不一定懂技术，可能只是跟亲戚说「try this VPN」（试试这个 VPN），或转发一个自己不完全理解的配置文件。受访者也担心免费 VPN 是陷阱、工具被植入恶意软件，也因为担心被监控而限缩愿意考虑的工具。&lt;/p&gt;
+&lt;p&gt;实际设置时，成功设置工具的受访者有 71% 自行试错，看说明文档的只有 1% 到 3%。危机中的压力让设置更难完成，有受访者写「I don’t know how to set it up so I deleted it.」（不知道怎么设置，所以删掉了）。&lt;/p&gt;
+&lt;p&gt;卫星网络要用的频谱、牌照与网关（卫星与地面网络的连接点），依评论作者的分析都在下令或执行断网的人能施力的范围内。孟加拉的监管准则要求卫星流量经过境内的网关，评论的说法是，这项规定等于内置了切断开关。依 Access Now 的年度报告，2025 年在 7 个国家发生 14 次切断低轨卫星网络的事件。&lt;/p&gt;
+&lt;p&gt;卫星比较能发挥作用的是事故造成的中断，评论举的例子是 2022 年汤加火山喷发切断唯一的海底电缆后，卫星连接曾绕过损坏处。卫星连接的承载量则远小于损坏的电缆。运营商改变使用条款、更新软件或调整付费方案时，用户很难申诉，也不容易改用其他运营商。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
+&lt;p&gt;住在可能断网地方的人可以趁网络正常时，先装好原理不同的工具并确认能连上。例如一类把流量伪装成普通的网页连接，另一类经由志愿者的代理转送。也可以先学会替家人设置，别人转发的配置文件则向认识的人确认来源。依报告的观察，保持连接的人通常装了不只一个工具并随情况切换。&lt;/p&gt;
+&lt;p&gt;做了这些准备，工具仍可能被封锁、服务器被撤下、新的协议被检测并限速。连上也不代表需求被满足，想联系家人朋友的受访者只有 38% 得到满足。报告的解释是同一个 VPN 能加载新闻页面，却无法维持需要持续低延迟的通话。&lt;/p&gt;
+&lt;p&gt;依报告出版前补写的段落，由人组成的协助网络比工具难瓦解，每次打压之后都会重新聚集。这种韧性也有限，会因性别、收入与居住地而分布不平均。&lt;/p&gt;
+&lt;p&gt;报告对开发者的建议是把协议之间的切换自动化，并加入一键导入配置、用 QR code 转移配置的功能，让帮忙的人容易转交。Psiphon 的官网写到，一种协议被封锁时软件会自动调整。&lt;/p&gt;
+&lt;p&gt;评论作者认为卫星网络只能当补充的渠道，无法取代开放而多元的网络基础设施，依据是频谱、网关与服务条款都由政府与运营商决定。伊朗政府干扰 Starlink 信号、没收设备的做法，本站 10 月在&lt;a href=&#34;https://anoni.net/news/zh-cn/2026/10/iran-filtering-starlink/&#34;&gt;伊朗网络过滤与 Starlink 的导读&lt;/a&gt;写过。&lt;/p&gt;
+&lt;p&gt;在中国大陆，平时连接 Tor 网络就需要网桥。Tor Project 支持页的建议是先让 Tor Browser 的连接辅助（Connection Assist）自动尝试网桥，无法连上时再改用 WebTunnel 网桥或 Snowflake。照前面提到的准备，这些设置也适合在网络正常时先确认能连上。&lt;/p&gt;
+&lt;p&gt;Tor Browser 连不上 Tor 网络时可以改用 Snowflake，经由不受审查地区的志愿者代理转送连接。所在网络不受审查的读者在浏览器装上 Snowflake 扩展并启用，就能成为其中一个代理，启用前先看文档站 Snowflake 页依所在地写的风险提醒。推荐工具、转交配置这一层的协助，仍要靠受影响的人身边认识的人。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（6 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.gazzetta.xyz/iran-shutdown-report/&#34;&gt;Resilience runs through people: read the full report&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Gazzetta&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-01&#34;&gt;2026 年 6 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://restofworld.org/2026/satellite-internet-starlink-shutdown/&#34;&gt;Satellite internet is no safeguard against shutdowns&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Rest of World&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.accessnow.org/wp-content/uploads/2026/03/KeepItOn-Internet-Shutdowns-2025-Annual-Report.pdf&#34;&gt;Rising repression meets global resistance: Internet shutdowns in 2025&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Access Now&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://psiphon.ca/en/about.html&#34;&gt;About Us&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Psiphon&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://snowflake.torproject.org/&#34;&gt;Snowflake&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Tor Project&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.torproject.org/tor-browser/circumvention/connecting-from-censored-regions/&#34;&gt;How to bypass censorship and connect to Tor from different countries or regions&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Tor Project&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>二手 5G 路由器里登录他人 Tailscale 网络的设置</title>
 <link>https://anoni.net/news/zh-cn/2026/12/second-hand-router-tailscale/</link>
@@ -1771,86 +1838,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中国人大网&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2018-06-12&#34;&gt;2018 年 6 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>1Password 后端系统的入侵事件与外流的账号数据</title>
-<link>https://anoni.net/news/zh-cn/2026/12/1password-backend-incident/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/12/1password-backend-incident</guid>
-<pubDate>Tue, 01 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>与使用 1Password 的人有关。1Password 11 月 25 日公告，攻击者通过一名员工的 GitHub 账号在后端服务植入恶意代码，取走一部分用户的姓名、email 与账号管理数据。公告写保险库的内容没有被访问、用户不必更改设置，到 11 月 30 日调查还没结束，账号被盗的经过与受影响的人数都还没公布。</description>
-<content:encoded>&lt;p&gt;整理 8 篇原文，来自 1Password、SecurityWeek、The Register 等 7 个出处&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;1Password 11 月 25 日公告，攻击者取得一名员工的公司 GitHub 账号，把恶意代码推送到后端服务。恶意代码下载了一部分用户的姓名、email 与其他账号数据。公告写攻击者在任何时候都没有访问保险库的内容，用户也不必更改账号里的任何设置。到 11 月 30 日，完整的调查还没结束，账号如何被盗与受影响的人数都还没公布。&lt;/p&gt;
-&lt;p&gt;被取走的数据里，姓名、email 与邀请和账号恢复邮件里的 token 跟读者最直接相关。同时被取走的还有 SRP 参数（登录时验证身份用的数据）与公钥，1Password 的说明是 SRP 参数无法用来登录账号，公钥本来就设计成公开的。依安全博客 piyolog 整理的官方 X 账号回复，1Password 在 11 月 26 日仍在陆续以 email 通知受影响的客户。&lt;/p&gt;
-&lt;p&gt;token 是邀请或账号恢复邮件里链接附带的凭证，事件期间正在进行这两种流程的少数用户已经另外收到通知。单靠 token 无法进入账号，还要搭配组织账号的单点登录（SSO），或寄到注册邮箱的验证码。1Password 的内部检查没有找到有人用外流 token 接管账号的记录。验证码之后也从六位数字加长为十个英数字符，让人更难靠猜测通过。&lt;/p&gt;
-&lt;p&gt;攻击者也从不公开的代码库复制了源代码，并进入 1Password 的 CI/CD 系统（自动构建、测试与部署程序的流程）。CI/CD 里存有让产品运作的内部凭证，可能外泄的都已经更换，公告写服务与产品安全没有受到影响。The Register 认为攻击者进入 CI/CD 这一点可能更令人担心。报道提到 1Password 没有说明员工的 GitHub 账号如何让攻击者把代码部署到后端，也没有交代攻击者在软件构建与发布系统里能接触到多少。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;保险库的加密密钥由用户记住的账号密码与 Secret Key 一起生成，1Password 的公告与说明页都写公司不持有这两项。Secret Key 是 34 个英数字符，只存在用户登录过的设备与 Emergency Kit（存放 Secret Key 的备份文件）里，说明页写没有它就无法在服务器上暴力破解出数据。被取走的 SRP 参数同样用到这两项，SecurityWeek 引述 1Password 代表在社区论坛的说明，没有 Secret Key 就无法从参数暴力破解出账号密码。上面的安全说明都出自 1Password 自己的文档与员工，完整的调查也还没结束。&lt;/p&gt;
-&lt;p&gt;公告写这次保险库的内容没有被取得，同为密码管理器的 LastPass 在 2022 年的事件里，客户保险库的备份则被攻击者复制。The Register 认为这次的经过让人想起 LastPass 事件的第一阶段，也就是攻击者从开发环境取走源代码的那一步。依 LastPass 的说明，攻击者之后用这些源代码与技术数据锁定另一名员工，才进一步复制了备份。备份里的账号密码等字段经过加密，LastPass 的公告写攻击者可能尝试暴力破解主密码来解开。&lt;/p&gt;
-&lt;p&gt;加密保护不到服务商为了发信、管理账号，本来就要在服务器上保存的数据，例如姓名、email 与登录时间。被取走的主要是这一类，The Register 提到一份已知使用某个密码管理器的 email 清单对发钓鱼信的人很有用。报道也写，发信者能以密码管理器刚发生入侵事件为由，写出看似合理的联系信。&lt;/p&gt;
-&lt;p&gt;开源的 KeePassXC 把密码存成本机的加密文件，官网写数据不存放在远程服务器，也不提供云服务与订阅。只放在本机时，用户不必在服务商那里留下姓名与 email。代价是在多台设备之间同步与备份文件，要由用户自行安排。&lt;/p&gt;
-&lt;p&gt;1Password 的公告建议留意意料之外、提到 1Password、邀请或账号恢复的 email、短信与电话。1Password 不会主动向用户索取账号密码或 Secret Key，公告建议这两项只在自行打开的官方 App，或自行输入网址的官网上输入。从邮件或短信的链接打开、要求输入账号密码或 Secret Key 的页面，照公告的建议都不要输入。已经外流的姓名与 email 无法靠更换账号密码收回，之后收到提到 1Password 的信，改从 App 或自行输入的网址确认比较安全。&lt;/p&gt;
-&lt;p&gt;中国大陆《个人信息保护法》第 57 条要求适用该法的个人信息处理者在发生或可能发生信息泄露时立即采取补救措施，并通知主管部门和个人。&lt;/p&gt;
-&lt;p&gt;到 11 月 30 日，1Password 还没有交代 GitHub 账号如何被盗。公告的更新注记写，完整调查结束后会在接下来几周公布根本原因分析（说明事件起因与经过的报告）。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（8 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://1password.com/blog/update-on-nov-2026-security-incident&#34;&gt;Update on a security incident involving 1Password&amp;#39;s backend systems&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-25&#34;&gt;2026 年 11 月 25 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.1password.com/secret-key-security/&#34;&gt;About your Secret Key&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.securityweek.com/1password-breach-exposes-customer-data-internal-source-code/&#34;&gt;1Password Breach Exposes Customer Data, Internal Source Code&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;SecurityWeek&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;2026 年 11 月 26 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.theregister.com/security/2026/11/26/hackers-help-themselves-to-1passwords-source-code-and-customer-data/5312317&#34;&gt;Hackers help themselves to 1Password&amp;#39;s source code and customer data&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;The Register&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;2026 年 11 月 26 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://piyolog.hatenadiary.jp/entry/2026/11/26/153937&#34;&gt;1Passwordへの不正アクセスについてまとめてみた&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;piyolog&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;2026 年 11 月 26 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.lastpass.com/posts/notice-of-recent-security-incident&#34;&gt;Notice of Recent Security Incident&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;LastPass&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://keepassxc.org/&#34;&gt;KeePassXC Password Manager&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;KeePassXC&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html&#34;&gt;中华人民共和国个人信息保护法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中国人大网&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-08-20&#34;&gt;2021 年 8 月 20 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
