@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二手 5G 路由器裡登入他人 Tailscale 網路的設定 | anoni.net 新聞導讀</title>
+<meta name="description" content="一位研究者在部落格寫到，他買的二手 5G 路由器到貨時已經登入別人的 Tailscale 網路，設定上讓對方有機會經由它上網、連進他家的區域網路。是否有人實際用過，作者自己也不知道。">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/second-hand-router-tailscale/">
+<link rel="alternate" hreflang="zh-Hant" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/second-hand-router-tailscale/">
+<link rel="alternate" hreflang="zh-Hans" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/second-hand-router-tailscale/">
+<link rel="alternate" hreflang="en" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/second-hand-router-tailscale/">
+<link rel="alternate" hreflang="x-default" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/second-hand-router-tailscale/">
+<link rel="stylesheet" href="/css/news.css?v=00cad8f024">
+<link rel="icon" href="/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="anoni.net 新聞導讀" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/feed.xml">
+<meta property="og:site_name" content="anoni.net 新聞導讀">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:type" content="article">
+<meta property="og:title" content="二手 5G 路由器裡登入他人 Tailscale 網路的設定">
+<meta property="og:description" content="一位研究者在部落格寫到，他買的二手 5G 路由器到貨時已經登入別人的 Tailscale 網路，設定上讓對方有機會經由它上網、連進他家的區域網路。是否有人實際用過，作者自己也不知道。">
+<meta property="og:url" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/second-hand-router-tailscale/">
+<meta property="og:image" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/og.png?v=970cfc6f1d">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="anoni.net 新聞導讀">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="anoni.net 新聞導讀">
+<meta property="article:published_time" content="2026-12-10T00:00:00+08:00">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "二手 5G 路由器裡登入他人 Tailscale 網路的設定",
+  "description": "一位研究者在部落格寫到，他買的二手 5G 路由器到貨時已經登入別人的 Tailscale 網路，設定上讓對方有機會經由它上網、連進他家的區域網路。是否有人實際用過，作者自己也不知道。內容只有作者單方的紀錄。依作者的判斷，出廠重設應該能清掉別人的登入，韌體內建的客戶端程式卻無法清除。用過這類服務的人賣出設備之前，也要把設備從自己的帳號移除。",
+  "datePublished": "2026-12-10T00:00:00+08:00",
+  "url": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/second-hand-router-tailscale/",
+  "mainEntityOfPage": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/second-hand-router-tailscale/",
+  "image": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/og.png",
+  "inLanguage": "zh-Hant",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "anoni.net",
+      "url": "http://anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/logo-512.png",
+        "width": 512,
+        "height": 512
+      }
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "anoni.net",
+    "url": "http://anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/logo-512.png",
+      "width": 512,
+      "height": 512
+    }
+  },
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://news.ycombinator.com/item?id=50772179"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Exit nodes",
+      "url": "https://tailscale.com/docs/features/exit-nodes"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Subnet routers",
+      "url": "https://tailscale.com/docs/features/subnet-routers"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Key expiry",
+      "url": "https://tailscale.com/docs/features/access-control/key-expiry"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Tailscale CLI",
+      "url": "https://tailscale.com/docs/reference/tailscale-cli"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Remove a device",
+      "url": "https://tailscale.com/docs/features/access-control/device-management/how-to/remove"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Arcadyan / Astoria AW1000",
+      "url": "https://openwrt.org/toh/arcadyan/astoria/aw1000"
+    }
+  ],
+  "articleSection": "資安與詐騙"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "新聞導讀",
+      "item": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "資安與詐騙",
+      "item": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/category/security/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "二手 5G 路由器裡登入他人 Tailscale 網路的設定"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__home" href="/"><img class="site-header__logo" src="/logo-wordmark-white.svg?v=debd9394d0" alt="anoni.net" width="116" height="28"> <span class="site-header__product">新聞導讀</span></a>
+  </div>
+</header>
+<main class="story-wrap">
+<article class="story" data-print-label="出自 anoni.net 新聞導讀：" data-print-url="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/second-hand-router-tailscale/">
+  <header class="story__head">
+    <p class="story__date"><a class="cat cat--security" href="/category/security/">資安與詐騙</a>
+ <span aria-hidden="true">·</span> <time datetime="2026-12-10T00:00:00+08:00">2026 年 12 月 10 日 星期四</time></p>
+    <h1 class="story__title">二手 5G 路由器裡登入他人 Tailscale 網路的設定</h1>
+    <p class="story__dek">一位研究者在部落格寫到，他買的二手 5G 路由器到貨時已經登入別人的 Tailscale 網路，設定上讓對方有機會經由它上網、連進他家的區域網路。是否有人實際用過，作者自己也不知道。內容只有作者單方的紀錄。依作者的判斷，出廠重設應該能清掉別人的登入，韌體內建的客戶端程式卻無法清除。用過這類服務的人賣出設備之前，也要把設備從自己的帳號移除。</p>
+    <p class="story__byline">
+      <span class="story__sources"><a href="#sources"><span class="favicon-stack"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.36,14C16.44,13.34 16.5,12.68 16.5,12C16.5,11.32 16.44,10.66 16.36,10H19.74C19.9,10.64 20,11.31 20,12C20,12.69 19.9,13.36 19.74,14M14.59,19.56C15.19,18.45 15.65,17.25 15.97,16H18.92C17.96,17.65 16.43,18.93 14.59,19.56M14.34,14H9.66C9.56,13.34 9.5,12.68 9.5,12C9.5,11.32 9.56,10.65 9.66,10H14.34C14.43,10.65 14.5,11.32 14.5,12C14.5,12.68 14.43,13.34 14.34,14M12,19.96C11.17,18.76 10.5,17.43 10.09,16H13.91C13.5,17.43 12.83,18.76 12,19.96M8,8H5.08C6.03,6.34 7.57,5.06 9.4,4.44C8.8,5.55 8.35,6.75 8,8M5.08,16H8C8.35,17.25 8.8,18.45 9.4,19.56C7.57,18.93 6.03,17.65 5.08,16M4.26,14C4.1,13.36 4,12.69 4,12C4,11.31 4.1,10.64 4.26,10H7.64C7.56,10.66 7.5,11.32 7.5,12C7.5,12.68 7.56,13.34 7.64,14M12,4.03C12.83,5.23 13.5,6.57 13.91,8H10.09C10.5,6.57 11.17,5.23 12,4.03M18.92,8H15.97C15.65,6.75 15.19,5.55 14.59,4.44C16.43,5.07 17.96,6.34 18.92,8M12,2C6.47,2 2,6.5 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z" /></svg><img src="/assets/favicons/news.ycombinator.com-c204850a.png" width="16" height="16" alt="" decoding="async"><img src="/assets/favicons/tailscale.com-f3f7e549.png" width="16" height="16" alt="" decoding="async"></span> <span>整理 8 篇原文，來自 euhe.eu、Hacker News、Tailscale 等 4 個出處</span></a></span>
+      <span>導讀：anoni.net 社群</span>
+    </p>
+<nav class="story__langs" role="navigation" aria-label="其他語言"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.87,15.07L10.33,12.56L10.36,12.53C12.1,10.59 13.34,8.36 14.07,6H17V4H10V2H8V4H1V6H12.17C11.5,7.92 10.44,9.75 9,11.35C8.07,10.32 7.3,9.19 6.69,8H4.69C5.42,9.63 6.42,11.17 7.67,12.56L2.58,17.58L4,19L9,14L12.11,17.11L12.87,15.07M18.5,10H16.5L12,22H14L15.12,19H19.87L21,22H23L18.5,10M15.88,17L17.5,12.67L19.12,17H15.88Z" /></svg> 其他語言：<a href="/zh-cn/2026/12/second-hand-router-tailscale/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>、<a href="/en/2026/12/second-hand-router-tailscale/" hreflang="en" lang="en">English</a></nav>
+  </header>
+  <div class="story__body content">
+<p>一位研究者 12 月 5 日在部落格寫到，他買的二手 5G 路由器到貨時已經登入一個陌生人的 Tailscale 網路，設定上讓那個網路裡的裝置有機會經由它上網、連進他家的區域網路。依作者的判斷，這台的出廠重設應該能清掉別人的登入，韌體內建的客戶端程式卻無法清除。用過這類遠端連線服務的人，賣出設備之前也要把設備從自己的帳號移除。紀錄只來自作者一人、沒有附截圖，Hacker News 討論區有人質疑內容的真實性，作者在討論串回覆內容屬實。</p>
+<p>Tailscale 是把多台裝置連成私人網路（tailnet）的 VPN 服務，依作者從路由器讀出的設定，這台路由器被設成出口節點。出口節點讓網路裡的其他裝置經由它上網，作者寫那些流量會從他的 SIM 卡與行動網路的 IP 送出。路由器也被設成子網路由，經過核准之後，那些裝置就能連到作者家裡的其他設備。連線還設成不會因為金鑰到期而自動斷線，Tailscale 預設每 180 天要重新驗證一次。</p>
+<p>作者認為 Tailscale 是賣家加上的，依據是路由器在網路裡的名稱被改成帶著他的姓氏，加入的日期也跟作者第一次向賣家詢問是同一天。賣家在回信中反問是什麼 Tailscale，也說那不是他的電子郵件。有沒有人實際用過這條連線，作者寫自己不知道，只有網路的擁有者能從 Tailscale 那一端查到。</p>
+<p>路由器原本是澳洲電信商 Telstra 的 5G Modem 2（Arcadyan AW1000 Ultra），原文裡寫這款機器在二手市場常被裝上改過的韌體轉賣。韌體裡還有一個不需密碼就能取得最高權限的遠端登入服務（telnet），作者依防火牆規則判斷 tailnet 裡的人能直接連進來控制整台路由器。他也寫分不清哪些問題是賣家加的、哪些是改裝韌體原本就有的。</p>
+<h2 id="perspective">導讀觀點</h2>
+<p>路由器位在家中所有裝置與網際網路之間，上面的遠端連線服務一旦由別人掌握，對方就有機會從家中網路的內側連到每一台設備。依作者的描述，Tailscale 程式內建在這款機器韌體裡不能改動的一塊，出廠重設之後仍在。登入資料存在另一塊可以寫入的區域，作者判斷重設應該會清掉。開機啟動 telnet 的設定同樣放在不能改動的那一塊，重設可能也無法清除 telnet。</p>
+<p>作者給同款機器的買家列了一組用指令列檢查的步驟。發現登入的是別人的帳號時，他建議先保存設定的輸出，再登出、停用 Tailscale 與 telnet、更改管理者密碼。他也寫這些步驟只關掉他注意到的入口，真正的解法是換掉韌體。有些路由器可以換成 OpenWrt 這類開源韌體，但 AW1000 Ultra 到 12 月 6 日不在 OpenWrt 的支援範圍，作者也提醒這台更換韌體失敗時可能無法開機。</p>
+<p>買方登出之後，路由器要重新驗證才能再連上那個 tailnet。節點要從 tailnet 移除則只有對方的管理者能操作，買方能做的是切斷自己這一端。從管理頁面移除的裝置會立刻失去連線，只解除安裝客戶端則不會讓裝置離開 tailnet。照這點推想，用過 Tailscale 的人賣出設備之前要先移除它，否則沒重設就賣出的設備可能讓買方連進賣方的 tailnet。</p>
+<p>裝過來路不明韌體的二手路由器，韌體可能被改過，一般使用者也無法自行檢查。因此不建議直接把它當成家裡的主要路由器。打算自行換成開源韌體的人，買之前可以先查 OpenWrt 的支援清單。</p>
+  </div>
+<aside class="source-slip" id="sources" aria-labelledby="source-slip-heading">
+  <h2 class="source-slip__heading" id="source-slip-heading">原文（8 篇）</h2>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://blog.euhe.eu/posts/second-hand-router-backdoor/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.36,14C16.44,13.34 16.5,12.68 16.5,12C16.5,11.32 16.44,10.66 16.36,10H19.74C19.9,10.64 20,11.31 20,12C20,12.69 19.9,13.36 19.74,14M14.59,19.56C15.19,18.45 15.65,17.25 15.97,16H18.92C17.96,17.65 16.43,18.93 14.59,19.56M14.34,14H9.66C9.56,13.34 9.5,12.68 9.5,12C9.5,11.32 9.56,10.65 9.66,10H14.34C14.43,10.65 14.5,11.32 14.5,12C14.5,12.68 14.43,13.34 14.34,14M12,19.96C11.17,18.76 10.5,17.43 10.09,16H13.91C13.5,17.43 12.83,18.76 12,19.96M8,8H5.08C6.03,6.34 7.57,5.06 9.4,4.44C8.8,5.55 8.35,6.75 8,8M5.08,16H8C8.35,17.25 8.8,18.45 9.4,19.56C7.57,18.93 6.03,17.65 5.08,16M4.26,14C4.1,13.36 4,12.69 4,12C4,11.31 4.1,10.64 4.26,10H7.64C7.56,10.66 7.5,11.32 7.5,12C7.5,12.68 7.56,13.34 7.64,14M12,4.03C12.83,5.23 13.5,6.57 13.91,8H10.09C10.5,6.57 11.17,5.23 12,4.03M18.92,8H15.97C15.65,6.75 15.19,5.55 14.59,4.44C16.43,5.07 17.96,6.34 18.92,8M12,2C6.47,2 2,6.5 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z" /></svg>My second-hand 5G router came with a Tailscale backdoor named after me</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>euhe.eu</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-05">2026 年 12 月 5 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://news.ycombinator.com/item?id=50772179"><img class="source-slip__icon" src="/assets/favicons/news.ycombinator.com-c204850a.png" width="16" height="16" alt="" loading="lazy" decoding="async">My second-hand 5G router came with a Tailscale backdoor named after me</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>Hacker News</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-05">2026 年 12 月 5 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://tailscale.com/docs/features/exit-nodes"><img class="source-slip__icon" src="/assets/favicons/tailscale.com-f3f7e549.png" width="16" height="16" alt="" loading="lazy" decoding="async">Exit nodes</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>Tailscale</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://tailscale.com/docs/features/subnet-routers"><img class="source-slip__icon" src="/assets/favicons/tailscale.com-f3f7e549.png" width="16" height="16" alt="" loading="lazy" decoding="async">Subnet routers</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>Tailscale</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://tailscale.com/docs/features/access-control/key-expiry"><img class="source-slip__icon" src="/assets/favicons/tailscale.com-f3f7e549.png" width="16" height="16" alt="" loading="lazy" decoding="async">Key expiry</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>Tailscale</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://tailscale.com/docs/reference/tailscale-cli"><img class="source-slip__icon" src="/assets/favicons/tailscale.com-f3f7e549.png" width="16" height="16" alt="" loading="lazy" decoding="async">Tailscale CLI</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>Tailscale</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://tailscale.com/docs/features/access-control/device-management/how-to/remove"><img class="source-slip__icon" src="/assets/favicons/tailscale.com-f3f7e549.png" width="16" height="16" alt="" loading="lazy" decoding="async">Remove a device</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>Tailscale</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://openwrt.org/toh/arcadyan/astoria/aw1000"><img class="source-slip__icon" src="/assets/favicons/openwrt.org-5e356a18.png" width="16" height="16" alt="" loading="lazy" decoding="async">Arcadyan / Astoria AW1000</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出處</dt><dd>OpenWrt Wiki</dd></div>
+    </dl>
+  </div>
+</aside>
+</article>
+<nav class="related cat--security" role="navigation" aria-labelledby="related-heading">
+  <h2 class="thread__heading" id="related-heading">同分類的其他導讀</h2>
+  <p class="brief__category"><a class="cat cat--security" href="/category/security/">資安與詐騙</a>
+</p>
+  <ol class="thread__list">
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-12-07T00:05:00+08:00">2026 年 12 月 7 日</time>
+      <a class="thread__title" href="/2026/12/family-safe-word/">家人之間確認身分的固定暗號與共用驗證碼</a>
+    </li>
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-12-06T00:05:00+08:00">2026 年 12 月 6 日</time>
+      <a class="thread__title" href="/2026/12/tw-ecommerce-vendors/">台灣電商與發票服務商的資安事件與帶真實訂單資料的假訂單詐騙</a>
+    </li>
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-12-01T00:00:00+08:00">2026 年 12 月 1 日</time>
+      <a class="thread__title" href="/2026/12/1password-backend-incident/">1Password 後端系統的入侵事件與外流的帳號資料</a>
+    </li>
+  </ol>
+  <p class="related__all"><a href="/category/security/">「資安與詐騙」的全部 32 篇導讀</a></p>
+</nav>
+<p class="subscribe">想收到新的導讀：<a href="/subscribe/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.18,15.64A2.18,2.18 0 0,1 8.36,17.82C8.36,19 7.38,20 6.18,20C5,20 4,19 4,17.82A2.18,2.18 0 0,1 6.18,15.64M4,4.44A15.56,15.56 0 0,1 19.56,20H16.73A12.73,12.73 0 0,0 4,7.27V4.44M4,10.1A9.9,9.9 0 0,1 13.9,20H11.07A7.07,7.07 0 0,0 4,12.93V10.1Z" /></svg> <span>RSS</span></a>、<a href="http://form.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/s/cmc9ceju1000dlj017fiathzq"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 6C22 4.9 21.1 4 20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6M20 6L12 11L4 6H20M20 18H4V8L12 13L20 8V18Z" /></svg> <span>訂閱電子報</span></a>、<a href="https://bsky.app/profile/news.anoni.net"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg> <span>在 Bluesky 追蹤</span></a></p>
+<nav class="pager pager--story" aria-label="文章導覽">
+  <a class="pager__item pager__item--older" href="/2026/12/wechat-group-police/"><span class="pager__label">較舊的一篇 <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z" /></svg></span> <span class="pager__title">海外 WeChat 群組成員遭中國警方聯繫事件與研究員的監控推測</span></a>
+  <a class="pager__all" href="/">所有文章</a>
+</nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="site-footer__links" aria-label="頁尾">
+      <a href="/subscribe/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.18,15.64A2.18,2.18 0 0,1 8.36,17.82C8.36,19 7.38,20 6.18,20C5,20 4,19 4,17.82A2.18,2.18 0 0,1 6.18,15.64M4,4.44A15.56,15.56 0 0,1 19.56,20H16.73A12.73,12.73 0 0,0 4,7.27V4.44M4,10.1A9.9,9.9 0 0,1 13.9,20H11.07A7.07,7.07 0 0,0 4,12.93V10.1Z" /></svg> RSS</a>
+      <a href="http://form.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/s/cmc9ceju1000dlj017fiathzq"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 6C22 4.9 21.1 4 20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6M20 6L12 11L4 6H20M20 18H4V8L12 13L20 8V18Z" /></svg> 訂閱電子報</a>
+      <a href="https://bsky.app/profile/news.anoni.net"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg> 在 Bluesky 追蹤</a>
+      <a href="/history/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.5,8H12V13L16.28,15.54L17,14.33L13.5,12.25V8M13,3A9,9 0 0,0 4,12H1L4.96,16.03L9,12H6A7,7 0 0,1 13,5A7,7 0 0,1 20,12A7,7 0 0,1 13,19C11.07,19 9.32,18.21 8.06,16.94L6.64,18.36C8.27,20 10.5,21 13,21A9,9 0 0,0 22,12A9,9 0 0,0 13,3" /></svg> 導讀歷史</a>
+      <a href="/contribute/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14.06,9L15,9.94L5.92,19H5V18.08L14.06,9M17.66,3C17.41,3 17.15,3.1 16.96,3.29L15.13,5.12L18.88,8.87L20.71,7.04C21.1,6.65 21.1,6 20.71,5.63L18.37,3.29C18.17,3.09 17.92,3 17.66,3M14.06,6.19L3,17.25V21H6.75L17.81,9.94L14.06,6.19Z" /></svg> 投稿專欄</a>
+      <a href="/about/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M11,9H13V7H11M12,20C7.59,20 4,16.41 4,12C4,7.59 7.59,4 12,4C16.41,4 20,7.59 20,12C20,16.41 16.41,20 12,20M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M11,17H13V11H11V17Z" /></svg> 關於新聞導讀</a>
+      <a href="/reading/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M21,4H3A2,2 0 0,0 1,6V19A2,2 0 0,0 3,21H21A2,2 0 0,0 23,19V6A2,2 0 0,0 21,4M3,19V6H11V19H3M21,19H13V6H21V19M14,9.5H20V11H14V9.5M14,12H20V13.5H14V12M14,14.5H20V16H14V14.5Z" /></svg> 閱讀說明</a>
+      <a href="https://github.com/anoni-net/news/issues/new"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13,10H11V6H13V10M13,12H11V14H13V12M22,4V16A2,2 0 0,1 20,18H6L2,22V4A2,2 0 0,1 4,2H20A2,2 0 0,1 22,4M20,4H4V17.2L5.2,16H20V4Z" /></svg> 回報錯誤</a>
+      <a href="http://anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 5.69L17 10.19V18H15V12H9V18H7V10.19L12 5.69M12 3L2 12H5V20H11V14H13V20H19V12H22" /></svg> anoni.net 首頁</a>
+    </nav>
+<nav class="site-footer__langs" role="navigation" aria-label="頁尾的其他語言"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.87,15.07L10.33,12.56L10.36,12.53C12.1,10.59 13.34,8.36 14.07,6H17V4H10V2H8V4H1V6H12.17C11.5,7.92 10.44,9.75 9,11.35C8.07,10.32 7.3,9.19 6.69,8H4.69C5.42,9.63 6.42,11.17 7.67,12.56L2.58,17.58L4,19L9,14L12.11,17.11L12.87,15.07M18.5,10H16.5L12,22H14L15.12,19H19.87L21,22H23L18.5,10M15.88,17L17.5,12.67L19.12,17H15.88Z" /></svg> 其他語言：<a href="/zh-cn/2026/12/second-hand-router-tailscale/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>、<a href="/en/2026/12/second-hand-router-tailscale/" hreflang="en" lang="en">English</a></nav>
+    <p>文章以 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hant">CC-BY 4.0</a> 授權，引用的原文著作權屬於原作者。</p>
+  </div>
+</footer>
+</body>
+</html>

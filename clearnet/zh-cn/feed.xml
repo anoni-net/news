@@ -6,7 +6,81 @@
 <atom:link href="https://anoni.net/news/zh-cn/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从科技与开源的角度，导读国际隐私、匿名网络与网络审查的新闻，每篇附上原文与导读观点。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 09 Dec 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>二手 5G 路由器里登录他人 Tailscale 网络的设置</title>
+<link>https://anoni.net/news/zh-cn/2026/12/second-hand-router-tailscale/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/12/second-hand-router-tailscale</guid>
+<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>一位研究者在博客里写到，他买的二手 5G 路由器到货时已经登录别人的 Tailscale 网络，设置上让对方有机会经由它上网、连进他家的局域网。是否有人实际用过，作者自己也不知道。内容只有作者单方的记录。依作者的判断，恢复出厂设置应该能清掉别人的登录，固件内置的客户端程序却无法清除。用过这类服务的人卖出设备之前，也要把设备从自己的账号移除。</description>
+<content:encoded>&lt;p&gt;整理 8 篇原文，来自 euhe.eu、Hacker News、Tailscale 等 4 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;一位研究者 12 月 5 日在博客里写到，他买的二手 5G 路由器到货时已经登录一个陌生人的 Tailscale 网络，设置上让那个网络里的设备有机会经由它上网、连进他家的局域网。依作者的判断，这台的恢复出厂设置应该能清掉别人的登录，固件内置的客户端程序却无法清除。用过这类远程连接服务的人，卖出设备之前也要把设备从自己的账号移除。记录只来自作者一人、没有附截图，Hacker News 讨论区有人质疑内容的真实性，作者在讨论帖中回复内容属实。&lt;/p&gt;
+&lt;p&gt;Tailscale 是把多台设备连成私人网络（tailnet）的 VPN 服务，依作者从路由器读出的设置，这台路由器被设成出口节点。出口节点让网络里的其他设备经由它上网，作者写那些流量会从他的 SIM 卡与移动网络的 IP 送出。路由器也被设成子网路由，经过批准之后，那些设备就能连到作者家里的其他设备。连接还设成不会因为密钥到期而自动断线，Tailscale 默认每 180 天要重新验证一次。&lt;/p&gt;
+&lt;p&gt;作者认为 Tailscale 是卖家加上的，依据是路由器在网络里的名称被改成带着他的姓氏，加入的日期也跟作者第一次向卖家询问是同一天。卖家在回信中反问是什么 Tailscale，也说那不是他的电子邮件。有没有人实际用过这条连接，作者写自己不知道，只有网络的拥有者能从 Tailscale 那一端查到。&lt;/p&gt;
+&lt;p&gt;路由器原本是澳大利亚电信商 Telstra 的 5G Modem 2（Arcadyan AW1000 Ultra），原文里写这款机器在二手市场常被装上改过的固件转卖。固件里还有一个不需密码就能取得最高权限的远程登录服务（telnet），作者依防火墙规则判断 tailnet 里的人能直接连进来控制整台路由器。他也写分不清哪些问题是卖家加的、哪些是改装固件原本就有的。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
+&lt;p&gt;路由器位在家中所有设备与互联网之间，上面的远程连接服务一旦由别人掌握，对方就有机会从家中网络的内侧连到每一台设备。依作者的描述，Tailscale 程序内置在这款机器固件里不能改动的一块，恢复出厂设置之后仍在。登录数据存在另一块可以写入的区域，作者判断重置应该会清掉。开机启动 telnet 的设置同样放在不能改动的那一块，重置可能也无法清除 telnet。&lt;/p&gt;
+&lt;p&gt;作者给同款机器的买家列了一组用命令行检查的步骤。发现登录的是别人的账号时，他建议先保存设置的输出，再退出登录、停用 Tailscale 与 telnet、更改管理员密码。他也写这些步骤只关掉他注意到的入口，真正的解法是换掉固件。有些路由器可以换成 OpenWrt 这类开源固件，但 AW1000 Ultra 到 12 月 6 日不在 OpenWrt 的支持范围，作者也提醒这台更换固件失败时可能无法开机。&lt;/p&gt;
+&lt;p&gt;买方退出登录之后，路由器要重新验证才能再连上那个 tailnet。节点要从 tailnet 移除则只有对方的管理员能操作，买方能做的是切断自己这一端。从管理页面移除的设备会立刻失去连接，只卸载客户端则不会让设备离开 tailnet。照这点推想，用过 Tailscale 的人卖出设备之前要先移除它，否则没重置就卖出的设备可能让买方连进卖方的 tailnet。&lt;/p&gt;
+&lt;p&gt;装过来路不明固件的二手路由器，固件可能被改过，一般用户也无法自行检查。因此不建议直接把它当成家里的主要路由器。打算自行换成开源固件的人，买之前可以先查 OpenWrt 的支持列表。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（8 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.euhe.eu/posts/second-hand-router-backdoor/&#34;&gt;My second-hand 5G router came with a Tailscale backdoor named after me&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;euhe.eu&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-05&#34;&gt;2026 年 12 月 5 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://news.ycombinator.com/item?id=50772179&#34;&gt;My second-hand 5G router came with a Tailscale backdoor named after me&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Hacker News&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-05&#34;&gt;2026 年 12 月 5 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/docs/features/exit-nodes&#34;&gt;Exit nodes&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/docs/features/subnet-routers&#34;&gt;Subnet routers&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/docs/features/access-control/key-expiry&#34;&gt;Key expiry&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/docs/reference/tailscale-cli&#34;&gt;Tailscale CLI&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/docs/features/access-control/device-management/how-to/remove&#34;&gt;Remove a device&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://openwrt.org/toh/arcadyan/astoria/aw1000&#34;&gt;Arcadyan / Astoria AW1000&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;OpenWrt Wiki&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>海外 WeChat 群组成员遭中国警方联系事件与研究员的监控推测</title>
 <link>https://anoni.net/news/zh-cn/2026/12/wechat-group-police/</link>
@@ -1777,110 +1851,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中国人大网&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-08-20&#34;&gt;2021 年 8 月 20 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>纽约与加州的社交平台年龄确认规则与数据保管</title>
-<link>https://anoni.net/news/zh-cn/2026/11/age-verification-id-data-ny-ca/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/11/age-verification-id-data-ny-ca</guid>
-<pubDate>Mon, 30 Nov 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>美国纽约与加州 2027 年 1 月起要求社交平台确认用户的年龄，没有确认年龄、或未成年且没有家长同意的账号，不提供依算法推荐的动态与深夜的通知。纽约的规则限制确认年龄时能收集与保存的数据，并要求以政府证件确认年龄的平台另外提供不必出示证件的方式。规则以位在两州的用户为对象。</description>
-<content:encoded>&lt;p&gt;整理 11 篇原文，来自 New York State Attorney General、Office of the Governor of California、EFF 等 9 个出处&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;美国纽约与加州从 2027 年 1 月起，社交平台要先确认用户已成年，才能提供依算法推荐的动态（平台替用户挑选内容、不断往下推送的首页）与深夜的通知。纽约州总检察长的新闻稿写到，这两项功能与未成年人的抑郁、焦虑、饮食与睡眠障碍有关，加州州长的新闻稿也把禁止对未满 16 岁的人提供成瘾功能列为保护未成年人的措施。加州的法律 1 月 1 日生效，纽约为 SAFE for Kids Act 制定的规则 1 月 25 日生效，两州以外的读者不在规则的范围内。&lt;/p&gt;
-&lt;p&gt;在纽约，未满 18 岁或没有确认年龄的用户只会看到自己关注或选择的账号、依固定顺序（例如时间排序）排列的内容，午夜到早上 6 点也不会收到通知。有家长同意时例外，没有同意的人也不会因此被挡在平台之外。加州的 SB 976 同样要求未满 18 岁的人取得家长同意，AB 1709 对未满 16 岁的人则是有家长同意也不提供。&lt;a href=&#34;https://anoni.net/news/zh-cn/2026/10/california-ab1856-open-source-exemption/&#34;&gt;AB 1043&lt;/a&gt; 是另一套机制，让操作系统把账号持有人填写的年龄范围提供给 App。&lt;/p&gt;
-&lt;p&gt;纽约的规则适用于用户至少两成时间花在算法动态上的平台。企业可以自选准确度达到规则标准、能保护用户数据的确认方式，总检察长的新闻稿举的例子有上传照片或视频，以及验证电子邮件或电话号码再比对其他信息。把政府证件列为确认方式的企业，要另外提供至少一种不必出示证件的方式。提供零知识证明（只证明已成年、不透露其他数据的密码学方法）的企业，以及依其他法律本来就要收集证件的企业，可以不另外提供这种方式。&lt;/p&gt;
-&lt;p&gt;企业确认年龄时能留下什么，纽约的规则也有限制。用来确认的数据只能收集最少量、不得挪作他用，用完要立即删除，或者去标识化之后才能继续使用。要保存五年的是跟账号连在一起的记录，内容有确认的日期、方式与结果，规则写明除此之外不要求保存其他可以识别个人的数据。平台委托外部的验证服务商时，受托的服务商同样受这些规定约束。&lt;/p&gt;
-&lt;p&gt;路易斯安那州的证件扫描服务商 IDScan 替租车公司、大麻药房这类实体柜台扫描证件，9 月传出云平台上的客户数据被窃。暗网上的销售者声称握有美国与加拿大超过 1.53 亿张驾照，KrebsOnSecurity 采访证件被卖的人之后，判断数据看来来自 IDScan。这起泄露跟社交平台的年龄确认是两件事，把两者连在一起的是 KrebsOnSecurity 的观察与它采访的隐私研究者。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;交出证件或照片之后，副本可能留在验证服务商手上。The Record 引述 KrebsOnSecurity 的作者，他在 IDScan 事件之后的两个月里找到二十几家常默认保存证件扫描件的身份验证服务商，委托验证的公司常要多付费才能停止。KrebsOnSecurity 采访的隐私研究者认为，以保护未成年人为由要求出示驾照的线上身份机制让敏感数据流向越来越多第三方服务商，监督却跟不上。两党的国会议员 11 月 23 日也写信给数家身份验证服务商，要求尽量少收集、分享与保存个人数据。&lt;/p&gt;
-&lt;p&gt;零知识证明让企业只收到已成年这个结果，不获取证件本身。欧盟的年龄验证方案采用这种做法，本站 9 月整理过&lt;a href=&#34;https://anoni.net/news/zh-cn/2026/09/eu-age-verification-blueprint/&#34;&gt;它的隐私设计与争议&lt;/a&gt;。Google 在 2025 年 7 月以 Apache-2.0 许可证开源零知识证明的库 longfellow-zk，可以搭配现有的数字证件标准。纽约的规则没有要求平台提供零知识证明，平台会不会采用要等规则生效后才知道。&lt;/p&gt;
-&lt;p&gt;对同一套规则，电子前哨基金会（EFF，数字权利组织）担心去标识化的数据被用来训练 AI 模型、泄露之后被重新识别，也把五年的记录列为滥用与泄露的风险。规则要求平台采取合理措施检测用户隐藏或谎报所在地，EFF 认为这会扩大位置追踪，可能波及 VPN 用户。&lt;/p&gt;
-&lt;p&gt;成年人也可能被误判为未成年人，这时可以申诉。纽约的规则要求企业在 10 个工作日内答复或要求补件，申诉时至少要能用一种政府证件以外的资料佐证。成年人被误判的比率，规则没有定上限，只要求每年认证时列出 18 到 30 岁的误判率。&lt;/p&gt;
-&lt;p&gt;位在纽约的用户被要求确认年龄时，可以先读平台的说明再选择方式，规则要求平台写出提供哪些方式、数据的用途与删除的时间和方式。照片、视频与电话号码这些替代方式同样会把数据交给企业。不想确认年龄的人依新闻稿仍可使用平台，看到的是依固定顺序排列、只来自关注或选择账号的内容。加州的规则到 11 月 24 日还是草案，加州的用户要等定稿才知道平台会提供哪些方式。&lt;/p&gt;
-&lt;p&gt;在中国大陆，2021 年起网络游戏用户必须用真实有效的身份信息注册和登录，企业不得以游客体验模式等任何形式向未实名的用户提供服务。对未成年人，企业只能在周五、周六、周日和法定节假日每日 20 时至 21 时提供 1 小时服务。智能终端首次进入未成年人模式时要提供设置生日或选择年龄的方式，退出需家长验证同意，依据是国家互联网信息办公室（国家网信办）2024 年发布的指引。国家网信办 2026 年 9 月 18 日公开征求意见的规定草案（征求意见稿）第十条，拟要求终端制造者设置未成年人模式的联动与退出核验。&lt;/p&gt;
-&lt;p&gt;比较其他地方的规定时，隐私方面可以看有没有不出示证件的方式、企业能保存哪些数据与保存多久、委托的验证服务商是否同样受约束。未成年人保护方面可以看被误判的人如何申诉，以及规则能不能实际阻止未成年人使用这些功能。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（11 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ag.ny.gov/press-release/2026/attorney-general-james-and-governor-hochul-release-final-safe-kids-act-rules&#34;&gt;Attorney General James and Governor Hochul Release Final SAFE for Kids Act Rules to Protect Children Online&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;New York State Attorney General&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-28&#34;&gt;2026 年 7 月 28 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ag.ny.gov/sites/default/files/2026-07/safe_for_kids_act_rule_text.pdf&#34;&gt;SAFE for Kids Act Rule Text&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;New York State Attorney General&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-28&#34;&gt;2026 年 7 月 28 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.gov.ca.gov/2026/09/10/governor-newsom-signs-the-strongest-child-safety-chatbot-and-social-media-laws-in-the-nation/&#34;&gt;Governor Newsom signs the strongest child safety chatbot and social media laws in the nation&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Office of the Governor of California&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-10&#34;&gt;2026 年 9 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year&#34;&gt;New York and California Age Gating Rules Go Into Effect in the New Year&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;2026 年 11 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/idscan-data-breach-warning-congressional-letter&#34;&gt;Lawmakers warn ID verification companies to bolster security after September hack&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;2026 年 11 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://krebsonsecurity.com/2026/09/fbi-probes-service-selling-153m-drivers-licenses/&#34;&gt;FBI Probes Service Selling 153M+ Drivers Licenses&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;KrebsOnSecurity&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-01&#34;&gt;2026 年 9 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.google/technology/safety-security/opening-up-zero-knowledge-proof-technology-to-promote-privacy-in-age-assurance/&#34;&gt;Now open source: our Zero-Knowledge Proof (ZKP) libraries for age assurance&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-07-03&#34;&gt;2025 年 7 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/longfellow-zk/longfellow-zk&#34;&gt;longfellow-zk&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.gov.cn/zhengce/2021-08/30/content_5634208.htm&#34;&gt;坚决防止未成年人沉迷网络游戏——国家新闻出版署有关负责人就《关于进一步严格管理 切实防止未成年人沉迷网络游戏的通知》答记者问&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中国政府网&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-08-30&#34;&gt;2021 年 8 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cac.gov.cn/2024-11/15/c_1733364304749288.htm&#34;&gt;移动互联网未成年人模式建设指南&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;国家互联网信息办公室&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-11-15&#34;&gt;2024 年 11 月 15 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cac.gov.cn/2026-09/18/c_1791482017777471.htm&#34;&gt;关于《国务院关于保障未成年人健康安全使用网络的规定（征求意见稿）》公开征求意见的通知&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;国家互联网信息办公室&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-18&#34;&gt;2026 年 9 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
