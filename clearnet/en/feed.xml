@@ -6,7 +6,84 @@
 <atom:link href="https://anoni.net/news/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Thu, 10 Dec 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Choosing a secure tipline and checking its contact details</title>
+<link>https://anoni.net/news/en/2026/12/secure-tipline/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/secure-tipline</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>A digital security trainer at the Freedom of the Press Foundation (FPF), replying to a newsroom that wants to set up a tipline, lists 12 questions to ask before choosing one. People preparing to leak can check for themselves whether the address of the anonymous submission system SecureDrop matches the directory record, but a matching Signal username does not guarantee the account is still in the organisation&#39;s hands.</description>
+<content:encoded>&lt;p&gt;Based on 8 sources, including Freedom of the Press Foundation, SecureDrop, Hush Line&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;People who want to leak to the press have only the contact details an organisation publishes, and only the newsroom knows where the receiving device is kept and who inside can read the tips. A newsroom planning a secure tipline wrote in to ask how to choose one. In a column on 30 November, a digital security trainer at the Freedom of the Press Foundation (FPF) replied with 12 questions to ask before choosing, and wrote that there are no easy answers. What someone preparing to leak can check for themselves is whether the contact details an organisation publishes match the public record.&lt;/p&gt;
+&lt;p&gt;When a source only needs the content kept confidential, an end-to-end encrypted messaging app keeps even the service provider from reading the messages, and many newsrooms use Signal. When a source needs to hide their identity as well, the trainer considers that a dedicated submission system such as SecureDrop may be a better fit, provided the newsroom has a hardware budget and a certain level of technical skill. The other questions include where the receiving device is kept, how many people can read the tips, the budget, and how likely the newsroom is to receive legal requests.&lt;/p&gt;
+&lt;p&gt;On the leaker&#39;s side, the risk lies in the contact details themselves: the Signal username a news site listed on its tips page fell into someone else&#39;s hands, and that person used it to impersonate the site. According to the Drop Site News report cited by FPF, social media accounts had been soliciting tips under the username since at least February. Throughout the impersonation, the news site&#39;s tips page still listed the same username. When FPF wrote up the incident in July, it was still unclear how the account had been lost.&lt;/p&gt;
+&lt;p&gt;In the SecureDrop directory, each listed organisation has its own page recording its onion address, a 56-character string that can only be reached over Tor (the onion routing network). When the address on an organisation&#39;s own tips page does not match the directory record, the organisation&#39;s directory page carries a warning not to contact that SecureDrop.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;A Signal account that goes unused for 120 days is deactivated automatically, and its username becomes available for anyone to register; this is FPF&#39;s inference from Signal&#39;s code. About a week after an account changes its username, the old one likewise becomes available. Under this mechanism, even a username that matches the tips page character for character does not show that the account is still in the organisation&#39;s hands. An onion address, by contrast, is derived from the service&#39;s public key, and only whoever holds the matching private key can run a service at that address.&lt;/p&gt;
+&lt;p&gt;When an organisation receives tips through SecureDrop and is listed in the directory, someone preparing to leak can open the organisation&#39;s tips page and its directory page in Tor Browser and compare the 56-character addresses. If they do not match, do not submit anything. When an organisation is not in the directory, or receives tips only through Signal, the leaker has no public record like this to check against. Signal&#39;s strength lies in protecting content: messages are end-to-end encrypted, and usernames mean a leaker does not have to hand over a phone number.&lt;/p&gt;
+&lt;p&gt;The open-source tip platform Hush Line takes a different approach. According to its website as of 7 December, the operators verify accounts for organisations and individuals free of charge, so that leakers know their messages are reaching the right recipient.&lt;/p&gt;
+&lt;p&gt;Whatever channel is used, FPF advises against making contact from a work device, account or network, or through any channel an employer might see. When someone connects to SecureDrop over Tor, their internet provider cannot tell what they are doing, but can tell that they are using Tor. On networks where Tor traffic draws attention, using Tor can itself be a problem.&lt;/p&gt;
+&lt;p&gt;As of 7 December, Taiwan&#39;s Public Interest Whistleblower Protection Act covers whistleblowers in the public sector and in state-owned enterprises and government-controlled businesses, organisations and institutions. It protects reports to registered media companies under conditions such as the receiving agency not giving notice of an investigation within 20 days, and on that route the whistleblower reports under their name. The Act&#39;s protection and an anonymous tipline are therefore two separate matters; the duty of confidentiality it imposes applies to the receiving agencies and the people handling the case. In mainland China, checking an onion address first requires reaching the Tor network, for which the Tor Project&#39;s support page recommends Tor Browser&#39;s Connection Assist and then WebTunnel bridges.&lt;/p&gt;
+&lt;p&gt;A newsroom setting up a tipline can first decide whether its sources need the content kept confidential or need their identity hidden as well, then weigh the budget and the team&#39;s technical skills when choosing tools. For newsrooms receiving tips on Signal, FPF recommends keeping the account active, changing the username as rarely as possible, and turning on Registration Lock. Once it is on, someone who obtains the phone number cannot take over the account without the PIN the owner set. If the username has to change, post the new contact details on the tips page and on social media accounts.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (8)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/ask-a-security-trainer-picking-a-secure-tipline/&#34;&gt;Ask a security trainer: Picking a secure tipline&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/lessons-from-the-intercepts-signal-tipline-username-breach/&#34;&gt;Lessons from The Intercept’s Signal tipline username breach&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-08&#34;&gt;8 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/security-confidential-tip-pages/&#34;&gt;Security considerations for confidential tip pages&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2020-09-17&#34;&gt;17 September 2020&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://securedrop.org/directory/&#34;&gt;Directory&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;SecureDrop&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://securedrop.org/directory/propublica/&#34;&gt;ProPublica&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;SecureDrop&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://hushline.app/&#34;&gt;Hush Line&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Hush Line&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0070012&#34;&gt;公益揭弊者保護法&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.torproject.org/tor-browser/circumvention/connecting-from-censored-regions/&#34;&gt;How to bypass censorship and connect to Tor from different countries or regions&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Tor Project&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Peer support during Iran&#39;s internet shutdown and the limits of satellite internet</title>
 <link>https://anoni.net/news/en/2026/12/iran-shutdown-peer-support/</link>
@@ -1840,125 +1917,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/github.com&#34;&gt;Is https://github.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Encryption and the scope of voluntary scanning in the EU&#39;s Chat Control negotiations</title>
-<link>https://anoni.net/news/en/2026/12/eu-council-chat-control/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/eu-council-chat-control</guid>
-<pubDate>Tue, 01 Dec 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Negotiations on the EU&#39;s Regulation to Prevent and Combat Child Sexual Abuse, known as Chat Control, have provisionally taken end-to-end encrypted content out of scope, while a permanent legal basis for providers&#39; voluntary scanning of unencrypted content is still being negotiated. As of late November, the open questions are whether voluntary scanning can extend to new material and grooming, and whether detection should be limited to specific targets and approved by a judge. According to a diplomatic cable from Germany&#39;s Permanent Representation, the Irish Council Presidency intends to continue the talks at a higher political level. The Committee of Permanent Representatives is due to discuss a mandate on 2 December, and a trilogue is scheduled for 8 December.</description>
-<content:encoded>&lt;p&gt;Based on 13 sources, including Council of the European Union, European Parliament, netzpolitik.org&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;Chat Control makes many people think of governments ordering messaging apps to scan end-to-end encrypted messages. The name is shorthand for the EU&#39;s Regulation to Prevent and Combat Child Sexual Abuse (CSA Regulation). The European Commission&#39;s original 2022 proposal included scanning encrypted content, but according to 2026 reporting and leaked negotiation records, encrypted content has been provisionally taken out of scope. As of late November, how far providers&#39; voluntary scanning powers should reach, and whether detection should be limited to specific targets and approved by a judge, were still unsettled.&lt;/p&gt;
-&lt;p&gt;Providers can already scan content that is not end-to-end encrypted on a voluntary basis, meaning they decide for themselves to check their services for child sexual abuse material without waiting for an order from the authorities. The legal basis is an interim regulation adopted in July, Regulation (EU) 2026/1881, which is valid until 3 April 2028 and keeps this scanning lawful until permanent rules are agreed. eucrim and netzpolitik both note in their summaries that the interim regulation expressly does not apply to end-to-end encrypted communications. The negotiations will decide whether the permanent rules extend this power to new material and to grooming.&lt;/p&gt;
-&lt;p&gt;For people who use encrypted messaging apps such as Signal, their messages were, as of late November, provisionally outside the scanning under negotiation. In June, netzpolitik summarised leaked internal documents and wrote that the Commission, the Council and the Parliament had &#34;provisionally agreed&#34; in the trilogue (the procedure in which the three institutions merge their versions into a single text) to exclude encrypted content, though this could still change before the final text. A Council document from July also records that the Parliament made the protection of end-to-end encrypted communications a condition for discussing detection.&lt;/p&gt;
-&lt;p&gt;The three positions on scope are set out in an 18 November diplomatic cable from Germany&#39;s Permanent Representation to the EU, an internal report first covered by the French subscription outlet Contexte and later published in full by netzpolitik.org. According to the cable, at least nine countries back the &#34;full scope&#34;, under which providers could voluntarily search for known material (images already confirmed and available for matching) and new material (images not yet in any database), and could also detect grooming (adults approaching children online with the intent of sexually abusing them). Several other countries support known and new material, and some want known material only.&lt;/p&gt;
-&lt;p&gt;The Parliament wants searches to target specific users, to be approved in advance and to cover only known material; that is the Presidency&#39;s account in the cable, and netzpolitik describes the approval as coming from a judge. Detection orders are different from voluntary scanning: the authorities issue them to require a specific service to carry out detection, whereas voluntary scanning is the provider&#39;s own decision. The Parliament&#39;s 2023 position required such orders to be approved by a judicial authority, limited in time and used as a last resort. The Council&#39;s July record also notes that the Parliament could accept detection orders alongside voluntary searches, provided they target specific people and come with the necessary safeguards.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;With encrypted content excluded, netzpolitik concludes in its summary that client-side scanning (matching content on the device itself, before encryption or after decryption) should also fall outside the regulation. In a 2021 paper, a group of cryptography and security researchers argued that client-side scanning amounts in practice to bulk interception spread across every device. The child protection organisation IWF wrote in November 2025 that the technology for matching known images is effective, already in use and privacy-preserving.&lt;/p&gt;
-&lt;p&gt;Among the reasons recorded in the cable, Spain&#39;s representative said Spanish civil society organisations had found more than 1,000 child sexual abuse videos on TikTok, while the Commission&#39;s representative said that, because of legal uncertainty, not every provider currently searches at scale across the EU. France&#39;s representative presented dropping the scanning of encrypted content as a concession by the member states to the Parliament, and France and Hungary also named grooming as a red line. A statement by a coalition of child rights advocates, quoted by Eurochild in December 2025, likewise called for a permanent legal basis for voluntary detection of every form of child sexual abuse, including grooming.&lt;/p&gt;
-&lt;p&gt;The MEP leading the negotiations for the Greens group argues that provisions allowing mass surveillance would not hold up in court. A representative of the German civil society group Digitale Gesellschaft cited the Commission&#39;s own assessment of voluntary scanning, saying it gives no clear answer on whether mass scanning is proportionate.&lt;/p&gt;
-&lt;p&gt;The Irish Council Presidency plans to continue the negotiations at a &#34;higher&#34; political level and bring the chairs of the European Parliament&#39;s political groups into the talks; the reason the Presidency gave in the cable is that the shadow rapporteurs (the MEPs who handle the file for each group) were &#34;hardline&#34;. As netzpolitik reported, the Presidency appears to be considering going around the Parliament&#39;s negotiators. Citing Contexte, netzpolitik also reported that the Irish Presidency denied having contacted the group leaders.&lt;/p&gt;
-&lt;p&gt;Readers who use end-to-end encrypted messaging apps do not need to change any settings for now. Going by the exclusion clause in the interim regulation, voluntary scanning by providers covers content that is not end-to-end encrypted, so anyone concerned can check whether the chats they use most are end-to-end encrypted by default. According to the Presidency&#39;s account in the cable, the Parliament plans to conclude the negotiations at the trilogue scheduled for 8 December at the latest, and the Presidency will first seek a mandate at the Committee of Permanent Representatives (Coreper, the meeting of member states&#39; ambassadors to the EU) on 2 December. If no deal is reached, the interim regulation continues to apply until 3 April 2028.&lt;/p&gt;
-&lt;p&gt;Providers in India and mainland China face obligations to assist the authorities, which differ from scanning message content (as checked on 7 November 2026). Rule 4(2) of India&#39;s IT Rules 2021 requires significant messaging intermediaries to be able to identify the first originator of a message when a court or the competent authority under section 69 orders it, without disclosing message content. Such orders are limited to serious offences, such as those relating to national security and public order, or rape and child sexual abuse material punishable by at least five years&#39; imprisonment, and may not be issued where less intrusive means would work. In mainland China, Article 18 of the Counter-Terrorism Law requires telecom operators and internet service providers to provide technical interfaces and decryption support to public security and state security organs for preventing and investigating terrorism.&lt;/p&gt;
-&lt;p&gt;When comparing the proposals, the privacy questions are whether scanning targets only people under concrete suspicion, whether a judge or some other body approves it, and whether the exclusion of encrypted content will be written into the final text. The child protection questions are how many cases matching known material alone can find, how many more an extension to new material and grooming would find, and whether the problem of providers holding back from full searches because of legal uncertainty can be fixed.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (13)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://data.consilium.europa.eu/doc/document/ST-11501-2026-INIT/en/pdf&#34;&gt;Outcome of the trilogue on 29 June 2026 and next steps (ST 11501/26)&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Council of the European Union&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-07&#34;&gt;7 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.europarl.europa.eu/news/en/press-room/20231110IPR10118/child-sexual-abuse-online-effective-measures-no-mass-surveillance&#34;&gt;Child sexual abuse online: effective measures, no mass surveillance&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;European Parliament&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-11-14&#34;&gt;14 November 2023&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netzpolitik.org/2026/chatkontrolle-verhandlungen-eu-rat-will-fuer-mehr-ueberwachung-offenbar-tricksen/&#34;&gt;Chatkontrolle-Verhandlungen: EU-Rat will für mehr Überwachung offenbar tricksen&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;26 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://cdn.netzpolitik.org/wp-upload/2026/11/Chatkontrolle-Staendige-Vertretung-Deutschlands-VS.pdf&#34;&gt;Sitzung der JI - Referent*innen (CSA - VO) am 13. November 2026&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Ständige Vertretung Deutschlands bei der EU (copy published by netzpolitik.org)&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-18&#34;&gt;18 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netzpolitik.org/2026/interne-dokumente-trilog-zur-chatkontrolle-geht-in-entscheidende-phase/&#34;&gt;Interne Dokumente: Trilog zur Chatkontrolle geht in entscheidende Phase&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-12&#34;&gt;12 June 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netzpolitik.org/2026/eu-parlament-freiwillige-chatkontrolle-geht-mit-verfahrenstrick-durch/&#34;&gt;EU-Parlament: Freiwillige Chatkontrolle geht mit Verfahrenstrick durch&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-09&#34;&gt;9 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://eucrim.eu/news/interim-rules-on-voluntary-csam-detection-reinstated-until-2028/&#34;&gt;Interim Rules on Voluntary CSAM Detection Reinstated Until 2028&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;eucrim&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-10&#34;&gt;10 August 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://eucrim.eu/news/csa-regulation-council-position-reached/&#34;&gt;CSAM Regulation: Council Position Reached&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;eucrim&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-22&#34;&gt;22 December 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.iwf.org.uk/news-media/statements/iwf-welcomes-danish-presidency-efforts-to-prevent-legal-gap-in-csam-detection-but-calls-for-greater-ambition-as-negotiations-move-forward/&#34;&gt;IWF urges ambition as Denmark moves to close CSAM detection gap&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;IWF&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-11-11&#34;&gt;11 November 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://eurochild.org/news/eurochild-reacts-to-the-councils-position-on-the-regulation-to-prevent-and-combat-child-sexual-abuse/&#34;&gt;Eurochild reacts to the Council’s position on the Regulation to Prevent and Combat Child Sexual Abuse&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Eurochild&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-08&#34;&gt;8 December 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://arxiv.org/abs/2110.07450&#34;&gt;Bugs in our Pockets: The Risks of Client-Side Scanning&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;arXiv&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-10-14&#34;&gt;14 October 2021&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.meity.gov.in/static/uploads/2024/02/Information-Technology-Intermediary-Guidelines-and-Digital-Media-Ethics-Code-Rules-2021-updated-06.04.2023-.pdf&#34;&gt;Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 (updated as on 6.4.2023)&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Ministry of Electronics and Information Technology, Government of India&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-04-06&#34;&gt;6 April 2023&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;http://www.npc.gov.cn/zgrdw/npc/xinwen/2018-06/12/content_2055871.htm&#34;&gt;中华人民共和国反恐怖主义法 (Counter-Terrorism Law of the People&amp;#39;s Republic of China)&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;National People&amp;#39;s Congress&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2018-06-12&#34;&gt;12 June 2018&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

@@ -6,7 +6,90 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从科技与开源的角度，导读国际隐私、匿名网络与网络审查的新闻，每篇附上原文与导读观点。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 10 Dec 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>安全爆料渠道的挑选与联系方式的比对</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/secure-tipline/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/12/secure-tipline</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>新闻自由基金会（FPF）的数字安全讲师回复一家想设爆料渠道的编辑部，列出挑选前要自问的 12 个问题。准备爆料的人能自行比对的是匿名投稿系统 SecureDrop 的地址与目录记录是否相符，Signal 用户名相符则不保证账号仍在机构手上。</description>
+<content:encoded>&lt;p&gt;整理 9 篇原文，来自 Freedom of the Press Foundation、SecureDrop、Hush Line 等 6 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;想向媒体爆料的人手上只有机构公布的联系方式，收件的设备放在哪里、编辑部里哪些人能读取爆料，只有编辑部自己清楚。一家想设立安全爆料渠道的编辑部写信问如何挑选。新闻自由基金会（FPF）的数字安全讲师在 11 月 30 日的专栏回复，列出挑选前要先自问的 12 个问题，并写明目前没有简单的答案。准备爆料的人能自行确认的，是机构公布的联系方式跟公开记录是否一致。&lt;/p&gt;
+&lt;p&gt;消息来源只要求内容保密时，端到端加密的聊天工具能让服务提供方也无法读取消息，许多编辑部用 Signal。消息来源连身份都要隐藏时，讲师认为 SecureDrop 这类专门的投稿系统可能更适合，前提是有硬件预算与一定的技术能力。其他问题还包括收件的设备放在哪里、有多少人能读到爆料，以及预算与收到法律请求的可能性。&lt;/p&gt;
+&lt;p&gt;爆料者这一侧的风险出在联系方式本身，一家新闻网站列在爆料页上的 Signal 用户名落到别人手上，对方用它冒充那家网站。依 FPF 引述的 Drop Site News 报道，至少从 2 月起就有社交账号以这个名称征集爆料。冒充期间，那家网站的爆料页上仍列着同一个名称。FPF 在 7 月整理这起事件时，也还不清楚账号如何失守。&lt;/p&gt;
+&lt;p&gt;SecureDrop 的目录里，每个列入的机构各有一页，记录它那串 56 个字符、只能通过 Tor 连上的 onion 地址。机构自己爆料页上的地址跟目录的记录不符时，目录里该机构的页面写明不要联系这个 SecureDrop。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
+&lt;p&gt;Signal 账号 120 天没有使用会被自动停用，用户名随之开放给别人注册，这是 FPF 依 Signal 代码的推断。账号改名之后约一周，旧名称同样开放注册。照这个机制，爆料者手上的名称就算跟爆料页上的一字不差，也不能确定账号还在机构手上。onion 地址则由服务的公钥算出，只有持有对应私钥的人能架设同一个地址。&lt;/p&gt;
+&lt;p&gt;机构用 SecureDrop 收件、也列在目录上时，准备爆料的人可以用 Tor Browser 打开机构的爆料页与目录里该机构的页面，比对那串 56 个字符的地址。地址不相符就不要提交。机构没有列在目录上，或只用 Signal 收件时，爆料者没有这样的公开记录可以对照。Signal 的长处在内容的保护，消息端到端加密，用户名也让爆料者不必交出手机号。&lt;/p&gt;
+&lt;p&gt;开源的爆料平台 Hush Line 用的是另一种做法，官网到 12 月 7 日写着运营方免费替机构与个人验证账号，让爆料者知道消息送到了正确的对象。&lt;/p&gt;
+&lt;p&gt;不论用哪种渠道，FPF 都建议不要用工作的设备、账号、网络或雇主可能看见的渠道联系。用 Tor 连上 SecureDrop 时，网络运营商无法知道用户在做什么，但能知道用户在使用 Tor。在 Tor 流量会引人注意的网络上，使用 Tor 本身就可能是问题。&lt;/p&gt;
+&lt;p&gt;Tor Project 的支持页面里写着部分国家的防火墙会封锁直接连上 Tor 网络，给中国大陆的建议是先用连接辅助，不行再用 WebTunnel 网桥。GreatFire 到 2026 年 10 月 11 日测的是 signal.org 网站能否连接，结果是 100% 被封锁。OONI 在 2026 年 7 月 18 日到 10 月 17 日的 Signal 测试多数标为异常，但确认封锁为 0。因此在中国大陆比对 SecureDrop 地址要先用 Tor Browser 连上 Tor 网络，用 Signal 联系机构时，网站被封锁也不等于 App 本身连不上。&lt;/p&gt;
+&lt;p&gt;设渠道的编辑部可以先判断消息来源需要的是内容保密，还是连身份都要隐藏，再对照预算与团队的技术能力挑选工具。用 Signal 收件的，FPF 建议让账号保持活跃、尽量不改用户名，并开启注册锁定（Registration Lock）。开启之后，别人即使取得号码，没有账号持有人自行设置的 PIN 也无法接手账号。必须改名时，在爆料页与社交账号写上新的联系方式。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（9 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/ask-a-security-trainer-picking-a-secure-tipline/&#34;&gt;Ask a security trainer: Picking a secure tipline&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/lessons-from-the-intercepts-signal-tipline-username-breach/&#34;&gt;Lessons from The Intercept’s Signal tipline username breach&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-08&#34;&gt;2026 年 7 月 8 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/security-confidential-tip-pages/&#34;&gt;Security considerations for confidential tip pages&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2020-09-17&#34;&gt;2020 年 9 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://securedrop.org/directory/&#34;&gt;Directory&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;SecureDrop&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://securedrop.org/directory/propublica/&#34;&gt;ProPublica&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;SecureDrop&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://hushline.app/&#34;&gt;Hush Line&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Hush Line&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.torproject.org/tor-browser/circumvention/connecting-from-censored-regions/&#34;&gt;How to bypass censorship and connect to Tor from different countries or regions&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Tor Project&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/signal.org&#34;&gt;signal.org&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://api.ooni.org/api/v1/aggregation?probe_cc=CN&amp;amp;test_name=signal&amp;amp;since=2026-07-18&amp;amp;until=2026-10-18&#34;&gt;OONI Measurement Aggregation API（Signal 测试）&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;OONI&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>伊朗断网时的同伴支持与卫星网络的限制</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/iran-shutdown-peer-support/</link>
@@ -1726,118 +1809,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/github.com&#34;&gt;Is https://github.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>欧盟 Chat Control 协商里的加密与自愿扫描范围</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/eu-council-chat-control/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/12/eu-council-chat-control</guid>
-<pubDate>Tue, 01 Dec 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>欧盟《预防与打击儿童性侵害规则》（通称 Chat Control）的协商已暂时把端到端加密的内容排除在范围之外，服务商自愿扫描未加密内容的永久法律依据还在谈。到 11 月底，争点是自愿扫描能否扩大到新的素材与诱骗，以及检测是否限于特定对象并经法官核准。依德国常驻代表处的外交电报，轮值主席国爱尔兰打算在更高的政治层级继续协商。常驻代表委员会预定 12 月 2 日讨论授权，三方协商预定 12 月 8 日举行。</description>
-<content:encoded>&lt;p&gt;整理 12 篇原文，来自 Council of the European Union、European Parliament、netzpolitik.org 等 9 个出处&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;提到 Chat Control，不少人想到的是政府要求通讯软件扫描端到端加密的消息。Chat Control 是欧盟《预防与打击儿童性侵害规则》（CSA Regulation）的通称。欧盟委员会 2022 年的原始提案包含扫描加密内容，但依 2026 年的报道与泄露的协商纪录，加密内容已暂时排除在范围之外。到 11 月底，服务商自愿扫描的权限要多大、检测要不要限定对象并经法官核准，都还没谈定。&lt;/p&gt;
-&lt;p&gt;服务商现在就可以自愿扫描没有端到端加密的内容，也就是自行决定在自家服务上比对儿童性侵害素材，不必等主管机关下令。法律依据是 7 月通过的临时规范 Regulation (EU) 2026/1881，有效期到 2028 年 4 月 3 日，让永久的规则谈定之前这种扫描仍有依据。eucrim 与 netzpolitik 对条文的整理都写明，这份临时规范明文不适用于端到端加密的通讯。这场协商要决定永久规则里这项权限能否扩大到新的素材与诱骗。&lt;/p&gt;
-&lt;p&gt;对使用 Signal 这类加密通讯软件的人来说，消息在 11 月底暂时不在协商的扫描范围里。netzpolitik 6 月整理泄露的内部文件，写欧盟委员会、理事会与议会在三方协商（三个机构把各自的版本谈成一份条文的程序）中「暂时同意」排除加密内容，最终条文出来之前仍可能变动。理事会 7 月的文件也记录，议会把保护端到端加密的通讯列为讨论检测的条件。&lt;/p&gt;
-&lt;p&gt;范围的三种主张记录在德国驻欧盟常驻代表处 11 月 18 日的外交电报，这份内部报告由法国付费媒体 Contexte 先报道，netzpolitik.org 之后公开全文。电报列出至少 9 国主张「完整范围」，服务商可以自愿搜索已知素材（已经确认、可以比对的影像）与新的素材（数据库里还没有的影像），也能检测诱骗（grooming，成年人在网上接近儿童、意图性侵的对话）。另有几国支持已知与新的素材，也有几国主张只限已知素材。&lt;/p&gt;
-&lt;p&gt;议会主张搜索要针对特定用户、事先经过核准并只限已知素材，这是电报里主席国的转述，netzpolitik 写的是法官核准。检测命令是主管机关要求特定服务进行检测，跟服务商自行决定的自愿扫描不同。议会 2023 年的立场要求这类命令由司法机关核准、有期限，并且是最后手段。理事会 7 月的纪录也写，议会在针对特定对象并有必要保障的前提下，可以接受检测命令与自愿搜索并存。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;加密内容排除之后，依 netzpolitik 的整理，客户端扫描（直接在设备上比对加密前或解密后的内容）应该也不在规则里。2021 年一群密码学与网络安全研究者的论文结论是，客户端扫描实际上是分散在每台设备上的大规模拦截。儿童保护团体 IWF 在 2025 年 11 月写，比对已知影像的技术有效、已在使用，而且保护隐私。&lt;/p&gt;
-&lt;p&gt;电报记录了主张完整范围的成员国与欧盟委员会举的理由，西班牙代表提到西班牙的民间组织在 TikTok 上找到超过 1,000 支儿童性侵害视频。欧盟委员会代表则说因为法律不确定，目前不是所有服务商都在全欧盟大规模搜索。法国代表把放弃扫描加密内容当成成员国对议会的让步，法国与匈牙利也把诱骗列为红线。Eurochild 在 2025 年 12 月引述的儿童倡议联盟声明，同样主张让包含诱骗在内的各种儿童性侵害都有自愿检测的永久法律依据。&lt;/p&gt;
-&lt;p&gt;绿党团负责协商的议员认为，允许大规模监控的条文难以通过法院审查。德国公民团体 Digitale Gesellschaft 的代表引用欧盟委员会对自愿扫描的评估，指它没有明确回答大规模扫描是否符合比例。&lt;/p&gt;
-&lt;p&gt;轮值主席国爱尔兰打算在「更高」的政治层级继续协商、让欧洲议会各党团的主席加入谈话，电报里主席国的理由是影子报告员（各党团负责这份法案协商的议员）立场「强硬」。netzpolitik 的报道写，主席国看来在考虑绕过议会的谈判代表。同一篇报道也转述 Contexte 的消息，爱尔兰主席国否认已经和党团领袖接触。&lt;/p&gt;
-&lt;p&gt;使用端到端加密通讯软件的读者目前不必调整设置。从临时规范的排除条款来看，服务商自愿扫描的对象是没有端到端加密的内容，在意的人可以确认常用的对话是否默认端到端加密。电报里主席国转述，议会计划最晚在预定 12 月 8 日的三方协商结束谈判，主席国会先在 12 月 2 日的常驻代表委员会（Coreper，各成员国驻欧盟大使的会议）征求授权。没有谈定的话，临时规范仍适用到 2028 年 4 月 3 日。&lt;/p&gt;
-&lt;p&gt;在中国大陆，《反恐怖主义法》第十八条要求电信业务经营者、互联网服务提供者「应当为公安机关、国家安全机关依法进行防范、调查恐怖活动提供技术接口和解密等技术支持和协助」。这是配合执法的协助义务，和欧盟协商里服务商扫描内容的规定不同类。&lt;/p&gt;
-&lt;p&gt;比较各方的方案时，隐私方面可以问扫描是否只针对有具体嫌疑的人、由法官还是其他机关核准，以及加密内容的排除会不会写进最终条文。儿童保护方面可以问只比对已知素材能找到多少案件、扩大到新素材与诱骗之后能多找到多少，以及服务商因法律不确定而没有全面搜索的情况能否改善。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（12 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://data.consilium.europa.eu/doc/document/ST-11501-2026-INIT/en/pdf&#34;&gt;Outcome of the trilogue on 29 June 2026 and next steps (ST 11501/26)&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Council of the European Union&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-07&#34;&gt;2026 年 7 月 7 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.europarl.europa.eu/news/en/press-room/20231110IPR10118/child-sexual-abuse-online-effective-measures-no-mass-surveillance&#34;&gt;Child sexual abuse online: effective measures, no mass surveillance&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;European Parliament&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-11-14&#34;&gt;2023 年 11 月 14 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netzpolitik.org/2026/chatkontrolle-verhandlungen-eu-rat-will-fuer-mehr-ueberwachung-offenbar-tricksen/&#34;&gt;Chatkontrolle-Verhandlungen: EU-Rat will für mehr Überwachung offenbar tricksen&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;2026 年 11 月 26 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://cdn.netzpolitik.org/wp-upload/2026/11/Chatkontrolle-Staendige-Vertretung-Deutschlands-VS.pdf&#34;&gt;Sitzung der JI - Referent*innen (CSA - VO) am 13. November 2026&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Ständige Vertretung Deutschlands bei der EU（netzpolitik.org 公开的副本）&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-18&#34;&gt;2026 年 11 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netzpolitik.org/2026/interne-dokumente-trilog-zur-chatkontrolle-geht-in-entscheidende-phase/&#34;&gt;Interne Dokumente: Trilog zur Chatkontrolle geht in entscheidende Phase&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-12&#34;&gt;2026 年 6 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netzpolitik.org/2026/eu-parlament-freiwillige-chatkontrolle-geht-mit-verfahrenstrick-durch/&#34;&gt;EU-Parlament: Freiwillige Chatkontrolle geht mit Verfahrenstrick durch&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-09&#34;&gt;2026 年 7 月 9 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://eucrim.eu/news/interim-rules-on-voluntary-csam-detection-reinstated-until-2028/&#34;&gt;Interim Rules on Voluntary CSAM Detection Reinstated Until 2028&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;eucrim&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-10&#34;&gt;2026 年 8 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://eucrim.eu/news/csa-regulation-council-position-reached/&#34;&gt;CSAM Regulation: Council Position Reached&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;eucrim&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-22&#34;&gt;2025 年 12 月 22 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.iwf.org.uk/news-media/statements/iwf-welcomes-danish-presidency-efforts-to-prevent-legal-gap-in-csam-detection-but-calls-for-greater-ambition-as-negotiations-move-forward/&#34;&gt;IWF urges ambition as Denmark moves to close CSAM detection gap&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;IWF&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-11-11&#34;&gt;2025 年 11 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://eurochild.org/news/eurochild-reacts-to-the-councils-position-on-the-regulation-to-prevent-and-combat-child-sexual-abuse/&#34;&gt;Eurochild reacts to the Council’s position on the Regulation to Prevent and Combat Child Sexual Abuse&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Eurochild&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-08&#34;&gt;2025 年 12 月 8 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://arxiv.org/abs/2110.07450&#34;&gt;Bugs in our Pockets: The Risks of Client-Side Scanning&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;arXiv&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-10-14&#34;&gt;2021 年 10 月 14 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;http://www.npc.gov.cn/zgrdw/npc/xinwen/2018-06/12/content_2055871.htm&#34;&gt;中华人民共和国反恐怖主义法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中国人大网&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2018-06-12&#34;&gt;2018 年 6 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
