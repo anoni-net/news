@@ -6,7 +6,226 @@
 <atom:link href="https://anoni.net/news/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:10:00 +0800</lastBuildDate>
+<item>
+<title>Weekly brief, 2026 week 50</title>
+<link>https://anoni.net/news/en/2026/12/weekly-brief-2026-w50/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/weekly-brief-2026-w50</guid>
+<pubDate>Sat, 12 Dec 2026 00:10:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>Six stories from 24 November to 3 December: four personal data incidents in Taiwan, 20 free email aliases in Brave&#39;s desktop browser, Tor Browser 17.0a1 and Arti 2.9.0, the UK NCSC&#39;s statements on lattice cryptography research, the Android TV ad-removal project CleanYourTV, and the European Commission&#39;s proposal for a Digital Fairness Act.</description>
+<content:encoded>&lt;p&gt;Based on 14 sources, including inline, 中華電信（公開資訊觀測站）, 台新新光金控（公開資訊觀測站）&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;This week has six stories, continuing from the previous issue, from announcements and articles dated between 24 November and 3 December.&lt;/p&gt;
+&lt;h2 id=&#34;tw-data-incidents&#34;&gt;Personal data incidents at inline, Chunghwa Telecom, Shin Kong Life and the Japan-Taiwan Exchange Association&lt;/h2&gt;
+&lt;p&gt;Anyone who has booked a restaurant through inline, a booking platform used by restaurants in Taiwan, may have had their booking data affected. According to inline&#39;s security notice, its systems came under a series of outside attacks from 25 November, and during a review on 26 November the company found that some booking data had been accessed without authorisation. The data accessed may include the name, phone number, email address and booking history of the person who made the booking, mostly from records dated February 2026 or earlier. Some records of prepaid deposits include the last four digits of a credit card number, and the notice states that full card numbers and security codes are handled by the payment provider TapPay and never pass through inline&#39;s systems.&lt;/p&gt;
+&lt;p&gt;inline will notify affected customers by email or text message, and anyone who has not received a notice can also make an enquiry directly through the consumer service request form (消費者服務申請) on the notice page, and inline will reply within seven working days. The notice also carries a fraud warning. Even if a caller can give a customer&#39;s name, booking details or the last four digits of their card, customers with any doubts should still check through the official contact details of inline, the restaurant or their bank.&lt;/p&gt;
+&lt;p&gt;Chunghwa Telecom filed a material information announcement on 30 November on the Market Observation Post System, Taiwan&#39;s disclosure site for listed companies, disclosing that around 46,000 prize draw and giveaway records from past years&#39; campaigns may have been accessed without authorisation, possibly including names, national ID numbers and phone numbers. In the announcement, Chunghwa Telecom wrote that outside hackers had used AI to attack a system, that the incident did not involve account passwords, credit card numbers or other payment information, and that affected customers would be notified by text message. On the same day, the parent financial holding company of Shin Kong Life announced on the insurer&#39;s behalf that its electronic policy download system had been accessed without authorisation, and wrote that it would notify affected customers. The holding company&#39;s announcement does not say how many people were affected or what kinds of data were involved.&lt;/p&gt;
+&lt;p&gt;The Japan-Taiwan Exchange Association, Japan&#39;s liaison body with Taiwan, announced on 2 December that it had detected unauthorised access to its website on 17 November, and had immediately taken the website offline and shut down its server. The leaked data belongs to people who used the library and &#34;Contact us&#34; functions on the website and includes email addresses and names, and the association&#39;s notice puts the total at about 50,000 records. According to the items listed in the notice, leaked data for library members may include national ID card numbers, resident certificate numbers and passport numbers, while for people who used &#34;Contact us&#34; it may include the content of their enquiries, their employer and their job title. The association will contact each affected person once it has confirmed who they are, and as of the notice it had not confirmed any misuse or secondary harm arising from the leak.&lt;/p&gt;
+&lt;h2 id=&#34;brave-email-aliases-20&#34;&gt;20 free email aliases in Brave&#39;s desktop browser&lt;/h2&gt;
+&lt;p&gt;People who use Brave on the desktop can create up to 20 free email aliases from 3 December, so they do not have to give out their own address when signing up for online services. According to the 41st post in Brave&#39;s privacy updates series, when someone signs up to every site with the same email address, websites can match up that person&#39;s data on their own servers. That matching happens outside the browser, where Brave&#39;s tracker blocking cannot reach. The free allowance was five when the feature launched in August (we covered &lt;a href=&#34;https://anoni.net/news/en/2026/10/brave-email-aliases/&#34;&gt;that version&lt;/a&gt; in October), and Brave describes the increase to 20 as a step towards &#34;one site, one alias&#34;.&lt;/p&gt;
+&lt;p&gt;Existing aliases keep working as before, and the browser needs to be on version 1.99.41 or newer. The settings page is at &lt;code&gt;brave://settings/email-aliases&lt;/code&gt; and requires signing in to a Brave account or creating one. As of the announcement on 3 December, the Android and iOS versions were still in development.&lt;/p&gt;
+&lt;h2 id=&#34;tor-browser-17-0a1-arti&#34;&gt;Tor Browser 17.0a1 and Arti 2.9.0&lt;/h2&gt;
+&lt;p&gt;Tor Browser 17.0a1, released by the Tor Project on 2 December, is the first alpha of the 17.0 series and is meant only for people comfortable testing and reporting bugs. From this release on, alphas are based on Firefox&#39;s beta versions. The announcement states that Firefox 156.0a1, on which 17.0a1 is based, is not the latest version of Firefox and contains known bugs, including security ones, that have already been fixed upstream. The Tor Project advises anyone who is at risk, needs strong anonymity or just wants a reliably working browser to stay on the stable release.&lt;/p&gt;
+&lt;p&gt;In its Tor Browser 16.0 announcement (covered in &lt;a href=&#34;https://anoni.net/news/en/2026/11/tor-browser-16-tails/&#34;&gt;our November article&lt;/a&gt;), the Tor Project said that a new circuit display, the panel showing which relays a connection passes through, would soon arrive in the alpha, but it is not yet in the 17.0a1 changelog.&lt;/p&gt;
+&lt;p&gt;Version 16.0 also added an option for generic window titles. Browsers usually use the title of the page being viewed as the window name, and other programs on the computer and the operating system itself can read it without special permissions. The option replaces every window title with &#34;Tor Browser&#34;, and was off by default in 16.0. The 17.0a1 desktop changelog lists an entry that reads &#34;Use generic window titles by default&#34;.&lt;/p&gt;
+&lt;p&gt;Arti is the Tor Project&#39;s reimplementation of Tor in Rust. Version 2.9.0, released on 1 December, continues development towards running Arti as a relay and as a directory authority (one of the servers that publish the list of relays in the Tor network). The release fixes a medium-severity security issue (&lt;code&gt;TROVE-2026-078&lt;/code&gt;, affecting builds that set custom build flags) and two low-severity issues, and the Tor Project encourages users of arti and arti-client to upgrade as soon as possible.&lt;/p&gt;
+&lt;h2 id=&#34;uk-ncsc-pqc&#34;&gt;The UK NCSC&#39;s statements on lattice cryptography research and the NSA advisory&lt;/h2&gt;
+&lt;p&gt;Our &lt;a href=&#34;https://anoni.net/news/en/2026/12/nsa-pqc-lattice/&#34;&gt;7 December article&lt;/a&gt; covered Anthropic&#39;s lattice cryptography research and the advisory from the US National Security Agency (NSA), and the UK&#39;s National Cyber Security Centre (NCSC) issued statements of its own on 1 and 2 December. In the 1 December statement, the NCSC&#39;s chief technology officer wrote that the research is significant theoretical work but does not threaten ML-KEM and ML-DSA, which are already standardised and deployed. ML-KEM and ML-DSA are both built on lattices and are post-quantum algorithms, designed to withstand attacks by quantum computers. According to the same statement, the research presents a theoretical quantum attack, and the resources needed to turn it into a practical attack are far beyond the capabilities of any realistic future computer.&lt;/p&gt;
+&lt;p&gt;In a statement on 2 December responding to the NSA advisory, the NCSC&#39;s chief executive wrote that organisations with high-value data, running critical systems or with complex technical dependencies should aim to complete the highest-priority migration work by 1 January 2031.&lt;/p&gt;
+&lt;p&gt;According to The Record, the NCSC confirmed that a new threat to encryption affects algorithms &#34;currently in use&#34; and is unrelated to the theoretical attack in Anthropic&#39;s research. The NCSC&#39;s chief technology officer told reporters on 3 December that the NCSC had learned of the discovery from its US partner through classified channels, and that questions about who made the discovery and why it had not been made public were &#34;for NSA&#34;. He did not say which algorithms are affected or whether quantum computers are involved.&lt;/p&gt;
+&lt;p&gt;The Record also reported that the NCSC&#39;s chief technology officer stressed there is &#34;no immediate threat&#34; from the new discovery, that he did not expect criminals to be able to exploit it, and that members of the public generally &#34;should not worry about their bank account security&#34;. He said about 70% of internet traffic in the UK is already protected by post-quantum encryption.&lt;/p&gt;
+&lt;h2 id=&#34;cleanyourtv&#34;&gt;CleanYourTV, an ad-removal project for Android TV&lt;/h2&gt;
+&lt;p&gt;CleanYourTV is an open-source project that switches off the ads and preinstalled software on Android TV and Google TV, and according to its website the method needs no root, uninstalls no apps and can be undone with a single command. According to the repository&#39;s documentation, the project uses &lt;code&gt;pm disable-user&lt;/code&gt; to disable the manufacturer&#39;s telemetry, ad services and preloaded apps, and then installs a minimal launcher (the home screen the TV shows after it starts up). The repository is maintained by an individual account, was created on 17 October and releases its code under the MIT licence. According to the prompt provided on the website, Samsung Tizen and LG webOS TVs are not supported.&lt;/p&gt;
+&lt;p&gt;Setting up CleanYourTV means turning on Wi-Fi debugging on the TV and then handing the prompt from the website to an AI coding assistant with shell access, such as Claude Code. The assistant runs commands on the user&#39;s computer and also controls the TV through ADB (Android Debug Bridge, Android&#39;s debugging tool). Anyone considering it should first decide whether they are willing to let an AI coding assistant run commands on their own computer and control their TV.&lt;/p&gt;
+&lt;h2 id=&#34;eu-digital-fairness-act&#34;&gt;The European Commission&#39;s proposal for a Digital Fairness Act&lt;/h2&gt;
+&lt;p&gt;On 11 November the European Commission put forward a proposal for a Digital Fairness Act, which amends consumer protection law to deal with problems such as dark patterns (interface designs that steer users into choices they did not intend), addictive design, unfair personalisation that targets people&#39;s vulnerabilities and opaque dynamic pricing. The proposal has to go through the EU legislative process before it becomes law. According to an analysis published on 2 December by the German outlet netzpolitik.org, the draft bans companies from showing personalised ads to users they know to be minors, and bans anyone&#39;s specially protected personal data, such as data on health, worldview or sexual orientation, from being used for personalised ads. The draft also bans harmful personalised pricing for people under 18 and people in need of special protection, and imposes a general ban on interface designs that can deceive or manipulate consumers.&lt;/p&gt;
+&lt;p&gt;The article&#39;s author considers the proposal too weak in at least five places, and one example is that people may still receive personalised prices when a company is not &#34;sufficiently certain&#34; that they are minors or in need of special protection. According to the article, the draft lets users switch off addictive design features &#34;individually or all at once&#34;, and the author worries that companies will therefore offer many separate switches. He compares this approach to cookie banners. The author argues that the truly fair approach would be to ban tracking and profiling for advertising purposes.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (14)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://inline.app/privacy/incident-11-25&#34;&gt;INLINE SECURITY NOTICE&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;inline&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=1&amp;amp;SPOKE_TIME=171552&amp;amp;SPOKE_DATE=20261130&amp;amp;COMPANY_ID=2412&#34;&gt;本公司部分個資疑似遭未授權存取事件說明&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中華電信（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=5&amp;amp;SPOKE_TIME=214439&amp;amp;SPOKE_DATE=20261130&amp;amp;COMPANY_ID=2887&#34;&gt;本公司代子公司新光人壽公告發生資通安全事件&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;台新新光金控（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.koryu.or.jp/news/kojinjyoho-202612.html&#34;&gt;不正アクセスによる個人情報の漏えいについて&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;日本台灣交流協會&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://brave.com/privacy-updates/41-email-aliases-limit-bump/&#34;&gt;Brave now gives you 20 free email aliases&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Brave&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.torproject.org/new-alpha-release-tor-browser-170a1/&#34;&gt;New Alpha Release: Tor Browser 17.0a1&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Tor Project&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.torproject.org/arti_2_9_0_released/&#34;&gt;Arti 2.9.0 released&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Tor Project&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;1 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research&#34;&gt;NCSC statement on recent post-quantum cryptography research&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;National Cyber Security Centre&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;1 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography&#34;&gt;NCSC advises urgent action on migration to post-quantum cryptography&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;National Cyber Security Centre&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/uk-cryptography-cyber-encryption&#34;&gt;UK cyber agency confirms new encryption threat, separate from Anthropic research&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://cleanyour.tv/&#34;&gt;CleanYourTV: remove ads and bloat from Android TV and Google TV&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;CleanYourTV&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/Gathin23/cleanyourtv&#34;&gt;Gathin23/cleanyourtv&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://commission.europa.eu/law/law-topic/consumer-protection-law/digital-fairness-act_en&#34;&gt;Digital Fairness Act Proposal&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;European Commission&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-11&#34;&gt;11 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netzpolitik.org/2026/werben-tricksen-abkassieren-fuenf-gruende-warum-der-digital-fairness-act-ein-schluffi-gesetz-ist/&#34;&gt;Werben, Tricksen, Abkassieren: Fünf Gründe, warum der Digital Fairness Act ein Schluffi-Gesetz ist&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
+<item>
+<title>Facial recognition and consent in the stores of Indian financial companies</title>
+<link>https://anoni.net/news/en/2026/12/india-retail-facial-recognition/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/india-retail-facial-recognition</guid>
+<pubDate>Sat, 12 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>On 27 November, at a petitioner&#39;s request, the Delhi High Court issued an interim order restricting three non-banking financial companies from collecting and using data from the facial recognition cameras in their stores for any purpose other than verifying customers&#39; identity, and from sharing it with any other entity. The petitioner argues that everyone who walks in is scanned, customer or not, and the judge declined to extend the order to all customers. Readers outside India are not affected.</description>
+<content:encoded>&lt;p&gt;Based on 8 sources, including High Court of Delhi, SFLC.in, LawStreet&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;A petitioner in an Indian lawsuit argues that anyone who walks into the stores of three non-banking financial companies (NBFCs, lenders and other financial service providers that are not banks) has their face captured and profiled, whether or not they are a customer. On 27 November, the Delhi High Court issued an interim order (a temporary restriction pending the outcome of the case) barring the three companies from collecting and using facial data for any purpose other than verifying customers&#39; identity (KYC, or Know Your Customer), and from sharing it with any other entity, including companies in the same group. The order was made at the petitioner&#39;s request, and when the petitioner&#39;s counsel asked for it to cover all customers, the judge wrote, &#34;In this jurisdiction, I am unable to pass such an order.&#34; Readers outside India are not affected.&lt;/p&gt;
+&lt;p&gt;The petitioner also argues that customers&#39; facial features are matched against data sourced from Aadhaar, India&#39;s national identity system. At the hearing, the petitioner&#39;s counsel said the data may be shared with third parties, which affects the petitioner&#39;s privacy and financial security. In the order, the judge noted that banking frauds and AI-based frauds are becoming increasingly prevalent, and took the view that the petitioner&#39;s privacy is of paramount importance. The judge also considered that profiling customers through facial recognition matched with Aadhaar-sourced data raises a serious question of privacy, and that the misuse of the data or its sharing with third parties cannot be compensated in terms of money.&lt;/p&gt;
+&lt;p&gt;The judge made only a prima facie assessment, did not find that the companies had broken the law, and sent the case to a Division Bench (a court of two or more judges hearing a case together). The petitioner has separately asked the court to declare unconstitutional a privacy policy that one of the respondents issued on 2 November, which authorises collecting facial biometric information through AI-enabled cameras. The petitioner has also asked that the Reserve Bank of India, the central bank, be directed to prohibit NBFCs from obtaining facial biometric information without express and informed consent, and both requests were listed before the Division Bench. The parties recorded as appearing in the order are counsel for the central bank and for the central government, and the order contains nothing from the three companies.&lt;/p&gt;
+&lt;p&gt;SFLC.in, an Indian digital rights organisation, has received information from members of the public that facial recognition cameras are increasingly being installed in other stores as well, without telling visitors what data is processed, for what purpose, how long it is kept or how to withdraw consent. In a commentary published on 4 December, SFLC.in argued that these practices reduce informed consent to a mere legal fiction. In SFLC.in&#39;s observation, such companies say only in the privacy policy on their website or app that people may be monitored by CCTV.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;In this Indian case, a business is using facial recognition on people who walk into its own stores, and according to the petitioner, not only on customers. Most of the facial recognition we have written about involves police systems, such as &lt;a href=&#34;https://anoni.net/news/en/2026/10/hong-kong-mall-cctv-police/&#34; target=&#34;_blank&#34;&gt;shopping mall CCTV in Hong Kong&lt;/a&gt; and &lt;a href=&#34;https://anoni.net/news/en/2026/11/hk-mall-facial-recognition/&#34; target=&#34;_blank&#34;&gt;the SmartView programme&lt;/a&gt;, and &lt;a href=&#34;https://anoni.net/news/en/2026/10/germany-police-facial-recognition/&#34; target=&#34;_blank&#34;&gt;German police matching footage of protesters&lt;/a&gt;, while one other article covered &lt;a href=&#34;https://anoni.net/news/en/2026/11/hk-laguna-city-facial-recognition/&#34; target=&#34;_blank&#34;&gt;access gates at a private housing estate&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;Every face has to be captured before it can be matched against the person being looked for. A privacy policy is posted on a website or in an app, so someone walking into a store would know about the facial recognition at the door only if they had read it beforehand. SFLC.in argues that the notice should be visible before people enter, should set out item by item in plain language what data is processed and for what purpose, and should let people who do not agree opt out.&lt;/p&gt;
+&lt;p&gt;The order does not restrict KYC use, so the three companies can still use the cameras to verify customers&#39; identity, and the restrictions apply only to other uses and to sharing. At the hearing, the central bank&#39;s counsel said the petitioner&#39;s representation was under consideration, and the court asked the Additional Solicitor General, representing the central government, to ensure that the petitioner&#39;s concerns are addressed at the appropriate level.&lt;/p&gt;
+&lt;p&gt;The notice and consent obligations of India&#39;s Digital Personal Data Protection Act, 2023 (DPDP Act) take effect only on 13 May 2027. Under the Act, consent must be free, specific, informed, unconditional and unambiguous, and given with a clear affirmative action. SFLC.in argues that conducting in-store surveillance and only stating it in a privacy policy does not meet this requirement, and will not count as lawful consent once the law is fully in force.&lt;/p&gt;
+&lt;p&gt;The Information Technology (Reasonable Security Practices and Procedures and Sensitive Personal Data or Information) Rules, 2011 (SPDI Rules) treat biometric information as sensitive personal data that requires written consent before it is collected, and define biometrics to include facial patterns. When the DPDP Act takes full effect, it will remove Section 43A of the Information Technology Act, 2000, the provision under which these rules were made. Reading the provisions together, stores collecting facial data before then would in theory be subject to the written consent requirement.&lt;/p&gt;
+&lt;p&gt;Bunnings, an Australian hardware chain, put up notices at the entrances of every store, yet in the decision analysed by the law firm Clayton Utz, the Administrative Review Tribunal still found its notice inadequate. The tribunal accepted that Bunnings could collect the data without consent where obtaining consent was impracticable and the collection was needed to prevent a serious threat to people&#39;s safety, but held that its notice still had to set out more specifically how the facial data was used.&lt;/p&gt;
+&lt;p&gt;Elsewhere in Asia, mainland China&#39;s Measures for the Security Management of Facial Recognition Technology Applications, in force since 1 June 2025, require anyone processing facial information with facial recognition to tell people beforehand, prominently and in clear, plain language, the purpose and method of processing and how long the data will be kept.&lt;/p&gt;
+&lt;p&gt;When walking into a financial company&#39;s store in India, people can first check for a facial recognition notice at the door, though the messages SFLC.in received point to stores that give no notice. They can also ask, using the items SFLC.in lists for a notice, what the captured facial data is used for, how long it is kept and whether they can refuse. Businesses are obliged to give notice under the DPDP Act only from 13 May 2027, so until then they may not answer. The written consent requirement in the SPDI Rules can be checked against the text, but no case has yet confirmed that it applies to stores, and the 27 November order restricts only these three companies.&lt;/p&gt;
+&lt;p&gt;Two things to watch next are how the Division Bench handles the two requests on the privacy policy and the central bank, and whether stores start giving notice and a way to refuse before people enter once the DPDP Act&#39;s consent provisions take effect.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (8)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://images.assettype.com/barandbench/2026-11-27/l0r2ohym/Dhananjay_Bhole_v_Reserve_Bank_of_India_and_Ors.pdf&#34;&gt;W.P.(C) 17468/2026&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;High Court of Delhi&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-27&#34;&gt;27 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://sflc.in/shopping-under-a-hidden-lens-consent-in-the-age-of-facial-recognition-surveillance/&#34;&gt;Shopping under a Hidden Lens? Consent in the age of Facial Recognition Surveillance&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;SFLC.in&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-04&#34;&gt;4 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://lawstreet.co/judiciary/facial-recognition-data-cannot-be-used-beyond-kyc-or-shared-with-third-parties-delhi-hc&#34;&gt;Facial Recognition Data Cannot Be Used Beyond KYC Or Shared With Third Parties: Delhi HC&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;LawStreet&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-28&#34;&gt;28 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://the420.in/delhi-high-court-bars-nbfcs-from-using-ai-facial-recognition-data-beyond-kyc/&#34;&gt;Delhi High Court Bars NBFCs from Using AI Facial Recognition Data Beyond KYC&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The420.in&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf&#34;&gt;The Digital Personal Data Protection Act, 2023&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Ministry of Electronics and Information Technology&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://prsindia.org/files/bills_acts/bills_parliament/2011/IT_Rules_2011.pdf&#34;&gt;Information Technology (Reasonable security practices and procedures and sensitive personal data or information) Rules, 2011&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;PRS Legislative Research&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2011-04-11&#34;&gt;11 April 2011&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.claytonutz.com/insights/2026/february/bunnings-wins-appeal-on-facial-recognition-technology-key-takeaways-for-businesses-and-privacy-law&#34;&gt;Bunnings &amp;#34;wins&amp;#34; appeal on Facial Recognition Technology: Key takeaways for businesses and privacy law&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Clayton Utz&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-02-09&#34;&gt;9 February 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm&#34;&gt;人脸识别技术应用安全管理办法&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cyberspace Administration of China&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-03-21&#34;&gt;21 March 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>New SIM requirements for 5G SA in Taiwan and the scope of SUCI encryption</title>
 <link>https://anoni.net/news/en/2026/12/tw-5g-sa-suci/</link>
@@ -1804,154 +2023,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.msit.go.kr/eng/bbs/view.do?sCode=eng&amp;amp;mId=4&amp;amp;bbsSeqNo=42&amp;amp;nttSeqNo=1215&#34;&gt;MSIT Releases Guidelines on Ensuring AI Transparency&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Ministry of Science and ICT, South Korea&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Site names in QUIC connections and a report of forged-packet blocking in China</title>
-<link>https://anoni.net/news/en/2026/12/quic-sni-injection/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/quic-sni-injection</guid>
-<pubDate>Thu, 03 Dec 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Readers outside China are not affected by this blocking, but an encrypted connection can still let equipment along the network path read the name of the site being visited. On 23 November a user reported that HTTP/3 connections to x.com from China were failing and attributed this to two forged packets, and as of 30 November it was the only report. ECH, which can encrypt the site name, still depends on support from the website and on encrypted DNS.</description>
-<content:encoded>&lt;p&gt;Based on 9 sources, including GitHub, GFW Report, RFC Editor&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;Encrypting a connection with HTTPS or HTTP/3 (the newest version of the protocol that carries web pages) can still leave the name of the website visible to equipment along the network path. On 23 November a user posted on net4people, a forum for discussing internet censorship, that HTTP/3 connections to &lt;code&gt;x.com&lt;/code&gt; from China kept failing. From packet captures, the poster concluded that the Great Firewall (GFW, China&#39;s internet censorship system) had sent forged packets. The report concerns only networks in China, and readers elsewhere are not affected by this blocking.&lt;/p&gt;
-&lt;p&gt;When TLS (the encryption protocol behind HTTPS) sets up an encrypted connection, it sends the site&#39;s name, the Server Name Indication (SNI), in plaintext, and our piece on &lt;a href=&#34;https://anoni.net/news/en/2026/11/ooni-tls-middlebox/&#34;&gt;the TLS Middlebox experiment in OONI Probe&lt;/a&gt; covered equipment that intercepts connections based on SNI. HTTP/3 runs on a transport protocol called QUIC, which encrypts traffic from the very first packet, and that packet carries the SNI as well. Under RFC 9001, the QUIC standard, the keys for the first packet are derived from the connection ID and a fixed value published in the standard. Because the connection ID sits in an unencrypted field at the start of the packet, anyone passively watching the network can derive the keys and decrypt the packet&#39;s contents.&lt;/p&gt;
-&lt;p&gt;Since April 2024 Chinese censorship equipment has decrypted the first QUIC packet of connections at scale, read the site name and applied filtering rules to it, as researchers documented in a paper at USENIX Security 2025. When that packet names a domain on the blocklist, the equipment drops the client&#39;s subsequent packets to the server for three minutes, for the same combination of client address, server address and server port.&lt;/p&gt;
-&lt;p&gt;According to the poster, this time the censorship equipment injects two forged QUIC packets. One is a &lt;code&gt;CONNECTION_CLOSE&lt;/code&gt;, which asks for the connection to be closed, and the other is a Version Negotiation packet, which a server normally sends only when it does not support the QUIC version the client is using. The poster also observed the forged packets arriving before the server&#39;s genuine response, and described them as a newly added blocking method. As of 30 November this was the only report, with no other replies in the thread and no public independent measurements yet.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;The site name can be encrypted with ECH (Encrypted Client Hello), a published standard, which uses the website&#39;s public key to encrypt messages in the handshake (the exchange of settings before an encrypted connection is set up). According to Cloudflare&#39;s documentation, when a browser connects to a site on Cloudflare with ECH enabled, the name visible in the handshake is always &lt;code&gt;cloudflare-ech.com&lt;/code&gt;. Anyone watching from the middle of the network can therefore only work out that the user is connecting to Cloudflare, and as of 30 November ECH is on by default on Cloudflare&#39;s free plan. The poster did not test whether ECH avoids this round of forged packets.&lt;/p&gt;
-&lt;p&gt;The authors of a study presented at FOCI 2025 concluded that ECH&#39;s contribution to censorship circumvention was limited in 2025, when Cloudflare was the only major provider supporting it. Browsers obtain a site&#39;s ECH key through DNS (the lookup that turns domain names into IP addresses), and the authors considered ECH&#39;s dependence on encrypted DNS an especially difficult part. They also observed that China and Iran, by blocking encrypted DNS, were indirectly blocking ECH. According to Cloudflare&#39;s documentation, network administrators can also stop browsers such as Chrome and Firefox from using ECH from the DNS resolver side.&lt;/p&gt;
-&lt;p&gt;Public measurements elsewhere in Asia point in different directions. In a 2026 ACM CCS paper published by GFW Report, the paper&#39;s authors describe equipment in Kazakhstan and Pakistan that drops the first QUIC packet carrying a blocked site name and then blocks the connection, unlike in China, where that first packet gets through. According to the USENIX Security 2025 paper, which cites a forum report, Uzbekistan blocked QUIC connections carrying ECH in December 2024, and as of June 2025 that paper&#39;s authors knew of no country other than China blocking QUIC based on SNI. In measurements from 2021 (reported in January 2022), OONI found no sign of HTTP/3 censorship at its vantage point in Kazakhstan or on two networks in India, while on one network in Iran it found blocking aimed at HTTP/3 that OONI&#39;s researchers assumed to be a filter on UDP endpoints.&lt;/p&gt;
-&lt;p&gt;Firefox has offered ECH since version 119 in October 2023, but if DNS lookups are not encrypted, the site name is already exposed at the lookup stage. People who want to stop their network provider from reading site names can turn on encrypted DNS (DNS over HTTPS) in their browser, and how to choose a service and check that it is actually working is covered on the docs site&#39;s &lt;a href=&#34;https://anoni.net/docs/en/tools/encrypted-dns/&#34; target=&#34;_blank&#34;&gt;encrypted DNS page&lt;/a&gt;. If a site is not hosted with a provider that supports ECH, or the network blocks encrypted DNS, the site name can still be read. Even with ECH, the IP address and the provider being connected to remain visible to equipment along the path.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (9)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/net4people/bbs/issues/689&#34;&gt;Forged packet injection against QUIC SNI x.com, China, since 2026-11-17&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://gfw.report/publications/usenixsecurity25/en/&#34;&gt;Exposing and Circumventing SNI-based QUIC Censorship of the Great Firewall of China&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GFW Report&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-07-31&#34;&gt;31 July 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.rfc-editor.org/rfc/rfc9001.html&#34;&gt;Using TLS to Secure QUIC&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;RFC Editor&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.rfc-editor.org/rfc/rfc9849.html&#34;&gt;TLS Encrypted Client Hello&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;RFC Editor&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developers.cloudflare.com/ssl/edge-certificates/ech/&#34;&gt;ECH Protocol&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cloudflare&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://petsymposium.org/foci/2025/foci-2025-0016.php&#34;&gt;Encrypted Client Hello (ECH) in Censorship Circumvention&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;FOCI&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.firefox.com/en-US/firefox/119.0/releasenotes/&#34;&gt;Firefox 119.0, See All New Features, Updates and Fixes&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Mozilla&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-10-24&#34;&gt;24 October 2023&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://gfw.report/publications/ccs26/en/&#34;&gt;CircumVolve: Automated Discovery of Censorship Evasion Strategies Using Large Language Models&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GFW Report&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-16&#34;&gt;16 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ooni.org/post/2022-http3-measurements-paper/&#34;&gt;Measuring HTTP/3 censorship with OONI Probe&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OONI&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2022-01-19&#34;&gt;19 January 2022&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>An Android trojan in fake short-drama apps and online banking theft</title>
-<link>https://anoni.net/news/en/2026/12/android-drama-trojan/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/android-drama-trojan</guid>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Taiwan&#39;s Criminal Investigation Bureau announced on 26 November that it had found an Android trojan, spread through fake short-drama apps, on the phones of some victims of online banking theft. Once given the Accessibility permission, the trojan can control the phone remotely, record passwords, and read and delete text messages. Android users can protect themselves at two points, where apps are installed from and which apps get the Accessibility permission.</description>
-<content:encoded>&lt;p&gt;Based on 6 sources, including 內政部警政署, Google, The Association of Banks in Singapore&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;A mobile banking app may ask for a password and a transfer may need a one-time code sent by text, but both checks can fail once someone else is operating the phone remotely. Since September, the 165 anti-fraud hotline run by Taiwan&#39;s Criminal Investigation Bureau (CIB), the criminal investigation arm of the National Police Agency, has been taking reports of money moved out of online banking accounts without the owners&#39; knowledge, and by 21 November it had received more than 100 such reports with losses of over NT$17.42 million. Some of the people reporting said they had downloaded an unknown app or clicked an ad link, most of them on Android, while in other cases the accounts had been logged into from unknown devices and used for transfers. After examining the phones of some of the victims, the CIB found APK files (Android app installation files) disguised as a video app for short dramas, and its assessment is that the criminals used a trojan installed by that app to control the phones remotely and move the money out.&lt;/p&gt;
-&lt;p&gt;According to the CIB&#39;s announcement of 26 November, the installation files for the fake app are spread through websites and links outside the official app stores. When opened, the fake app shows a fake &#34;Google Play update&#34; screen and asks to set up a VPN connection, which the announcement says is meant to block checks by the phone&#39;s built-in security protection. The fake app then installs a separate trojan that shows no icon, after which tutorial screens keep popping up asking the user to turn on the Accessibility permission.&lt;/p&gt;
-&lt;p&gt;Once that permission is on, the trojan covers the screen with an overlay and grants itself a number of other permissions, including SMS and device admin (system management rights that can lock or wipe the phone). Through the trojan, the criminals can then watch and operate the phone remotely, record passwords as they are typed, read one-time codes sent by text, delete text messages, and stop the user from uninstalling the program. Some of the people reporting said the transfers from their accounts happened between late at night and the early morning, and that they received no OTP (one-time password) texts during that time. The announcement does not say whether this is connected to the trojan&#39;s ability to delete text messages.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;Accessibility services were designed to help people with disabilities, or people who temporarily cannot fully operate a device, through tools such as screen readers and voice control. According to the Android developer documentation, these services run in the background, can inspect what is on the screen and can interact with apps on the user&#39;s behalf. These are the permissions the criminals get users to grant through the trojan, and the CIB&#39;s assessment is that the criminals use the trojan to control the victim&#39;s own phone remotely and then operate the mobile banking app on it. &lt;a href=&#34;https://anoni.net/news/en/2026/11/android-sim-relay/&#34;&gt;Our 29 November article&lt;/a&gt; covered scam rings using phones they held themselves as equipment to relay calls; this time the phone under someone else&#39;s control is the victim&#39;s own, so prevention comes down to what gets installed and which permissions it is given.&lt;/p&gt;
-&lt;p&gt;When an app is installed, the system may restrict some settings to guard against harmful apps, and the user has to lift the restriction before those settings can be changed (according to Google&#39;s Android help, where some of the steps apply only to Android 13 and later). The legitimate example Google gives is an app designed for people with disabilities, which may ask for accessibility settings to be turned on. The signs of a scam listed on the same page include an app pressing hard for changes to the device&#39;s settings.&lt;/p&gt;
-&lt;p&gt;The CIB recommends three things: do not install apps from websites, links or groups outside the official app stores, cancel any unfamiliar VPN connection request that appears while installing or opening an app, and do not follow someone else&#39;s instructions to turn on the Accessibility permission for an app of unknown origin. The CIB&#39;s advice covers every source outside the official stores, third-party stores included; F-Droid, for example, which we described in &lt;a href=&#34;https://anoni.net/news/en/2026/10/fdroid-2-android-developer-verification/&#34;&gt;our article on F-Droid 2.0 and Google&#39;s developer verification&lt;/a&gt;, only accepts open-source apps, and its team reviews the source code before building and publishing them itself. When you cannot be sure an app is safe, Google&#39;s help page lists checking the official website of the company or organisation, or searching for the app in a trusted store such as Google Play. The CIB also recommends using fingerprint or face recognition for logins and transaction verification where possible, so that there are fewer chances for a typed password to be recorded.&lt;/p&gt;
-&lt;p&gt;Banks and Google have added protections against malware that targets banking apps in several Asian markets. In Singapore, major retail banks added anti-malware measures to their apps in September 2023 that can block access to the app or prompt a call from the bank when malware is detected on the device, although the Association of Banks in Singapore (ABS) states that the measures do not monitor customers&#39; devices or collect personal data. In Hong Kong, retail banks introduced a measure in February 2024 that restricts access to mobile banking apps on devices with suspicious apps, and according to an October 2024 letter from the Hong Kong Monetary Authority (HKMA), banks reported no new cases of malware manipulating banking apps after that, against more than 30 in 2023. In Malaysia, Google extended the enhanced fraud protection in Google Play Protect to all Android users in April 2026, blocking the installation of apps sideloaded from browsers, messaging apps or file managers that request permissions commonly abused for financial fraud.&lt;/p&gt;
-&lt;p&gt;The CIB&#39;s announcement also recommends checking two places: Accessibility in the phone&#39;s settings (the menu name varies between manufacturers), to see whether any app you do not recognise has been turned on there, and &#34;Device admin apps&#34; together with the app list, to look for programs that do not appear on the home screen. Going by the legitimate example Google gives, an app you installed yourself from a trusted source and know the reason for, such as a screen reader, does not need to be switched off. If you find an app you do not recognise, the phone may already be compromised, and we suggest contacting the bank from a different phone, calling 165 if you are in Taiwan, and leaving the phone as it is.&lt;/p&gt;
-&lt;p&gt;If the phone&#39;s screen starts operating by itself or is covered by a screen you do not recognise, the CIB advises cutting the phone off from the network immediately, by turning it off or by switching on airplane mode and turning off Wi-Fi. If the screen no longer responds, you can take out the SIM card and switch off the power to your Wi-Fi router, then use another phone to contact the bank&#39;s customer service and suspend online and mobile banking, and call 165 or report it to the police. The announcement also asks people to leave the phone as it is, without deleting programs or restoring factory settings themselves, so that the police can collect evidence.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (6)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.moi.gov.tw/News_Content.aspx?n=4&amp;amp;s=343530&#34;&gt;假追劇App藏木馬 遙控手機盜轉存款！刑事局拆解手法 籲民眾牢記「防盜三二一」&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;內政部警政署&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;26 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://developer.android.com/guide/topics/ui/accessibility/service?hl=zh-tw&#34;&gt;建立無障礙服務&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.google.com/android/answer/12623953?hl=zh-Hant&#34;&gt;瞭解受限制的設定&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.abs.org.sg/docs/library/major-retail-banks-in-singapore-have-enhanced-their-security-measures-against-malware-scams.pdf&#34;&gt;Major retail banks in Singapore have enhanced their security measures against malware scams&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Association of Banks in Singapore&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-09-18&#34;&gt;18 September 2023&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20241101-1-EN/20241101-1-EN.pdf&#34;&gt;Enhancement measures for online payment card transactions&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Hong Kong Monetary Authority&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-10-10&#34;&gt;10 October 2024&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.google/intl/en-my/company-news/technology/google-launches-enhanced-protection-in-google/&#34;&gt;Google launches enhanced protection in Google Play Protect to better protect Android mobile users from scams&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-04-14&#34;&gt;14 April 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

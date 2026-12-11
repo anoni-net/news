@@ -6,7 +6,226 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从科技与开源的角度，导读国际隐私、匿名网络与网络审查的新闻，每篇附上原文与导读观点。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:10:00 +0800</lastBuildDate>
+<item>
+<title>每周短讯 2026 第 50 周</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/weekly-brief-2026-w50/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/12/weekly-brief-2026-w50</guid>
+<pubDate>Sat, 12 Dec 2026 00:10:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>11 月 24 日到 12 月 3 日的 6 则新闻：台湾的四起个人信息事件、Brave 桌面版的 20 个免费电子邮件别名、Tor Browser 17.0a1 与 Arti 2.9.0、英国 NCSC 对格密码研究的声明、Android TV 的去广告项目 CleanYourTV，以及欧盟数字公平法的提案。</description>
+<content:encoded>&lt;p&gt;整理 14 篇原文，来自 inline、中華電信（公開資訊觀測站）、台新新光金控（公開資訊觀測站） 等 12 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;第 50 周收 6 则，接续上一期，公告与文章的日期在 11 月 24 日到 12 月 3 日之间。&lt;/p&gt;
+&lt;h2 id=&#34;tw-data-incidents&#34;&gt;inline、中华电信、新光人寿与日本台湾交流协会的个人信息事件&lt;/h2&gt;
+&lt;p&gt;用 inline 订过餐厅的人，订位数据可能受到影响。依 inline 的信息安全事件公告，系统从 11 月 25 日起陆续遭受外部攻击，inline 在 11 月 26 日盘查时发现部分订位数据遭未经授权访问。遭访问的数据可能包含订位人的姓名、电话号码、电子邮件地址与订位记录，多数是 2026 年 2 月以前的记录。部分预付订金的记录有信用卡卡号后四码，公告写明完整卡号与安全码由支付服务商 TapPay 处理，不会经过 inline 的系统。&lt;/p&gt;
+&lt;p&gt;inline 会用电子邮件或短信通知受影响的顾客，没有收到通知的人也可以从公告页的“消费者服务申请”直接查询，inline 会在七个工作日内回复。公告的防诈提醒写到，即使对方能说出姓名、订位信息或卡号后四码，有疑虑时仍要通过 inline、餐厅或银行的官方联系方式核实。&lt;/p&gt;
+&lt;p&gt;中华电信 11 月 30 日在公开信息观测站发布重大讯息，约 4.6 万笔往年活动的抽奖与赠奖数据疑似遭未授权访问，可能包含姓名、身份证号与联系电话。中华电信在重大讯息里写系统遭外部黑客“利用AI攻击”，事件不涉及账号密码、信用卡号与其他付款信息，受影响的客户会收到短信通知。台新新光金控同一天代子公司新光人寿公告，电子保单下载系统遭未经授权访问，公告写到会主动通知受影响的客户。台新新光金控的公告没有写受影响的人数与数据类型。&lt;/p&gt;
+&lt;p&gt;日本台湾交流协会 12 月 2 日公告，协会在 11 月 17 日检测到网站遭非法访问，随即关闭网站并停止服务器。泄露的是通过网站使用图书室与“联系我们”功能的民众数据，包括电子邮件与姓名，协会的公告写约五万笔。依公告列出的项目，图书会员泄露的数据可能包括国民身份证号码、居留证号码与护照号码，使用“联系我们”功能的人泄露的数据则可能包括询问内容、任职单位与职称。协会会确认对象后个别联系，到公告发布时还没有确认因此衍生的非法利用或二次受害。&lt;/p&gt;
+&lt;h2 id=&#34;brave-email-aliases-20&#34;&gt;Brave 桌面版的 20 个免费电子邮件别名&lt;/h2&gt;
+&lt;p&gt;用 Brave 桌面版的人，从 12 月 3 日起可以创建最多 20 个免费的电子邮件别名，注册网络服务时不必留下自己的邮箱。依 Brave 隐私更新系列的第 41 篇文章，每个网站都用同一个邮箱注册时，网站可以在自己的服务器上把同一个人的数据比对起来。比对发生在浏览器之外，Brave 的追踪器拦截功能无法处理。8 月推出时的免费额度是 5 个（本站 10 月写过&lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/10/brave-email-aliases/&#34;&gt;当时的版本&lt;/a&gt;），Brave 把提高到 20 个写成朝“一个网站一个别名”前进的一步。&lt;/p&gt;
+&lt;p&gt;已经创建的别名维持原本的运作，浏览器要更新到 1.99.41 或更新的版本。设置页在 &lt;code&gt;brave://settings/email-aliases&lt;/code&gt;，需要登录或创建 Brave 账号。到 12 月 3 日的公告为止，Android 与 iOS 版还在开发中。&lt;/p&gt;
+&lt;h2 id=&#34;tor-browser-17-0a1-arti&#34;&gt;Tor Browser 17.0a1 与 Arti 2.9.0&lt;/h2&gt;
+&lt;p&gt;Tor Project 12 月 2 日发布的 Tor Browser 17.0a1 是 17.0 系列的第一个 Alpha 测试版，只给习惯测试并反馈错误的人使用。从这一版起，Alpha 改以 Firefox 的 beta 版为基础。公告写明 17.0a1 依据的 Firefox 156.0a1 不是最新版，含有上游已经修补、包括安全性问题在内的已知错误。处境有风险、需要强匿名，或只想要稳定可用的浏览器的人，Tor Project 建议留在稳定版。&lt;/p&gt;
+&lt;p&gt;Tor Project 在 Tor Browser 16.0 的公告（本站 11 月写过的&lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/11/tor-browser-16-tails/&#34;&gt;导读&lt;/a&gt;）里预告新的线路显示（显示连接经过哪几个中继站的面板）即将进入 Alpha，17.0a1 的更新日志里还没有这一项。&lt;/p&gt;
+&lt;p&gt;16.0 还新增了通用窗口标题的选项。浏览器通常把正在浏览的网页标题当成窗口名称，电脑上的其他程序与操作系统不需要特别权限就能读取。启用后会把所有窗口标题换成“Tor Browser”，在 16.0 默认关闭。17.0a1 的桌面版日志列了一项“Use generic window titles by default”（默认使用通用窗口标题）。&lt;/p&gt;
+&lt;p&gt;Arti 是 Tor Project 用 Rust 重新实现的 Tor。12 月 1 日发布的 2.9.0 继续朝让 Arti 担任中继站与目录管理机构（directory authority，发布 Tor 网络中继站列表的服务器）的方向开发。这一版修复一个中等严重度的安全问题（&lt;code&gt;TROVE-2026-078&lt;/code&gt;，影响设置了自定义构建标志的构建版本）与两个低严重度的问题，Tor Project 建议 arti 与 arti-client 的用户尽快更新。&lt;/p&gt;
+&lt;h2 id=&#34;uk-ncsc-pqc&#34;&gt;英国 NCSC 对格密码研究与 NSA 公告的声明&lt;/h2&gt;
+&lt;p&gt;本站 &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/nsa-pqc-lattice/&#34;&gt;12 月 7 日的导读&lt;/a&gt;写过 Anthropic 发表的格密码研究与美国国家安全局（NSA）的公告，英国国家网络安全中心（NCSC）在 12 月 1 日与 2 日也发表了声明。NCSC 首席技术官在 12 月 1 日的声明里写，这项研究是重要的理论成果，但对已经标准化并部署的 ML-KEM 与 ML-DSA 不构成威胁。ML-KEM 与 ML-DSA 都以格密码为基础，属于设计来抵御量子计算机攻击的后量子密码算法。依同一份声明，研究提出的是理论上的量子攻击，要真正发动攻击所需的资源远超出任何实际可行的未来计算机的能力。&lt;/p&gt;
+&lt;p&gt;NCSC 首席执行官在 12 月 2 日回应 NSA 公告的声明里写到，持有高价值数据、运营关键系统或技术依赖关系复杂的组织，应以 2031 年 1 月 1 日前完成最优先的迁移工作为目标。&lt;/p&gt;
+&lt;p&gt;依 The Record 的报道，NCSC 确认有一项新的加密威胁影响“目前使用中”的算法，跟 Anthropic 研究的理论攻击无关。NCSC 首席技术官 12 月 3 日对记者表示，NCSC 是从美国伙伴的机密渠道得知这项发现，谁发现的与为何没有公开都要问 NSA。他没有说明是哪些算法、是否涉及量子计算机。&lt;/p&gt;
+&lt;p&gt;The Record 也写到 NCSC 首席技术官强调这项新发现没有立即的威胁，预期犯罪者无法利用，普通民众不必担心银行账户的安全。依他的说法，英国约 70% 的网络流量已经受到后量子加密的保护。&lt;/p&gt;
+&lt;h2 id=&#34;cleanyourtv&#34;&gt;Android TV 的去广告项目 CleanYourTV&lt;/h2&gt;
+&lt;p&gt;CleanYourTV 是关闭 Android TV 与 Google TV 广告与预装软件的开源项目，网站写的做法不需要 root、不卸载任何 App，用一个命令就能恢复。依代码仓库的说明，项目用 &lt;code&gt;pm disable-user&lt;/code&gt; 停用厂商的遥测、广告服务与预装的 App，再装上一个精简的启动器（launcher，电视开机后显示的主屏幕）。仓库由一个个人账号维护，10 月 17 日创建，代码采用 MIT 许可证。网站提供的提示词写明 Samsung Tizen 与 LG webOS 的电视不支持。&lt;/p&gt;
+&lt;p&gt;使用 CleanYourTV 需要开启电视的 Wi-Fi 调试，再把网站提供的提示词交给 Claude Code 这类具备 shell 权限的 AI 编程助手。助手会在用户的电脑上执行命令，也会通过 ADB（Android 的调试工具）操作电视。考虑使用的人要先判断，是否愿意让 AI 编程助手在自己的电脑上执行命令，并操作电视。&lt;/p&gt;
+&lt;h2 id=&#34;eu-digital-fairness-act&#34;&gt;欧盟数字公平法的提案&lt;/h2&gt;
+&lt;p&gt;欧盟委员会 11 月 11 日提出数字公平法（Digital Fairness Act）的提案，修改消费者保护法规，处理黑暗模式（诱导用户做出非本意选择的界面设计）、成瘾设计、针对弱点的不公平个性化与不透明的动态定价等问题。委员会的提案要经过欧盟的立法程序才会成为法律。依德国媒体 netzpolitik.org 12 月 2 日的分析，草案禁止企业在知道用户未成年时对其投放个性化广告，也禁止用健康、世界观、性取向这类特别受保护的个人数据对任何人投放个性化广告。草案也禁止对未满 18 岁与需要特别保护的人做有害的个性化定价，并全面禁止可能欺骗或操纵消费者的界面设计。&lt;/p&gt;
+&lt;p&gt;文章作者认为提案至少有五处太过软弱，例如企业没有“足够确定”对方未成年或需要特别保护时，这些人仍可能收到个性化的价格。依文章的整理，草案让用户可以“逐一或一次全部”关闭成瘾设计，作者担心企业会因此提供许多单独的开关。他把这种做法比作 cookie 横幅。作者主张，真正公平的做法是禁止以广告为目的的追踪与建立个人档案。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（14 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://inline.app/privacy/incident-11-25&#34;&gt;INLINE SECURITY NOTICE&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;inline&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=1&amp;amp;SPOKE_TIME=171552&amp;amp;SPOKE_DATE=20261130&amp;amp;COMPANY_ID=2412&#34;&gt;本公司部分個資疑似遭未授權存取事件說明&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中華電信（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=5&amp;amp;SPOKE_TIME=214439&amp;amp;SPOKE_DATE=20261130&amp;amp;COMPANY_ID=2887&#34;&gt;本公司代子公司新光人壽公告發生資通安全事件&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;台新新光金控（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.koryu.or.jp/news/kojinjyoho-202612.html&#34;&gt;不正アクセスによる個人情報の漏えいについて&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;日本台灣交流協會&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://brave.com/privacy-updates/41-email-aliases-limit-bump/&#34;&gt;Brave now gives you 20 free email aliases&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Brave&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.torproject.org/new-alpha-release-tor-browser-170a1/&#34;&gt;New Alpha Release: Tor Browser 17.0a1&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;The Tor Project&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.torproject.org/arti_2_9_0_released/&#34;&gt;Arti 2.9.0 released&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;The Tor Project&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;2026 年 12 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research&#34;&gt;NCSC statement on recent post-quantum cryptography research&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;National Cyber Security Centre&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;2026 年 12 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography&#34;&gt;NCSC advises urgent action on migration to post-quantum cryptography&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;National Cyber Security Centre&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/uk-cryptography-cyber-encryption&#34;&gt;UK cyber agency confirms new encryption threat, separate from Anthropic research&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://cleanyour.tv/&#34;&gt;CleanYourTV: remove ads and bloat from Android TV and Google TV&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;CleanYourTV&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/Gathin23/cleanyourtv&#34;&gt;Gathin23/cleanyourtv&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://commission.europa.eu/law/law-topic/consumer-protection-law/digital-fairness-act_en&#34;&gt;Digital Fairness Act Proposal&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;European Commission&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-11&#34;&gt;2026 年 11 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netzpolitik.org/2026/werben-tricksen-abkassieren-fuenf-gruende-warum-der-digital-fairness-act-ein-schluffi-gesetz-ist/&#34;&gt;Werben, Tricksen, Abkassieren: Fünf Gründe, warum der Digital Fairness Act ein Schluffi-Gesetz ist&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
+<item>
+<title>印度金融业者门店的人脸识别与同意</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/india-retail-facial-recognition/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/12/india-retail-facial-recognition</guid>
+<pubDate>Sat, 12 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>德里高等法院 11 月 27 日依一名请愿人的请求发出临时命令，限制三家非银行金融公司为核对客户身份以外的目的收集与使用门店人脸识别摄像头的数据，也禁止分享给其他实体。请愿人主张进门的人不论是否为客户都会被扫描，法官拒绝把命令延伸到所有客户，印度以外的读者不受影响。</description>
+<content:encoded>&lt;p&gt;整理 8 篇原文，来自 High Court of Delhi、SFLC.in、LawStreet 等 8 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;印度一起诉讼的请愿人主张，走进三家非银行金融公司（NBFC，提供贷款等金融服务的非银行业者）门店的人不论是否为客户，脸部都会被拍下并建立档案。德里高等法院 11 月 27 日的临时命令（案件审结前的暂时限制）禁止三家公司为核对客户身份（KYC）以外的目的收集与使用人脸数据，也不得分享给包括集团内公司在内的其他实体。命令依请愿人的请求发出，律师要求延伸到所有客户时，法官写道在这个审理范围内无法发出这样的命令。印度以外的读者不受影响。&lt;/p&gt;
+&lt;p&gt;请愿人在诉状里另外主张，客户的脸部特征还会跟取自 Aadhaar（印度的全国身份识别系统）的数据比对。请愿人的律师在听证时表示，数据可能被分享给第三方，影响请愿人的隐私与财务安全。法官在命令里提到银行诈骗与 AI 诈骗越来越普遍，认为请愿人的隐私格外重要。法官也认为用人脸识别比对 Aadhaar 数据替客户建立档案引出严重的隐私疑问，数据一旦被滥用或分享给第三方，损失无法用金钱弥补。&lt;/p&gt;
+&lt;p&gt;法官只做了初步的判断，没有认定业者违法，并把案件移到合议庭（由多位法官共同审理的法庭）。请愿人另外要求宣告被告之一 11 月 2 日发布、授权以 AI 摄像头收集脸部特征的隐私政策违宪。请愿人也要求印度储备银行（央行）禁止 NBFC 未经明确、知情的同意取得脸部特征，这两项请求也排在合议庭处理。命令记录的出庭方是央行与中央政府的代表，没有三家公司的说法。&lt;/p&gt;
+&lt;p&gt;印度的数字权利组织 SFLC.in 收到民众提供的信息，指其他商店也越来越常安装人脸识别摄像头，却没有告知处理哪些数据、目的、保存多久与如何撤回同意。SFLC.in 在 12 月 4 日的评论里认为，这些做法让知情同意只剩法律上的名义。这类公司只在网站或 app 的隐私政策里写明可能以闭路电视监控，这是 SFLC.in 的观察。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
+&lt;p&gt;印度这起案件是业者把人脸识别用在走进自家门店的人身上，请愿人主张对象也不限于客户。本站写过的人脸识别多半是警方的系统，例如香港的&lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/10/hong-kong-mall-cctv-police/&#34; target=&#34;_blank&#34;&gt;商场闭路电视&lt;/a&gt;与&lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/11/hk-mall-facial-recognition/&#34; target=&#34;_blank&#34;&gt;锐眼计划&lt;/a&gt;、&lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/10/germany-police-facial-recognition/&#34; target=&#34;_blank&#34;&gt;德国警方比对示威影像&lt;/a&gt;，另一篇是&lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/11/hk-laguna-city-facial-recognition/&#34; target=&#34;_blank&#34;&gt;私人屋苑的门禁&lt;/a&gt;。&lt;/p&gt;
+&lt;p&gt;人脸识别要先拍下每一张脸，才能判断是否为要找的人。隐私政策放在网站或 app 上，进门的人要事先读过才会知道门口有人脸识别。SFLC.in 主张通知应该在进门前就能看到，用白话逐项写出处理哪些数据与目的，并让不同意的人能拒绝。&lt;/p&gt;
+&lt;p&gt;命令没有限制 KYC 用途，三家公司仍可用摄像头核对客户身份，限制只落在其他用途与分享。央行的律师在听证时表示请愿人的陈情正在考虑，法院也请代表中央政府的副总检察长确保请愿人的疑虑在适当层级处理。&lt;/p&gt;
+&lt;p&gt;印度 2023 年制定的《数字个人数据保护法》（DPDP Act）的通知与同意义务，要到 2027 年 5 月 13 日才施行。DPDP Act 要求同意必须自由、具体、知情、无条件、无歧义，并以“明确的肯定动作”表示。SFLC.in 认为在店内监控、只把它写进隐私政策，不符合这项要求，法律全面施行后不会被当成合法的同意。&lt;/p&gt;
+&lt;p&gt;2011 年的信息技术规则（SPDI Rules）把生物特征信息列为敏感个人信息（规则对生物识别的定义包含脸部特征），收集前要取得书面同意。DPDP Act 全面施行时，会删除这套规则所依据的《信息技术法》第 43A 条。照条文推论，门店在那之前收集人脸数据理论上适用书面同意的要求。&lt;/p&gt;
+&lt;p&gt;澳大利亚的五金连锁 Bunnings 在每家店的出入口贴了告示，Clayton Utz 事务所分析的判决里，行政审查庭仍认定它的通知不足。审查庭接受它在难以取得同意、为防止对人身安全的严重威胁时不经同意收集，但认为通知仍要写明人脸数据更具体的用途。&lt;/p&gt;
+&lt;p&gt;中国的《人脸识别技术应用安全管理办法》（2025 年 6 月 1 日施行）第五条要求处理人脸信息前，以显著方式、清晰易懂的语言告知处理者、目的、保存期限和行使权利的方式。第十条要求存在其他非人脸识别方式时，不得以人脸识别作为唯一的身份验证方式，个人不同意时应提供其他合理、便捷的方式。&lt;/p&gt;
+&lt;p&gt;在印度走进金融业者的门店时，可以先看门口有没有人脸识别的告示，但 SFLC.in 收到的民众来信指出有店家没有告知。也可以照 SFLC.in 列出的通知内容，询问拍下的人脸数据用在什么目的、保存多久、能否拒绝。业者依 DPDP Act 提供通知的义务要到 2027 年 5 月 13 日才开始，在那之前不一定会回答。SPDI Rules 的书面同意要求可以对照条文，但还没有实际案例确认适用在门店，11 月 27 日的命令也只限制这三家公司。&lt;/p&gt;
+&lt;p&gt;之后可以留意合议庭如何处理隐私政策与央行的两项请求，以及 DPDP Act 的同意规定施行后，门店是否改在进门前提供通知与拒绝的方式。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（8 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://images.assettype.com/barandbench/2026-11-27/l0r2ohym/Dhananjay_Bhole_v_Reserve_Bank_of_India_and_Ors.pdf&#34;&gt;W.P.(C) 17468/2026&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;High Court of Delhi&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-27&#34;&gt;2026 年 11 月 27 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://sflc.in/shopping-under-a-hidden-lens-consent-in-the-age-of-facial-recognition-surveillance/&#34;&gt;Shopping under a Hidden Lens? Consent in the age of Facial Recognition Surveillance&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;SFLC.in&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-04&#34;&gt;2026 年 12 月 4 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://lawstreet.co/judiciary/facial-recognition-data-cannot-be-used-beyond-kyc-or-shared-with-third-parties-delhi-hc&#34;&gt;Facial Recognition Data Cannot Be Used Beyond KYC Or Shared With Third Parties: Delhi HC&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;LawStreet&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-28&#34;&gt;2026 年 11 月 28 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://the420.in/delhi-high-court-bars-nbfcs-from-using-ai-facial-recognition-data-beyond-kyc/&#34;&gt;Delhi High Court Bars NBFCs from Using AI Facial Recognition Data Beyond KYC&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;The420.in&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf&#34;&gt;The Digital Personal Data Protection Act, 2023&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Ministry of Electronics and Information Technology&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://prsindia.org/files/bills_acts/bills_parliament/2011/IT_Rules_2011.pdf&#34;&gt;Information Technology (Reasonable security practices and procedures and sensitive personal data or information) Rules, 2011&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;PRS Legislative Research&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2011-04-11&#34;&gt;2011 年 4 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.claytonutz.com/insights/2026/february/bunnings-wins-appeal-on-facial-recognition-technology-key-takeaways-for-businesses-and-privacy-law&#34;&gt;Bunnings &amp;#34;wins&amp;#34; appeal on Facial Recognition Technology: Key takeaways for businesses and privacy law&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Clayton Utz&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-02-09&#34;&gt;2026 年 2 月 9 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cac.gov.cn/2025-03/21/c_1744174262156096.htm&#34;&gt;人脸识别技术应用安全管理办法&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中国网信网&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-03-21&#34;&gt;2025 年 3 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>台湾 5G SA 的换卡条件与 SUCI 加密的保护范围</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/tw-5g-sa-suci/</link>
@@ -1710,139 +1929,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中国政府网&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-03-07&#34;&gt;2025 年 3 月 7 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>QUIC 连接的网站名称与中国以伪造数据包封锁的报告</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/quic-sni-injection/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/12/quic-sni-injection</guid>
-<pubDate>Thu, 03 Dec 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>中国以外的读者不受这次的封锁影响，但加密连接仍可能让网络中间的设备读出要连的网站名称。11 月 23 日有用户报告在中国用 HTTP/3 连接 x.com 失败，判断是收到两个伪造数据包，到 11 月 30 日只有这一则报告。能把网站名称加密的 ECH，仍受网站与加密 DNS 两端的限制。</description>
-<content:encoded>&lt;p&gt;整理 7 篇原文，来自 GitHub、GFW Report、RFC Editor 等 6 个出处&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;连接用了 HTTPS 或 HTTP/3（新一代的网页传输协议）加密，网络中间的设备仍可能读出用户要连的网站名称。一位用户 11 月 23 日在讨论网络审查的论坛 net4people 报告，在中国用 HTTP/3 连接 &lt;code&gt;x.com&lt;/code&gt; 一再失败。报告者从抓包判断，是防火长城（GFW，中国的网络审查系统）送来伪造的数据包。报告只涉及中国的网络，其他地方的读者不受这次的封锁影响。&lt;/p&gt;
-&lt;p&gt;TLS（HTTPS 使用的加密协议）建立加密连接时以明文发送网站名称 SNI（Server Name Indication），本站介绍 &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/11/ooni-tls-middlebox/&#34;&gt;OONI Probe 的 TLS Middlebox 实验&lt;/a&gt;时写过依 SNI 拦截连接的设备。HTTP/3 建立在 QUIC 这个传输协议上，QUIC 从第一个数据包就加密，这个数据包同样带着 SNI。依 QUIC 的标准 RFC 9001，第一个数据包的密钥由连接编号与标准公开的固定值算出。连接编号放在数据包开头不加密的字段，被动观察网络的人就能推导出密钥、解开数据包内容。&lt;/p&gt;
-&lt;p&gt;中国的审查设备从 2024 年 4 月起大规模解开 QUIC 的第一个数据包，读出网站名称再套用过滤规则，研究者在 USENIX Security 2025 的论文记录了这套做法。读出封锁清单上的域名之后，设备会把同一组客户端地址、服务器地址与服务器端口之间，客户端发往服务器的后续数据包丢弃 3 分钟。&lt;/p&gt;
-&lt;p&gt;依报告者的描述，这次审查设备会插入两个伪造的 QUIC 数据包。一个是要求关闭连接的 &lt;code&gt;CONNECTION_CLOSE&lt;/code&gt;，另一个是版本协商（Version Negotiation）数据包，正常情况下由服务器在不支持客户端所用的 QUIC 版本时发出。报告者也观察到伪造的数据包比服务器真正的响应更早到达，并把这次的伪造数据包称为新增的封锁方式。到 11 月 30 日只有这一则报告，帖子下没有其他人回复，也还没有看到公开的独立测量。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;能把网站名称加密的是 ECH（Encrypted Client Hello，加密的客户端问候），它用网站的公钥加密握手（建立加密连接前双方交换设置的步骤）里的消息，已经是正式标准。依 Cloudflare 的说明页，连往 Cloudflare 上启用 ECH 的网站时，握手里公开的名称都是 &lt;code&gt;cloudflare-ech.com&lt;/code&gt;。网络中间的设备因此只能分辨出用户连到 Cloudflare，而 Cloudflare 的免费方案到 11 月 30 日默认启用 ECH。这则报告没有测试 ECH 能否避开这次的伪造数据包。&lt;/p&gt;
-&lt;p&gt;研讨会 FOCI 2025 一篇研究的作者认为，ECH 在 2025 年对规避审查的帮助有限，当时大型服务商之中只有 Cloudflare 支持 ECH。浏览器要通过 DNS（把域名转成 IP 地址的查询）取得网站的 ECH 密钥，作者把 ECH 对加密 DNS 的依赖视为特别困难的一环。他们也观察到中国与伊朗封锁加密的 DNS，间接挡下了 ECH。依 Cloudflare 的说明页，网络管理者也可以从 DNS 解析器这一端，让 Chrome、Firefox 这类浏览器不使用 ECH。&lt;/p&gt;
-&lt;p&gt;中国 QUIC 封锁清单的域名数量约为 DNS 封锁清单的六成，清单里也有不少域名本身并不支持 QUIC。依 Cloudflare 2024 年的估计，QUIC 占全球网页请求的 30% 以上。&lt;/p&gt;
-&lt;p&gt;Firefox 从 2023 年 10 月的 119 版起提供 ECH，但 DNS 查询没有加密时，网站名称在查询这一步就已经公开。想让网络运营商无法读出网站名称的人，可以开启浏览器的加密 DNS（DNS over HTTPS），选择服务与确认是否真的生效的方式写在文档站的&lt;a href=&#34;http://docs.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/tools/encrypted-dns/&#34; target=&#34;_blank&#34;&gt;加密 DNS 页&lt;/a&gt;。网站不在支持 ECH 的服务商上，或所在的网络封锁加密 DNS 时，网站名称仍会被读出。即使用上了 ECH，连接的 IP 地址与服务商仍能被网络中间的设备读出。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（7 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/net4people/bbs/issues/689&#34;&gt;Forged packet injection against QUIC SNI x.com, China, since 2026-11-17&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;2026 年 11 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://gfw.report/publications/usenixsecurity25/en/&#34;&gt;Exposing and Circumventing SNI-based QUIC Censorship of the Great Firewall of China&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GFW Report&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-07-31&#34;&gt;2025 年 7 月 31 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.rfc-editor.org/rfc/rfc9001.html&#34;&gt;Using TLS to Secure QUIC&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;RFC Editor&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.rfc-editor.org/rfc/rfc9849.html&#34;&gt;TLS Encrypted Client Hello&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;RFC Editor&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developers.cloudflare.com/ssl/edge-certificates/ech/&#34;&gt;ECH Protocol&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Cloudflare&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://petsymposium.org/foci/2025/foci-2025-0016.php&#34;&gt;Encrypted Client Hello (ECH) in Censorship Circumvention&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;FOCI&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.firefox.com/en-US/firefox/119.0/releasenotes/&#34;&gt;Firefox 119.0, See All New Features, Updates and Fixes&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Mozilla&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-10-24&#34;&gt;2023 年 10 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>仿冒短剧 App 的 Android 木马与网银盗转</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/android-drama-trojan/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/12/android-drama-trojan</guid>
-<pubDate>Thu, 03 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>台湾刑事局 11 月 26 日公布，在部分网银盗转案被害人的手机里找到仿冒短剧 App 的 Android 木马，获得无障碍权限后能远程操作手机、记录输入的密码、读取与删除短信。用 Android 手机的人，可以从安装来源与无障碍权限这两处防范。</description>
-<content:encoded>&lt;p&gt;整理 6 篇原文，来自 內政部警政署、Google、新京报 等 5 个出处&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;手机银行 App 设了密码、转账也要短信验证码，手机本身被人远程操作时，这两道关卡都可能失效。刑事局（台湾内政部警政署的刑事警察局）的 165 反诈骗咨询专线从 9 月起接到网络银行账户被盗转的报案，到 11 月 21 日已受理逾 100 件，损失逾新台币 1,742 万元。部分报案人提到曾下载不明 App 或点过广告链接，其中多数使用 Android，也有账户是被其他不明的设备登录转账。刑事局检视其中部分被害人的手机，找到伪装成视频（短剧）App 的 APK（Android 的 App 安装文件），研判歹徒借它另外装上的木马远程操控手机、转出存款。&lt;/p&gt;
-&lt;p&gt;依刑事局 11 月 26 日的公告，仿冒 App 的安装文件在官方商店以外的网站或链接散布。仿冒 App 打开后会显示假的“Google Play 更新”画面并要求建立 VPN 连接，公告写这是为了阻断手机内置安全防护的检查。接着仿冒 App 会另外装上不显示图标的木马，之后画面反复弹出教程，要用户开启“无障碍”权限。&lt;/p&gt;
-&lt;p&gt;权限一开启，木马会用遮罩画面盖住屏幕，自行获得短信、设备管理器（能锁定或清除手机的系统管理权限）等多项授权。歹徒之后就能通过木马远程查看并操作手机、记录输入的密码、读取短信验证码与删除短信，也能阻止用户卸载程序。部分报案人表示账户在深夜到凌晨之间被转账，期间都没有收到 OTP（一次性验证码）短信。公告没有说明这跟木马删除短信有没有关系。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;无障碍服务原本是为了协助身心障碍、或暂时无法完整操作设备的用户，例如屏幕阅读器与语音控制。依 Android 开发者文档，这类服务在后台运行，可以检查画面内容、代替用户跟 App 交互。歹徒诱使用户开启的正是这组权限，刑事局研判歹徒再借木马远程操控被害人自己的手机，操作手机银行 App。&lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/11/android-sim-relay/&#34;&gt;11 月 29 日的导读&lt;/a&gt;介绍诈骗团伙把自己持有的手机当成转接电话的设备，这次被操控的是被害人自己的手机，防范的重点在安装与授权。&lt;/p&gt;
-&lt;p&gt;安装 App 时，系统可能限制部分设置来防范有害的 App，要用户自行解除才能更改（Google 说明页的部分步骤仅适用于 Android 13 以上）。Google 举的正当例子，是为身心障碍者设计的 App 可能要求开启无障碍设置。页面列出的诈骗特征也包括 App 强烈要求更改设备设置。&lt;/p&gt;
-&lt;p&gt;刑事局建议三件事：不从官方商店以外的网站、链接或群组安装 App，安装或打开 App 时弹出不明的 VPN 连接请求就一律取消，也不照别人的教程替来源不明的 App 开启无障碍权限。刑事局的建议把第三方商店也列入官方商店以外的来源，例如 &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/10/fdroid-2-android-developer-verification/&#34;&gt;F-Droid 2.0 与 Google 开发者验证那则导读&lt;/a&gt;介绍的 F-Droid 只收开源 App，由团队审查源代码后自行构建发布。无法确定 App 是否安全时，Google 的说明页写了可以到该公司或机构的官方网站确认，或到 Google Play 等值得信任的商店搜索这个 App。刑事局也建议登录与交易验证优先用指纹或人脸识别，减少输入密码被窃取的机会。&lt;/p&gt;
-&lt;p&gt;公安部网络安全保卫局 7 月 10 日也发布过预警，新京报转述的内容针对仿冒教育培训类 App 的 Android 木马，手法同样是诱导用户授予无障碍权限。预警的判断是木马很可能通过短信链接、社交软件链接等非官方渠道传播，国家计算机病毒应急处理中心提醒仅通过官方网站或正规手机应用商店下载安装（同一篇新京报的转述）。依财联社 11 月 5 日的转述，工信部的通告提到已发布《无障碍服务安全管理和使用技术要求》团体标准，规范 App 调用无障碍服务时的信息明示与权限申请。Google 的说明页列了官方网站与 Google Play 两种确认方式，GreatFire 的量测结果是 play.google.com 到 11 月 1 日的最后一次测试仍 100% 被封锁，境内读者可以用官方网站确认。&lt;/p&gt;
-&lt;p&gt;刑事局的公告也建议检查两处，一是手机设置里的“无障碍”（名称因品牌而异），看有没有不认识的 App 已被开启。二是“设备管理应用”（部分品牌称设备管理器）与 App 列表，看有没有不在桌面上的程序。依 Google 举的正当例子推想，自己从可信来源安装、知道为什么需要这项权限的 App（例如屏幕阅读器）不必关闭。查到不认识的 App 时手机可能已被入侵，我们认为可以改用其他电话联系银行、拨 165，手机保持原状。&lt;/p&gt;
-&lt;p&gt;手机画面自行操作或被不明画面盖住时，刑事局建议立即断网，关机或开启飞行模式并关闭无线网络。画面无法操作时可以取出 SIM 卡并关掉无线路由器的电源，接着改用其他电话联系银行客服暂停网银与手机银行，再拨 165 或向警察机关报案。公告也提醒手机保持原状，不要自行删除程序或恢复出厂设置，以利警方取证。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（6 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.moi.gov.tw/News_Content.aspx?n=4&amp;amp;s=343530&#34;&gt;假追劇App藏木馬 遙控手機盜轉存款！刑事局拆解手法 籲民眾牢記「防盜三二一」&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;內政部警政署&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;2026 年 11 月 26 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://developer.android.com/guide/topics/ui/accessibility/service?hl=zh-tw&#34;&gt;建立無障礙服務&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.google.com/android/answer/12623953?hl=zh-Hant&#34;&gt;瞭解受限制的設定&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://m.bjnews.com.cn/detail/1783669220169821.html&#34;&gt;公安部网安局：警惕仿冒教育培训类App的手机木马病毒&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;新京报&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-10&#34;&gt;2026 年 7 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cls.cn/detail/2526365&#34;&gt;工信部：第三季度组织开展APP技术抽测42批次，责令整改967款、公开通报163款、下架72款&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;财联社&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-05&#34;&gt;2026 年 11 月 5 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/play.google.com&#34;&gt;Is https://play.google.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
