@@ -1,6 +1,6 @@
 # 通行金鑰在亞洲的採用與規定
 
-範圍是亞洲各地政府與金融監理機關對通行金鑰（passkey）或防釣魚驗證的要求，以及通行金鑰在中國大陸依賴的雲端服務。第一次整理是寫 anoni-net/news 的通行金鑰證明機制那篇的時候，查證日期 2026-10-18。
+範圍是亞洲各地政府與金融監理機關對通行金鑰（passkey）或防釣魚驗證的要求、以簡訊一次性密碼以外的方式取代它的要求，以及通行金鑰在中國大陸依賴的雲端服務。第一次整理是寫 anoni-net/news 的通行金鑰證明機制那篇的時候，查證日期 2026-10-18。香港一節是寫網銀非約定轉帳簡訊 OTP 退場那篇時補上的，查證日期 2026-12-12。
 
 ## 日本
 
@@ -23,6 +23,19 @@
     - 來源：Singpass Launches Passkeys: A Safer Login Method，GovTech，<https://www.tech.gov.sg/media/singpass-launches-passkeys-a-safer-login-method/>，2026-06-30
 - 事實：網路安全局的無密碼驗證說明把通行金鑰列為防釣魚，簡訊一次性密碼不是
     - 來源：Understanding Passwordless Authentication，CSA，<https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-011/>，2026-08-26（2026-09-18 更新）
+
+## 香港
+
+- 事實：香港金融管理局（HKMA）的附件「E-Banking Security ABC」要求認可機構在 2025 年第 4 季前，讓有行動銀行 App 的客戶預設以綁定裝置驗證網上銀行登入與高風險交易，不用簡訊一次性密碼。客戶要求更改這個預設，本身視為高風險交易，不得用簡訊一次性密碼驗證
+    - 照錄：「AIs should implement arrangements which allow customers with mobile banking Apps to authenticate their logins to Internet banking and high risk transactions through a bound device by default, instead of using SMS OTPs.」
+    - 照錄：「Any requests from customers to change this default authentication method should be regarded as a high risk transaction, and SMS OTPs should not be used to authenticate the change.」
+- 事實：同一份附件列出仍可使用簡訊一次性密碼的情況，包括客戶有正當需要（例如沒有行動銀行 App）與客戶明確選擇簡訊一次性密碼。這些情況下高風險交易要有冷靜期，讓客戶有時間檢視並通報未經授權的交易，冷靜期可以依風險決定
+    - 照錄（註 1）：「For instance, (i) where customers have a legitimate need to rely on SMS OTPs (e.g. do not have a mobile banking App); (ii) where customers explicitly opt to use SMS OTPs; and/or (iii) other resilience/contingency considerations.」
+    - 照錄：「Applying a “cooling-off” period for high risk transactions, so that in the event of fraud, customers have time to review and report any unauthorised activity.」（原文在 transactions 後面接註 2 的編號，照錄時拿掉）
+- 事實：同一份附件要求 2025 年第 3 季起，新的裝置綁定與重新綁定改用人臉辨識或同樣嚴格的方式，不仰賴簡訊一次性密碼。人臉辨識指跟銀行的紀錄或身分證件比對，不是客戶手機本身的臉部辨識功能
+    - 照錄：「AIs should implement facial recognition or similarly stringent authentication methods rather than relying on SMS OTPs.」（原文在 recognition 後面接註 3 的編號，照錄時拿掉）
+- 來源：New Anti-Digital Fraud Measures: “E-Banking Security ABC”，Hong Kong Monetary Authority，<https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20250411-3-EN/20250411-3-EN.pdf>。附件本身沒有寫日期，檔名與 PDF 的建立日期都是 2025-04-11，引用時寫 2025 年 4 月。函件本文沒有取得。查證日期 2026-12-12
+- 二手、未取得原文：搜尋摘要寫函件日期是 2025 年 4 月 14 日，另寫 2025 年 8 月 25 日擴充為「E-Banking Security ABCD」
 
 ## 馬來西亞
 
