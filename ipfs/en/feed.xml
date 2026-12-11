@@ -6,7 +6,107 @@
 <atom:link href="https://anoni.net/news/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Fri, 11 Dec 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>New SIM requirements for 5G SA in Taiwan and the scope of SUCI encryption</title>
+<link>https://anoni.net/news/en/2026/12/tw-5g-sa-suci/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/tw-5g-sa-suci</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>All three of Taiwan&#39;s mobile carriers require a new SIM card or eSIM before customers can use 5G SA. SUCI encryption on the new card hides the subscriber identifier only when the phone is on 5G SA and the carrier has adopted an encrypting protection scheme, and as of 7 December none of the three had said publicly which scheme it uses.</description>
+<content:encoded>&lt;p&gt;Based on 11 sources, including 中華電信, 台灣大哥大, 遠傳電信&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;Does a new SIM card make the identifier your phone sends any safer? All three of Taiwan&#39;s mobile carriers require customers to replace their SIM card or switch to a new eSIM before using 5G SA (standalone 5G, in which both the base stations and the core network run on 5G equipment), and each carrier&#39;s official pages mention SUCI (Subscription Concealed Identifier) encryption on the new card. SUCI hides the permanent identifier that the SIM card uses to tell subscribers apart (the identifier, from here on) only when two conditions are met together: the phone is connected to 5G SA, and the carrier has adopted a protection scheme that encrypts. As of 7 December, none of the three had said publicly which scheme it uses.&lt;/p&gt;
+&lt;p&gt;Chunghwa Telecom announced on 30 November that its 5G SA service would open soon, with free SIM replacement limited at first to customers on 5G plans of NT$1,399 a month or more. Taiwan Mobile has offered 5G SA since 1 December as an add-on with its own monthly fee, which contract customers on plans at or above a set monthly amount get free for the term of their contract. What Far EasTone (FET) has made public so far is a bookable 5G SA experience at selected venues, free until the end of January 2027.&lt;/p&gt;
+&lt;p&gt;The three carriers&#39; lists of supported phones differ most on the iPhone: Chunghwa Telecom lists iPhone 14 and later models, Taiwan Mobile lists no iPhones, and FET marks iPhone support as to be announced. For supported models, system versions and setup steps on both iPhone and Android, each carrier&#39;s own pages are the reference.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;When a phone first registers with the network, it has to send its identifier so the carrier knows which SIM card to connect. According to a white paper from NIST (the US National Institute of Standards and Technology), the identifier is sent in the clear when no additional protection is in place, and 4G carries the same risk. A fake base station (equipment posing as a carrier&#39;s cell tower) that receives it may be able to work out which SIM card it belongs to, and from there track the phone&#39;s location.&lt;/p&gt;
+&lt;p&gt;Under the specifications of 3GPP, the body that sets mobile communications standards, SUCI is the format a phone sends after encrypting the identifier with the carrier&#39;s public key (a key anyone may use to encrypt), and only the core network holding the private key (the key the carrier keeps to decrypt) can open it. The same specifications place the carrier&#39;s public key on the SIM card, and the NIST white paper adds that the SIM card used with the phone must also support the SUCI calculation. These two requirements, storing the public key and supporting the calculation, are very likely why all three carriers ask customers to get a new SIM.&lt;/p&gt;
+&lt;p&gt;Even with the identifier encrypted, SUCI still carries the subscriber&#39;s home carrier and country in the clear, according to the NIST white paper. The same paper says the carrier decides whether to switch SUCI on and with which scheme. The 3GPP specifications also define a null scheme, which sends the identifier as it is, without encryption. If a carrier has not stored a public key on the SIM card, or has configured the null scheme, SUCI offers no protection.&lt;/p&gt;
+&lt;p&gt;Nor does a phone stay on 5G SA all the time, since Chunghwa Telecom&#39;s 5G SA signal initially covers the main metropolitan areas and the Taiwan High Speed Rail corridor. On Taiwan Mobile&#39;s campaign page, a phone in a place without 5G SA support may switch to 5G NSA (5G that relies on the 4G network to set up connections) or to 4G, and the Taiwanese tech news site iThome reported that 4G and 5G NSA phones often have to send the identifier in the clear when they first register with a base station. Going by Taiwan Mobile&#39;s and iThome&#39;s descriptions, once a phone with the new SIM leaves 5G SA coverage, protection of its identifier may fall back to what it was before the card was replaced.&lt;/p&gt;
+&lt;p&gt;Android phones can also block 2G connections, and according to the Android Open Source Project (AOSP) documentation, fake base stations most often work by downgrading a phone&#39;s connection to 2G. Since Android 16, the toggle in the SIM settings has been called 2G network protection; where it sits and whether it is already on depend on what the phone&#39;s own screen shows. Only phones that support the feature can turn 2G off, and emergency calls can still go over 2G.&lt;/p&gt;
+&lt;p&gt;According to the NIST white paper, the choice rests with operators, and both the SIM card and the phone have to support it, so readers on 5G SA in other countries likewise depend on whether their own carrier has switched SUCI on with a scheme that actually encrypts. In a 2024 paper comparing privacy in 5G NSA and SA on real operator networks, researchers wrote of the privacy enhancements introduced with 5G that &#34;the extent of operator adoption remains unclear&#34;.&lt;/p&gt;
+&lt;p&gt;Android users worried about fake base stations can set the 2G toggle now, while iPhone users can check whether their plan and model qualify for a new SIM. Replacing the card means going to a store in person, and the free upgrades from Chunghwa Telecom and Taiwan Mobile come with plan thresholds.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (11)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1130-1940&#34;&gt;中華電信布局5G SA網路，發揮建設優勢打造最佳升級體驗 三頻並進強化網路涵蓋，指定資費客戶免費換卡享5G SA升級&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中華電信&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cht.com.tw/home/consumer/mobservice/basic/950&#34;&gt;5G SA適用機款&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中華電信&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.taiwanmobile.com/content/event/5Gplus-sa/index.html&#34;&gt;5G+行動上網服務 - 影片上傳更順・提供更安全省電的上網體驗&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;台灣大哥大&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;1 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://corp.taiwanmobile.com/press-release/news/press_20261130_034034.html&#34;&gt;台灣大推出「5G+行動上網服務」　5G SA上傳速度最高提升40%&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;台灣大哥大&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.fetnet.net/content/cbu/tw/lifecircle/tech/2026/12/FET_5GSA.html&#34;&gt;「遠傳超5G 場館VIP體驗」 是什麼? 有什麼好處? 如何申請與使用? 支援手機、適用場館與免費體驗期間一次看&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;遠傳電信&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-04&#34;&gt;4 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180923&#34;&gt;電信三雄正式推出5G SA獨立組網服務！支援SUCI加密及網路切片&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;1 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.36A.pdf&#34;&gt;Protecting Subscriber Identifiers with SUCI&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;NIST&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.etsi.org/deliver/etsi_ts/133500_133599/133501/19.07.00_60/ts_133501v190700p.pdf&#34;&gt;5G; Security architecture and procedures for 5G System (3GPP TS 33.501 version 19.7.0 Release 19)&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;ETSI&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://source.android.com/docs/security/features/cellular-security/disable-2g&#34;&gt;Disable 2G&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Android Open Source Project&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;1 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://source.android.com/docs/security/features/cellular-security/toggle-2g&#34;&gt;2G connectivity toggle&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Android Open Source Project&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;1 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://arxiv.org/abs/2409.17700&#34;&gt;Demystifying Privacy in 5G Stand Alone Networks&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;arXiv&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-09-26&#34;&gt;26 September 2024&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Usage restrictions and transaction records on Germany&#39;s payment card for asylum seekers</title>
 <link>https://anoni.net/news/en/2026/12/germany-payment-card/</link>
@@ -1852,129 +1952,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-04-14&#34;&gt;14 April 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>The Dutch data protection authority&#39;s tests of six AI camera glasses and a lawsuit in Germany</title>
-<link>https://anoni.net/news/en/2026/12/ai-smart-glasses-testing/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/ai-smart-glasses-testing</guid>
-<pubDate>Wed, 02 Dec 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>In September and October the Dutch Data Protection Authority (AP) tested six AI camera glasses sold in the Netherlands. On most of them the recording light was not noticeable enough, recording continued after the light was covered, and the AI features sent data to external servers. AP advises consumers not to buy general-purpose models for now and has not named the brands tested. In November a German consumer organisation sued Ray-Ban and started proceedings against Meta.</description>
-<content:encoded>&lt;p&gt;Based on 14 sources, including Autoriteit Persoonsgegevens, Verbraucherzentrale Bundesverband, Bundesrat&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;The Dutch Data Protection Authority (Autoriteit Persoonsgegevens, AP) advised consumers on 19 November not to buy general-purpose AI camera glasses for now. AP tested six pairs sold in the Netherlands in September and October and concluded that both the people filmed nearby and the wearers face serious risks. AP did not publish the brands or models, so readers cannot tell whether glasses they see around them were among those tested.&lt;/p&gt;
-&lt;p&gt;People nearby can hardly tell when the glasses are recording, and according to AP&#39;s report only one of the six has a recording light that stands out from some distance in everyday light. Most of the others use a white light, and some are too dim or do not blink. A sticker is enough to cover the light, and all but one pair kept recording once it was covered. AP&#39;s press release notes that, according to the manufacturers, recording should not be possible when the light is covered.&lt;/p&gt;
-&lt;p&gt;Wearers have a hard time finding out where their data goes. All the AI features AP tested process data on external servers, mostly outside the EU, and users are not told which AI models handle their data or which companies it ends up with. Those companies may use it to train new models. For one pair, traffic went to a server in China while the app&#39;s privacy statement named Singapore.&lt;/p&gt;
-&lt;p&gt;AP found a serious vulnerability in several of the glasses, through which someone nearby can connect to the glasses and take control without the user&#39;s login details. Whoever connects could use this to take photos and videos, or to retrieve photos and videos not yet imported to the phone. During testing one pair also made a recording without the user noticing, so wearers do not always know when their glasses are recording.&lt;/p&gt;
-&lt;p&gt;The Federation of German Consumer Organisations (vzbv) announced on 24 November that it had filed an injunction suit (a lawsuit demanding that specific conduct stop) against Ray-Ban (Luxottica) at the Kammergericht, Berlin&#39;s higher regional court. vzbv argues that Ray-Ban&#39;s online shop does not tell buyers before the sale is completed that, when the glasses collect data about other people, they themselves may be the party legally responsible. Proceedings against Meta have been initiated, with vzbv arguing that Meta&#39;s advertising is misleading and that a small blinking white light is not enough to let people in public spaces know their data is being collected. Neither company signed a cease-and-desist declaration after receiving a warning letter.&lt;/p&gt;
-&lt;p&gt;Germany&#39;s Telecommunications Digital Services Data Protection Act (TDDDG) bans devices that are especially suited to covert recording, judged by the device&#39;s design. As netzpolitik.org reports, the Federal Network Agency (Bundesnetzagentur), which oversees the market, considers glasses with an indicator light not to meet the conditions for a ban. The Bundesrat, made up of representatives of the state governments, commented on the federal government&#39;s draft law to strengthen protection against digital violence and asked for the ban to cover devices technically capable of recording unnoticed, while keeping their use as assistive technology for people with disabilities. The opinion is a request on the government&#39;s draft and not law in itself, and whether it is adopted will be decided later in the legislative process.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;Whether recording stops once the light is covered depends on whether the manufacturer has the glasses detect that the light is blocked, and AP&#39;s report says this is technically possible. Digital Trends, quoting a Meta announcement from July, reports that Meta will have its smart glasses disable the camera when they detect that the light has been physically tampered with or destroyed. Digital Trends also writes that Meta will remove ads and accounts on its platforms that sell modification services.&lt;/p&gt;
-&lt;p&gt;AP&#39;s September guidance also says that a light alone is not enough to let people nearby know their personal data is being processed. vzbv wants the federal government to push, in the reform of the EU&#39;s General Data Protection Regulation (GDPR), for manufacturers to provide data-minimising defaults and clearly recognisable recording functions, so that responsibility for data protection is not shifted onto consumers.&lt;/p&gt;
-&lt;p&gt;One tool for people being filmed is Nearby Glasses, which is open source under the AGPL-3.0 licence and available for Android and iPhone, though the iPhone version cannot keep scanning in the background. According to the project&#39;s documentation, the app scans Bluetooth advertisements for manufacturer identifiers (numbers the Bluetooth standards body assigns to each company) and device names, and matches them against Meta, Luxottica, Snap and other manufacturers. Brands outside the list are not detected, and a VR headset from the same manufacturer may be mistaken for glasses. Apps like this can only show that glasses are nearby, not whether anyone is recording, and &lt;a href=&#34;https://anoni.net/news/en/2026/09/zuckoff-smart-glasses-detector/&#34;&gt;ZuckOff&lt;/a&gt;, which we covered in September, has the same limitation.&lt;/p&gt;
-&lt;p&gt;Wearers in the EU can refer to AP&#39;s September explanation of the GDPR, under which filming other people is almost always prohibited. The possible exception is strictly personal or household use, and it no longer applies once the footage is published or widely shared.&lt;/p&gt;
-&lt;p&gt;In South Korea, Newsis reported in early August that the Personal Information Protection Commission (PIPC) had met Samsung staff in late July about a light or sound that lets people nearby notice when the camera on Samsung&#39;s upcoming AI glasses is on. Newsis also reported Samsung&#39;s claim that covering or damaging the LED stops the camera immediately. Workers&#39; Daily reports that ten companies in mainland China signed a voluntary self-regulatory convention on AI glasses in June 2026 under the guidance of the Ministry of Industry and Information Technology, while Science and Technology Daily found stickers for covering the light sold online for 2 to 10 yuan. Singapore&#39;s Ministry of Digital Development and Information told parliament in May that photography and recording follow the same rules whatever the form of the device, and as of 29 October no indicator requirement had been announced (our &lt;a href=&#34;https://anoni.net/news/en/2026/10/edpb-smart-glasses/&#34;&gt;article on the EDPB statement&lt;/a&gt; covers Singapore, Taiwan and Japan in more detail).&lt;/p&gt;
-&lt;p&gt;The Bundesrat wants to shift the test from whether people nearby can notice the recording to whether a device is technically able to record covertly. Next, watch whether vzbv formally sues Meta, and whether Germany&#39;s draft adopts the Bundesrat&#39;s opinion.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (14)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.autoriteitpersoonsgegevens.nl/actueel/ap-raadt-aankoop-ai-camerabrillen-af-ernstige-risicos-voor-gebruikers-en-omstanders&#34;&gt;AP raadt aankoop AI-camerabrillen af: ernstige risico&amp;#39;s voor gebruikers en omstanders&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Autoriteit Persoonsgegevens&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-19&#34;&gt;19 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.autoriteitpersoonsgegevens.nl/system/files?file=2026-11/RAN%20special%20AI-camerabrillen%20onder%20de%20loep.pdf&#34;&gt;RAN special: AI-camerabrillen onder de loep&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Autoriteit Persoonsgegevens&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-18&#34;&gt;18 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.autoriteitpersoonsgegevens.nl/actueel/ap-waarschuwt-gebruikers-camerabrillen-dat-filmen-van-anderen-vrijwel-altijd-verboden-is&#34;&gt;AP waarschuwt gebruikers camerabrillen dat filmen van anderen vrijwel altijd verboden is&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Autoriteit Persoonsgegevens&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-22&#34;&gt;22 September 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.vzbv.de/pressemitteilungen/smart-glasses-verbraucherzentrale-verklagt-meta-und-ray-ban&#34;&gt;Smart Glasses: Verbraucherzentrale verklagt Meta und Ray-Ban&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Verbraucherzentrale Bundesverband&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;24 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://dserver.bundestag.de/brd/2026/0590-26B.pdf&#34;&gt;Stellungnahme des Bundesrates: Entwurf eines Gesetzes zur Stärkung des zivilrechtlichen und strafrechtlichen Schutzes vor digitaler Gewalt&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Bundesrat&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-20&#34;&gt;20 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netzpolitik.org/2026/gesetz-gegen-digitale-gewalt-bundesrat-will-strengere-regeln-fuer-smart-glasses/&#34;&gt;Gesetz gegen digitale Gewalt: Bundesrat will strengere Regeln für Smart Glasses&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.digitaltrends.com/wearables/meta-will-disable-the-camera-on-ai-smart-glasses-if-you-tamper-or-cover-the-indicator-light&#34;&gt;Meta will disable the camera on AI smart glasses if you tamper or cover the indicator light&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Digital Trends&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-08&#34;&gt;8 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/yjeanrenaud/yj_nearbyglasses&#34;&gt;yjeanrenaud/yj_nearbyglasses&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&amp;amp;flno=315-1&#34;&gt;中華民國刑法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&amp;amp;flno=51&#34;&gt;個人資料保護法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.newsis.com/view/NISX20260803_0003734502&#34;&gt;&amp;#34;이러다 몰카 안경 될라&amp;#34;…개인정보위, 삼성 &amp;#39;AI 글래스&amp;#39; 사생활 방지대책 요구&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Newsis&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-03&#34;&gt;3 August 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.news.cn/legal/20260626/08d2d0ba3e9e4f5883bf33c23def59bd/c.html&#34;&gt;技术和法规双管齐下 防范智能眼镜偷拍&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Science and Technology Daily (via Xinhua)&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-26&#34;&gt;26 June 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.news.cn/legal/20260812/d5873938392b4a66836932d3d2dcf489/c.html&#34;&gt;当智能眼镜成为“行走的摄像头”，隐私边界如何守住？&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Workers&amp;#39; Daily (via Xinhua)&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-12&#34;&gt;12 August 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-regulating-smart-glasses-and-ai-wearables-to-prevent-covert-recording-and-unconsented-data-collection/&#34;&gt;MDDI&amp;#39;s Response to PQ on Regulating Smart Glasses and AI Wearables to Prevent Covert Recording and Unconsented Data Collection&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Ministry of Digital Development and Information, Singapore&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-05-06&#34;&gt;6 May 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

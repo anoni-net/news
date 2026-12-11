@@ -6,7 +6,106 @@
 <atom:link href="https://anoni.net/news/zh-cn/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从科技与开源的角度，导读国际隐私、匿名网络与网络审查的新闻，每篇附上原文与导读观点。</description>
 <language>zh-CN</language>
-<lastBuildDate>Fri, 11 Dec 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 12 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>台湾 5G SA 的换卡条件与 SUCI 加密的保护范围</title>
+<link>https://anoni.net/news/zh-cn/2026/12/tw-5g-sa-suci/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/12/tw-5g-sa-suci</guid>
+<pubDate>Sat, 12 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>台湾三家电信运营商开放 5G SA 都要换 SIM 卡或 eSIM。换卡后的 SUCI 加密要在手机连上 5G SA、运营商也采用加密方案时，才会隐藏用户标识，到 12 月 7 日三家都没有公开采用哪种方案。</description>
+<content:encoded>&lt;p&gt;整理 11 篇原文，来自 中華電信、台灣大哥大、遠傳電信 等 8 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;换了新的 SIM 卡，手机发出的标识会不会比较安全？台湾三家电信运营商开放 5G SA（独立组网，基站与核心网都用 5G 的设备）时都要求换卡或改用新的 eSIM，官方页面也都提到换卡之后的 SUCI（订阅隐藏标识）加密。SUCI 要同时满足两个条件才会隐藏 SIM 卡上用来识别用户的永久标识（以下简称标识），一是手机连在 5G SA 上，二是运营商采用了加密的保护方案。到 12 月 7 日，三家都没有公开采用哪一种方案。&lt;/p&gt;
+&lt;p&gt;中华电信 11 月 30 日宣布即将开放，初期限月租 1,399 元以上的 5G 资费客户免费换卡。台湾大哥大从 12 月 1 日起开放每月另外付费的加购服务，月租达一定金额的合同用户在合约期间免月租。远传公开的是指定场馆的预约体验，2027 年 1 月底前免费。&lt;/p&gt;
+&lt;p&gt;三家的支持清单在 iPhone 上差异最大：中华电信列了 iPhone 14 以上的机型，台湾大没有 iPhone，远传写“待公布”。iPhone 与 Android 的机型、系统版本与设置步骤，以各家的页面为准。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
+&lt;p&gt;手机第一次向网络注册时要发出标识，电信运营商才知道该替哪一张卡连线。NIST（美国国家标准与技术研究院）的白皮书写，没有额外保护时标识以明文发出，4G 也有同样的风险。伪基站（假冒电信运营商的基站设备）收到之后，可能借此认出是哪一张卡，进而追踪位置。&lt;/p&gt;
+&lt;p&gt;依 3GPP（制定移动通信标准的组织）的规范，SUCI 是手机用运营商的公钥（公开给所有人用来加密的密钥）加密标识之后发出的格式，只有持有私钥（运营商自己保管、用来解密的密钥）的核心网能解开。依规范，用来加密的运营商公钥存放在 SIM 卡里，NIST 的白皮书另外写到搭配的 SIM 卡也要支持 SUCI 的计算。三家要求换卡，很可能就是为了存入公钥与支持计算这两项要求。&lt;/p&gt;
+&lt;p&gt;依 NIST 的白皮书，即使标识加密了，SUCI 仍以明文带着用户所属的运营商与国家。是否开启、用哪一种方案也由运营商决定。3GPP 的规范另外定义了 null scheme，也就是不加密、照原样发出标识的方案。运营商没有在 SIM 卡存入公钥，或设置成使用 null scheme 时，SUCI 就没有保护作用。&lt;/p&gt;
+&lt;p&gt;手机也不一定一直连在 5G SA 上，中华电信的 5G SA 信号先覆盖主要都会区与高铁沿线。台湾大的活动页写了，所在地点无法支持 5G SA 时，手机可能转换成 5G NSA（借用 4G 网络建立连接的 5G）或 4G。iThome 的报道写到，4G 与 5G NSA 的手机初次向基站注册时，往往必须以明文发出标识。照台湾大与 iThome 的说明推算，换了卡的手机走出 5G SA 的覆盖范围时，标识的保护可能回到换卡前的状态。&lt;/p&gt;
+&lt;p&gt;Android 手机另外可以阻止 2G 连接，Android 开源项目（AOSP）的说明页写到，伪基站最常见的手法是把手机的连接降到 2G。SIM 卡设置里的这个开关从 Android 16 起叫 2G network protection，位置与是否已经启用以手机界面为准。只有支持这项功能的手机才能关闭 2G，紧急电话仍可以连上 2G。&lt;/p&gt;
+&lt;p&gt;依 NIST 的白皮书，是否启用 SUCI 由运营商决定。在中国境内或海外使用 5G SA 的读者，同样要看当地运营商是否采用加密方案。ACM MobiCom 2024 的研究论文写到，运营商采用的程度仍不明朗（the extent of operator adoption remains unclear）。&lt;/p&gt;
+&lt;p&gt;担心伪基站的 Android 用户，现在就能设置 2G 开关，iPhone 用户能做的是确认自己的套餐与机型能不能换卡。换卡需要亲自到门店，中华电信与台湾大的免费升级也有资费门槛。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（11 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cht.com.tw/zh-tw/home/cht/messages/2026/1130-1940&#34;&gt;中華電信布局5G SA網路，發揮建設優勢打造最佳升級體驗 三頻並進強化網路涵蓋，指定資費客戶免費換卡享5G SA升級&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中華電信&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cht.com.tw/home/consumer/mobservice/basic/950&#34;&gt;5G SA適用機款&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中華電信&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.taiwanmobile.com/content/event/5Gplus-sa/index.html&#34;&gt;5G+行動上網服務 - 影片上傳更順・提供更安全省電的上網體驗&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;台灣大哥大&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;2026 年 12 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://corp.taiwanmobile.com/press-release/news/press_20261130_034034.html&#34;&gt;台灣大推出「5G+行動上網服務」　5G SA上傳速度最高提升40%&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;台灣大哥大&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.fetnet.net/content/cbu/tw/lifecircle/tech/2026/12/FET_5GSA.html&#34;&gt;「遠傳超5G 場館VIP體驗」 是什麼? 有什麼好處? 如何申請與使用? 支援手機、適用場館與免費體驗期間一次看&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;遠傳電信&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-04&#34;&gt;2026 年 12 月 4 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180923&#34;&gt;電信三雄正式推出5G SA獨立組網服務！支援SUCI加密及網路切片&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;2026 年 12 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://nvlpubs.nist.gov/nistpubs/CSWP/NIST.CSWP.36A.pdf&#34;&gt;Protecting Subscriber Identifiers with SUCI&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;NIST&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.etsi.org/deliver/etsi_ts/133500_133599/133501/19.07.00_60/ts_133501v190700p.pdf&#34;&gt;5G; Security architecture and procedures for 5G System (3GPP TS 33.501 version 19.7.0 Release 19)&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;ETSI&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://source.android.com/docs/security/features/cellular-security/disable-2g&#34;&gt;Disable 2G&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Android Open Source Project&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;2026 年 12 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://source.android.com/docs/security/features/cellular-security/toggle-2g&#34;&gt;2G connectivity toggle&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Android Open Source Project&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;2026 年 12 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://arxiv.org/abs/2409.17700&#34;&gt;Demystifying Privacy in 5G Stand Alone Networks&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;arXiv&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>德国庇护申请者支付卡的使用限制与交易记录</title>
 <link>https://anoni.net/news/zh-cn/2026/12/germany-payment-card/</link>
@@ -1744,115 +1843,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/play.google.com&#34;&gt;Is https://play.google.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>荷兰个人数据保护机构对六款 AI 摄像眼镜的测试与德国的诉讼</title>
-<link>https://anoni.net/news/zh-cn/2026/12/ai-smart-glasses-testing/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/12/ai-smart-glasses-testing</guid>
-<pubDate>Wed, 02 Dec 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>荷兰个人数据保护局（AP）9 到 10 月测试六款在荷兰市面上销售的 AI 摄像眼镜，多数的录制指示灯不够醒目、遮住后仍继续录像，AI 功能把数据送到外部服务器处理。AP 建议消费者暂时不要购买一般用途的款式，没有公布受测的品牌。德国消费者团体 11 月对 Ray-Ban 提起诉讼、对 Meta 启动程序。</description>
-<content:encoded>&lt;p&gt;整理 12 篇原文，来自 Autoriteit Persoonsgegevens、Verbraucherzentrale Bundesverband、Bundesrat 等 9 个出处&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;荷兰个人数据保护局（Autoriteit Persoonsgegevens，AP）11 月 19 日建议消费者，现在不要购买一般用途的 AI 摄像眼镜。AP 在 9 月与 10 月测试了六款在荷兰市面上销售的眼镜，AP 的结论是被拍的旁人与佩戴者都面对严重的风险。AP 没有公布品牌与型号，读者无法得知身边的眼镜是否在受测之列。&lt;/p&gt;
-&lt;p&gt;被拍的旁人很难看出眼镜正在录像，依 AP 的报告，六款里只有一款的录制指示灯在一段距离外、日常光线下够醒目。其他多半是白灯，有些亮度太低或不会闪烁。灯用贴纸就能遮住，除了一款以外，遮住之后都继续录像。AP 的新闻稿写到，依厂商的说法，灯被遮住时应该无法录像。&lt;/p&gt;
-&lt;p&gt;佩戴者的数据送到哪里，用户不容易知道。AP 测的 AI 功能都通过外部的服务器处理数据，多半在欧盟以外，用户不知道是哪些 AI 模型处理、数据最后到了哪些公司。这些公司可能拿数据训练新的模型，其中一款的流量送往中国的服务器，App 的隐私声明写的却是新加坡。&lt;/p&gt;
-&lt;p&gt;AP 在多款眼镜发现严重的漏洞，附近的人不需要用户的账号密码就能连上眼镜并取得控制。连上的人可能借此拍照录像，或取走还没导入手机的照片与视频。测试期间也有一款在用户没有察觉时录了一段，佩戴者不一定知道眼镜什么时候在录。&lt;/p&gt;
-&lt;p&gt;德国消费者中心联邦总会（vzbv）11 月 24 日宣布，已向柏林高等法院对 Ray-Ban（Luxottica）提起不作为之诉（要求停止特定行为的诉讼）。vzbv 主张 Ray-Ban 的网上商店在成交前没有向消费者说明，佩戴眼镜收集旁人的数据时，消费者自己可能就是须负法律责任的一方。对 Meta 的程序已经启动，vzbv 主张 Meta 的广告误导，闪烁的小白灯也不足以让公共空间里的人知道自己的数据被收集。两家在收到警告函之后，都没有签署不作为声明。&lt;/p&gt;
-&lt;p&gt;德国的《电信与数字服务数据保护法》禁止特别适合暗中录像的设备，判断看的是设备的设计。依 netzpolitik.org 的报道，负责市场监督的联邦网络署认为有灯光提示的眼镜不符合禁止的要件。联邦参议院（各邦政府的代表组成）对联邦政府强化数字暴力防护的法律草案提出意见，请求扩大到技术上能暗中录像的设备，同时保留残障人士把眼镜当辅助工具的用途。这份意见是对政府草案的请求，本身不是法律，要在之后的立法程序才决定是否采纳。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;录制指示灯遮住之后要不要停止录像，取决于厂商有没有让眼镜检测灯被挡住，AP 的报告写到这在技术上可行。依 Digital Trends 引述 Meta 7 月的公告，Meta 要让旗下的智能眼镜在检测到灯被物理篡改或破坏时停用摄像头。Digital Trends 也写到，Meta 会移除平台上销售改装服务的广告与账号。&lt;/p&gt;
-&lt;p&gt;AP 在 9 月的说明也写到，光有一颗灯不足以让旁人知道个人数据正被处理。vzbv 则要求联邦政府在欧盟《通用数据保护条例》（GDPR）的改革中推动，让制造商提供收集最少数据的默认设置与清楚可辨的录制功能，不把数据保护的责任推给消费者。&lt;/p&gt;
-&lt;p&gt;被拍的旁人可以用的工具之一是源代码公开、采用 AGPL-3.0 许可的 Nearby Glasses，Android 与 iPhone 都有，iPhone 版无法在后台持续扫描。依项目的说明，App 扫描蓝牙广播里的厂商标识符（蓝牙标准组织分配给各厂商的编号）与设备名称，比对 Meta、Luxottica、Snap 等厂商。名单以外的品牌不会被检测到，同一厂商的 VR 头显则可能被误判。这类 App 只能显示附近有眼镜，无法判断对方是否正在录像，本站 9 月介绍的 &lt;a href=&#34;https://anoni.net/news/zh-cn/2026/09/zuckoff-smart-glasses-detector/&#34;&gt;ZuckOff&lt;/a&gt; 也有同样的限制。&lt;/p&gt;
-&lt;p&gt;依 AP 9 月对 GDPR 的说明，在欧盟佩戴的人拍摄他人几乎都被禁止。只有严格限于个人或家庭用途时可能例外，影像一旦公开或广泛分享就不再适用。&lt;/p&gt;
-&lt;p&gt;截至 10 月 29 日，中国大陆还没有公布针对智能眼镜的专门规定，被拍到时能对照的是既有的《个人信息保护法》与民法典。《个人信息保护法》第七十二条规定，自然人因个人或者家庭事务处理个人信息的，不适用该法。第二十六条要求在公共场所「安装」的图像采集、个人身份识别设备设置显著的提示标识，是否及于个人佩戴的穿戴式设备没有官方说明。工人日报 8 月的报道引述中国人民大学法学院讲师的说法：依民法典，在公共场所用智能眼镜偷拍他人肖像、私密活动，也构成对肖像权、隐私权的侵犯。&lt;/p&gt;
-&lt;p&gt;联邦参议院的意见是把判准从旁人能否察觉录像，改成技术上能不能暗中录像。之后可以留意 vzbv 是否正式对 Meta 起诉，以及德国的草案是否采纳参议院的意见。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（12 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.autoriteitpersoonsgegevens.nl/actueel/ap-raadt-aankoop-ai-camerabrillen-af-ernstige-risicos-voor-gebruikers-en-omstanders&#34;&gt;AP raadt aankoop AI-camerabrillen af: ernstige risico&amp;#39;s voor gebruikers en omstanders&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Autoriteit Persoonsgegevens&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-19&#34;&gt;2026 年 11 月 19 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.autoriteitpersoonsgegevens.nl/system/files?file=2026-11/RAN%20special%20AI-camerabrillen%20onder%20de%20loep.pdf&#34;&gt;RAN special: AI-camerabrillen onder de loep&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Autoriteit Persoonsgegevens&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-18&#34;&gt;2026 年 11 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.autoriteitpersoonsgegevens.nl/actueel/ap-waarschuwt-gebruikers-camerabrillen-dat-filmen-van-anderen-vrijwel-altijd-verboden-is&#34;&gt;AP waarschuwt gebruikers camerabrillen dat filmen van anderen vrijwel altijd verboden is&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Autoriteit Persoonsgegevens&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-22&#34;&gt;2026 年 9 月 22 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.vzbv.de/pressemitteilungen/smart-glasses-verbraucherzentrale-verklagt-meta-und-ray-ban&#34;&gt;Smart Glasses: Verbraucherzentrale verklagt Meta und Ray-Ban&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Verbraucherzentrale Bundesverband&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;2026 年 11 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://dserver.bundestag.de/brd/2026/0590-26B.pdf&#34;&gt;Stellungnahme des Bundesrates: Entwurf eines Gesetzes zur Stärkung des zivilrechtlichen und strafrechtlichen Schutzes vor digitaler Gewalt&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Bundesrat&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-20&#34;&gt;2026 年 11 月 20 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netzpolitik.org/2026/gesetz-gegen-digitale-gewalt-bundesrat-will-strengere-regeln-fuer-smart-glasses/&#34;&gt;Gesetz gegen digitale Gewalt: Bundesrat will strengere Regeln für Smart Glasses&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;2026 年 11 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.digitaltrends.com/wearables/meta-will-disable-the-camera-on-ai-smart-glasses-if-you-tamper-or-cover-the-indicator-light&#34;&gt;Meta will disable the camera on AI smart glasses if you tamper or cover the indicator light&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Digital Trends&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-08&#34;&gt;2026 年 7 月 8 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/yjeanrenaud/yj_nearbyglasses&#34;&gt;yjeanrenaud/yj_nearbyglasses&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&amp;amp;flno=315-1&#34;&gt;中华民国刑法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;台湾全国法规数据库&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=I0050021&amp;amp;flno=51&#34;&gt;个人资料保护法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;台湾全国法规数据库&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html&#34;&gt;中华人民共和国个人信息保护法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中国人大网&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-08-20&#34;&gt;2021 年 8 月 20 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.news.cn/legal/20260812/d5873938392b4a66836932d3d2dcf489/c.html&#34;&gt;当智能眼镜成为“行走的摄像头”，隐私边界如何守住？&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;工人日报（新华网转载）&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-12&#34;&gt;2026 年 8 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
