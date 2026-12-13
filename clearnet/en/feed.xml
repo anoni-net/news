@@ -6,7 +6,95 @@
 <atom:link href="https://anoni.net/news/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Sun, 13 Dec 2026 00:05:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Gmail&#39;s third-party mailbox features ending in January 2027</title>
+<link>https://anoni.net/news/en/2026/12/gmail-pop-send-as/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/gmail-pop-send-as</guid>
+<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>Gmail&#39;s Send mail as, used to send from a work or other non-Gmail address, ends in January 2027, as do POP fetching and Gmailify on the web. As of 12 December, Google had not announced an exact date. Forwarding from the original mailbox and adding other accounts in the Gmail app will keep working.</description>
+<content:encoded>&lt;p&gt;Based on 10 sources, including Gmail Help, iThome, Thunderbird&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;Many people have pulled their work, school, Yahoo or Outlook mailboxes into Gmail for years, so they can read and reply to all of it in one place. Google has announced in the Gmail Help Center that it will remove the three features behind this setup in January 2027, and as of 12 December it had not given an exact date. The first is Send mail as, the Gmail setting for sending from a third-party address (Google calls the feature &#34;Send as&#34;). The other two sit in the settings of Gmail on the web: Check mail from other accounts, which fetches mail over POP (a protocol for downloading messages from a server), and Gmailify, which applies Gmail&#39;s spam filtering to another mailbox.&lt;/p&gt;
+&lt;p&gt;People who only use a Gmail address, or who send from other Gmail addresses, are not affected, and neither are aliases that a company or school has set up through Google Workspace. Send mail as will stop working both on the web and in the Gmail mobile apps. New setups of POP fetching and Gmailify are already restricted, while existing ones keep working until January 2027. Adding other mailboxes over IMAP (a protocol that lets a mail program read messages where they sit on the server) in the Gmail app for Android, iPhone and iPad is not affected, and mail already imported into Gmail stays in the mailbox.&lt;/p&gt;
+&lt;p&gt;When Gmail sends as a work or school address, it has to connect to that mailbox&#39;s outgoing mail server. According to the setup instructions for Send mail as, users enter that SMTP server (the host that sends the mail) in Gmail, along with the account&#39;s username and password. POP fetching works the same way, with Gmail signing in to the other mailbox&#39;s account to retrieve the messages.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;Reading and sending from several mailboxes in one place means deciding who signs in to those mailboxes, and that is where the options after the shutdown differ. The simplest is to have the original mailbox forward automatically to Gmail, which Google&#39;s FAQ lists as unaffected. The original provider carries out the forwarding, so the login details never have to be given to Gmail. iThome reported that forwarding cannot replace sending from the other address, and quoted TechRepublic&#39;s reminder to check whether an employer allows work mail to be forwarded before setting it up.&lt;/p&gt;
+&lt;p&gt;The second option is one Google lists: on a computer, a mail client that connects to each mailbox over IMAP and SMTP, or on a phone, adding other mailboxes over IMAP in the Gmail app. With a client that connects directly, such as Thunderbird, the login details are stored on your own device, and the client sends mail by connecting to the original mailbox&#39;s server. The cost is setting up every mailbox on every device, and mailboxes that relied on Gmailify lose Gmail&#39;s spam filtering, inbox categories and advanced search. Thunderbird for desktop (Windows, macOS and Linux), Thunderbird for Android (formerly K-9 Mail) and FairEmail are all open-source projects, and all three offer Traditional and Simplified Chinese interfaces.&lt;/p&gt;
+&lt;p&gt;The third option, which is not on Google&#39;s list, is a third-party tool or browser extension that claims to reproduce Send mail as. Google&#39;s help page carries a warning that such services often require your email credentials or OAuth tokens (credentials that authorise a third party to access an account), and that Google cannot guarantee their safety or how they handle data. Set against the setup instructions above, these tools will in most cases also need permission to sign in to the mailbox in order to send from it, much as Gmail does today for work and school mailboxes. The difference is that the access sits with yet another company.&lt;/p&gt;
+&lt;p&gt;Some people use a forwarding-only service, which hosts no mailbox, to bring mail for their own domain into Gmail, then reply from that domain with Send mail as. Google exempts only Google-hosted identities and, in its FAQ, recommends Google Workspace for custom domains, so going by those two points, an address on a domain not hosted on Workspace should also count as third-party. According to Google&#39;s timeline, every affected user will receive an in-product notification in Gmail, and anyone unsure whether they are in scope can watch for it.&lt;/p&gt;
+&lt;p&gt;A forwarding service has no mailbox that can be signed in to over IMAP, so a mail client has nothing to connect to. To keep sending and receiving on a custom domain, one route is Google Workspace, which Google recommends. The other is to move the domain&#39;s mail to a provider that offers IMAP and SMTP, after which a mail client can handle it as in the second option, and either route means switching services.&lt;/p&gt;
+&lt;p&gt;The mail-client route also depends on reaching each provider&#39;s servers, which cannot be assumed in mainland China. GreatFire&#39;s third-party measurements show &lt;code&gt;https://mail.google.com&lt;/code&gt; 100% disrupted there as of 1 October 2026, though they test whether the web address loads rather than IMAP connections. When Gmail was blocked in December 2014, the Christian Science Monitor reported that it had become unreachable even through programs such as Microsoft Outlook and Apple Mail, while a VPN still worked. For mainland readers whose original mailbox is NetEase&#39;s 163 Mail, the mail-client route means switching on POP3/SMTP/IMAP in the web settings and signing in with a generated client authorization code, which the page shows only once.&lt;/p&gt;
+&lt;p&gt;Anyone who has added a third-party sending address in Gmail&#39;s web settings, set up Check mail from other accounts, or linked Gmailify on the web needs a different setup before January 2027. If all you need is to collect mail in one place, forwarding from the original mailbox is the simplest, with replies sent from your Gmail address or from the original mailbox. When you reply from Gmail, recipients will see your Gmail address as the sender instead of the work or other address they saw before. If you want to keep replying from the original address without handing your login details to a third-party tool, you can add each mailbox to a mail client one by one.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (10)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/mail/answer/17101213?hl=en&#34;&gt;Learn about changes to third-party email account support in Gmail&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Gmail Help&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/mail/answer/16604719?hl=en&#34;&gt;Learn about upcoming changes to Gmailify &amp;amp; POP in Gmail&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Gmail Help&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/mail/answer/22370?hl=en&#34;&gt;Send emails from a different address or alias&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Gmail Help&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/181011&#34;&gt;Gmail將於2027年1月停用第三方帳戶代寄功能，Google示警替代工具資安風險&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-04&#34;&gt;4 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.thunderbird.net/en-US/thunderbird/all/&#34;&gt;Download&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Thunderbird&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/thunderbird/thunderbird-android&#34;&gt;thunderbird/thunderbird-android&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/M66B/FairEmail&#34;&gt;M66B/FairEmail&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/mail.google.com&#34;&gt;mail.google.com&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.csmonitor.com/Technology/2014/1229/Gmail-gets-burned-by-China-s-Great-Firewall&#34;&gt;Gmail gets burned by China&amp;#39;s &amp;#39;Great Firewall&amp;#39;&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;CSMonitor&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2014-12-29&#34;&gt;29 December 2014&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://help.mail.163.com/searchFAQ.do?m=search&amp;amp;word=%E5%AE%A2%E6%88%B7%E7%AB%AF%E6%8E%88%E6%9D%83%E7%A0%81&#34;&gt;帮助中心_常见问题&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;NetEase Mail&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Hong Kong&#39;s planned amendment for mandatory data breach notification</title>
 <link>https://anoni.net/news/en/2026/12/hong-kong-breach-notification/</link>
@@ -1894,108 +1982,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.japaneselawtranslation.go.jp/en/outlines/view/154&#34;&gt;Outline of the Act on Promotion of Competition for Specified Smartphone Software (Mobile Software Competition Act (MSCA))&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Japan Fair Trade Commission&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Data processing incidents at the inference providers behind OpenRouter</title>
-<link>https://anoni.net/news/en/2026/12/inference-provider-data-incidents/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/inference-provider-data-incidents</guid>
-<pubDate>Sat, 05 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>The security company Dragos tracked AI inference providers with test prompts carrying fake credentials, and by its account at least three were breached. After the report, OpenRouter removed three providers. Anyone calling models through an aggregator sends prompts through several layers of providers behind it.</description>
-<content:encoded>&lt;p&gt;Based on 11 sources, including OpenRouter, Dragos, MiniMax&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;Aggregators such as OpenRouter take requests through a single API and pass them on to many inference providers, the companies that actually run the models. When you call an AI model through one, whether your prompts are logged, and who gets to read them, depends on how the providers behind it handle them. On 22 November OpenRouter announced that security researchers had reported that some inference providers had their data compromised, or showed evidence that they were not upholding their own published data policies.&lt;/p&gt;
-&lt;p&gt;OpenRouter removed three providers as a result, and withdrew Zero Data Retention (ZDR) eligibility from 125 endpoints, an endpoint being the entry point a provider offers for a particular model. ZDR means that prompts and responses are not routinely stored once a request has been processed. As of 1 December OpenRouter had not said which three providers it removed, and its announcement states that the findings showed no breach of OpenRouter itself. The announcement also says that potentially affected customers have been notified, that OpenRouter is adapting the researchers&#39; method so it can test on an ongoing basis, and that endpoints which lost eligibility have to pass validation before it is restored.&lt;/p&gt;
-&lt;p&gt;The problems were reported by researchers at the security company Dragos. Over several months they sent about two million prompts to widely used AI services, each containing a unique URL and a set of canary credentials (canary tokens). The canary credentials are fake AWS keys tied to an empty account, so whenever someone uses one to log in, the researchers can work out which prompt was read.&lt;/p&gt;
-&lt;p&gt;At least three AI providers showed signs of leaking customers&#39; data, according to Dragos, and none of the three knew about the breach until the researchers told them. Dragos does not name them. In one case, every request the researchers sent to that provider during a few short windows was taken, and some of the keys were being tested within hours. In the other two, some of the requests taken had been marked ZDR.&lt;/p&gt;
-&lt;p&gt;Another situation involves no breach at all. In an inference marketplace the request goes to the reseller offering the lowest price, and Dragos found that a seller who turns on request logging can read and keep customers&#39; prompts. Dragos does not name the marketplace, nor does it say that the marketplace belongs to OpenRouter. The sellers the researchers traced looked like individuals on home internet connections, trying to log in to the researchers&#39; test servers one attempt at a time.&lt;/p&gt;
-&lt;p&gt;Dragos also writes that some providers appeared not to honour customers&#39; privacy settings. In the case it describes, the systems of one Chinese AI lab fetched the URLs in more than half of the prompts the researchers sent to its models. That included about two-thirds of the requests the researchers had marked &#34;no data collection&#34; or ZDR.&lt;/p&gt;
-&lt;p&gt;MiniMax published a notice on 24 November in response to OpenRouter&#39;s report, explaining that its security monitoring system had extracted URLs from some forwarded requests, stored them in security logs, and automatically accessed some of them. The requests involved included ones identified in OpenRouter&#39;s report as ZDR. MiniMax has since disabled the mechanism on the forwarding paths it has confirmed. It has also deleted the recorded URLs from its security logs, and says that apart from the URLs being accessed, it found no sign in the requests it checked that prompts or responses had been disclosed to third parties.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;A privacy setting such as ZDR binds only the company that receives the request, yet requests sent through an aggregator often pass through more than one hop before they reach the server running the model, and Dragos&#39;s write-up says every hop can see the entire prompt and response. When a provider was breached, Dragos observed that some requests flagged ZDR were taken all the same. In MiniMax&#39;s case the provider&#39;s own security system extracted URLs from ZDR requests regardless, and its notice says that only URLs and IP addresses were recorded and that, apart from the URLs, no content was found to have leaked.&lt;/p&gt;
-&lt;p&gt;People using OpenRouter through its API can set &lt;code&gt;provider.zdr&lt;/code&gt; to true in a request so that it is routed only to ZDR endpoints. They can also change &lt;code&gt;provider.data_collection&lt;/code&gt; from the default &lt;code&gt;allow&lt;/code&gt; to &lt;code&gt;deny&lt;/code&gt;, which excludes providers that may store data. Turning off training in the account settings only avoids providers that train on data, and does not exclude providers that keep it. Dragos also recommends picking the upstream providers yourself, checking that your privacy settings really change where requests go, and staying away from reseller marketplaces.&lt;/p&gt;
-&lt;p&gt;Extending Dragos&#39;s advice about first-tier providers, people who do not write code can give sensitive material directly to the company that actually provides the service, rather than going through a reseller or an aggregator. Dragos&#39;s write-up calls this the smallest exposure available, though data can still leak through data-sharing agreements or a breach at the provider. Dragos&#39;s own tests also recorded large US providers coming back to fetch URLs after a request.&lt;/p&gt;
-&lt;p&gt;Separately, keeping passwords, API keys and private URLs out of prompts sent to the cloud limits the damage if those prompts leak. Developers can follow Dragos&#39;s advice and seed canary credentials in what they send, treating any use of one as an incident. Atlas Cloud, which resells MiniMax models, advises anyone who used MiniMax M3, M2.7 or M3.1 Flash on its platform to treat any secret sent to those models as exposed. Atlas Cloud asks them to check their prompts and outputs for keys, passwords and private URLs, and to revoke whatever leaked.&lt;/p&gt;
-&lt;p&gt;The Taiwanese and Hong Kong governments have each issued guidance on what staff may put into outside AI services. In Taiwan, the Executive Yuan&#39;s reference guidelines on generative AI, issued in October 2023, bar staff at the Executive Yuan and its agencies from giving generative AI confidential or personal information, or information not yet cleared for release, while closed models deployed on premises may be used according to classification level once the environment has been confirmed secure. Hong Kong&#39;s Digital Policy Office, in its July 2026 guide for government bureaux and departments, tells staff not to input classified or personal data into external or public AI platforms.&lt;/p&gt;
-&lt;p&gt;In mainland China, Article 11 of the Interim Measures for the Management of Generative Artificial Intelligence Services, in force since August 2023, sets obligations for the providers of such services. They may not unlawfully retain input and usage records that can identify a user, and may not unlawfully provide users&#39; input and usage records to others. The measures apply only to services offered to the public within mainland China.&lt;/p&gt;
-&lt;p&gt;Prompts stay off other people&#39;s servers only when the model runs on your own computer, and the open-source Ollama and llama.cpp, both under the MIT licence and still being updated as of late November, can run open models locally. Ollama also offers a cloud mode, and choosing the cloud means processing no longer happens on your machine. Among the complete machines Dragos lists for self-hosting, the cheapest is NVIDIA&#39;s DGX Spark at US$6,950, and the write-up adds that for most teams self-hosting only makes sense for the most sensitive work.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (11)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/&#34;&gt;Data Processing Incidents on Inference Providers&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OpenRouter&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-22&#34;&gt;22 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens&#34;&gt;Three breaches, endless leaks: Your AI supply chain needs canaries&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Dragos&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-19&#34;&gt;19 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.minimax.io/blog/update-on-url-access-in-forwarded-api-requests-20261124&#34;&gt;Update on URL Access in Forwarded API Requests&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;MiniMax&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;24 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.atlascloud.ai/blog/ai-updates/security-and-privacy-commitment&#34;&gt;Security notice: MiniMax&amp;#39;s official API and how we protect your data&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Atlas Cloud&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;24 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://openrouter.ai/docs/guides/privacy/logging&#34;&gt;Provider Logging&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OpenRouter&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://openrouter.ai/docs/guides/routing/provider-selection&#34;&gt;Provider Routing&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OpenRouter&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/ollama/ollama&#34;&gt;ollama/ollama&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/ggml-org/llama.cpp&#34;&gt;ggml-org/llama.cpp&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.sme.gov.tw/article-tw-2391-11626&#34;&gt;【資安宣導】行政院於112年10月3日函頒「行政院及所屬機關（構）使用生成式 AI 參考指引」，敬請參考&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Small and Medium Enterprise and Startup Administration, Ministry of Economic Affairs&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-01-31&#34;&gt;31 January 2024&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.smartlab.gov.hk/files/AI%20Adoption%20Guide-EN.pdf&#34;&gt;Artificial Intelligence Adoption Guide for Government Bureaux and Departments&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Digital Policy Office&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cac.gov.cn/2023-07/13/c_1690898327029107.htm&#34;&gt;生成式人工智能服务管理暂行办法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cyberspace Administration of China&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-07-13&#34;&gt;13 July 2023&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
