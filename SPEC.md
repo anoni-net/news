@@ -639,11 +639,15 @@ clearnet 用路徑，跟文件站的 `anoni.net/docs` 同一個模式，官網�
 
 新文章上線時，自動在 Bluesky 的 `@news.anoni.net` 發一則貼文。帳號名稱用子網域，以 DNS 的 `_atproto.news.anoni.net` TXT 紀錄驗證，跟 onion 的 `news.<onion 位址>` 對應。社群的主帳號 `@anoni.net` 不自動發文，維護者挑幾篇轉貼並加上社群的觀點。
 
+社群首頁（`anoni.net`）的新文章、社群動態與活動提醒也由這個帳號發，維護者不必另外處理。2026-12-14 加上，在那之前首頁的內容只靠主帳號手動發文，多數沒有發。
+
 ### 範圍與時機
 
 - zh-TW 與 en 各發一則。zh-CN 不發，GreatFire 的檢測顯示 `bsky.app` 在中國大陸全數被封鎖
-- 只處理已經發布、發布時間在 24 小時內的文章。剛開始自動發文時，過去的文章不會一次補發
+- 導讀只處理已經發布、發布時間在 24 小時內的文章。剛開始自動發文時，過去的文章不會一次補發
 - deploy workflow 推完 `build` 分支之後才發文。m6 每 5 分鐘拉一次，Cloudflare 也會快取 5 分鐘，所以發文前先確認 clearnet 的文章網址回應 200，最多等 15 分鐘。還沒上線就跳過，下一輪重建時再試，讀者點進去不會遇到 404
+- 社群首頁的 `/articles/` 與 `/updates/`：從 `anoni.net/sitemap.xml` 找出最近改過的頁，頁面的 `datePublished` 在 3 天內才發。首頁只寫日期、不寫時間，合併可能晚一兩天，範圍比導讀寬。讀不到首頁時只略過這一部分，導讀照常發
+- 活動頁沒有發布日期，寫在 `bluesky_extra.toml`，一筆是一個網址與最早的發文時間。過了時間之後第一次重建時發出，超過 24 小時就不發。GitHub 的 schedule 4 到 8 小時才執行一次，時間至少排在活動前一天
 - 更正不另外發文
 
 ### 不重複發文
@@ -652,11 +656,12 @@ clearnet 用路徑，跟文件站的 `anoni.net/docs` 同一個模式，官網�
 
 ### 貼文的內容
 
-- 文字：標題，空一行接 `description`。超過 300 個字元（Bluesky 的上限）時只放標題
+- 文字：標題，空一行接 `description`，英文再空一行接 hashtag，合計不超過 300 個字元（Bluesky 的上限）。`description` 放不下時改用 `<meta name="description">` 的摘要，再放不下就取放得下的完整句子。2026-12-14 以前放不下時只放標題，177 則英文貼文有 164 則因此沒有任何說明
+- 社群首頁的頁面，標題、摘要與預覽圖取自 `og:title`、`og:description` 與 `og:image`
 - 連結卡片（`app.bsky.embed.external`）：標題、`description`、預覽圖與文章網址。預覽圖跟 `og:image` 相同，由貼文自己上傳，不依賴 Bluesky 去抓頁面
 - 網址加上 `utm_source=bluesky&utm_medium=social`。流量統計保留這兩個參數，看得出有多少讀者從 Bluesky 進來（見「流量統計」）
 - `langs`：zh-TW 寫 `zh`，en 寫 `en`，跟主帳號的寫法一致，讀者用語言篩選時才看得到
-- 不加 hashtag
+- 英文貼文加 1 到 2 個 hashtag，清單在 `site.toml` 的 `[bluesky.hashtags]`（依分類）與 `[bluesky.topics]`（標題裡的產品名稱）。原本不加，2026-12-14 盤點時 332 則貼文有 284 則沒有任何互動，追蹤者 17 人。Bluesky 的主題動態牆（例如 `#privacy`、`#cybersecurity`）依標籤收文，沒有標籤，追蹤者以外的人幾乎看不到。中文貼文不加，當時查不到依中文標籤收文的隱私動態牆
 - front matter 有 `follows` 時，引用轉貼同語系前一篇的貼文，連結卡片照樣帶上（`app.bsky.embed.recordWithMedia`），Bluesky 上也看得出前情與後續。找不到前一篇的貼文時，例如前一篇發布時還沒有自動發文，改發一般貼文
 
 ### 帳號與失敗處理

@@ -70,10 +70,75 @@ def test_items_are_ordered_oldest_first(posts):
         ("zkp-age-verification", "zh"), ("zkp-age-verification", "en")]
 
 
-def test_long_text_falls_back_to_the_title():
-    assert bluesky_post.post_text("標題", "短的描述。") == "標題\n\n短的描述。"
-    long = "字" * 400
-    assert bluesky_post.post_text("標題", long) == "標題"
+def test_long_text_uses_a_shorter_summary():
+    """整段放不下時依序用較短的摘要、放得下的完整句子，都沒有才只放標題。"""
+    text = bluesky_post.post_text
+    assert text("標題", ["短的描述。"]) == "標題\n\n短的描述。"
+    long = "First sentence. " + "Another long sentence here. " * 20
+    assert text("Title", [long, "Short summary."], ["privacy"]) == "Title\n\nShort summary.\n\n#privacy"
+    cut = text("Title", [long], ["privacy"])
+    assert cut.startswith("Title\n\nFirst sentence.") and cut.endswith("sentence here.\n\n#privacy")
+    assert len(cut) <= bluesky_post.MAX_TEXT
+    assert text("標題", ["字" * 400]) == "標題"
+    assert len(text("字" * 400, ["描述。"], ["privacy"])) == bluesky_post.MAX_TEXT
+
+
+CONFIG = {"hashtags": {"default": ["privacy"], "encryption": ["encryption", "privacy"]},
+          "topics": {"Signal": "Signal", "Tor": "Tor"}}
+
+
+def test_hashtags_are_english_only_and_capped():
+    pick = bluesky_post.pick_hashtags
+    assert pick(CONFIG, "en", "Signal adds a feature", "encryption") == ["Signal", "encryption"]
+    assert pick(CONFIG, "en", "Directors and signals", "mobile") == ["privacy"]
+    assert pick(CONFIG, "zh", "Signal 的新功能", "encryption") == []
+    assert pick({}, "en", "Anything", "encryption") == []
+
+
+def test_hashtag_facets_use_utf8_byte_offsets():
+    text = "標題 #privacy\n\n說明。\n\n#privacy #Tor"
+    facets = bluesky_post.hashtag_facets(text, ["privacy", "Tor"])
+    raw = text.encode()
+    assert [raw[f["index"]["byteStart"]:f["index"]["byteEnd"]].decode() for f in facets] == ["#privacy", "#Tor"]
+    assert facets[0]["index"]["byteStart"] == raw.rfind(b"#privacy")
+
+
+def test_community_pages():
+    sitemap = '''<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+      <url><loc>https://anoni.net/articles/new/</loc><lastmod>2026-12-13</lastmod></url>
+      <url><loc>https://anoni.net/en/updates/2026/12/new/</loc><lastmod>2026-12-14</lastmod></url>
+      <url><loc>https://anoni.net/zh-cn/articles/new/</loc><lastmod>2026-12-13</lastmod></url>
+      <url><loc>https://anoni.net/articles/old/</loc><lastmod>2026-11-01</lastmod></url>
+      <url><loc>https://anoni.net/articles/</loc><lastmod>2026-12-14</lastmod></url>
+      <url><loc>https://anoni.net/join/new/</loc><lastmod>2026-12-14</lastmod></url></urlset>'''
+    now = at("2026-12-14T12:00:00+08:00")
+    assert bluesky_post.community_candidates(sitemap, now) == [
+        "https://anoni.net/articles/new/", "https://anoni.net/en/updates/2026/12/new/"]
+    # 舊文章改過也會出現在 sitemap，發布日期決定要不要發
+    assert bluesky_post.is_new_page("2026-12-12", now)
+    assert not bluesky_post.is_new_page("2026-05-01", now)
+    assert not bluesky_post.is_new_page("2026-12-15", now)
+    assert not bluesky_post.is_new_page(None, now)
+
+
+def test_page_item_reads_open_graph():
+    page = bluesky_post.PageMeta('''<meta property="og:title" content="The &#34;AI&#34; and Tor">
+      <meta property="og:description" content="Summary."><meta property="og:image" content="https://x.test/a.png">
+      <script type="application/ld+json">{"@graph": [{"@type": "WebSite"}, {"@type": "Article", "datePublished": "2026-12-08"}]}</script>''')
+    assert page.published == "2026-12-08"
+    item = bluesky_post.page_item("https://anoni.net/en/articles/a/", page, CONFIG)
+    assert (item.tag, item.text, item.thumb) == ("en", 'The "AI" and Tor\n\nSummary.\n\n#Tor #privacy', "https://x.test/a.png")
+    assert bluesky_post.page_item("https://anoni.net/articles/a/", page, CONFIG).tag == "zh"
+
+
+def test_extra_posts_wait_for_their_time(tmp_path):
+    path = tmp_path / "extra.toml"
+    path.write_text('[[post]]\nurl = "https://anoni.net/events/a/"\nat = 2026-12-15T08:00:00+08:00\n')
+    load = bluesky_post.load_extra
+    assert load(path, at("2026-12-15T07:59:00+08:00")) == []
+    assert load(path, at("2026-12-15T16:00:00+08:00")) == ["https://anoni.net/events/a/"]
+    assert load(path, at("2026-12-16T08:01:00+08:00")) == []
+    assert load(tmp_path / "missing.toml", at("2026-12-15T16:00:00+08:00")) == []
 
 
 def test_posted_links_reads_both_embed_types():

@@ -13,6 +13,27 @@ homepage = "https://anoni.net/"
 [bluesky]
 handle = "news.anoni.net"
 
+# 英文貼文的 hashtag，依分類。只用 Bluesky 上有人訂閱的動態牆在收的標籤，或讀者會搜尋的字。
+# 沒列到的分類與社群首頁的頁面用 default
+[bluesky.hashtags]
+default = ["privacy"]
+encryption = ["encryption", "privacy"]
+tracking = ["privacy", "dataprotection"]
+surveillance = ["surveillance", "privacy"]
+censorship = ["internetfreedom", "privacy"]
+security = ["cybersecurity", "infosec"]
+civil-society = ["digitalrights"]
+press = ["pressfreedom"]
+
+# 標題裡有這個字（大小寫相同、完整的字）就加對應的標籤，排在分類的標籤前面
+[bluesky.topics]
+GrapheneOS = "GrapheneOS"
+Signal = "Signal"
+Tor = "Tor"
+Tails = "Tails"
+CryptPad = "CryptPad"
+OONI = "OONI"
+
 [targets.clearnet]
 out = "public/clearnet"
 # 完整網址的前綴，用在 canonical、RSS、sitemap、Open Graph 與 JSON-LD
