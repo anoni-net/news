@@ -13,7 +13,7 @@
 | 週規劃的候選池 | 維護者工作區的存取權 | 來源清單、粗篩規則與每天累積候選的排程都在維護者的工作區，不在本 repo |
 | 上傳網站圖示、預覽卡片與圖片 | 圖片主機的寫入權限 | 見 `AGENTS.md` 的 `news-publish-assets` 與搬圖 |
 | 伺服器、nginx 與 Cloudflare | 主機的登入權限 | 屬於正式主機的寫入，著手前先跟其他維護者確認 |
-| Bluesky 主帳號 `@anoni.net` 的轉貼 | 主帳號 | `@news.anoni.net` 由 deploy workflow 自動發文，見 `SPEC.md`「Bluesky」 |
+| Bluesky 主帳號 `@anoni.net` 的轉貼 | 主帳號 | `@news.anoni.net` 由 deploy workflow 自動發文，包含社群首頁的新文章，活動提醒寫進 `bluesky_extra.toml`，見 `SPEC.md`「Bluesky」 |
 | 流量觀察 | Umami 與 Search Console | 見下方「流量觀察」 |
 
 ## 每天與每週的節奏
