@@ -6,7 +6,96 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Taiwan&#39;s planned phase-out of SMS OTPs for online banking transfers to non-designated accounts</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/taiwan-sms-otp-phaseout/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/taiwan-sms-otp-phaseout</guid>
+<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>In a press release on 7 December, Taiwan&#39;s Financial Supervisory Commission said it expects SMS one-time passwords for transfers to non-designated accounts in online and mobile banking to be phased out by the end of the first quarter of 2027. As of 12 December, the verification methods that will replace them were still under study. The methods mentioned so far, biometrics and a bound phone, both complete verification on the phone itself.</description>
+<content:encoded>&lt;p&gt;Based on 9 sources, including 金融監督管理委員會, iThome, 中央社&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;The one-time code a bank sends by text for an online transfer is stored in the phone&#39;s message inbox, where an app on an Android phone that has been given the SMS permission may be able to read it. In a press release on 7 December, Taiwan&#39;s Financial Supervisory Commission (FSC) said it expects SMS OTPs (one-time passwords) for &#34;non-designated transfers&#34; in online and mobile banking to be phased out gradually by the end of the first quarter of 2027, without saying whether that is when the phase-out starts or when it is complete. A non-designated transfer is one to an account the customer has not registered with the bank in advance, and it is the only item the press release lists for the phase-out; a summary by the broadcaster TVBS also notes that SMS OTPs for online credit card payments are not included. Readers who bank outside Taiwan are not affected.&lt;/p&gt;
+&lt;p&gt;The press release opens with abnormal or unauthorised transfers from the accounts of online banking customers at domestic banks, and lists the SMS OTP phase-out among the supporting measures in response. According to an announcement from the Criminal Investigation Bureau (CIB), by 21 November it had received more than 100 reports of such transfers, with losses of over NT$17.42 million. The CIB found a fake short-drama app on the phones of some victims, and its assessment is that the criminals used an Android trojan installed through it, which can read and delete text messages and operate the phone remotely.&lt;/p&gt;
+&lt;p&gt;What will replace the text messages is still under study. In the press release, the FSC only says it is studying how to strengthen verification for transfers, with face and fingerprint recognition as its examples. According to TVBS&#39;s account of an FSC press conference, a deputy director-general of the FSC&#39;s Banking Bureau said any design that meets the current security control rules can be used, for example a bound phone combined with a transfer password. TVBS&#39;s summary also says that a phone without biometric features does not necessarily have to be replaced.&lt;/p&gt;
+&lt;p&gt;The Bankers Association is studying two further options, and neither had been settled as of 12 December. One pairs the OTP with shaking the phone, and TVBS&#39;s report notes that this does not mean every bank will adopt it. As TVBS relays the deputy director-general&#39;s explanation, only the person who receives the text knows to shake the phone, so when criminals are operating it remotely, the user gets no prompt and does not shake it. The other option is to have banking apps detect abnormal programs or trojans on the phone.&lt;/p&gt;
+&lt;p&gt;Whether OTPs are dropped entirely or retired step by step depends on a report the Bankers Association expects to submit in February 2027. According to the Central News Agency, the director-general of the Banking Bureau said the association had discussed two considerations: OTPs are more convenient for some low-risk services, and not everyone&#39;s phone may support face or fingerprint recognition.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;In SP 800-63B-4, the digital identity guidelines of the US National Institute of Standards and Technology (NIST), codes sent by text or voice call over the telephone network were the only &#34;restricted&#34; authenticator at the time the guidelines were published. An organisation that uses this method has to assess and accept its risks, offer at least one alternative that is not restricted while informing users of the risks, and plan in advance how to migrate if the method can no longer be used.&lt;/p&gt;
+&lt;p&gt;The biometrics named in the press release and the bound phone mentioned by the deputy director-general both complete verification on the reader&#39;s own phone, just as SMS OTPs do. The trojan described in &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/android-drama-trojan/&#34; target=&#34;_blank&#34;&gt;our 3 December article&lt;/a&gt; also operated the victims&#39; own phones. Judging by the two designs the Bankers Association is studying, whether a new method can stop remote control depends on whether the one finally adopted requires the account holder to be physically operating the phone. The other condition is whether a banking app can detect that the phone is being controlled remotely.&lt;/p&gt;
+&lt;p&gt;SMS OTPs remain in use until they are phased out, and the CIB&#39;s advice against this kind of trojan focuses on where apps are installed from and on the Accessibility permission. The CIB says not to install apps from websites, links or groups outside the official app stores, and not to follow someone else&#39;s instructions to turn on the Accessibility permission for an app of unknown origin. The CIB also recommends checking Accessibility in the phone&#39;s settings (some manufacturers use a different name for this menu) to see whether any app you do not recognise has been turned on there.&lt;/p&gt;
+&lt;p&gt;In an annex issued in April 2025, the Hong Kong Monetary Authority (HKMA) expected banks, by the fourth quarter of 2025, to let customers who have a mobile banking app confirm internet banking logins and high-risk transactions through a bound device by default instead of SMS OTPs. SMS OTPs can still be used where customers have a legitimate need, for example because they have no mobile banking app, or where they explicitly choose them. In every case where SMS OTPs are still allowed, banks are expected to apply risk-management measures to high-risk transactions, including a &#34;cooling-off&#34; period so that customers have time to review and report unauthorised activity. The FSC&#39;s press release does not mention any exception or alternative for customers in Taiwan who do not use a mobile banking app.&lt;/p&gt;
+&lt;p&gt;Elsewhere in Asia, earlier moves away from SMS codes covered logins in Singapore and transfers and payments in Malaysia. In July 2024, the Monetary Authority of Singapore (MAS) and the Association of Banks in Singapore announced that major retail banks would progressively phase out OTPs for account login by customers using digital tokens within three months. In Malaysia, the governor of Bank Negara Malaysia announced in September 2022 that financial institutions must migrate from SMS OTPs to more secure authentication for online activities or transactions relating to account opening, fund transfers and payments, and changes to personal information and account settings, and said that the major banks had already begun migrating at that time.&lt;/p&gt;
+&lt;p&gt;The replacement methods are still under study, and readers do not need to change phones or settings in advance of the phase-out. In February 2027, watch for the Bankers Association&#39;s report and for the replacement verification methods announced by your own bank.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (9)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.fsc.gov.tw/ch/home.jsp?id=96&amp;amp;parentpath=0&amp;amp;mcustomize=news_view.jsp&amp;amp;dataserno=202612070004&amp;amp;dtable=News&#34;&gt;因應近期金融資安事件，金管會督促業者加速檢視防護並加快應變步調&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;金融監督管理委員會&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-07&#34;&gt;7 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/181094&#34;&gt;金管會督促金融業加快資安防護及應變步調，明年第1季底逐步汰除網銀非約定轉帳簡訊OTP&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-08&#34;&gt;8 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://cna.com.tw/news/afe/202611300069.aspx&#34;&gt;網銀盜轉案　金管會：檢討OTP驗證、公會明年首季提報告&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中央社&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://news.tvbs.com.tw/life/4062917&#34;&gt;網銀簡訊OTP明年退場！非約定轉帳替代方式、免換機條件與防盜整理&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;TVBS 新聞&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-09&#34;&gt;9 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.moi.gov.tw/News_Content.aspx?n=4&amp;amp;s=343530&#34;&gt;假追劇App藏木馬 遙控手機盜轉存款！刑事局拆解手法 籲民眾牢記「防盜三二一」&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;內政部警政署&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;26 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://pages.nist.gov/800-63-4/sp800-63b/authenticators/&#34;&gt;Authenticators&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;NIST&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-07-31&#34;&gt;31 July 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20250411-3-EN/20250411-3-EN.pdf&#34;&gt;New Anti-Digital Fraud Measures: “E-Banking Security ABC”&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Hong Kong Monetary Authority&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.mas.gov.sg/news/media-releases/2024/banks-in-singapore-to-strengthen-resilience-against-phishing-scams&#34;&gt;Banks in Singapore to Strengthen Resilience Against Phishing Scams&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Monetary Authority of Singapore&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-07-09&#34;&gt;9 July 2024&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.bnm.gov.my/-/financial-crime-exhibition-speech-en&#34;&gt;Governor&amp;#39;s Speech at the Launching of Financial Crime Exhibition&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Bank Negara Malaysia&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2022-09-26&#34;&gt;26 September 2022&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Gmail&#39;s third-party mailbox features ending in January 2027</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/gmail-pop-send-as/</link>
@@ -1898,90 +1987,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Stalwart&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Apple&#39;s conditions for other iOS browser engines in the EU and an open letter to the Commission</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/eu-dma-browser/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/eu-dma-browser</guid>
-<pubDate>Sat, 05 Dec 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Apple has set conditions, on security and privacy grounds, for allowing other browser engines on iOS in the EU. An open letter started by the advocacy group Open Web Advocacy and co-signed by Mozilla, the Tor Project and others went out on 23 November, asking the European Commission to begin formal enforcement under the Digital Markets Act. According to reports in late November, the Commission said it was in talks with Apple, without saying whether it would open formal proceedings. As of 1 December, Apple had not responded publicly, and the Commission&#39;s statement had brought no new rules.</description>
-<content:encoded>&lt;p&gt;Based on 9 sources, including Open Web Advocacy, iThinkDifferent, MacRumors&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;In an open letter launched on 23 November by the advocacy group Open Web Advocacy (OWA), browser makers and digital rights groups including Mozilla, Brave and the Tor Project ask the European Commission to begin formal enforcement proceedings over browsers on iOS. According to reports of its response, the Commission says it is in talks with Apple. The EU&#39;s Digital Markets Act (DMA) requires Apple to allow browser engines other than WebKit (the core component that parses and displays web pages) on iPhones and iPads in the EU, and Apple has set conditions for this on security and privacy grounds, as covered in &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/11/ios-browser-engines/&#34;&gt;our earlier article&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;The signatories write that more than two and a half years after the DMA took effect, not a single browser vendor has been able to move its existing EU users from WebKit to its own engine. According to Mozilla&#39;s post of 20 November, no developer had launched a non-WebKit browser on iOS by then. Mozilla writes that one of Apple&#39;s conditions keeps it from disclosing non-public details, and the example it gives is that people already using Firefox could not switch to Gecko (the browser engine Mozilla develops) by updating their current app, but would need to install a second Firefox. Users would then have to download a new app and move their bookmarks and passwords across.&lt;/p&gt;
-&lt;p&gt;On 27 November OWA relayed what the Commission had told Politico, that &#34;browser competition is one of the priorities of the Digital Markets Act&#34;, and that it is in talks with Apple. In the same post OWA asks the Commission to &#34;move beyond dialogue&#34; and begin formal enforcement proceedings, and the open letter states that the signatories are &#34;not asking for new legislation or additional obligations&#34;. According to iThinkDifferent&#39;s account of Politico&#39;s Fair Play newsletter, the Commission is asking the signatory groups how rival browsers can compete with Safari, and has not said whether it will open formal proceedings against Apple. As of 1 December, the Commission&#39;s statement had brought no new rules, and Apple had not responded publicly to the letter.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;Mozilla&#39;s post says many of Firefox&#39;s features are built into Gecko, which is why Mozilla cannot easily bring the full Firefox to the iPhone. Switching to another browser on iOS changes the interface and the settings, while web pages are still handled by WebKit. As our &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/11/ios-full-tor-browser/&#34;&gt;14 November article&lt;/a&gt; set out, Tor Browser is built on Gecko and has no iOS version. According to the same article, Onion Browser on the iPhone (an open-source browser that connects through the Tor onion routing network) is limited by WebKit, leaving little that can be adjusted against browser fingerprinting (identifying visitors from details of their device and browser).&lt;/p&gt;
-&lt;p&gt;Pointing to the two and a half years in which no vendor has moved its users to its own engine, the signatories argue that Apple&#39;s technical and legal barriers make the right to switch to their own engines impossible to exercise in practice. The reason given in Apple&#39;s developer documentation is that browser engines constantly handle untrusted and potentially malicious content and have visibility of sensitive user data, which makes them &#34;one of the most common attack vectors for bad actors&#34;. Apple therefore authorises only developers who meet its criteria, with requirements that include mitigating vulnerabilities that are being exploited in a timely manner. Code that processes web content must also use memory-safe programming languages (languages designed to prevent memory errors such as out-of-bounds reads and writes), or features in other languages that improve memory safety.&lt;/p&gt;
-&lt;p&gt;Readers have nothing to do for now, and people using Safari, Firefox or another browser on an iPhone do not need to change any settings. Anyone who needs the full protection of Tor Browser, or wants Firefox extensions, still has to use a computer or an Android device.&lt;/p&gt;
-&lt;p&gt;Under Apple&#39;s conditions, browsers using an alternative engine can only be distributed in the EU, and Japan has a separate set of conditions. Even if such browsers appear in the EU later, iPhone users outside the EU and Japan, in places such as Taiwan and Hong Kong, would still get WebKit browsers from the App Store.&lt;/p&gt;
-&lt;p&gt;Japan is the only place in Asia where Apple allows other engines, from iOS 26.2 onwards, under conditions that match the EU page item by item apart from a few differences such as covering iOS only. Japan&#39;s Mobile Software Competition Act (MSCA) bars designated providers from preventing developers from using other browser engines, with exemptions allowed for justifiable reasons such as security and privacy. According to Mozilla&#39;s post, almost a year after Apple published its Japan conditions, no developer had launched a non-WebKit iOS browser there either. As of 22 November, Apple&#39;s App Review Guidelines, which require WebKit, listed exceptions only for the EU and Japan, with no separate exception for mainland China, Taiwan or Hong Kong.&lt;/p&gt;
-&lt;p&gt;From here, the things to watch are whether the Commission moves from talks to formal proceedings, whether the first iOS browser using an engine other than WebKit appears in the EU, and whether existing users can switch to it with a simple update.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (9)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://open-web-advocacy.org/blog/commission-responds-declares-browser-competition-a-dma-priority/&#34;&gt;Commission Responds, Declares Browser Competition a Digital Markets Act Priority&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Open Web Advocacy&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-27&#34;&gt;27 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://action.open-web-advocacy.org/&#34;&gt;A more open web · Sign the Joint Letter&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Open Web Advocacy&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.ithinkdiff.com/eu-apple-iphone-browser-engine-rules-talks/&#34;&gt;Apple Faces EU Talks Over iPhone Browser Engine Rules&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThinkDifferent&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;24 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.macrumors.com/2026/11/23/coalition-of-eu-businesses-challenges-apple/&#34;&gt;Coalition of 55,000 EU Businesses Challenges Apple&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;MacRumors&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.apple.com/support/alternative-browser-engines/&#34;&gt;Using alternative browser engines in the European Union&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.mozilla.org/en/mozilla/internet-policy/apple-ios-browser-engine-rules/&#34;&gt;Why there are still no non-WebKit browsers on iOS&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Mozilla&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-20&#34;&gt;20 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.apple.com/support/alternative-browser-engines-jp/&#34;&gt;Using alternative browser engines in Japan&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.apple.com/app-store/review/guidelines/&#34;&gt;App Review Guidelines&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-16&#34;&gt;16 October 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.japaneselawtranslation.go.jp/en/outlines/view/154&#34;&gt;Outline of the Act on Promotion of Competition for Specified Smartphone Software (Mobile Software Competition Act (MSCA))&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Japan Fair Trade Commission&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
