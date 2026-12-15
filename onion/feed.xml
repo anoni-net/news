@@ -6,7 +6,115 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>SSH 金鑰的後量子轉換進度</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/pqc-user-keys/</link>
+<guid isPermaLink="false">anoni-news:2026/12/pqc-user-keys</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>NSA 要求加速後量子轉換之後，瀏覽器與 SSH 的連線加密已有不少軟體預設處理，使用者要留意的是 SSH 用來證明身分的簽章金鑰。現在能做的是盤點 SSH 與 PGP 金鑰，SSH 金鑰要登入的服務支援後量子簽章時就換成它，否則至少換成 P-384。OpenSSH 預設改用 P-384 的修改，到 12 月 12 日還沒有釋出。</description>
+<content:encoded>&lt;p&gt;整理 12 篇原文，來自 OpenSSH、Google、EFF 等 8 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;依 Cloudflare 等的引述，AI 實驗室私下揭露了會影響部分現行加密的發現，美國國家安全局（NSA）在 12 月初要求國家安全系統加速轉換到後量子密碼（設計來抵抗未來量子電腦的演算法）。這波轉換落到使用者身上的主要是 SSH 金鑰，例如用 SSH 金鑰登入伺服器、連到 GitHub 推送程式碼的人，用 PGP 金鑰簽署郵件的人也可以一起盤點。到 12 月 5 日，公開資料裡沒有任何在用的加密被實際破解的紀錄（見&lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/nsa-pqc-lattice/&#34;&gt;前一篇導讀&lt;/a&gt;）。Cloudflare 引述的 NSA 與另外兩個聯邦機關的聯合聲明，寫這些發現「do not present an immediate and widespread threat」（不構成立即而廣泛的威脅）。&lt;/p&gt;
+&lt;p&gt;連線的加密靠金鑰交換，有人今天錄下連線，日後破解了金鑰交換就能解開內容。瀏覽器與 OpenSSH 因此先把這一層換成混合演算法，只要後量子與古典兩種演算法其中一種沒被破解，連線就仍然安全。簽章用來證明身分，OpenSSH 的說明頁裡寫到它沒有先錄下、日後再解的風險。就量子電腦的威脅而言，簽章金鑰在能破解它的量子電腦出現前換掉即可。&lt;/p&gt;
+&lt;p&gt;簽章金鑰現在就被提起，是因為 256 位元的曲線另有疑慮。依美國電子前哨基金會（EFF）介紹 Certbot 的文章，政府與業界對網站憑證的聯合建議是換成後量子演算法，或至少用 P-384。SSH 與 PGP 金鑰常用的 Ed25519、P-256 都是 256 位元的曲線，照這個建議的標準也不在內。EFF 從 NSA 的建議推論，細節沒有公開的那項攻擊可能用一般電腦就做得到，對象是某些橢圓曲線或 RSA。&lt;/p&gt;
+&lt;p&gt;許多網站與瀏覽器之間的加密握手已經是後量子的，瀏覽網頁的人保持瀏覽器更新即可。手機上，GrapheneOS 12 月初的版本也讓 App 預設使用後量子的金鑰交換。Chrome 預定從 2027 年 3 月 15 日起，不再信任內建清單裡使用 P-256 金鑰的憑證機構（替網站簽發憑證的單位），網站要向換過金鑰的憑證機構取得新憑證。EFF 寫到憑證鏈需要更新時，憑證機構應該會聯絡網站管理者。&lt;/p&gt;
+&lt;p&gt;Certbot 的調整跟 Chrome 的變更無關，改的是網站自己憑證的金鑰，對應前面的聯合建議。EFF 在 12 月 4 日寫到 Certbot 正在把預設從 P-256 改成 P-384，手動指定過曲線或金鑰型別的設定不會跟著改。用 Certbot 的網站管理者不想等，現在就能加上 &lt;code&gt;--elliptic-curve secp384r1&lt;/code&gt; 參數申請 P-384 的憑證。&lt;/p&gt;
+&lt;p&gt;SSH 的後量子簽章已經在 OpenSSH 10 月的 10.6 版釋出，&lt;code&gt;ssh-mldsa44-ed25519&lt;/code&gt; 是結合後量子的 ML-DSA 與古典 Ed25519 的複合簽章，同一把金鑰裡兩種簽章一起使用。OpenSSH 開發者 12 月初在上游把 &lt;code&gt;ssh-keygen&lt;/code&gt; 預設產生的金鑰改成 P-384，也加入另一種結合 ML-DSA 與 P-384 的複合簽章，到 12 月 12 日都還沒釋出。已釋出的後量子簽章是否可用，要看登入的服務與系統附的 OpenSSH 版本。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;一位開發者 12 月 4 日在部落格整理了盤點的做法。&lt;code&gt;ssh-add -L&lt;/code&gt; 會列出 SSH agent（暫存已解鎖金鑰的程式）裡的金鑰，沒載入的不會列出，PGP 金鑰則用 &lt;code&gt;gpg -k&lt;/code&gt; 列出。型別名稱帶 &lt;code&gt;nistp256&lt;/code&gt; 或 &lt;code&gt;25519&lt;/code&gt; 的就是 256 位元的曲線，名稱另外帶 &lt;code&gt;mldsa&lt;/code&gt; 的是後量子的複合金鑰，不在此列。GnuPG 的 2.5 系列加入的後量子演算法 ML-KEM 只用在加密。&lt;/p&gt;
+&lt;p&gt;OpenSSH 從 9.0 版起就預設使用後量子的金鑰交換，10.1 版起連到不支援的伺服器會顯示警告。連線時加上 &lt;code&gt;-v&lt;/code&gt; 參數，輸出裡 &lt;code&gt;kex: algorithm&lt;/code&gt; 那一行的名稱含 &lt;code&gt;mlkem&lt;/code&gt; 或 &lt;code&gt;sntrup&lt;/code&gt;，就是後量子的金鑰交換。那位開發者 12 月 4 日的文章裡寫，GitHub 的連線已經支援這種金鑰交換。&lt;/p&gt;
+&lt;p&gt;那位開發者建議服務支援 &lt;code&gt;ssh-mldsa44-ed25519&lt;/code&gt; 時就用它，否則換成 P-384，與 EFF 引述的聯合建議的下限一致。到 12 月 4 日，GitHub 用來證明身分的 SSH 金鑰還不支援 ML-DSA。Ubuntu 26.04.1 附的 OpenSSH 也只到 10.2p1，還不能產生這種金鑰。&lt;/p&gt;
+&lt;p&gt;P-384 仍是古典演算法，服務端支援後量子簽章之後還要再換一次。到 12 月 4 日，Bitwarden 只支援 Ed25519 與 RSA 的 SSH 金鑰，那位開發者也寫到 RSA-4096 是可以接受的過渡做法。RSA-4096 不在 EFF 引述的聯合建議裡，RSA 也在 EFF 推論可能受影響的範圍，把金鑰存在 Bitwarden 的人要自行衡量。用 FIDO 硬體金鑰（&lt;code&gt;ecdsa-sk&lt;/code&gt;、&lt;code&gt;ed25519-sk&lt;/code&gt;）的人無法用 &lt;code&gt;-b&lt;/code&gt; 參數換成 P-384，產生之後要確認實際的型別。&lt;/p&gt;
+&lt;p&gt;換之前先確認硬體金鑰、密碼管理器與要登入的服務支援哪些型別，換好的金鑰才能登入，換完之後再到各個服務刪掉舊的公鑰。三個月內處理是那位開發者個人的建議，不是官方期限，他認為不必放下一切馬上換。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（12 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.openssh.org/pq.html&#34;&gt;OpenSSH: Post-Quantum Cryptography&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;OpenSSH&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.openssh.com/releasenotes.html&#34;&gt;OpenSSH: Release Notes&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;OpenSSH&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8&#34;&gt;upstream: switch default key type generated to ECDSA NISTP384; ok&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;OpenSSH&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94&#34;&gt;upstream: Add support for composite ML-DSA 87 / ECDSA p384&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;OpenSSH&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-05&#34;&gt;2026 年 12 月 5 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.google/security/keeping-https-connections-safe-in-chrome/&#34;&gt;Keeping HTTPS Connections Safe in Chrome&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you&#34;&gt;What This Week&amp;#39;s Cryptography News Means for You&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites&#34;&gt;How EFF and Certbot Are Working to Protect Websites&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-04&#34;&gt;2026 年 12 月 4 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://grapheneos.org/releases&#34;&gt;Releases&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GrapheneOS&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.cloudflare.com/project-quantum-leap/&#34;&gt;Project Quantum Leap: Cloudflare will be fully post-quantum in 2027&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Cloudflare&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://lists.gnupg.org/pipermail/gnupg-users/2026-May/068326.html&#34;&gt;[Announce] GnuPG 2.5.20 released&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GnuPG&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-05-13&#34;&gt;2026 年 5 月 13 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.rfc-editor.org/info/rfc9980&#34;&gt;RFC 9980: Post-Quantum Cryptography in OpenPGP&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;RFC Editor&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-30&#34;&gt;2026 年 6 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys&#34;&gt;How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;sethmlarson.dev&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-04&#34;&gt;2026 年 12 月 4 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>網銀非約定轉帳簡訊 OTP 的預計退場時程</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/taiwan-sms-otp-phaseout/</link>
@@ -1593,95 +1701,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://dep.mohw.gov.tw/DOPS/cp-1183-6499-105.html&#34;&gt;113保護專線介紹&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;衛生福利部保護服務司&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>每週短訊 2026 第 49 週</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/weekly-brief-2026-w49/</link>
-<guid isPermaLink="false">anoni-news:2026/12/weekly-brief-2026-w49</guid>
-<pubDate>Sat, 05 Dec 2026 00:10:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>11 月 11 日到 11 月 23 日的 5 則新聞，包括 Apache HTTP Server 2.4.71 修正的 HTTP/2 漏洞、GrapheneOS 的 RCS 訊息 App 概念驗證、Ladybird 瀏覽器的 alpha 版、Tor Browser 2026 年的使用者調查，以及 Stalwart 郵件伺服器的 Exchange 協定支援。</description>
-<content:encoded>&lt;p&gt;整理 8 篇原文，來自 The Apache HTTP Server Project、Cyber Security Agency of Singapore、GrapheneOS 等 7 個出處&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;第 49 週收 5 則，公告與文章的日期在 11 月 11 日到 11 月 23 日之間。&lt;/p&gt;
-&lt;h2 id=&#34;apache-http2-2-4-71&#34;&gt;Apache HTTP Server 2.4.71 修正的 HTTP/2 漏洞&lt;/h2&gt;
-&lt;p&gt;用 Apache HTTP Server 架站、而且啟用了 HTTP/2 模組 mod_http2 的人，需要更新到 11 月 11 日發布的 2.4.71。Apache 的安全公告把漏洞編號 &lt;code&gt;CVE-2026-119618&lt;/code&gt; 列為 critical 等級，影響範圍是 2.4.55 到 2.4.70。漏洞出在 mod_http2 的 &lt;code&gt;assign_headers()&lt;/code&gt; 函式，多個執行緒共用資源時沒有正確同步。公告寫到該缺陷會造成堆積記憶體損壞，可能讓攻擊者遠端執行程式碼。&lt;/p&gt;
-&lt;p&gt;新加坡網路安全局（CSA）11 月 17 日發布警告。警告的內文寫漏洞據報（reportedly）已遭積極利用，網路上也已經有公開的概念驗證攻擊程式，但沒有說明消息的來源與受害的範圍。CSA 建議立即更新。&lt;/p&gt;
-&lt;h2 id=&#34;grapheneos-rcs&#34;&gt;GrapheneOS 的 RCS 訊息 App 概念驗證&lt;/h2&gt;
-&lt;p&gt;GrapheneOS 是以 Android 開源程式碼為基礎、強化隱私與安全的手機作業系統。依專案 11 月 21 日在 Mastodon 的貼文，GrapheneOS 完成了一個 RCS（電信業者提供、用來取代簡訊與多媒體簡訊的訊息規格）訊息 App 的概念驗證。概念驗證的 App 已經支援端對端加密，採用的 MLS（Messaging Layer Security，多人通訊的加密協定）與 Google Messages、iOS 相容。GrapheneOS 打算用這次的經驗，把 RCS 整合進系統內建的 Messaging App。&lt;/p&gt;
-&lt;p&gt;依同一串的回覆，多數電信業者把 RCS 交給 Google 處理。因此初版仍依賴 sandboxed Google Play（GrapheneOS 讓 Google Play 服務像一般 App 一樣在沙盒裡執行的功能），只是收發 RCS 不必再使用 Google Messages。GrapheneOS 計畫之後在自行提供 RCS 的電信業者上，讓 App 不必經過 Google 的服務。依 Privacy Guides 同一天的報導，這套 RCS 實作需要作業系統的整合，只能在 GrapheneOS 上使用。&lt;/p&gt;
-&lt;h2 id=&#34;ladybird-alpha&#34;&gt;Ladybird 瀏覽器的 alpha 版&lt;/h2&gt;
-&lt;p&gt;Ladybird 是一個開源瀏覽器，引擎由專案從頭開發，沒有從既有的引擎分支出來。依專案 11 月 23 日的公告，Ladybird 進入 alpha 階段（功能還不完整的早期測試版），提供的下載版本只有 macOS 與 Linux。在此之前，想試用的人只能從原始碼自行編譯。alpha 版會定期推送自動更新。&lt;/p&gt;
-&lt;p&gt;依公告，部分網站在 alpha 版上無法正常運作，瀏覽器也偶爾會當機。公告也寫明新的瀏覽器會一再被攻破，這是過程的一部分，因此專案現階段不對安全性做任何保證。當機之後，使用者可以先讀過當機報告，再決定是否送出。&lt;/p&gt;
-&lt;h2 id=&#34;tor-browser-user-survey&#34;&gt;Tor Browser 2026 年的使用者調查&lt;/h2&gt;
-&lt;p&gt;Tor Project 11 月 23 日在部落格公布 Tor Browser 2026 年使用者調查的結果，超過 5 萬人填答，填答者回報的所在國家與地區至少有 251 個。填答者使用 Tor Browser 最常見的理由是避開網路服務供應商（ISP）的監控（53%），其次是不想讓線上活動被用來營利，約佔一半。超過五分之一的填答者表示，使用 Tor Browser 是因為自己的線上活動可能讓本人被入罪或遭受暴力。&lt;/p&gt;
-&lt;p&gt;調查結果裡，Android 使用者佔全部填答者的 44%，在新使用者當中佔 78%。不論平台、新舊使用者，也不論是否身在審查環境，最常遇到的問題都是網站無法正常使用（47%）與速度太慢（42%）。遇到網站問題的人當中，57% 曾被網站封鎖或被社群平台停權，51% 遇到太多 CAPTCHA（確認使用者是真人的驗證題）。&lt;/p&gt;
-&lt;p&gt;文章也寫明，自願填答的調查只反映選擇回答的人，不能代表所有使用 Tor 的人。Tor Project 把 Android 版 Tor Browser 視為最需要了解的地方之一，想知道哪些改變能幫助新使用者從認識 Tor 到放心、經常使用。&lt;/p&gt;
-&lt;h2 id=&#34;stalwart-exchange&#34;&gt;Stalwart 郵件伺服器的 Exchange 協定支援&lt;/h2&gt;
-&lt;p&gt;Stalwart 是可以自行架設的開源郵件伺服器。依 Stalwart 11 月 23 日的部落格文章，1.2.0 版實作了 Microsoft Exchange 用戶端使用的協定，Stalwart 形容自己因此成為 Exchange 的直接替代品（drop-in replacement）。組織可以繼續用 Windows 版的傳統 Outlook、iPhone 內建的郵件 App、Android 的 Gmail 這類用戶端，連上自己架設的 Stalwart。Exchange 支援放在開源的社群版裡。&lt;/p&gt;
-&lt;p&gt;依文章的說明，Exchange 協定預設關閉，官方建置的版本也要管理員自行開啟。不支援的項目包括公用資料夾、封存信箱、行動裝置管理、Outlook 2010 與更早版本使用的連線方式，以及 Windows 網域常用的 NTLM、Kerberos 登入。文章也寫到，新版 Outlook 不能連上 Stalwart，也不能連上包括 Exchange 在內的任何自架伺服器。&lt;/p&gt;
-&lt;p&gt;Stalwart 在文章裡把 Exchange 支援定位成組織從現況轉移到 Stalwart 的途徑。依同一篇文章，Exchange Online 的 Exchange Web Services（EWS，Exchange 用戶端使用的連線協定之一）從 2026 年 10 月開始關閉，2027 年 4 月會全部停用。Stalwart 另有帳號匯入工具 Vandelay，可以把資料從自架的 Exchange 或 Microsoft 365 匯入 Stalwart。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（8 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://httpd.apache.org/security/vulnerabilities_24.html&#34;&gt;Apache HTTP Server 2.4 vulnerabilities&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The Apache HTTP Server Project&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-11&#34;&gt;2026 年 11 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-164/&#34;&gt;Active Exploitation of Vulnerability in Apache HTTP Server&amp;#39;s mod_http2&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Cyber Security Agency of Singapore&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-17&#34;&gt;2026 年 11 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://grapheneos.social/@GrapheneOS/117655062915356333&#34;&gt;GrapheneOS: &amp;#34;We made a proof of concept RCS messaging app. It …&amp;#34; - GrapheneOS Mastodon&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GrapheneOS&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-21&#34;&gt;2026 年 11 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://grapheneos.social/@GrapheneOS/117655079083143127&#34;&gt;GrapheneOS: &amp;#34;Most carriers delegate RCS to Google and use prop…&amp;#34; - GrapheneOS Mastodon&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GrapheneOS&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-21&#34;&gt;2026 年 11 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.privacyguides.org/news/2026/11/21/grapheneos-made-a-proof-of-concept-rcs-messaging-app/&#34;&gt;GrapheneOS Made a Proof-of-Concept RCS Messaging App&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Privacy Guides&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-21&#34;&gt;2026 年 11 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ladybird.org/posts/alpha/&#34;&gt;Ladybird is now in alpha&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Ladybird&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;2026 年 11 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.torproject.org/the-future-of-private-browsing/&#34;&gt;The future of private browsing...according to Tor users!&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The Tor Project&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;2026 年 11 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://stalw.art/blog/microsoft-exchange-replacement/&#34;&gt;Stalwart is now a drop-in replacement for Microsoft Exchange&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Stalwart&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;2026 年 11 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SSH 密钥的后量子转换进度 | anoni.net 新闻导读</title>
+<meta name="description" content="NSA 要求加速后量子转换之后，浏览器与 SSH 的连接加密已有不少软件默认处理，用户要留意的是 SSH 用来证明身份的签名密钥。">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/pqc-user-keys/">
+<link rel="alternate" hreflang="zh-Hant" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/pqc-user-keys/">
+<link rel="alternate" hreflang="zh-Hans" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/pqc-user-keys/">
+<link rel="alternate" hreflang="en" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/pqc-user-keys/">
+<link rel="alternate" hreflang="x-default" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/pqc-user-keys/">
+<link rel="stylesheet" href="/css/news.css?v=00cad8f024">
+<link rel="icon" href="/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="anoni.net 新闻导读" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/feed.xml">
+<meta property="og:site_name" content="anoni.net 新闻导读">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="SSH 密钥的后量子转换进度">
+<meta property="og:description" content="NSA 要求加速后量子转换之后，浏览器与 SSH 的连接加密已有不少软件默认处理，用户要留意的是 SSH 用来证明身份的签名密钥。">
+<meta property="og:url" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/pqc-user-keys/">
+<meta property="og:image" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/og-zh-cn.png?v=74a0aa1c7b">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="anoni.net 新闻导读">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="anoni.net 新闻导读">
+<meta property="article:published_time" content="2026-12-16T00:00:00+08:00">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "SSH 密钥的后量子转换进度",
+  "description": "NSA 要求加速后量子转换之后，浏览器与 SSH 的连接加密已有不少软件默认处理，用户要留意的是 SSH 用来证明身份的签名密钥。现在能做的是盘点 SSH 与 PGP 密钥，SSH 密钥要登录的服务支持后量子签名时就换成它，否则至少换成 P-384。OpenSSH 默认改用 P-384 的修改，到 12 月 12 日还没有发布。",
+  "datePublished": "2026-12-16T00:00:00+08:00",
+  "url": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/pqc-user-keys/",
+  "mainEntityOfPage": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/pqc-user-keys/",
+  "image": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/og-zh-cn.png",
+  "inLanguage": "zh-Hans",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "anoni.net",
+      "url": "http://anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/logo-512.png",
+        "width": 512,
+        "height": 512
+      }
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "anoni.net",
+    "url": "http://anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/logo-512.png",
+      "width": 512,
+      "height": 512
+    }
+  },
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "OpenSSH: Post-Quantum Cryptography",
+      "url": "https://www.openssh.org/pq.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "OpenSSH: Release Notes",
+      "url": "https://www.openssh.com/releasenotes.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "upstream: switch default key type generated to ECDSA NISTP384; ok",
+      "url": "https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "upstream: Add support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Keeping HTTPS Connections Safe in Chrome",
+      "url": "https://blog.google/security/keeping-https-connections-safe-in-chrome/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "What This Week's Cryptography News Means for You",
+      "url": "https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "How EFF and Certbot Are Working to Protect Websites",
+      "url": "https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Releases",
+      "url": "https://grapheneos.org/releases"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "[Announce] GnuPG 2.5.20 released",
+      "url": "https://lists.gnupg.org/pipermail/gnupg-users/2026-May/068326.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "RFC 9980: Post-Quantum Cryptography in OpenPGP",
+      "url": "https://www.rfc-editor.org/info/rfc9980"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+      "url": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Is https://github.com blocked in mainland China?",
+      "url": "https://en.greatfire.org/https/github.com"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Is https://vault.bitwarden.com blocked in mainland China?",
+      "url": "https://en.greatfire.org/https/vault.bitwarden.com"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Server Regions",
+      "url": "https://bitwarden.com/help/server-geographies/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "为应对量子计算威胁，我国征集新一代商用密码算法",
+      "url": "https://www.ithome.com/0/829/621.htm"
+    }
+  ],
+  "articleSection": "加密与通信"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "新闻导读",
+      "item": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "加密与通信",
+      "item": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/category/encryption/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "SSH 密钥的后量子转换进度"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__home" href="/zh-cn/"><img class="site-header__logo" src="/logo-wordmark-white.svg?v=debd9394d0" alt="anoni.net" width="116" height="28"> <span class="site-header__product">新闻导读</span></a>
+  </div>
+</header>
+<main class="story-wrap">
+<article class="story" data-print-label="出自 anoni.net 新闻导读：" data-print-url="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/pqc-user-keys/">
+  <header class="story__head">
+    <p class="story__date"><a class="cat cat--encryption" href="/zh-cn/category/encryption/">加密与通信</a>
+ <span aria-hidden="true">·</span> <time datetime="2026-12-16T00:00:00+08:00">2026 年 12 月 16 日 星期三</time></p>
+    <h1 class="story__title">SSH 密钥的后量子转换进度</h1>
+    <p class="story__dek">NSA 要求加速后量子转换之后，浏览器与 SSH 的连接加密已有不少软件默认处理，用户要留意的是 SSH 用来证明身份的签名密钥。现在能做的是盘点 SSH 与 PGP 密钥，SSH 密钥要登录的服务支持后量子签名时就换成它，否则至少换成 P-384。OpenSSH 默认改用 P-384 的修改，到 12 月 12 日还没有发布。</p>
+    <p class="story__byline">
+      <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/assets/favicons/openssh.org-6c007872.png" width="16" height="16" alt="" decoding="async"><img src="/assets/favicons/blog.google-328dadd5.png" width="16" height="16" alt="" decoding="async"><img src="/assets/favicons/eff.org-4545a257.png" width="16" height="16" alt="" decoding="async"></span> <span>整理 16 篇原文，来自 OpenSSH、Google、EFF 等 11 个出处</span></a></span>
+      <span>导读：anoni.net 社区</span>
+    </p>
+<nav class="story__langs" role="navigation" aria-label="其他语言"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.87,15.07L10.33,12.56L10.36,12.53C12.1,10.59 13.34,8.36 14.07,6H17V4H10V2H8V4H1V6H12.17C11.5,7.92 10.44,9.75 9,11.35C8.07,10.32 7.3,9.19 6.69,8H4.69C5.42,9.63 6.42,11.17 7.67,12.56L2.58,17.58L4,19L9,14L12.11,17.11L12.87,15.07M18.5,10H16.5L12,22H14L15.12,19H19.87L21,22H23L18.5,10M15.88,17L17.5,12.67L19.12,17H15.88Z" /></svg> 其他语言：<a href="/2026/12/pqc-user-keys/" hreflang="zh-Hant" lang="zh-Hant">正體中文</a>、<a href="/en/2026/12/pqc-user-keys/" hreflang="en" lang="en">English</a></nav>
+  </header>
+  <div class="story__body content">
+<p>依 Cloudflare 等的引述，AI 实验室私下披露了会影响部分现行加密的发现，美国国家安全局（NSA）在 12 月初要求国家安全系统加速转换到后量子密码（设计来抵抗未来量子计算机的算法）。这波转换落到用户身上的主要是 SSH 密钥，例如用 SSH 密钥登录服务器、连到 GitHub 推送代码的人，用 PGP 密钥签署邮件的人也可以一起盘点。到 12 月 5 日，公开资料里没有任何在用的加密被实际破解的记录（见<a href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/nsa-pqc-lattice/">前一篇导读</a>）。Cloudflare 引述的 NSA 与另外两个联邦机关的联合声明，写这些发现“do not present an immediate and widespread threat”（不构成立即而广泛的威胁）。</p>
+<p>连接的加密靠密钥交换，有人今天录下连接，日后破解了密钥交换就能解开内容。浏览器与 OpenSSH 因此先把这一层换成混合算法，只要后量子与经典两种算法其中一种没被破解，连接就仍然安全。签名用来证明身份，OpenSSH 的说明页里写到它没有先录下、日后再解的风险。就量子计算机的威胁而言，签名密钥在能破解它的量子计算机出现前换掉即可。</p>
+<p>签名密钥现在就被提起，是因为 256 位的曲线另有疑虑。依美国电子前哨基金会（EFF）介绍 Certbot 的文章，政府与业界对网站证书的联合建议是换成后量子算法，或至少用 P-384。SSH 与 PGP 密钥常用的 Ed25519、P-256 都是 256 位的曲线，照这个建议的标准也不在内。EFF 从 NSA 的建议推论，细节没有公开的那项攻击可能用普通计算机就做得到，对象是某些椭圆曲线或 RSA。</p>
+<p>许多网站与浏览器之间的加密握手已经是后量子的，浏览网页的人保持浏览器更新即可。手机上，GrapheneOS 12 月初的版本也让 App 默认使用后量子的密钥交换。Chrome 预定从 2027 年 3 月 15 日起，不再信任内置列表里使用 P-256 密钥的证书颁发机构（替网站签发证书的单位），网站要向换过密钥的证书颁发机构获取新证书。EFF 写到证书链需要更新时，证书颁发机构应该会联系网站管理者。</p>
+<p>Certbot 的调整跟 Chrome 的变更无关，改的是网站自己证书的密钥，对应前面的联合建议。EFF 在 12 月 4 日写到 Certbot 正在把默认从 P-256 改成 P-384，手动指定过曲线或密钥类型的设置不会跟着改。用 Certbot 的网站管理者不想等，现在就能加上 <code>--elliptic-curve secp384r1</code> 参数申请 P-384 的证书。</p>
+<p>SSH 的后量子签名已经在 OpenSSH 10 月的 10.6 版发布，<code>ssh-mldsa44-ed25519</code> 是结合后量子的 ML-DSA 与经典 Ed25519 的复合签名，同一把密钥里两种签名一起使用。OpenSSH 开发者 12 月初在上游把 <code>ssh-keygen</code> 默认生成的密钥改成 P-384，也加入另一种结合 ML-DSA 与 P-384 的复合签名，到 12 月 12 日都还没发布。已发布的后量子签名是否可用，要看登录的服务与系统附的 OpenSSH 版本。</p>
+<h2 id="perspective">导读观点</h2>
+<p>一位开发者 12 月 4 日在博客整理了盘点的做法。<code>ssh-add -L</code> 会列出 SSH agent（暂存已解锁密钥的程序）里的密钥，没加载的不会列出，PGP 密钥则用 <code>gpg -k</code> 列出。类型名称带 <code>nistp256</code> 或 <code>25519</code> 的就是 256 位的曲线，名称另外带 <code>mldsa</code> 的是后量子的复合密钥，不在此列。GnuPG 的 2.5 系列加入的后量子算法 ML-KEM 只用在加密。</p>
+<p>OpenSSH 从 9.0 版起就默认使用后量子的密钥交换，10.1 版起连到不支持的服务器会显示警告。连接时加上 <code>-v</code> 参数，输出里 <code>kex: algorithm</code> 那一行的名称含 <code>mlkem</code> 或 <code>sntrup</code>，就是后量子的密钥交换。那位开发者 12 月 4 日的文章里写，GitHub 的连接已经支持这种密钥交换。</p>
+<p>那位开发者建议服务支持 <code>ssh-mldsa44-ed25519</code> 时就用它，否则换成 P-384，与 EFF 引述的联合建议的下限一致。到 12 月 4 日，GitHub 用来证明身份的 SSH 密钥还不支持 ML-DSA。Ubuntu 26.04.1 附的 OpenSSH 也只到 10.2p1，还不能生成这种密钥。</p>
+<p>P-384 仍是经典算法，服务端支持后量子签名之后还要再换一次。到 12 月 4 日，Bitwarden 只支持 Ed25519 与 RSA 的 SSH 密钥，那位开发者也写到 RSA-4096 是可以接受的过渡做法。RSA-4096 不在 EFF 引述的联合建议里，RSA 也在 EFF 推论可能受影响的范围，把密钥存在 Bitwarden 的人要自行衡量。用 FIDO 硬件密钥（<code>ecdsa-sk</code>、<code>ed25519-sk</code>）的人无法用 <code>-b</code> 参数换成 P-384，生成之后要确认实际的类型。</p>
+<p>在中国大陆连 GitHub 推送代码的人，可以参考长期量测防火长城的 GreatFire。到 10 月 11 日的最后一次测试，<code>github.com</code> 近 90 天 56 次有结论的测试里有 64% 受到干扰（量的是网址能否打开，不等于 SSH 连接的状况）。Bitwarden 官方云端只有美国与欧盟两个数据存放区域，<code>vault.bitwarden.com</code> 到 11 月 15 日最近 5 次有结论的测试都正常连接，同样不等于 App 能同步。中国大陆的商用密码标准研究院在 2025 年 2 月 5 日发布公告征集新一代商用密码算法。</p>
+<p>换之前先确认硬件密钥、密码管理器与要登录的服务支持哪些类型，换好的密钥才能登录，换完之后再到各个服务删掉旧的公钥。三个月内处理是那位开发者个人的建议，不是官方期限，他认为不必放下一切马上换。</p>
+  </div>
+<aside class="source-slip" id="sources" aria-labelledby="source-slip-heading">
+  <h2 class="source-slip__heading" id="source-slip-heading">原文（16 篇）</h2>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.openssh.org/pq.html"><img class="source-slip__icon" src="/assets/favicons/openssh.org-6c007872.png" width="16" height="16" alt="" loading="lazy" decoding="async">OpenSSH: Post-Quantum Cryptography</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>OpenSSH</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.openssh.com/releasenotes.html"><img class="source-slip__icon" src="/assets/favicons/openssh.com-6c007872.png" width="16" height="16" alt="" loading="lazy" decoding="async">OpenSSH: Release Notes</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>OpenSSH</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8"><img class="source-slip__icon" src="/assets/favicons/github.com-90043607.png" width="16" height="16" alt="" loading="lazy" decoding="async">upstream: switch default key type generated to ECDSA NISTP384; ok</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>OpenSSH</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-03">2026 年 12 月 3 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"><img class="source-slip__icon" src="/assets/favicons/github.com-90043607.png" width="16" height="16" alt="" loading="lazy" decoding="async">upstream: Add support for composite ML-DSA 87 / ECDSA p384</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>OpenSSH</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-05">2026 年 12 月 5 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://blog.google/security/keeping-https-connections-safe-in-chrome/"><img class="source-slip__icon" src="/assets/favicons/blog.google-328dadd5.png" width="16" height="16" alt="" loading="lazy" decoding="async">Keeping HTTPS Connections Safe in Chrome</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>Google</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-03">2026 年 12 月 3 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you"><img class="source-slip__icon" src="/assets/favicons/eff.org-4545a257.png" width="16" height="16" alt="" loading="lazy" decoding="async">What This Week&#39;s Cryptography News Means for You</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>EFF</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-03">2026 年 12 月 3 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites"><img class="source-slip__icon" src="/assets/favicons/eff.org-4545a257.png" width="16" height="16" alt="" loading="lazy" decoding="async">How EFF and Certbot Are Working to Protect Websites</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>EFF</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-04">2026 年 12 月 4 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://grapheneos.org/releases"><img class="source-slip__icon" src="/assets/favicons/grapheneos.org-5378d298.png" width="16" height="16" alt="" loading="lazy" decoding="async">Releases</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>GrapheneOS</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://blog.cloudflare.com/project-quantum-leap/"><img class="source-slip__icon" src="/assets/favicons/blog.cloudflare.com-71ae303d.png" width="16" height="16" alt="" loading="lazy" decoding="async">Project Quantum Leap: Cloudflare will be fully post-quantum in 2027</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>Cloudflare</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-03">2026 年 12 月 3 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://lists.gnupg.org/pipermail/gnupg-users/2026-May/068326.html"><img class="source-slip__icon" src="/assets/favicons/lists.gnupg.org-16b2abfe.png" width="16" height="16" alt="" loading="lazy" decoding="async">[Announce] GnuPG 2.5.20 released</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>GnuPG</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-05-13">2026 年 5 月 13 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.rfc-editor.org/info/rfc9980"><img class="source-slip__icon" src="/assets/favicons/rfc-editor.org-39c23b26.png" width="16" height="16" alt="" loading="lazy" decoding="async">RFC 9980: Post-Quantum Cryptography in OpenPGP</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>RFC Editor</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-06-30">2026 年 6 月 30 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys"><img class="source-slip__icon" src="/assets/favicons/sethmlarson.dev-87700794.png" width="16" height="16" alt="" loading="lazy" decoding="async">How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>sethmlarson.dev</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-04">2026 年 12 月 4 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://en.greatfire.org/https/github.com"><img class="source-slip__icon" src="/assets/favicons/en.greatfire.org-cbbba5a5.png" width="16" height="16" alt="" loading="lazy" decoding="async">Is https://github.com blocked in mainland China?</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>GreatFire</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-10-11">2026 年 10 月 11 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://en.greatfire.org/https/vault.bitwarden.com"><img class="source-slip__icon" src="/assets/favicons/en.greatfire.org-cbbba5a5.png" width="16" height="16" alt="" loading="lazy" decoding="async">Is https://vault.bitwarden.com blocked in mainland China?</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>GreatFire</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-11-15">2026 年 11 月 15 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://bitwarden.com/help/server-geographies/"><img class="source-slip__icon" src="/assets/favicons/bitwarden.com-51d609a8.png" width="16" height="16" alt="" loading="lazy" decoding="async">Server Regions</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>Bitwarden</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="zh-Hant"><a href="https://www.ithome.com/0/829/621.htm"><img class="source-slip__icon" src="/assets/favicons/ithome.com-fdc8873e.png" width="16" height="16" alt="" loading="lazy" decoding="async">为应对量子计算威胁，我国征集新一代商用密码算法</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>IT之家</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2025-02-09">2025 年 2 月 9 日</time></dd></div>
+    </dl>
+  </div>
+</aside>
+</article>
+<nav class="thread" role="navigation" aria-labelledby="thread-heading">
+  <h2 class="thread__heading" id="thread-heading">同一事件的导读</h2>
+  <ol class="thread__list">
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-12-07T00:00:00+08:00">2026 年 12 月 7 日</time>
+      <a class="thread__title" href="/zh-cn/2026/12/nsa-pqc-lattice/">AI 找到的格密码攻击与 NSA 加速后量子转换的要求</a>
+    </li>
+    <li class="thread__item thread__item--current">
+      <time class="thread__date" datetime="2026-12-16T00:00:00+08:00">2026 年 12 月 16 日</time>
+      <span><span class="thread__title">SSH 密钥的后量子转换进度</span> <span class="thread__here">本篇</span></span>
+    </li>
+  </ol>
+</nav>
+<nav class="related cat--encryption" role="navigation" aria-labelledby="related-heading">
+  <h2 class="thread__heading" id="related-heading">同分类的其他导读</h2>
+  <p class="brief__category"><a class="cat cat--encryption" href="/zh-cn/category/encryption/">加密与通信</a>
+</p>
+  <ol class="thread__list">
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-12-08T00:05:00+08:00">2026 年 12 月 8 日</time>
+      <a class="thread__title" href="/zh-cn/2026/12/ndaa-encryption/">美国国防授权法案协商中的 STOP CSAM Act 与端到端加密</a>
+    </li>
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-12-01T00:05:00+08:00">2026 年 12 月 1 日</time>
+      <a class="thread__title" href="/zh-cn/2026/12/eu-council-chat-control/">欧盟 Chat Control 协商里的加密与自愿扫描范围</a>
+    </li>
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-11-30T00:00:00+08:00">2026 年 11 月 30 日</time>
+      <a class="thread__title" href="/zh-cn/2026/11/signal-ai-agent-screenshots/">Signal 对操作系统 AI 助理的截图封锁与限制</a>
+    </li>
+  </ol>
+  <p class="related__all"><a href="/zh-cn/category/encryption/">「加密与通信」的全部 19 篇导读</a></p>
+</nav>
+<p class="subscribe">想收到新的导读：<a href="/zh-cn/subscribe/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.18,15.64A2.18,2.18 0 0,1 8.36,17.82C8.36,19 7.38,20 6.18,20C5,20 4,19 4,17.82A2.18,2.18 0 0,1 6.18,15.64M4,4.44A15.56,15.56 0 0,1 19.56,20H16.73A12.73,12.73 0 0,0 4,7.27V4.44M4,10.1A9.9,9.9 0 0,1 13.9,20H11.07A7.07,7.07 0 0,0 4,12.93V10.1Z" /></svg> <span>RSS</span></a>、<a href="http://form.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/s/cmc9ceju1000dlj017fiathzq"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 6C22 4.9 21.1 4 20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6M20 6L12 11L4 6H20M20 18H4V8L12 13L20 8V18Z" /></svg> <span>订阅电子报</span></a>、<a href="https://bsky.app/profile/news.anoni.net"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg> <span>在 Bluesky 关注</span></a></p>
+<nav class="pager pager--story" aria-label="文章导览">
+  <a class="pager__item pager__item--older" href="/zh-cn/2026/12/taiwan-sms-otp-phaseout/"><span class="pager__label">较旧的一篇 <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z" /></svg></span> <span class="pager__title">网银非约定转账短信 OTP 的预计退场时间表</span></a>
+  <a class="pager__all" href="/zh-cn/">所有文章</a>
+</nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="site-footer__links" aria-label="页脚">
+      <a href="/zh-cn/subscribe/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.18,15.64A2.18,2.18 0 0,1 8.36,17.82C8.36,19 7.38,20 6.18,20C5,20 4,19 4,17.82A2.18,2.18 0 0,1 6.18,15.64M4,4.44A15.56,15.56 0 0,1 19.56,20H16.73A12.73,12.73 0 0,0 4,7.27V4.44M4,10.1A9.9,9.9 0 0,1 13.9,20H11.07A7.07,7.07 0 0,0 4,12.93V10.1Z" /></svg> RSS</a>
+      <a href="http://form.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/s/cmc9ceju1000dlj017fiathzq"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 6C22 4.9 21.1 4 20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6M20 6L12 11L4 6H20M20 18H4V8L12 13L20 8V18Z" /></svg> 订阅电子报</a>
+      <a href="https://bsky.app/profile/news.anoni.net"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg> 在 Bluesky 关注</a>
+      <a href="/zh-cn/history/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.5,8H12V13L16.28,15.54L17,14.33L13.5,12.25V8M13,3A9,9 0 0,0 4,12H1L4.96,16.03L9,12H6A7,7 0 0,1 13,5A7,7 0 0,1 20,12A7,7 0 0,1 13,19C11.07,19 9.32,18.21 8.06,16.94L6.64,18.36C8.27,20 10.5,21 13,21A9,9 0 0,0 22,12A9,9 0 0,0 13,3" /></svg> 导读历史</a>
+      <a href="/zh-cn/contribute/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14.06,9L15,9.94L5.92,19H5V18.08L14.06,9M17.66,3C17.41,3 17.15,3.1 16.96,3.29L15.13,5.12L18.88,8.87L20.71,7.04C21.1,6.65 21.1,6 20.71,5.63L18.37,3.29C18.17,3.09 17.92,3 17.66,3M14.06,6.19L3,17.25V21H6.75L17.81,9.94L14.06,6.19Z" /></svg> 投稿专栏</a>
+      <a href="/zh-cn/about/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M11,9H13V7H11M12,20C7.59,20 4,16.41 4,12C4,7.59 7.59,4 12,4C16.41,4 20,7.59 20,12C20,16.41 16.41,20 12,20M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M11,17H13V11H11V17Z" /></svg> 关于新闻导读</a>
+      <a href="/zh-cn/reading/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M21,4H3A2,2 0 0,0 1,6V19A2,2 0 0,0 3,21H21A2,2 0 0,0 23,19V6A2,2 0 0,0 21,4M3,19V6H11V19H3M21,19H13V6H21V19M14,9.5H20V11H14V9.5M14,12H20V13.5H14V12M14,14.5H20V16H14V14.5Z" /></svg> 阅读说明</a>
+      <a href="https://github.com/anoni-net/news/issues/new"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13,10H11V6H13V10M13,12H11V14H13V12M22,4V16A2,2 0 0,1 20,18H6L2,22V4A2,2 0 0,1 4,2H20A2,2 0 0,1 22,4M20,4H4V17.2L5.2,16H20V4Z" /></svg> 报告错误</a>
+      <a href="http://anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 5.69L17 10.19V18H15V12H9V18H7V10.19L12 5.69M12 3L2 12H5V20H11V14H13V20H19V12H22" /></svg> anoni.net 首页</a>
+    </nav>
+<nav class="site-footer__langs" role="navigation" aria-label="页脚的其他语言"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.87,15.07L10.33,12.56L10.36,12.53C12.1,10.59 13.34,8.36 14.07,6H17V4H10V2H8V4H1V6H12.17C11.5,7.92 10.44,9.75 9,11.35C8.07,10.32 7.3,9.19 6.69,8H4.69C5.42,9.63 6.42,11.17 7.67,12.56L2.58,17.58L4,19L9,14L12.11,17.11L12.87,15.07M18.5,10H16.5L12,22H14L15.12,19H19.87L21,22H23L18.5,10M15.88,17L17.5,12.67L19.12,17H15.88Z" /></svg> 其他语言：<a href="/2026/12/pqc-user-keys/" hreflang="zh-Hant" lang="zh-Hant">正體中文</a>、<a href="/en/2026/12/pqc-user-keys/" hreflang="en" lang="en">English</a></nav>
+    <p>文章以 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC-BY 4.0</a> 授权，引用的原文著作权属于原作者。</p>
+  </div>
+</footer>
+</body>
+</html>

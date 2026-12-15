@@ -6,7 +6,137 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Tue, 15 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>The post-quantum transition for SSH keys</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/pqc-user-keys/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/pqc-user-keys</guid>
+<pubDate>Wed, 16 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>Since the NSA called for a faster move to post-quantum cryptography, much of the software behind browser and SSH connections already handles connection encryption by default, and what users need to watch is the signing keys SSH uses to prove identity. What can be done now is to take stock of SSH and PGP keys, and to switch an SSH key to a post-quantum signature where the services it logs in to support one, or at least to P-384 where they do not. As of 12 December, the OpenSSH change that makes P-384 the default had not been released.</description>
+<content:encoded>&lt;p&gt;Based on 15 sources, including OpenSSH, Google, EFF&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;AI labs have privately disclosed findings that affect some of the encryption in use today, according to accounts quoted by Cloudflare and others. In early December the US National Security Agency (NSA) asked for national security systems to speed up their move to post-quantum cryptography (algorithms designed to resist future quantum computers). For users, this transition mostly comes down to SSH keys, such as those used to log in to servers or to push code to GitHub, and people who sign email with a PGP key can take stock of theirs at the same time. As of 5 December, there was no public record of any encryption in use actually being broken (see our &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/nsa-pqc-lattice/&#34;&gt;previous article&lt;/a&gt;), and the joint statement from the NSA and two other federal agencies, as quoted by Cloudflare, says the findings &#34;do not present an immediate and widespread threat.&#34;&lt;/p&gt;
+&lt;p&gt;Connection encryption rests on key exchange, and someone who records a connection today could decrypt its contents if they later break that key exchange. Browsers and OpenSSH have therefore switched this layer to hybrid algorithms first, so a connection stays secure as long as either the post-quantum or the classical algorithm remains unbroken. Signatures prove identity, and OpenSSH&#39;s explanatory page notes that they carry no risk of being recorded now and decrypted later. As far as the quantum threat goes, a signing key only has to be replaced before a quantum computer able to break it exists.&lt;/p&gt;
+&lt;p&gt;Signing keys are coming up now because there are separate doubts about 256-bit curves. In the article by the Electronic Frontier Foundation (EFF) introducing Certbot&#39;s changes, the joint recommendation from governments and industry for website certificates is to move to post-quantum algorithms, or at least to P-384. Ed25519 and P-256, both common in SSH and PGP keys, are 256-bit curves and fall short of that recommendation too. From the NSA&#39;s advice, the EFF infers that the attack, whose details have not been made public, may be possible on ordinary computers and may target certain elliptic curves or RSA.&lt;/p&gt;
+&lt;p&gt;The encryption handshake between many websites and browsers is already post-quantum, so people browsing the web only need to keep their browser up to date. On phones, GrapheneOS releases from early December also have apps use post-quantum key exchange by default. From 15 March 2027, Chrome plans to stop trusting certificate authorities (the organisations that issue websites&#39; certificates) in its built-in list that use P-256 keys, so websites will need new certificates from authorities that have replaced their keys. The EFF wrote that certificate authorities are expected to contact site administrators when a certificate chain needs updating.&lt;/p&gt;
+&lt;p&gt;Certbot&#39;s change is unrelated to Chrome&#39;s and concerns the key of the website&#39;s own certificate, in line with the joint recommendation above. The EFF wrote on 4 December that Certbot is switching its default from P-256 to P-384, and that configurations which explicitly set a curve or key type will not change with it. Website administrators using Certbot who do not want to wait can request a P-384 certificate now by adding the &lt;code&gt;--elliptic-curve secp384r1&lt;/code&gt; option.&lt;/p&gt;
+&lt;p&gt;A post-quantum signature for SSH shipped in OpenSSH 10.6 in October. &lt;code&gt;ssh-mldsa44-ed25519&lt;/code&gt; is a composite signature combining post-quantum ML-DSA with classical Ed25519, with both signatures used together in one key. In early December, OpenSSH developers changed &lt;code&gt;ssh-keygen&lt;/code&gt; upstream to generate P-384 keys by default and added another composite signature combining ML-DSA with P-384, and neither had been released as of 12 December. Whether the released signature can be used depends on the services you log in to and the OpenSSH version shipped with your system.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;A developer set out how to take stock of keys in a blog post on 4 December. &lt;code&gt;ssh-add -L&lt;/code&gt; lists the keys in the SSH agent (the program that holds unlocked keys in memory), and keys that are not loaded do not appear, while PGP keys are listed with &lt;code&gt;gpg -k&lt;/code&gt;. A key type whose name contains &lt;code&gt;nistp256&lt;/code&gt; or &lt;code&gt;25519&lt;/code&gt; is a 256-bit curve, and one whose name also contains &lt;code&gt;mldsa&lt;/code&gt; is a post-quantum composite key and does not count. The post-quantum algorithm ML-KEM added in the GnuPG 2.5 series is used only for encryption.&lt;/p&gt;
+&lt;p&gt;OpenSSH has used post-quantum key exchange by default since version 9.0, and from 10.1 it shows a warning when connecting to a server that does not support it. If you connect with the &lt;code&gt;-v&lt;/code&gt; option and the &lt;code&gt;kex: algorithm&lt;/code&gt; line in the output names an algorithm containing &lt;code&gt;mlkem&lt;/code&gt; or &lt;code&gt;sntrup&lt;/code&gt;, the key exchange is post-quantum. The same developer&#39;s 4 December post says connections to GitHub already support this kind of key exchange.&lt;/p&gt;
+&lt;p&gt;The developer recommends using &lt;code&gt;ssh-mldsa44-ed25519&lt;/code&gt; where a service supports it and switching to P-384 otherwise, which matches the lower bound of the joint recommendation cited by the EFF. As of 4 December, GitHub did not support ML-DSA for the SSH keys used to prove identity. The OpenSSH shipped with Ubuntu 26.04.1 is also only 10.2p1, which cannot generate such keys yet.&lt;/p&gt;
+&lt;p&gt;P-384 is still a classical algorithm, and once services support post-quantum signatures the key will need replacing again. As of 4 December, Bitwarden supported only Ed25519 and RSA SSH keys, and the developer also writes that RSA-4096 is an acceptable interim option. RSA-4096 is not in the joint recommendation cited by the EFF, and RSA also falls within what the EFF infers might be affected, so people who keep their keys in Bitwarden will have to weigh this themselves. People using FIDO hardware keys (key types &lt;code&gt;ecdsa-sk&lt;/code&gt; and &lt;code&gt;ed25519-sk&lt;/code&gt;) cannot switch to P-384 with the &lt;code&gt;-b&lt;/code&gt; option and should check the actual key type after generating one.&lt;/p&gt;
+&lt;p&gt;An interim report published in November 2025 by Japan&#39;s National Cybersecurity Office in the Cabinet Secretariat sets 2035 as the target, in principle, for moving government agencies to post-quantum cryptography, according to the Japanese IT news site ＠IT. According to the Taiwanese newspaper United Daily News, reference guidelines issued by Taiwan&#39;s Financial Supervisory Commission (FSC) in June 2026 lay out a cryptographic inventory for financial institutions in 2026–27 and migration of high-risk, high-criticality systems first by 2035. The Hong Kong Monetary Authority (HKMA) put the banking sector&#39;s quantum preparedness at 2.3 out of 10 in July 2026 and aims for a score of 10 by 2030.&lt;/p&gt;
+&lt;p&gt;Before switching, check which key types your hardware keys, password manager and the services you log in to support, so that the new key can actually log in, and remove the old public key from each service once you have switched. Dealing with this within three months is the developer&#39;s personal suggestion rather than an official deadline, and he sees no need to drop everything and switch right away.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (15)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.openssh.org/pq.html&#34;&gt;OpenSSH: Post-Quantum Cryptography&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OpenSSH&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.openssh.com/releasenotes.html&#34;&gt;OpenSSH: Release Notes&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OpenSSH&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/openssh/openssh-portable/commit/5b63da24d393ec5f08ec4371e09b692fc86587a8&#34;&gt;upstream: switch default key type generated to ECDSA NISTP384; ok&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OpenSSH&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94&#34;&gt;upstream: Add support for composite ML-DSA 87 / ECDSA p384&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OpenSSH&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-05&#34;&gt;5 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.google/security/keeping-https-connections-safe-in-chrome/&#34;&gt;Keeping HTTPS Connections Safe in Chrome&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/deeplinks/2026/12/what-weeks-cryptography-news-means-you&#34;&gt;What This Week&amp;#39;s Cryptography News Means for You&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/deeplinks/2026/12/how-eff-and-certbot-are-working-protect-websites&#34;&gt;How EFF and Certbot Are Working to Protect Websites&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-04&#34;&gt;4 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://grapheneos.org/releases&#34;&gt;Releases&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GrapheneOS&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.cloudflare.com/project-quantum-leap/&#34;&gt;Project Quantum Leap: Cloudflare will be fully post-quantum in 2027&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cloudflare&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://lists.gnupg.org/pipermail/gnupg-users/2026-May/068326.html&#34;&gt;[Announce] GnuPG 2.5.20 released&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GnuPG&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-05-13&#34;&gt;13 May 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.rfc-editor.org/info/rfc9980&#34;&gt;RFC 9980: Post-Quantum Cryptography in OpenPGP&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;RFC Editor&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-30&#34;&gt;30 June 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys&#34;&gt;How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;sethmlarson.dev&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-04&#34;&gt;4 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://atmarkit.itmedia.co.jp/ait/articles/2512/08/news045.html&#34;&gt;日本政府、2035年までに耐量子計算機暗号（PQC）に移行する方針　重要インフラ・民間事業者にも波及か：内閣官房国家サイバー統括室の中間とりまとめ (Japanese government plans to move to post-quantum cryptography by 2035)&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;＠IT&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-08&#34;&gt;8 December 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://udn.com/news/story/7239/9575116&#34;&gt;強化金融機構量子風險整備 金管會發布相關指引 (FSC issues guidelines to strengthen financial institutions&amp;#39; preparedness for quantum risk)&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;United Daily News&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-18&#34;&gt;18 June 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/07/20260727-3/&#34;&gt;HKMA launches quantum preparedness whitepaper and index to support banking sector’s readiness for quantum era&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Hong Kong Monetary Authority&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-27&#34;&gt;27 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Taiwan&#39;s planned phase-out of SMS OTPs for online banking transfers to non-designated accounts</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/taiwan-sms-otp-phaseout/</link>
@@ -1898,95 +2028,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;共产党员网&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2015-12-27&#34;&gt;27 December 2015&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Weekly brief, 2026 week 49</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/weekly-brief-2026-w49/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/weekly-brief-2026-w49</guid>
-<pubDate>Sat, 05 Dec 2026 00:10:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Five stories from 11 to 23 November: the HTTP/2 vulnerability fixed in Apache HTTP Server 2.4.71, GrapheneOS&#39;s proof-of-concept RCS messaging app, the alpha of the Ladybird browser, the Tor Browser 2026 user survey, and Exchange protocol support in the Stalwart mail server.</description>
-<content:encoded>&lt;p&gt;Based on 8 sources, including The Apache HTTP Server Project, Cyber Security Agency of Singapore, GrapheneOS&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;This week has five stories, from announcements and articles dated between 11 and 23 November.&lt;/p&gt;
-&lt;h2 id=&#34;apache-http2-2-4-71&#34;&gt;The HTTP/2 vulnerability fixed in Apache HTTP Server 2.4.71&lt;/h2&gt;
-&lt;p&gt;Anyone running Apache HTTP Server with mod_http2, the HTTP/2 module, enabled needs to update to version 2.4.71, released on 11 November. Apache&#39;s security advisory rates the vulnerability, &lt;code&gt;CVE-2026-119618&lt;/code&gt;, as critical, and it affects versions 2.4.55 to 2.4.70. The flaw is in the &lt;code&gt;assign_headers()&lt;/code&gt; function of mod_http2, where several threads share a resource without proper synchronisation. According to the advisory, the bug causes heap memory corruption and can lead to remote code execution by an attacker.&lt;/p&gt;
-&lt;p&gt;The Cyber Security Agency of Singapore (CSA) issued an alert on 17 November. The body of the alert says the vulnerability is &#34;reportedly being actively exploited&#34; and that a proof-of-concept exploit is publicly available, but it does not say where this information came from or how widely the bug has been exploited. The CSA recommends updating immediately.&lt;/p&gt;
-&lt;h2 id=&#34;grapheneos-rcs&#34;&gt;GrapheneOS&#39;s proof-of-concept RCS messaging app&lt;/h2&gt;
-&lt;p&gt;GrapheneOS is a privacy- and security-hardened mobile operating system based on the Android Open Source Project. According to the project&#39;s post on Mastodon on 21 November, GrapheneOS has built a proof-of-concept messaging app for RCS, the messaging standard that carriers offer as a replacement for SMS and MMS. The proof-of-concept app already supports end-to-end encryption, using MLS (Messaging Layer Security, an encryption protocol for group communication) in a way that is compatible with Google Messages and iOS. GrapheneOS plans to use what it learned to integrate RCS into the Messaging app built into the system.&lt;/p&gt;
-&lt;p&gt;According to a reply in the same thread, most carriers delegate RCS to Google. As a result, the initial version still depends on sandboxed Google Play, the GrapheneOS feature that runs Google Play services in a sandbox like an ordinary app, although sending and receiving RCS no longer requires Google Messages. GrapheneOS plans to eventually make the app work without Google&#39;s services for carriers that provide RCS themselves. According to a Privacy Guides report on the same day, this RCS implementation relies on integration with the operating system, so it will only work on GrapheneOS.&lt;/p&gt;
-&lt;h2 id=&#34;ladybird-alpha&#34;&gt;The alpha of the Ladybird browser&lt;/h2&gt;
-&lt;p&gt;Ladybird is an open-source browser whose engine the project has built from the ground up rather than forking an existing one. According to the project&#39;s announcement on 23 November, Ladybird has entered alpha, an early test release whose features are still incomplete, with downloads available only for macOS and Linux. Before this, anyone who wanted to try it had to build it from source. The alpha will receive automatic updates on a regular schedule.&lt;/p&gt;
-&lt;p&gt;The announcement acknowledges that some websites will not work in the alpha and that the browser will crash sometimes. It also says that a new browser gets hacked over and over as part of the process, so the project makes no promises about security at this stage. After a crash, users can read the crash report before deciding whether to send it.&lt;/p&gt;
-&lt;h2 id=&#34;tor-browser-user-survey&#34;&gt;The Tor Browser 2026 user survey&lt;/h2&gt;
-&lt;p&gt;The Tor Project published the results of its 2026 Tor Browser user survey on its blog on 23 November. More than 50,000 people responded, and respondents reported using Tor across at least 251 countries and regions. The most common reason respondents gave for using Tor Browser was avoiding monitoring by their internet service provider (ISP), at 53%, followed by not wanting their online activity to be monetised, at about half. More than one in five said they use Tor Browser because their online activity could expose them to criminalisation or violence.&lt;/p&gt;
-&lt;p&gt;Android users made up 44% of all respondents and 78% of new users. Across platforms, new and existing users, and people in censored and uncensored environments alike, the most common problems were websites not working properly (47%) and slow speeds (42%). Among those who ran into broken websites, 57% said websites had blocked them or social media platforms had suspended their accounts, and 51% faced too many CAPTCHAs (challenges that check whether the user is a human).&lt;/p&gt;
-&lt;p&gt;The post also acknowledges that a voluntary survey reflects only the people who chose to respond, not everyone who uses Tor. The Tor Project sees Tor Browser for Android as one of the most important places to learn what helps new users move from discovering Tor to using it confidently and regularly.&lt;/p&gt;
-&lt;h2 id=&#34;stalwart-exchange&#34;&gt;Exchange protocol support in the Stalwart mail server&lt;/h2&gt;
-&lt;p&gt;Stalwart is an open-source mail server that organisations can host themselves. According to a post on Stalwart&#39;s blog on 23 November, version 1.2.0 implements the protocols that Microsoft Exchange clients use, and Stalwart describes itself as a result as a drop-in replacement for Exchange. Organisations can keep using clients such as classic Outlook for Windows, the built-in Mail app on the iPhone and Gmail on Android, and connect them to their own Stalwart server. Exchange support is included in the open-source Community edition.&lt;/p&gt;
-&lt;p&gt;According to the post, the Exchange protocols are off by default, and even in the official builds an administrator has to enable them. Unsupported features include public folders, archive mailboxes, mobile device management, the connection method used by Outlook 2010 and earlier, and NTLM and Kerberos sign-in, which are common on Windows domains. The post also says that the new Outlook cannot connect to Stalwart, nor to any other self-hosted server, Exchange included.&lt;/p&gt;
-&lt;p&gt;In the post, Stalwart positions Exchange support as a migration path for organisations moving to Stalwart. According to the same post, Exchange Web Services (EWS, one of the connection protocols Exchange clients use) in Exchange Online started being switched off in October 2026 and will be gone entirely in April 2027. Stalwart also offers Vandelay, an account import tool that can bring data into Stalwart from a self-hosted Exchange server or from Microsoft 365.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (8)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://httpd.apache.org/security/vulnerabilities_24.html&#34;&gt;Apache HTTP Server 2.4 vulnerabilities&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Apache HTTP Server Project&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-11&#34;&gt;11 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.csa.gov.sg/alerts-and-advisories/alerts/al-2026-164/&#34;&gt;Active Exploitation of Vulnerability in Apache HTTP Server&amp;#39;s mod_http2&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cyber Security Agency of Singapore&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-17&#34;&gt;17 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://grapheneos.social/@GrapheneOS/117655062915356333&#34;&gt;GrapheneOS: &amp;#34;We made a proof of concept RCS messaging app. It …&amp;#34; - GrapheneOS Mastodon&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GrapheneOS&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-21&#34;&gt;21 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://grapheneos.social/@GrapheneOS/117655079083143127&#34;&gt;GrapheneOS: &amp;#34;Most carriers delegate RCS to Google and use prop…&amp;#34; - GrapheneOS Mastodon&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GrapheneOS&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-21&#34;&gt;21 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.privacyguides.org/news/2026/11/21/grapheneos-made-a-proof-of-concept-rcs-messaging-app/&#34;&gt;GrapheneOS Made a Proof-of-Concept RCS Messaging App&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Privacy Guides&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-21&#34;&gt;21 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ladybird.org/posts/alpha/&#34;&gt;Ladybird is now in alpha&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Ladybird&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.torproject.org/the-future-of-private-browsing/&#34;&gt;The future of private browsing...according to Tor users!&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Tor Project&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://stalw.art/blog/microsoft-exchange-replacement/&#34;&gt;Stalwart is now a drop-in replacement for Microsoft Exchange&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Stalwart&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
