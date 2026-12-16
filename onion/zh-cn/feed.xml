@@ -6,7 +6,107 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从科技与开源的角度，导读国际隐私、匿名网络与网络审查的新闻，每篇附上原文与导读观点。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 16 Dec 2026 11:55:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>泰国反对党领袖 iPhone 上的 Paragon 间谍软件与五次入侵</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/paragon-thailand-spyware/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/12/paragon-thailand-spyware</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>Citizen Lab 12 月 10 日公布，泰国反对党领袖的 iPhone 被 Paragon 的间谍软件入侵，间谍软件的部分功能设定成在重启与 iOS 更新之后继续运行。多数人从未成为这类攻击的目标，收到 Apple 威胁通知的人可以开启锁定模式并寻求专业协助。</description>
+<content:encoded>&lt;p&gt;整理 11 篇原文，来自 The Citizen Lab、The Record、iLaw 等 9 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;担心手机被装了间谍软件时，最常听到的建议是更新系统、重启手机。多伦多大学的研究机构 Citizen Lab 在 12 月 10 日公布，泰国反对党领袖的 iPhone 在 2026 年被间谍软件公司 Paragon 的产品入侵，外发消息等部分功能设定成在重启与 iOS 更新之后继续运行。Apple 的说明页写多数人从未成为这类攻击的目标，iPhone 的锁定模式（Lockdown Mode，iOS 16 起提供的强化防护）是为因身份或工作而可能被个别锁定的极少数人设计。其他人仍应持续更新系统，更新会修补攻击者用来入侵的已知漏洞。&lt;/p&gt;
+&lt;p&gt;当事人的手机在 2 月大选前后被入侵两次，之后到 6 月又有三次，时间都贴近选举、国会开议这类政治时刻。Citizen Lab 研判 2 月最初的入侵经由一项 Apple 的服务，Apple 之后的修改已经缓解了这条入侵途径。Citizen Lab 应当事人的要求分析手机，并在他同意之后公开结果。&lt;/p&gt;
+&lt;p&gt;3 月到 6 月的三次入侵，都利用了 2 月的感染在操作系统文件里留下的改动。报告的解读是，间谍软件可能修改了操作系统，方便日后再次入侵。Citizen Lab 也研判，攻击者可能从 2 月起一直对手机保有某种程度的访问，直到 Citizen Lab 在 11 月开始收集取证数据为止。收集之后，手机也可能仍在感染。&lt;/p&gt;
+&lt;p&gt;Citizen Lab 不指认是哪一个 Paragon 客户发动攻击。辨识这次感染的迹象，先前在意大利的案件里已经被 Citizen Lab 判定出自 Paragon。Paragon 的母公司 RedLattice，没有回复 The Record 的询问。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
+&lt;p&gt;系统更新修补攻击者用来进入手机的漏洞，重启则会清掉只在内存里运行的程序。从报告的描述来看，Paragon 的间谍软件有部分功能设定成在这两个步骤之后继续运行。所以更新能补上入口，已经留在手机上的部分却可能还在。数字权利组织 Access Now 的法律顾问向 The Record 表示，这些常见做法可能不足以清除 Paragon 的间谍软件，报告本身则没有对手机能否清除下结论。&lt;/p&gt;
+&lt;p&gt;Paragon 的间谍软件能利用 iOS 内置的功能，持续上传通话记录与端到端加密通讯软件的消息。端到端加密保护的是传送途中的消息，消息到了手机上就会解密显示。手机本身被入侵时，间谍软件可以在这一端读取内容。&lt;/p&gt;
+&lt;p&gt;Apple 的威胁通知是个别用户被这类间谍软件锁定时发出的警示，不会要求点任何链接。说明页列出的步骤包括开启锁定模式，以及向 Access Now 全年无休的数字安全求助专线寻求协助。开启锁定模式之后多数消息附件会被拦下、部分网站可能无法正常运行，但能否防住这次的攻击，到我们查证的 12 月 12 日还没有公开的数据。Access Now 的专线支持十种语言，其中没有中文，需要改用英文或其他支持的语言联系。&lt;/p&gt;
+&lt;p&gt;国际特赦组织的 Security Lab 发布的取证工具 MVT（Mobile Verification Toolkit），用来在当事人同意下检查手机上有没有已知间谍软件的迹象。MVT 的说明里也写到，只靠公开的入侵迹象无法判定一部手机是干净的。自行扫描没有发现异常，不代表手机没有被入侵。&lt;/p&gt;
+&lt;p&gt;Apple 中国官网的“锁定模式”说明页与 Android 进阶保护的说明页都没有注明地区限制，进阶保护的功能包括封锁未知来源的安装，以及手机锁定超过 72 小时后自动重启。在中国大陆购买的手机能否开启，可以直接到手机设置里查看有没有这些选项。&lt;/p&gt;
+&lt;p&gt;Citizen Lab 的调查到 12 月 10 日仍在进行。之后若 Apple 在 iOS 更新的说明里列出对应的漏洞，读者可以对照自己手机的版本。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（11 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://citizenlab.ca/research/thai-opposition-leader-hacked-with-paragon-spyware-during-2026-elections/&#34;&gt;Thai Opposition Leader Hacked With Paragon Spyware During 2026 Elections&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;The Citizen Lab&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;2026 年 12 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand&#34;&gt;Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;2026 年 12 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.ilaw.or.th/articles/60206&#34;&gt;&amp;#34;Paragon Solutions&amp;#34; ผู้ผลิตสปายแวร์ตัวล่าสุดที่ใช้เจาะข้อมูลผู้นำฝ่ายค้าน&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;iLaw&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;2026 年 12 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://techcrunch.com/2026/03/05/italian-prosecutors-confirm-journalist-was-hacked-with-paragon-spyware/&#34;&gt;Italian prosecutors confirm journalist was hacked with Paragon spyware&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;TechCrunch&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-03-05&#34;&gt;2026 年 3 月 5 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/102174&#34;&gt;About Apple threat notifications and protecting against mercenary spyware&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-13&#34;&gt;2026 年 8 月 13 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/105120&#34;&gt;About Lockdown Mode&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-14&#34;&gt;2026 年 9 月 14 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.apple.com/zh-tw/105120&#34;&gt;關於「封閉模式」&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-18&#34;&gt;2026 年 9 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.accessnow.org/help/&#34;&gt;Digital Security Helpline&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Access Now&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/mvt-project/mvt&#34;&gt;mvt-project/mvt&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.apple.com/zh-cn/105120&#34;&gt;关于“锁定模式”&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Apple（中国）&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-18&#34;&gt;2026 年 9 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/android/answer/16339980?hl=en&#34;&gt;Improve device security with Advanced Protection for Android&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Meta Muse 在台湾上线后的撤回与删除</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/muse-taiwan-withdraw-delete/</link>
@@ -1865,99 +1965,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;The Register&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-02-21&#34;&gt;2024 年 2 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>台湾电商与发票服务商的网络安全事件与带真实订单数据的假订单诈骗</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/tw-ecommerce-vendors/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/12/tw-ecommerce-vendors</guid>
-<pubDate>Sun, 06 Dec 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>10 月到 11 月下旬，台湾多家电商开店平台、订单管理与物流整合服务、电子发票服务商接连发生网络安全事件，同一段时间也出现冒用品牌名义、写着真实姓名与订单数据的诈骗邮件。曾在台湾品牌官网购物的人收到订单异常的通知时，可以从官方 App 或自行输入的网址查订单，再拨 165 查证。</description>
-<content:encoded>&lt;p&gt;整理 10 篇原文，来自 iThome、內政部警政署刑事警察局、聯合報 等 5 个出处&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;收到的订单通知写对了姓名、电话与订购的商品，邮件仍然可能是假的。10 月到 11 月下旬，台湾多家电商开店平台、替品牌处理订单与发货的物流整合服务与电子发票服务商接连发生网络安全事件。使用这些服务的品牌陆续通知会员个人信息可能泄露，冒用品牌名义、带着真实订单数据的诈骗邮件也在同一段时间出现。没有向台湾品牌网购、也没有向这些商家索取电子发票的读者，与这一波的关系较小。&lt;/p&gt;
-&lt;p&gt;网络开店平台 BVShop 检测到异常访问的第二天，就有商家反映顾客收到冒用订单数据的诈骗邮件，比 BVShop 开始通知商家早了一天。依 iThome 转述，BVShop 在 11 月 17 日发布公告时开始陆续通知商家。替商家开具电子发票的服务商 PayNow 的事件里，使用它的一事製菓从 11 月 22 日起发现冒名诈骗消息。一事製菓第二天向开店平台反映后，查出源头是 PayNow。&lt;/p&gt;
-&lt;p&gt;公布泄露字段的几家都写了不含信用卡号，但姓名、电话、地址与订购内容已经足以写出一封像真的订单通知。一家服务商同时替上百家商家处理数据，发生事件时这些商家的顾客都可能受影响。依 PayNow 向 iThome 说明的初步调查，约 500 家商家受影响，泄露的有买受人的姓名、地址、手机号码与发票明细。91APP 的事件在 iThome 11 月 6 日的周报里已写到波及上千家品牌。&lt;/p&gt;
-&lt;p&gt;冒名的来信或来电会说订单异常、重复扣款或要退款，再要求操作 ATM 或网上银行，这是 PayNow 针对此次事件提醒消费者留意的诈骗话术。刑事局 10 月整理第三季冒名业者的案件时，把冒用业者客服的手法称为「假消费异常」，话术还包括误设分期付款或连续扣款。歹徒接着假冒银行人员，要求网上银行转账或购买游戏点数来解除设置。行政院打击诈欺指挥中心也提醒，对方能说出身份证号或住址时不要惊慌，挂断电话后拨 165 求证。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;提供电商订单管理与物流整合的立富康被盗用一组内部管理账号密码。依 iThome 转述，攻击者用这组有效的账号密码登录，让相关操作「看似正常行为」。91APP 与 PayNow 泄露的则是密钥（系统之间用来证明身份、获取数据的一串密码），前者是攻击者经第三方工具没有修补的漏洞进入内部网络后获取，后者出自遭入侵的发票主机。&lt;/p&gt;
-&lt;p&gt;要确认自己有没有受影响，需留意购物品牌的公告，行政院也函请各部会督促企业通知当事人、在官网首页或 App 张贴公告。立富康回复 iThome 时表示，基于合同与保密义务不会代替合作品牌公布受影响的名单。立富康也说明正在导入发货后的个人信息去标识化，也就是在商品寄出后，把订单里的个人信息处理成认不出本人的形式。&lt;/p&gt;
-&lt;p&gt;给每家商店用不同的电子邮件别名，之后的假订单邮件寄到哪一个别名，就能看出泄露来自哪一家。SimpleLogin 与 addy.io 都是提供这类转发地址的服务，源代码公开在 GitHub 上。别名只对设置之后的订单有用，已经泄露的电子邮件地址不会因此改变，手机号码与住址也一样留在订单里。&lt;/p&gt;
-&lt;p&gt;2021 年通过的《中华人民共和国个人信息保护法》对这种委托处理的链条有明文规定。第 21 条要求个人信息处理者委托他人处理个人信息时，约定处理的目的、期限、方式与保护措施并监督受托人，受托人未经同意不得转委托。第 59 条要求受托人采取必要措施保障安全，并协助处理者履行法定义务。&lt;/p&gt;
-&lt;p&gt;发生或者可能发生个人信息泄露时，第 57 条要求处理者立即采取补救措施，并通知履行个人信息保护职责的部门和个人。采取措施能够有效避免危害时，可以不通知个人。违反保护义务拒不改正的，第 66 条规定可处 100 万元以下罚款。情节严重的可处 5000 万元以下或上一年度营业额 5% 以下罚款。&lt;/p&gt;
-&lt;p&gt;曾在台湾品牌官网购物或向这些商家索取电子发票的人，之后收到订单异常的通知时，第一步是从品牌的官方 App 或自行输入的网址登录查订单。打击诈欺指挥中心建议留意品牌官网首页与 App 的公告。使用 BVShop 的几个商家也提醒，不点邮件里的不明链接、不加入陌生的 LINE 账号，也不提供验证码与付款信息。有疑虑时拨 165 查证，可以在照对方指示转账或操作 ATM 之前先确认，已经泄露的姓名、电话与住址则无法收回。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（10 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180833&#34;&gt;香帥蛋糕、一事製菓揭露資安事件，電子發票服務商PayNow對外API遭異常存取，波及500商家&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;2026 年 11 月 26 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180724&#34;&gt;電商開店平臺BVShop揭露遭異常自動化存取，已通知多個品牌與主管機關&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;2026 年 11 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/179923&#34;&gt;91APP遭駭事件查出ARTEX攻擊痕跡，顯示不只日韓，臺灣也出現相關攻擊案例&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-23&#34;&gt;2026 年 10 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180755&#34;&gt;電商資訊服務業者再傳資安事件，立富康內部管理帳密遭盜用&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;2026 年 11 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180291&#34;&gt;【資安週報】1102～1106，電商服務供應鏈資安風波多家同時延燒、永豐銀行異常轉帳確認為資安事件&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-06&#34;&gt;2026 年 11 月 6 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ey.gov.tw/File/9EDBBCB7A596C225&#34;&gt;115 年第三季遭冒名之高風險業者排名 請消費者慎防詐騙&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;內政部警政署刑事警察局&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://udn.com/news/story/6656/9886069&#34;&gt;逾800萬個資外流 政院令部會督促企業、機構通知受害人&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;聯合報&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-18&#34;&gt;2026 年 11 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/simple-login/app&#34;&gt;simple-login/app&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/anonaddy/anonaddy&#34;&gt;anonaddy/anonaddy&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html&#34;&gt;中华人民共和国个人信息保护法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中国人大网&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-08-20&#34;&gt;2021 年 8 月 20 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

@@ -6,7 +6,101 @@
 <atom:link href="https://anoni.net/news/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Wed, 16 Dec 2026 11:55:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Paragon spyware and five intrusions on a Thai opposition leader&#39;s iPhone</title>
+<link>https://anoni.net/news/en/2026/12/paragon-thailand-spyware/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/paragon-thailand-spyware</guid>
+<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>Citizen Lab reported on 10 December that the iPhone of Thailand&#39;s opposition leader was compromised with Paragon spyware. Some of the spyware&#39;s functions were configured to keep running after restarts and iOS updates. Most people are never targeted by attacks like this, and anyone who receives an Apple threat notification can turn on Lockdown Mode and seek expert help.</description>
+<content:encoded>&lt;p&gt;Based on 10 sources, including The Citizen Lab, The Record, iLaw&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;When people worry that spyware has been installed on their phone, the advice they hear most often is to update the system and restart. On 10 December, Citizen Lab, a research lab at the University of Toronto, reported that the iPhone of Thailand&#39;s opposition leader had been compromised in 2026 with a product from the spyware company Paragon, and that some of its functions, including sending messages off the phone, were configured to keep running after restarts and iOS updates. According to Apple&#39;s support page, most people are never targeted by attacks like this, and Lockdown Mode (a hardened protection available on iPhone since iOS 16) is designed for the very few people who might be individually targeted because of who they are or what they do. Everyone else should keep their system updated, since updates fix the known flaws that attackers use to get in.&lt;/p&gt;
+&lt;p&gt;The phone was compromised twice around the general election in February, and three more times up to June, each time close to a political moment such as the election or the opening of parliament. Citizen Lab assesses that the initial intrusion in February came through an Apple service, and that changes Apple made later have mitigated this route. Citizen Lab analysed the phone at the owner&#39;s request and published its findings with his consent.&lt;/p&gt;
+&lt;p&gt;The three intrusions between March and June all made use of changes that the February infection had left in operating system files. According to the report, the spyware may have modified the operating system to make it easier to get back in later. Citizen Lab also assesses that the attacker may have kept some degree of access to the phone from February until Citizen Lab began collecting forensic data in November, and the phone may still have been infected after that collection.&lt;/p&gt;
+&lt;p&gt;Citizen Lab does not attribute the attack to any particular Paragon customer. The traces used to identify this infection had already been attributed to Paragon by Citizen Lab in an earlier case in Italy. RedLattice, Paragon&#39;s parent company, did not respond to questions from The Record.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;A system update patches the flaws an attacker uses to get into a phone, and a restart clears out programs that run only in memory. As the report describes it, some functions of Paragon&#39;s spyware were configured to keep running after both steps, so an update can close the way in while whatever is already on the phone may stay. A legal counsel at the digital rights group Access Now told The Record that these common steps may not be enough to remove Paragon&#39;s spyware. There is no conclusion in the report on whether the phone can be cleaned.&lt;/p&gt;
+&lt;p&gt;Paragon&#39;s spyware can use built-in iOS functions to keep uploading call history and messages from end-to-end encrypted messaging apps. End-to-end encryption protects messages while they travel, and they are decrypted for display once they reach the phone. When the phone itself is compromised, spyware can read the content at that end.&lt;/p&gt;
+&lt;p&gt;Apple&#39;s threat notifications are alerts sent when an individual user has been targeted by this kind of spyware, and they never contain a link to click. The steps on Apple&#39;s page include turning on Lockdown Mode and contacting Access Now&#39;s round-the-clock Digital Security Helpline. With Lockdown Mode on, most message attachments are blocked and some websites may not work properly, but when we checked on 12 December there was no public information on whether it would stop this attack. The helpline&#39;s ten supported languages do not include Chinese, so Chinese speakers need to get in touch in English or another supported language.&lt;/p&gt;
+&lt;p&gt;MVT (Mobile Verification Toolkit), a forensic tool released by Amnesty International&#39;s Security Lab, is used to check a phone for traces of known spyware with the owner&#39;s consent. According to MVT&#39;s documentation, public indicators of compromise (published lists of known spyware traces) alone cannot establish that a phone is clean. A scan you run yourself that finds nothing does not mean the phone has not been compromised.&lt;/p&gt;
+&lt;p&gt;Citizen Lab documented an earlier Thai case in 2022, working with iLaw and DigitalReach, the two Thai organisations also involved in the current investigation. That investigation forensically confirmed that at least 30 people were infected with NSO Group&#39;s Pegasus spyware between October 2020 and November 2021. The Access Now helpline&#39;s ten languages do not include Thai.&lt;/p&gt;
+&lt;p&gt;Citizen Lab&#39;s investigation was still under way as of 10 December. If Apple later lists the corresponding flaw in the notes for an iOS update, readers can compare it with the version on their own phone.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (10)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://citizenlab.ca/research/thai-opposition-leader-hacked-with-paragon-spyware-during-2026-elections/&#34;&gt;Thai Opposition Leader Hacked With Paragon Spyware During 2026 Elections&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Citizen Lab&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;10 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand&#34;&gt;Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;10 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.ilaw.or.th/articles/60206&#34;&gt;&amp;#34;Paragon Solutions&amp;#34; ผู้ผลิตสปายแวร์ตัวล่าสุดที่ใช้เจาะข้อมูลผู้นำฝ่ายค้าน&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iLaw&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;10 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://techcrunch.com/2026/03/05/italian-prosecutors-confirm-journalist-was-hacked-with-paragon-spyware/&#34;&gt;Italian prosecutors confirm journalist was hacked with Paragon spyware&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;TechCrunch&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-03-05&#34;&gt;5 March 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/102174&#34;&gt;About Apple threat notifications and protecting against mercenary spyware&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-13&#34;&gt;13 August 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/105120&#34;&gt;About Lockdown Mode&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-14&#34;&gt;14 September 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.apple.com/zh-tw/105120&#34;&gt;關於「封閉模式」&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-18&#34;&gt;18 September 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.accessnow.org/help/&#34;&gt;Digital Security Helpline&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Access Now&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/mvt-project/mvt&#34;&gt;mvt-project/mvt&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://citizenlab.ca/2022/07/geckospy-pegasus-spyware-used-against-thailands-pro-democracy-movement/&#34;&gt;GeckoSpy: Pegasus Spyware Used against Thailand&amp;#39;s Pro-Democracy Movement&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Citizen Lab&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2022-07-17&#34;&gt;17 July 2022&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Revoking access and deleting data after Meta Muse&#39;s launch in Taiwan</title>
 <link>https://anoni.net/news/en/2026/12/muse-taiwan-withdraw-delete/</link>
@@ -1914,103 +2008,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;IT之家&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-02-09&#34;&gt;9 February 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Security incidents at Taiwanese e-commerce and e-invoicing providers, and fake order scams carrying real order data</title>
-<link>https://anoni.net/news/en/2026/12/tw-ecommerce-vendors/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/tw-ecommerce-vendors</guid>
-<pubDate>Sun, 06 Dec 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>From October to late November, several Taiwanese online store platforms, order management and logistics integration services, and e-invoicing providers were hit by security incidents one after another, and over the same period scam emails appeared that impersonated brands and carried people&#39;s real names and order data. People who have shopped on Taiwanese brands&#39; official websites and receive a notice about a problem with an order can check the order through the official app or a web address they type themselves, and then call 165 to verify.</description>
-<content:encoded>&lt;p&gt;Based on 11 sources, including iThome, 內政部警政署刑事警察局, 聯合報&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;An order notice can show your real name, phone number and purchases and still be fake. From October to late November, several Taiwanese online store platforms, logistics integration services that handle orders and shipping for brands, and providers that issue e-invoices were hit by security incidents one after another. Brands using these services have been telling members that their personal data may have leaked, and over the same period scam emails appeared that impersonated the brands and carried real order data. Readers who have not bought online from Taiwanese brands, and have not requested e-invoices from these merchants, are less affected by this wave.&lt;/p&gt;
-&lt;p&gt;Merchants on the online store platform BVShop reported that customers had received scam emails using their order data the day after BVShop detected abnormal access, a day before BVShop began notifying merchants. According to iThome, BVShop began notifying merchants in stages when it published its announcement on 17 November. In the incident at PayNow, a provider that issues e-invoices on merchants&#39; behalf, the brand 一事製菓, one of its users, found impersonation scam messages from 22 November onward. After the brand raised them with its store platform the next day, the source was traced to PayNow.&lt;/p&gt;
-&lt;p&gt;Every company that published the leaked fields said credit card numbers were not among them, but names, phone numbers, addresses and order contents are already enough to write an order notification that looks real. A single provider handles data for hundreds of merchants at once, so when it is breached, the customers of all those merchants can be affected. According to PayNow&#39;s preliminary investigation as explained to iThome, about 500 merchants were affected, and the leaked data includes buyers&#39; names, addresses, mobile phone numbers and invoice details. iThome&#39;s weekly roundup of 6 November had already reported that the 91APP incident affected more than a thousand brands.&lt;/p&gt;
-&lt;p&gt;In these messages and calls, scammers claim that an order has a problem, a payment was taken twice or a refund is due, and then ask the recipient to use an ATM or online banking; these are the scam lines PayNow warned consumers to watch for in connection with this incident. When Taiwan&#39;s Criminal Investigation Bureau (CIB) compiled third-quarter cases of impersonated businesses in October, it called the tactic of posing as a company&#39;s customer service a &#34;fake purchase anomaly&#34; (假消費異常) scam, with lines that also include an instalment plan or recurring charge supposedly set up by mistake. The scammers then pose as bank staff and ask victims to transfer money through online banking or buy game points to cancel the setting. The Executive Yuan&#39;s (Taiwan&#39;s cabinet) Anti-Fraud Command Center has also advised people not to panic when a caller can recite their national ID number or address, and to hang up and call the 165 anti-fraud hotline to check.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;LifeCOM (立富康), which provides order management and logistics integration for online shops, had a set of internal admin credentials stolen. According to iThome&#39;s account of the company&#39;s statement, the attacker logged in with these valid credentials, so the related activity looked like normal behaviour. What leaked at 91APP and PayNow were keys (strings of characters that systems use to prove who they are to each other and to retrieve data). At 91APP the attacker obtained them after entering the internal network through an unpatched vulnerability in a third-party tool, and at PayNow they came from a compromised invoicing server.&lt;/p&gt;
-&lt;p&gt;To find out whether you are affected, you need to watch for notices from the brands you have bought from, and the Executive Yuan has asked ministries to press companies to notify the people concerned and post notices on the home page of their official website or in their app. LifeCOM told iThome that, because of its contracts and confidentiality obligations, it will not publish the list of affected brands on their behalf. The company also said it is introducing de-identification of personal data after shipment, meaning that once the goods are sent out, the personal data in the order is processed into a form that no longer identifies the person.&lt;/p&gt;
-&lt;p&gt;Japan and Singapore both set out in law how a provider tells the businesses whose data it handles about a breach. Under Article 26 of Japan&#39;s Act on the Protection of Personal Information, as in force on 9 October 2026, a contractor that notifies the entrusting business as the Personal Information Protection Commission&#39;s rules require does not have to report the breach to the commission or notify the people affected. Under section 26C of Singapore&#39;s Personal Data Protection Act 2012, a data intermediary must notify the organisation it works for without undue delay, and that organisation then assesses whether the breach must be reported to the regulator.&lt;/p&gt;
-&lt;p&gt;Using a different email alias for each shop means that when a fake order email later arrives at one alias, you can tell which shop the leak came from. SimpleLogin and addy.io both provide such forwarding addresses, and their source code is public on GitHub. An alias only helps with orders placed after you set it up: an email address that has already leaked does not change, and the mobile number and home address also stay in the order.&lt;/p&gt;
-&lt;p&gt;People who have shopped on Taiwanese brands&#39; official websites, or requested e-invoices from these merchants, can start by logging in through the brand&#39;s official app or a web address they type themselves to check the order whenever a notice about an order problem arrives. The Anti-Fraud Command Center advises watching for notices on brands&#39; official home pages and apps. Several merchants that use BVShop have also reminded customers not to click unknown links in messages, not to add unfamiliar accounts on the messaging app LINE, and not to give out verification codes or payment details. If in doubt, calling 165 lets you check before transferring money or using an ATM as the other party instructs, though names, phone numbers and addresses that have already leaked cannot be taken back.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (11)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180833&#34;&gt;香帥蛋糕、一事製菓揭露資安事件，電子發票服務商PayNow對外API遭異常存取，波及500商家&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;26 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180724&#34;&gt;電商開店平臺BVShop揭露遭異常自動化存取，已通知多個品牌與主管機關&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-23&#34;&gt;23 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/179923&#34;&gt;91APP遭駭事件查出ARTEX攻擊痕跡，顯示不只日韓，臺灣也出現相關攻擊案例&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-23&#34;&gt;23 October 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180755&#34;&gt;電商資訊服務業者再傳資安事件，立富康內部管理帳密遭盜用&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;24 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/180291&#34;&gt;【資安週報】1102～1106，電商服務供應鏈資安風波多家同時延燒、永豐銀行異常轉帳確認為資安事件&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-06&#34;&gt;6 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ey.gov.tw/File/9EDBBCB7A596C225&#34;&gt;115 年第三季遭冒名之高風險業者排名 請消費者慎防詐騙&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;內政部警政署刑事警察局&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://udn.com/news/story/6656/9886069&#34;&gt;逾800萬個資外流 政院令部會督促企業、機構通知受害人&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;聯合報&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-18&#34;&gt;18 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/simple-login/app&#34;&gt;simple-login/app&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/anonaddy/anonaddy&#34;&gt;anonaddy/anonaddy&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://laws.e-gov.go.jp/law/415AC0000000057&#34;&gt;個人情報の保護に関する法律&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;e-Gov法令検索&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P16A-&#34;&gt;Personal Data Protection Act 2012, Part 6A&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Singapore Statutes Online&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
