@@ -6,7 +6,122 @@
 <atom:link href="https://anoni.net/news/zh-cn/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从科技与开源的角度，导读国际隐私、匿名网络与网络审查的新闻，每篇附上原文与导读观点。</description>
 <language>zh-CN</language>
-<lastBuildDate>Wed, 16 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 16 Dec 2026 11:55:00 +0800</lastBuildDate>
+<item>
+<title>Meta Muse 在台湾上线后的撤回与删除</title>
+<link>https://anoni.net/news/zh-cn/2026/12/muse-taiwan-withdraw-delete/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/12/muse-taiwan-withdraw-delete</guid>
+<pubDate>Wed, 16 Dec 2026 11:55:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>Meta 的 AI 代理 Muse 12 月 10 日在台湾推出，也有不少人讨论如何退出或缩小授权，例如删 App、关闭 AI 训练或贴一段文字要 AI 忘记。这些动作收回的多半是之后的授权与使用，已经读取或整理成记忆的数据要另外删除，Meta 公开的设置也都在用户的账号里。</description>
+<content:encoded>&lt;p&gt;整理 12 篇原文，来自 中央社、The Korea Times、星島日報 等 12 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;Meta 的个人 AI 代理 Muse 继美国、日本、欧盟等地之后，12 月 10 日在台湾推出，同一天也在香港与韩国上线。依中央社转述 Meta 的新闻稿，Muse 在每位用户专属的云端虚拟环境里运行，关闭 App 之后仍会处理耗时的任务。上线后也有不少人讨论如何退出或缩小授权：删掉 App、关闭 AI 训练、把 Gmail 设成只读（只让 Muse 读信、不能代为发信），或在对话框贴上一段要 AI 忘记一切的「遗忘咒」。Muse 连上邮箱之后，给用户发信的人即使自己没用 Muse，邮件内容也可能被读到。&lt;/p&gt;
+&lt;p&gt;删掉手机上的 App 不在 Meta 说明页列出的删除方式里，也不会取消付费订阅。依博客 SmartScope 的整理（12 月 10 日更新），说明页里列有三种删除方式：删除个别消息与其他数据、重置 Muse 与删除 Meta 账号。&lt;/p&gt;
+&lt;p&gt;连接器是让 Muse 连上 Gmail、日历等其他服务的授权。依 SmartScope 的整理，断开连接器之后 Muse 不再跟那些服务交换数据，断开之前读取的信息则可能留在记忆或对话记录里。已经发出的信无法撤回。&lt;/p&gt;
+&lt;p&gt;依 Meta 公开、台湾媒体转载的设置说明，关闭「协助改善我们的 AI 模型」（AI 训练的开关）之后，先前与日后的互动都不会用于未来的模型训练。SmartScope 整理的日本版说明页里写，这个开关第一次使用时默认开启。&lt;/p&gt;
+&lt;p&gt;Muse 的记忆可以由用户查看、编辑或删除，设置说明也列有在聊天中请 Muse 忘记特定主题或人物的做法。SmartScope 整理的说明页里另外写，删掉内容之后 Muse 的记忆里仍可能留着从中学到的信息，对要求忘记的说法只到尽可能清除。&lt;/p&gt;
+&lt;p&gt;「遗忘咒」由一位网络意见领袖在 Threads 分享，让用户贴进对话框宣告撤回同意。内容要求 Muse 永久删除对话记录、记忆等个人数据，并停止用于模型训练。&lt;/p&gt;
+&lt;p&gt;邮件里可能包含亲友、同事与客户的数据。依 Meta 的设置说明，Muse 关联邮箱后不会在未收到请求的情况下下载整个收件箱，也会过滤邮件里的一次性验证码与密码重置链接。一位立法委员 12 月 14 日在立法院提出邮件里亲友、同事与客户数据的风险，国科会主委回应相关部会正加紧制定给民众的使用指引。到当天为止，指引还没发布。&lt;/p&gt;
+&lt;p&gt;蒙大拿州检察长关切 Muse 是否收集从未注册者的联系人信息，以及替用户身边的人建立个人档案（把一个人的信息整理在一起的记录）。蒙大拿在 11 月宣布主导跨州调查，佛州检察长也在 12 月 14 日表示已向 Meta 发出传票、加入调查。Meta 发言人回应安全与网络安全是公司的优先事项，已通过员工测试、红队测试（模拟攻击者找漏洞）与非公开的漏洞悬赏计划强化 Muse。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
+&lt;p&gt;邮箱只给读信的授权，可以避免 Muse 代为发信，但读信本身就会读到邮件内容。&lt;/p&gt;
+&lt;p&gt;关闭 AI 训练的开关之后，已经用于训练的数据不一定能收回，因为 Meta 的设置说明里只写了不用于「未来的」模型训练。欧洲数据保护委员会（EDPB，欧盟各国数据保护机构的合作组织）2024 年 12 月针对 AI 模型发表意见书。意见书谈训练后移除或抑制个人数据的技术时，用的动词是 attempt（尝试），也就是不保证能移除。&lt;/p&gt;
+&lt;p&gt;遗忘咒要求的删除与停止训练，在 Meta 的设置说明里分属两处：聊天中请 Muse 忘记特定主题或人物，以及「数据控制项」里的 AI 训练开关与重置。&lt;/p&gt;
+&lt;p&gt;Meta 公开的设置说明里，可操作的项目都在用户的账号底下，没用 Muse 的人在这些设置里没有对应的项目。寄来的信或信里提到的数据，在这些设置里要由使用 Muse 的那一方删除记忆、重置或删账号。&lt;/p&gt;
+&lt;p&gt;Muse 已知的上线地区包括美国、日本、欧盟、台湾、香港与韩国，从这些地区推论，中国大陆不在其中。长期量测防火长城的 GreatFire 对 facebook.com 的结论是无法从中国大陆打开，最近 61 次有结论的测试全部失败（截至 2026 年 11 月 15 日）。在已上线的地区使用 Muse 的海外简体中文用户，前面写的设置与删除方式同样适用。&lt;/p&gt;
+&lt;p&gt;想继续用、但要减少暴露的人，可以照 Meta 公开、台湾媒体转载的设置说明调整几处，设置从左上角菜单、左下角的齿轮进入。在「数据控制项」关闭「协助改善我们的 AI 模型」，在「连接器」对不需要的服务选「取消链接」，已关联服务的个别权限也要逐一检查。「权限」里的「连接器默认权限」与「网络访问默认权限」改成「始终询问」之后，Muse 通过连接器读取数据或用浏览器查看网站前，会弹出窗口询问是否允许。记忆在个人 AI 代理图标的「身份」→「记忆」里，可以搜索、编辑或删除。&lt;/p&gt;
+&lt;p&gt;SmartScope 整理的退出流程是先在设置的「数据控制项」下载数据（英文界面的项目是 Download your Muse data）。接着断开连接器、重置 Muse（Reset Muse），最后关闭 AI 训练的开关。重置会永久删除聊天记录、文件与进行中的任务，无法恢复。说明页没写删 App 之后数据如何处理，SmartScope 因此建议先完成这些删除，最后才移除 App。&lt;/p&gt;
+&lt;p&gt;Meta 的说明也没写重置是否会撤销 Google 的授权，可以另外到 Google 账号里列出第三方应用的页面确认，有 Muse 就移除访问权限。需要整个删除时才删 Meta 账号，Facebook 与 Instagram 也会一起受影响。已经发出的信不会因为这些步骤撤回，已经用于训练的数据也不一定能收回。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（12 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cna.com.tw/news/ait/202612100045.aspx&#34;&gt;Muse是什麼？Meta個人AI代理　可串接在地服務、連結IG整理資訊&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中央社&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;2026 年 12 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.koreatimes.co.kr/business/tech-science/20261210/metas-muse-enters-korea-as-ai-agent-race-heats-up&#34;&gt;Meta&amp;#39;s Muse enters Korea as AI agent race heats up&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;The Korea Times&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;2026 年 12 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.stheadline.com/daily-hongkong/3646712/&#34;&gt;Meta Muse攻港  私隱署提醒代理式AI洩密風險較高&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;星島日報&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-11&#34;&gt;2026 年 12 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://tw.news.yahoo.com/5-privacy-and-security-settings-for-muse-officially-043740138.html&#34;&gt;Meta 官方公開 5 招 Muse 保障個人隱私安全的設定&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;壹哥的科技生活&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-15&#34;&gt;2026 年 12 月 15 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://smartscope.blog/en/blog/meta-muse-data-deletion-steps-stopping-use-reset-2026/&#34;&gt;How to Delete Muse Chat History, Reset Muse or Delete Your Account&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;SmartScope&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-25&#34;&gt;2026 年 10 月 25 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://newtalk.tw/news/view/2026-12-11/1076529&#34;&gt;Meta Muse登台掀試用潮！一天清掉961封信 資安專家示警：別急著交出所有權限&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;新頭殼&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-11&#34;&gt;2026 年 12 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://tech.udn.com/tech/story/123454/9933647&#34;&gt;台人瘋Muse！他戒慎恐懼「免費商品就是本人」 曝「遺忘咒」讓AI忘掉一切&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;聯合新聞網&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-11&#34;&gt;2026 年 12 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://tw.news.yahoo.com/meta-ai%E5%8A%A9%E7%90%86muse%E7%99%BB%E5%8F%B0-%E7%AB%8B%E5%A7%94%E6%86%82%E5%80%8B%E8%B3%87%E9%81%AD%E7%9C%8B%E5%85%89-%E5%9C%8B%E7%A7%91%E6%9C%83%E5%9B%9E%E6%87%89%E4%BA%86-024519492.html&#34;&gt;Meta AI助理MUSE登台 立委憂個資遭看光 國科會回應了&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中時新聞網&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-14&#34;&gt;2026 年 12 月 14 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://news.tvbs.com.tw/tech/4065349&#34;&gt;Meta AI 代理 Muse 涉隱私疑慮　佛州發出傳票加入跨州調查&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;TVBS 新聞&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-15&#34;&gt;2026 年 12 月 15 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.google.com/accounts/answer/13533235?hl=zh-Hant&#34;&gt;管理 Google 帳戶與第三方應用程式之間的連結&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf&#34;&gt;Opinion 28/2024 on certain data protection aspects related to the processing of personal data in the context of AI models&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;EDPB&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-12-17&#34;&gt;2024 年 12 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/facebook.com&#34;&gt;Is http://facebook.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-15&#34;&gt;2026 年 11 月 15 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>SSH 密钥的后量子转换进度</title>
 <link>https://anoni.net/news/zh-cn/2026/12/pqc-user-keys/</link>
@@ -1843,112 +1958,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中国人大网&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-08-20&#34;&gt;2021 年 8 月 20 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>伴侣与家人之间的数字暴力和手机内置的检查</title>
-<link>https://anoni.net/news/zh-cn/2026/12/tech-abuse/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/12/tech-abuse</guid>
-<pubDate>Sun, 06 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>德国一份问卷里，175 位庇护所与咨询机构的专业人员估计过去四周来咨询的女性约有一半遭遇科技手段的暴力。最常见的是对方登录她们的账号、使用她们的手机，蓝牙追踪器与暗中监看手机的跟踪软件少得多。手机的登录设备列表与共享设置可以先查看，更改或移除之前先想好安全。</description>
-<content:encoded>&lt;p&gt;整理 12 篇原文，来自 Ein Team gegen digitale Gewalt、netzpolitik.org、APC 等 8 个出处&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;德国一个反数字暴力的倡导团体在国际“16 日终止性别暴力行动”期间公布问卷，175 位庇护所与咨询机构专业人员估计过去四周来咨询的女性约有一半遭遇科技手段的暴力。最常见的是对方登录她的账号、使用她的手机，或把她的通讯软件连到自己的电脑，蓝牙追踪器与跟踪软件少得多。电脑版链接与账号登录都是正规功能，德国以外的读者也可以从手机内置的列表查起，更改之前要先想好安全。&lt;/p&gt;
-&lt;p&gt;问卷涵盖身边亲近的人施加的暴力，报告举的例子有伴侣、家人、朋友、邻居与工作场所的人，加害者常是现任或前任伴侣与家人。这些数字是专业人员依过去四周的咨询所做的估计，不是受害者本人的回答。报告写到特别关心或受过培训的专业人员可能比较常填答。报告的结论是整体比较可能低估，列出的原因包括专业人员不一定能认出科技手段，受害者也可能因为羞耻而没有提到。&lt;/p&gt;
-&lt;p&gt;报告的算法是“每 100 件涉及科技手段的咨询里被提到几次”，一件咨询可以同时提到好几种手段，所以这些数字不是百分比。登录对方账号、使用对方手机这一类合计被提到 91.2 次。单项最多的是把对方的通讯软件连到自己的电脑、读取聊天，有 24.3 次，其次是社交媒体账号、直接使用对方手机或电脑、Google 或 Apple 账号。蓝牙追踪器是 6.3 次，跟踪软件（暗中装在手机上、让别人监看用户的 App）是 2.8 次。&lt;/p&gt;
-&lt;p&gt;依报告的说明，通讯软件本来就提供在电脑上使用同一个聊天账号的功能。链接设置很快，之后在后台运行一段时间也不容易察觉。登录别人 Google 或 Apple 账号的人，依设置可以看到照片、电子邮件、联系人、浏览器存的密码与浏览过的网站，设了家庭群组时可能连位置也能获取。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;从报告写的链接设置很快、在后台运行来看，加害者可能只需要接触一次解锁的手机或知道账号密码，之后一段时间不必再接触手机。反跟踪软件的国际联盟 Coalition Against Stalkerware 的说明也提到，使用跟踪软件不需要特别的技术。有人暗中掌握你的动态时，也可能根本没有装跟踪软件。其中最常见的链接设备与 Google、Apple 账号，可以从下面这几份列表查起，其他账号则看各平台的登录记录。&lt;/p&gt;
-&lt;p&gt;报告写到电脑版链接会在后台运行、不容易察觉，从这点来看，可以先到常用通讯软件的设置里查看有哪些设备连着账号。报告没有写查看之后该如何处理，发现陌生的设备时，移除之前先读后面的安全提醒。&lt;/p&gt;
-&lt;p&gt;iPhone 的“安全检查”在“设置”的“隐私与安全性”里，到 12 月 1 日需要 iOS 16 以上与开启双重认证的 Apple 账户。选“管理共享与访问”可以逐一查看你与哪些人、哪些 App 共享信息，以及哪些设备关联你的 Apple 账户。安全检查不涵盖非 Apple 的账号与社交平台的共享，也不包括登录其他 Apple 账户的设备。&lt;/p&gt;
-&lt;p&gt;安全检查的另一个选项“紧急重设”会一次停止与所有人、所有 App 的共享，对方原本看到的信息也会跟着中断，可能因此察觉。“快速退出”只会立刻关掉“设置” App、回到主屏幕，旁边有人靠近时可以使用。&lt;/p&gt;
-&lt;p&gt;Android 手机与 Google 账号的部分，可以到 Google 账号“安全性与登录”里的“管理所有设备”，查看目前登录或过去几周登录过的设备。位置共享是每一台设备、每个账号分别设置，要逐台查看。&lt;/p&gt;
-&lt;p&gt;Apple 与 Google 合作制定了跨平台的规格，让 iPhone 与 Android 手机对兼容的不明追踪器发出警示。iOS 17.5 以上与 Android 6 以上的手机，在别人的追踪器离开主人、跟着你移动一段时间后会收到通知，Android 也可以手动扫描。依 Google 的说明，开飞行模式或关掉蓝牙都无法阻止追踪器上报位置，让追踪器发出声音则不会通知它的主人。警示只涵盖兼容的追踪器，也只在追踪器离开主人时发出，没有收到通知不代表身上没有追踪器。&lt;/p&gt;
-&lt;p&gt;Coalition Against Stalkerware 提醒，移除跟踪软件或大幅更改设置可能被对方察觉、让骚扰与暴力升级。联盟建议先拟好安全计划，只有在认为安全时才尝试移除，也提醒删除跟踪软件等于删掉证据。从同样的道理推想，移除陌生的关联设备、停止共享或处理追踪器也可能有同样的风险，同样先想好安全。怀疑设备被监看时，搜索求助信息也可能被对方看到，要改用对方没有实际接触过的另一台设备。&lt;/p&gt;
-&lt;p&gt;加害者常是现任或前任伴侣，所以法律涵盖哪些关系会影响能否申请保护。中国大陆的《反家庭暴力法》自 2016 年 3 月 1 日起施行，适用对象是家庭成员，对共同生活的人参照执行。法院可以作出人身安全保护令，内容包括禁止对方骚扰、跟踪、接触申请人，有效期不超过六个月。法院受理后应在 72 小时内作出（情况紧急的 24 小时内）。&lt;/p&gt;
-&lt;p&gt;这些检查只能处理你自己的设备与账号，报告也写到深度伪造与网络仇恨这类形式无法靠保护自己的设备挡下，需要心理支持与法律渠道。在台湾，113 保护专线 24 小时免费，也提供在线咨询与短信。有立即的人身危险时，先拨 110。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（12 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ein-team.org/wp-content/uploads/2026/11/EinTeam_Bericht_Digitale_Gewalt_gegen_Frauen.pdf&#34;&gt;Von Standort-Tracking bis Dickpics: Digitale Gewalt gegen Frauen im sozialen Nahraum&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Ein Team gegen digitale Gewalt&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-25&#34;&gt;2026 年 11 月 25 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netzpolitik.org/2026/digitale-gewalt-die-haelfte-aller-gewalttaetigen-partner-greift-auch-mit-technik-an/&#34;&gt;Digitale Gewalt: Die Hälfte aller gewalttätigen Partner greift auch mit Technik an&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-25&#34;&gt;2026 年 11 月 25 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.apc.org/en/news/take-back-tech-campaign-16-days-activism-against-gender-based-violence-commemorating-20-years&#34;&gt;Take Back the Tech! campaign for the 16 Days of Activism Against Gender-Based Violence: Commemorating 20 years of hope, struggle, play and creative resistance&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;APC&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-25&#34;&gt;2026 年 11 月 25 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://stopstalkerware.org/stalkerware-detection-removal-and-prevention/&#34;&gt;Information For Survivors&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Coalition Against Stalkerware&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.apple.com/zh-tw/guide/personal-safety/ips2aad835e1/web&#34;&gt;iOS 16 或以上版本 iPhone 的「安全檢查」&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.google.com/accounts/answer/3067630?hl=zh-Hant&#34;&gt;查看具有帳戶存取權的裝置&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/maps/answer/7326816?hl=en&#34;&gt;Manage your Location Sharing settings&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/119874&#34;&gt;What to do if you get an alert that an AirTag, set of AirPods, Find My network accessory, or compatible Bluetooth location-tracking device is with you&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-24&#34;&gt;2026 年 9 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.google.com/android/answer/13658562?hl=zh-Hant&#34;&gt;尋找不明追蹤器&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://dep.mohw.gov.tw/DOPS/cp-1183-6499-105.html&#34;&gt;113保護專線介紹&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;衛生福利部保護服務司&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.apple.com/zh-cn/guide/personal-safety/ips2aad835e1/web&#34;&gt;运行 iOS 16 或更高版本的 iPhone 上的安全检查&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.12371.cn/2015/12/27/ARTI1451228345057420.shtml&#34;&gt;中华人民共和国反家庭暴力法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;共产党员网（新华社转载）&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2015-12-27&#34;&gt;2015 年 12 月 27 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
