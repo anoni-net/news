@@ -1,7 +1,7 @@
 ---
 title: Meta Muse 在台湾上线后的撤回与删除
 description: Meta 的 AI 代理 Muse 12 月 10 日在台湾推出，也有不少人讨论如何退出或缩小授权，例如删 App、关闭 AI 训练或贴一段文字要 AI 忘记。这些动作收回的多半是之后的授权与使用，已经读取或整理成记忆的数据要另外删除，Meta 公开的设置也都在用户的账号里。
-date: 2026-12-16T20:00:00+08:00
+date: 2026-12-16T11:55:00+08:00
 slug: muse-taiwan-withdraw-delete
 categories: [tracking]
 regions:

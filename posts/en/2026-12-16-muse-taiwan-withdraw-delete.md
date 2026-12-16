@@ -3,7 +3,7 @@ title: Revoking access and deleting data after Meta Muse's launch in Taiwan
 short_title: Revoking access and deleting Meta Muse data
 description: Meta's AI agent Muse launched in Taiwan on 10 December. Many people have since discussed how to opt out or narrow what it can access, for example by deleting the app, switching off AI training or pasting in a block of text telling the AI to forget. Most of these steps only withdraw permission for future use. Data that Muse has already read or turned into memories has to be deleted separately, and every setting Meta has published sits in the user's own account.
 meta_description: Deleting the Muse app or switching off AI training mostly affects future use. Data Muse has already read or remembered has to be deleted separately.
-date: 2026-12-16T20:00:00+08:00
+date: 2026-12-16T11:55:00+08:00
 slug: muse-taiwan-withdraw-delete
 categories: [tracking]
 regions:

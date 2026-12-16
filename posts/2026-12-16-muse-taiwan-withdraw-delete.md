@@ -1,7 +1,7 @@
 ---
 title: Meta Muse 在台灣上線後的撤回與刪除
 description: Meta 的 AI 代理 Muse 12 月 10 日在台灣推出，也有不少人討論如何退出或縮小授權，例如刪 App、關閉 AI 訓練或貼一段文字要 AI 忘記。這些動作收回的多半是之後的授權與使用，已經讀取或整理成記憶的資料要另外刪除，Meta 公開的設定也都在使用者的帳號裡。
-date: 2026-12-16T20:00:00+08:00
+date: 2026-12-16T11:55:00+08:00
 slug: muse-taiwan-withdraw-delete
 categories: [tracking]
 regions:
