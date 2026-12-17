@@ -6,7 +6,101 @@
 <atom:link href="https://anoni.net/news/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Apple Watch&#39;s beta Live Rewind, Siri Recap and nearby conversations</title>
+<link>https://anoni.net/news/en/2026/12/apple-mic/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/apple-mic</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>Two Apple Watch features in the watchOS 27.3 beta, Live Rewind and Siri Recap, keep the microphone on and turn nearby speech into text or AI summaries. A 404 Media reporter testing them found they picked up conversations in a café that he was not part of. In Apple&#39;s description, neither feature keeps audio recordings, yet people nearby hear a chime only when Live Rewind is activated. As of 12 December they were offered only on the Series 12 and Ultra 4, had to be switched on by the wearer, and supported English only.</description>
+<content:encoded>&lt;p&gt;Based on 10 sources, including Apple, 404 Media, dbg.re&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;People chatting in a café may not know that the Apple Watch at the next table is turning their conversation into text or a summary. A 404 Media reporter tested Live Rewind and Siri Recap, two Apple Watch features still in testing, and his watch picked up conversations he was not part of, along with fragments of a phone call in another room. As of 12 December both features were offered only in beta and on two models, the Series 12 and the Ultra 4, had to be switched on by the wearer, and supported only English for now.&lt;/p&gt;
+&lt;p&gt;Once Live Rewind is switched on, the watch&#39;s microphone stays on, and according to Apple only the most recent stretch of audio is held on the watch, with new sound continually overwriting the old. Only when the wearer double-presses the Digital Crown are the last 15 seconds of audio sent to the iPhone and turned into text. 404 Media reported that this text does not mark who is speaking, and that, barring recognition errors, it is the conversation word for word. Siri Recap listens continuously during the times or at the places the wearer sets, such as &#34;only at work&#34;, and condenses the conversations from those periods into summaries.&lt;/p&gt;
+&lt;p&gt;The barista chatting with the reporter did not know that his watch was capturing their conversation and turning it into text, and about ten minutes later a summary of it appeared on the reporter&#39;s watch and iPhone. While the reporter sat in a corner typing and not listening, Siri Recap also summarised conversations between the barista and other customers, down to the city where someone&#39;s girlfriend&#39;s family lives. Apple describes Siri Recap as designed to summarise the conversation most audible to the wearer and to prioritise conversations the wearer takes part in, yet in the reporter&#39;s test other people&#39;s conversations were still captured.&lt;/p&gt;
+&lt;p&gt;The voices of people nearby are not saved as audio recordings, according to Apple, and Live Rewind&#39;s text disappears about 30 seconds after the watch display dims unless the wearer saves it. Siri Recap summaries are kept in the wearer&#39;s Siri app and can be set to delete automatically after up to 7 days, while those the wearer explicitly saves stay. With iCloud sync turned on, the summaries are synced with end-to-end encryption to the wearer&#39;s own other devices. The summaries do not mark who said what, but names mentioned in a conversation can still appear in them.&lt;/p&gt;
+&lt;p&gt;The data privacy unit of New Hampshire&#39;s Department of Justice is reviewing the two features and has been in contact with Apple, according to a department spokesperson&#39;s reply quoted in 404 Media&#39;s 7 December report. As 404 Media describes it, Apple reminded users to follow the relevant laws, and when asked whether the features are legal in every US state, it did not provide a statement. Apple&#39;s own support page asks wearers to be mindful of the people around them.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;The microphone has to stay on for the watch to have the previous 15 seconds when the Digital Crown is pressed, so Live Rewind&#39;s chime sounds only after that conversation has been captured. According to Apple&#39;s support page, when Live Rewind is activated the watch plays a chime even on silent and shows a full-screen animation and a microphone indicator, so that people nearby know. Siri Recap has no chime, and Apple&#39;s white paper gives the reason that no raw audio is retained. Its on and off switch, schedule and start and stop notifications are all shown only to the wearer.&lt;/p&gt;
+&lt;p&gt;In Taiwan, Article 315-1 of the Criminal Code of the Republic of China (Taiwan) punishes anyone who, without reason, uses tools or equipment to eavesdrop on another person&#39;s non-public conversations, or covertly records them on audio or electromagnetic media. When a watch takes in strangers&#39; talk in a café, whether the wearer acted &#34;without reason&#34; and whether that talk counts as &#34;non-public&#34; are the questions that would have to be settled before Article 315-1 applies.&lt;/p&gt;
+&lt;p&gt;Singapore applies the same rules and principles to audio recording regardless of the form factor of the device, as the Ministry of Digital Development and Information (MDDI) set out in a May 2026 written parliamentary answer on smart glasses and AI wearables. Under the Personal Data Protection Act (PDPA), recording in public spaces generally does not require consent, though organisations must ensure that any later use or disclosure of the data, including for AI features, is for a reasonable purpose. In mainland China, Siri Recap and Live Rewind are not available according to Apple&#39;s support page, and Siri AI, which both features require, is not offered there either.&lt;/p&gt;
+&lt;p&gt;Readers usually rely on the iPhone&#39;s microphone permission and orange indicator to tell whether an app is recording, and CVE-2026-65339, a vulnerability a researcher disclosed in November, concerns those two safeguards and has nothing to do with Live Rewind or Siri Recap on the Apple Watch. In tests with an app the researcher installed directly, which never went through App Store review, the app could still record after the user tapped Don&#39;t Allow, as long as the recording started in the foreground, and no orange dot appeared. Neither the researcher&#39;s write-up nor Apple&#39;s advisory mentions anyone exploiting it in practice. iPhones that can run iOS 26 were fixed by iOS 26.6.1 on 17 August, and according to the researcher&#39;s write-up the iPhone XS, XS Max and XR were fixed by iOS 18.7.11, so what readers need to do is check that their system is on one of these versions or later.&lt;/p&gt;
+&lt;p&gt;People sitting next to a wearer have no settings of their own to adjust, and all they can notice is the chime and the display after Live Rewind is pressed, by which point the previous 15 seconds have already been taken in. Both features are still in the watchOS 27.3 beta, support only English, and work only on the Series 12 and Ultra 4 paired with a recent iPhone. Given these limits, the chances of coming across someone using them nearby are probably low for now. Wearers who have already switched them on can turn off Live Rewind&#39;s &#34;Double Click Digital Crown&#34; under Siri in the Watch app on iPhone, and can turn Siri Recap off at any time from Control Center on the watch; summaries and text already saved have to be deleted separately in the Recaps tab of the Siri app.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (10)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/148354&#34;&gt;About Audio Intelligence features on Apple Watch Series 12 and Apple Watch Ultra 4&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-03&#34;&gt;3 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.apple.com/privacy/docs/Audio_Intelligence_Privacy_Overview_Sep_2026.pdf&#34;&gt;Audio Intelligence Privacy Overview&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/&#34;&gt;With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;404 Media&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/&#34;&gt;State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;404 Media&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-07&#34;&gt;7 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/148282&#34;&gt;About the security content of iOS 26.6.1 and iPadOS 26.6.1&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-17&#34;&gt;17 August 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://dbg.re/posts/cve-2026-65339-audiomxd-microphone-permission-bypass/&#34;&gt;CVE-2026-65339: A Microphone Permission Bypass on iOS&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;dbg.re&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-09&#34;&gt;9 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/181007&#34;&gt;Meta資安研究人員揭露iPhone麥克風權限漏洞，使用者拒絕開放仍可錄音&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&amp;amp;flno=315-1&#34;&gt;中華民國刑法 第 315-1 條&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Laws &amp;amp; Regulations Database of Taiwan&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-regulating-smart-glasses-and-ai-wearables-to-prevent-covert-recording-and-unconsented-data-collection/&#34;&gt;MDDI&amp;#39;s Response to PQ on Regulating Smart Glasses and AI Wearables to Prevent Covert Recording and Unconsented Data Collection&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Ministry of Digital Development and Information&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-05-06&#34;&gt;6 May 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/127893&#34;&gt;How to get Siri AI&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-12&#34;&gt;12 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Paragon spyware and five intrusions on a Thai opposition leader&#39;s iPhone</title>
 <link>https://anoni.net/news/en/2026/12/paragon-thailand-spyware/</link>
@@ -1857,157 +1951,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Shizuoka Prefectural Police&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-03-31&#34;&gt;31 March 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>An AI-found attack on lattice cryptography and the NSA&#39;s call to speed up the post-quantum transition</title>
-<link>https://anoni.net/news/en/2026/12/nsa-pqc-lattice/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/nsa-pqc-lattice</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Anthropic published attacks on lattice cryptography found by an AI model, the NSA asked those running US national security systems to speed up their move to post-quantum cryptography, and rumours followed that no encryption is safe. A joint statement from Anthropic and OpenAI says the discoveries the NSA referred to are separate from the papers. As of 5 December there is no public record of any encryption in use being broken in practice, and a first step for ordinary users is to keep their browser, Signal and Tor Browser up to date.</description>
-<content:encoded>&lt;p&gt;Based on 17 sources, including Anthropic, CIRG, Cloudflare&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;On 30 November Anthropic published four mathematical papers on lattice cryptography, and two days later the US National Security Agency (NSA) asked those running national security systems to speed up their move to post-quantum cryptography. CNBC reported the two together and used the word &#34;crack&#34; for the method Anthropic&#39;s model had found, and rumours followed that no form of encryption is safe. A joint statement from Anthropic and OpenAI on 5 December says the discoveries the NSA referred to are separate weaknesses found by researchers at the two companies, unrelated to these papers. As of 5 December there is still no public record of any encryption in use being broken in practice.&lt;/p&gt;
-&lt;p&gt;Ordinary users should watch for the risk of today&#39;s encrypted connections being recorded and decrypted later. The Signal app and the browsers they already use mostly protect against it.&lt;/p&gt;
-&lt;p&gt;Post-quantum cryptography is encryption designed to resist future quantum computers, and lattice cryptography is one of its main families. ML-KEM and ML-DSA, the post-quantum standards of the US National Institute of Standards and Technology (NIST), are both built on lattices. Anthropic&#39;s published description says the results in the four papers were found by an internal research Claude model.&lt;/p&gt;
-&lt;p&gt;Anthropic shared the results in advance with several members of the Cryptography Incident Review Group (CIRG), a group that reviews cryptographic incidents. In CIRG&#39;s assessment, Anthropic&#39;s most prominent result is a quantum algorithm for attacking certain lattice problems, and running it requires large-scale quantum computers. Applied to the two standards, it needs vastly more computation than the best previously known attacks, which were already far beyond practical reach. CIRG also expects the new attack to be improved.&lt;/p&gt;
-&lt;p&gt;Cloudflare estimated in a post on 1 December that the new algorithms need at least billions of logical qubits (error-corrected qubits that can compute reliably), while today&#39;s quantum computers have only around thousands of qubits. Cloudflare&#39;s conclusion is that Anthropic&#39;s research &#34;is purely theoretical, and does not impact the security of deployed cryptosystems.&#34;&lt;/p&gt;
-&lt;p&gt;On 2 December the NSA advised owners, operators and vendors of national security systems to immediately accelerate their transition, according to a summary by Bitsight. The NSA also issued a press release the same day, and a joint statement with two other federal agencies. As Tailscale and Cloudflare quote them, frontier AI labs privately disclosed discoveries that affect some cryptography currently in use, and the current assessment is that they do not present an immediate and widespread threat.&lt;/p&gt;
-&lt;p&gt;In their joint statement, Anthropic and OpenAI say that researchers at the two companies, while testing unreleased models, separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed, and according to the statement they do not affect NIST&#39;s post-quantum standards and are not an immediate threat to the public. The two companies are not publishing their methods or exact discovery timelines. Both are bringing forward the migration of their own systems from several years out to the first half of 2027, with critical systems finishing earlier.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;A cryptographer and the security firm Bitsight both looked to the list of algorithms the NSA wants inventoried to work out what might be affected. The list calls for checks on elliptic curves other than P-384 and P-521, and on EdDSA. That range takes in P-256 and X25519, both common in browsers and SSH. In a post he describes as &#34;hastily drafted&#34;, the cryptographer infers that 256-bit elliptic curves, X25519 among them, are &#34;likely broken or significantly weaker than we thought.&#34;&lt;/p&gt;
-&lt;p&gt;His reasoning is that the NSA still allows P-384 and RSA during the transition, and only 256-bit curves are being moved away from. Because the discovery was disclosed by AI companies, he reads it as a classical attack, one run on ordinary computers rather than quantum ones. Bitsight&#39;s post describes the same list differently, as &#34;a checklist for the inventory, not a claim that any of them are broken.&#34; The joint statement from Anthropic and OpenAI does not name any algorithms either, so both readings remain inferences.&lt;/p&gt;
-&lt;p&gt;Ordinary users can deal with the &#34;harvest now, decrypt later&#34; risk, in which someone records encrypted connections today and decrypts them once they find a way. The X25519MLKEM768 key exchange used by browsers is a hybrid, generating keys with both the classical X25519 and the lattice-based ML-KEM. In Bitsight&#39;s explanation, with a hybrid &#34;security holds as long as either one remains secure.&#34;&lt;/p&gt;
-&lt;p&gt;The cryptographer&#39;s concern is the X25519 half; the other half, ML-KEM, is unaffected by these discoveries according to the joint statement from Anthropic and OpenAI. Signal&#39;s PQXDH likewise pairs X25519 with a post-quantum algorithm. According to Bitsight and Signal, on a connection using a hybrid key exchange both halves have to be broken before recorded content can be decrypted. A hybrid key exchange protects the confidentiality of what is sent; authentication, such as website certificates and signatures, has mostly not moved to post-quantum algorithms yet, and the cryptographer counts it among the things to move sooner than planned.&lt;/p&gt;
-&lt;p&gt;From 15 March 2027, Chrome users visiting a site that has not replaced its certificate will see a full-page warning. Chrome announced on 3 December that from that date it will stop trusting certificate authorities that use ECDSA P-256 keys.&lt;/p&gt;
-&lt;p&gt;X25519MLKEM768 is the default in Chrome and Edge from version 131, desktop Firefox from 132, Safari from 26, and Tor Browser (the browser for the Tor onion routing network) from 15.0. The browser uses this key exchange only when the website it connects to supports it as well. The new protocol is supported in the latest versions of the Signal app, according to Signal, so keeping Signal updated is enough to use it.&lt;/p&gt;
-&lt;p&gt;Relays in the Tor network itself (servers that forward Tor traffic) also support the same hybrid key exchange on their TLS connections, and according to a Tor developer&#39;s updates in a thread on the project&#39;s forum, about 45 percent did as of June 2026. The link from Tor Browser into the Tor network is supported too, and is used when the entry relay it connects to supports it. In the thread&#39;s opening post, this is the outermost cryptographic layer of the Tor protocol, from which we infer that the layers of encryption that provide anonymity still used conventional key exchange at that point.&lt;/p&gt;
-&lt;p&gt;Several governments in Asia had already set post-quantum plans or targets before the NSA statement. According to the Japanese IT news site ＠IT, Japan&#39;s National Cybersecurity Office in the Cabinet Secretariat published an interim report on 20 November 2025 that sets 2035 as the target, in principle, for moving government agencies to post-quantum cryptography, with a roadmap due in fiscal 2026. eWeek reported that on 16 November 2026, South Korea&#39;s National Intelligence Service and National Security Research Institute published draft cryptographic standards and a migration guidebook, with final versions due in the first half of 2027. At the same time, the intelligence service announced that the government had moved the target for critical systems, such as those handling state secrets and key infrastructure, from 2035 to 2031.&lt;/p&gt;
-&lt;p&gt;In mainland China, the Commercial Cryptography Standards Research Institute opened a worldwide call in February 2025 for new-generation public-key, hash and block cipher algorithms, according to the Chinese tech site IT之家 (IThome). The aim is to standardise them in response to the threat from quantum computing. These plans concern government systems, critical infrastructure and national standards, and none of them asks individual users to do anything.&lt;/p&gt;
-&lt;p&gt;The cryptographer&#39;s advice for readers who are not cryptography engineers is, &#34;as usual, make sure you can update things.&#34; Keeping your browser, operating system, Signal and Tor Browser up to date means later connections will use these protections. There is no need to replace the tools you use because of this news.&lt;/p&gt;
-&lt;p&gt;If you use age (an open-source file encryption tool) for files you keep long term, you can update to version 1.4.0, where &lt;code&gt;age-keygen&lt;/code&gt; generates a post-quantum recipient key by default. Old files get the same protection only once they are re-encrypted to the new key.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (17)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/anthropics/formal-math/tree/main/lattices&#34;&gt;formal-math/lattices&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Anthropic&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://cirg.org/statements/1/&#34;&gt;Initial Assessment of Anthropic’s Findings on Lattice Cryptography&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;CIRG&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.cloudflare.com/pq-is-still-safe/&#34;&gt;Post-quantum cryptography is still safe&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cloudflare&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;1 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html&#34;&gt;NSA urges faster encryption upgrades as AI discovery raises security risks&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;CNBC&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.anthropic.com/news/joint-statement-cryptography&#34;&gt;Joint statement from Anthropic and OpenAI on recent advances in cryptography&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Anthropic&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-05&#34;&gt;5 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/blog/pqc-key-exchange&#34;&gt;Post-quantum key exchange in Tailscale v1.106&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.bitsight.com/blog/what-the-nsa-post-quantum-pqc-advisory-means-for-security-teams&#34;&gt;The Post-Quantum Push: What the NSA Advisory Means, and What It Doesn&amp;#39;t&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Bitsight&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://words.filippo.io/nsa-advisory/&#34;&gt;What to Make of the NSA Advisory&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;words.filippo.io&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/&#34;&gt;PQC support&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cloudflare&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://signal.org/blog/pqxdh/&#34;&gt;Quantum Resistance and the Signal Protocol&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Signal&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-09-19&#34;&gt;19 September 2023&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://signal.org/blog/spqr/&#34;&gt;Signal Protocol and Post-Quantum Ratchets&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Signal&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-10-02&#34;&gt;2 October 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://forum.torproject.org/t/tor-relays-post-quantum-cryptography-in-tors-tls-layer-help-needed/21288&#34;&gt;[tor-relays] Post-Quantum Cryptography in Tor&amp;#39;s TLS Layer: Help needed!&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Tor Project Forum&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-02-27&#34;&gt;27 February 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.google/security/keeping-https-connections-safe-in-chrome/&#34;&gt;Keeping HTTPS connections safe in Chrome&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/FiloSottile/age/releases/tag/v1.4.0&#34;&gt;age v1.4.0: post-quantum by default&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;1 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://atmarkit.itmedia.co.jp/ait/articles/2512/08/news045.html&#34;&gt;日本政府、2035年までに耐量子計算機暗号（PQC）に移行する方針　重要インフラ・民間事業者にも波及か：内閣官房国家サイバー統括室の中間とりまとめ (Japanese government plans to move to post-quantum cryptography by 2035)&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;＠IT&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-08&#34;&gt;8 December 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eweek.com/news/south-korea-post-quantum-cryptography-2031-apac/&#34;&gt;South Korea Moves Quantum-Safe Encryption Deadline Up to 2031&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;eWeek&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-20&#34;&gt;20 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com/0/829/621.htm&#34;&gt;为应对量子计算威胁，我国征集新一代商用密码算法 (China calls for new-generation commercial cryptographic algorithms to counter the quantum computing threat)&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;IT之家&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-02-09&#34;&gt;9 February 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

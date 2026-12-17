@@ -6,7 +6,94 @@
 <atom:link href="https://anoni.net/news/zh-cn/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从科技与开源的角度，导读国际隐私、匿名网络与网络审查的新闻，每篇附上原文与导读观点。</description>
 <language>zh-CN</language>
-<lastBuildDate>Thu, 17 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 18 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Apple Watch 测试中的 Live Rewind、Siri Recap 与身旁的对话</title>
+<link>https://anoni.net/news/zh-cn/2026/12/apple-mic/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/12/apple-mic</guid>
+<pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>Apple Watch 在 watchOS 27.3 测试版上的 Live Rewind 与 Siri Recap 会持续收音，把身边的对话转成文字或 AI 摘要，404 Media 的记者测试时收进了咖啡店里没有参与的对话。依 Apple 的说明，两项功能不留录音文件，旁人却只有在 Live Rewind 启动时能听到提示音。到 12 月 12 日只在 Series 12 与 Ultra 4 上提供，要自行开启，也只支持英文。</description>
+<content:encoded>&lt;p&gt;整理 9 篇原文，来自 Apple、404 Media、dbg.re 等 5 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;在咖啡店聊天的人，可能不知道邻桌的 Apple Watch 正在把对话转成文字或摘要。404 Media 的记者测试 Apple Watch 两项还在测试的功能 Live Rewind 与 Siri Recap，手表收进了他没有参与的对话，也收进另一个房间一通电话的片段。两项功能到 12 月 12 日只在测试版与 Series 12、Ultra 4 两款手表上提供，要佩戴者自行开启，目前只支持英文。&lt;/p&gt;
+&lt;p&gt;Live Rewind 开启后手表会持续收音，依 Apple 的说明只在手表里暂存最近的一小段，新的声音不断盖掉旧的。佩戴者按两下数码表冠，最近 15 秒的声音才被送到 iPhone 转成文字。404 Media 的报道写到这段文字不标示说话者，没有识别错误时就是逐字的对话。Siri Recap 则在佩戴者设置的时段或地点持续收音，例如“只在上班时”，把听到的对话浓缩成摘要。&lt;/p&gt;
+&lt;p&gt;与记者聊天的咖啡师不知道记者的手表正在收音并转成文字，约十分钟后，对话的摘要就出现在记者的手表与 iPhone 上。记者坐在角落打字、没有参与对话时，Siri Recap 也把咖啡师与其他客人的对话整理成摘要，连某人女友的家人住在哪个城市都在里面。Apple 的说明写到 Siri Recap 的设计是摘要佩戴者听得最清楚的对话，并优先处理佩戴者参与的对话，记者的测试结果是旁人的对话仍然被收进去。&lt;/p&gt;
+&lt;p&gt;旁人的声音依 Apple 的说明不会存成录音文件，Live Rewind 的文字也在屏幕变暗约 30 秒后消失，除非佩戴者另外保存。Siri Recap 的摘要存在佩戴者的 Siri App，可以设置在最多 7 天后自动删除，佩戴者明确保存的则会保留。开启 iCloud 同步时，摘要以端到端加密同步到佩戴者自己的其他设备。摘要不标示说话者，对话里提到的名字仍可能出现在摘要里。&lt;/p&gt;
+&lt;p&gt;新罕布什尔州司法部的数据隐私部门正在审查这两项功能，也与 Apple 联系过，404 Media 在 12 月 7 日的报道引述了该部发言人的回复。依 404 Media 的描述，Apple 提醒用户遵守相关法律，被问到功能在美国各州是否合法时没有提供声明。Apple 自己的说明页写的是请佩戴者留意身边的人。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
+&lt;p&gt;麦克风持续开着，才能在按下表冠时取得刚才的 15 秒，所以 Live Rewind 的提示音是在那段对话被收进去之后才响。Apple 的说明写到 Live Rewind 启动时手表即使静音也会发出提示音，屏幕同时出现全屏动画与麦克风指示，目的是让身边的人知道。Siri Recap 依白皮书没有提示音，理由是不保留原始声音，开关、计划与开始停止的通知都只显示给佩戴者。&lt;/p&gt;
+&lt;p&gt;Siri Recap 与 Live Rewind 在中国大陆不提供，两项功能依赖的 Siri AI 同样不提供，支持的语言（英文、法文、日文、韩文、葡萄牙文、西班牙文）也不含中文。中国大陆的《个人信息保护法》第七十二条规定，自然人因个人或者家庭事务处理个人信息的，不适用该法。佩戴者在咖啡店收进旁人的对话是否算个人事务，是适用这一条时要先认定的事。&lt;/p&gt;
+&lt;p&gt;读者平常靠 iPhone 的麦克风权限与橙色指示灯判断有没有 App 在录音，研究者在 11 月公开的漏洞 CVE-2026-65339 与这两项设计有关，与 Apple Watch 的 Live Rewind、Siri Recap 无关。研究者用自行安装、没有经过 App Store 审核的测试 App 试验时，用户按下“不允许”后，App 在前台开始的录音仍能进行且不出现橙点。研究者的文章与 Apple 的公告都没有提到有人实际利用。能更新到 iOS 26 的 iPhone 由 8 月 17 日的 iOS 26.6.1 修复，iPhone XS、XS Max 与 XR 依研究者的文章由 iOS 18.7.11 修复，读者要做的是确认系统已更新到这些版本以后。&lt;/p&gt;
+&lt;p&gt;坐在佩戴者身边的人没有可以调整的设置，能察觉的只有 Live Rewind 按下之后的提示音与画面，那时刚才的 15 秒已经被收进去。两项功能还在 watchOS 27.3 测试版，只支持英文，也只能用在 Series 12、Ultra 4 搭配较新的 iPhone。从这些限制来看，目前在身边遇到有人开启的机会应该不高。已经开启的佩戴者可以在 iPhone 的 Watch App 里 Siri 的设置关闭 Live Rewind 的“Double Click Digital Crown”，Siri Recap 可以随时从手表的控制中心关闭，已经存下的摘要与文字要另外到 Siri App 的 Recaps 分页删除。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（9 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/148354&#34;&gt;About Audio Intelligence features on Apple Watch Series 12 and Apple Watch Ultra 4&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-03&#34;&gt;2026 年 11 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.apple.com/privacy/docs/Audio_Intelligence_Privacy_Overview_Sep_2026.pdf&#34;&gt;Audio Intelligence Privacy Overview&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/&#34;&gt;With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;404 Media&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/&#34;&gt;State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;404 Media&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-07&#34;&gt;2026 年 12 月 7 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/148282&#34;&gt;About the security content of iOS 26.6.1 and iPadOS 26.6.1&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-17&#34;&gt;2026 年 8 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://dbg.re/posts/cve-2026-65339-audiomxd-microphone-permission-bypass/&#34;&gt;CVE-2026-65339: A Microphone Permission Bypass on iOS&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;dbg.re&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-09&#34;&gt;2026 年 11 月 9 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/181007&#34;&gt;Meta資安研究人員揭露iPhone麥克風權限漏洞，使用者拒絕開放仍可錄音&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/127893&#34;&gt;How to get Siri AI&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-12&#34;&gt;2026 年 11 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;http://www.npc.gov.cn/npc/c2/c30834/202108/t20210820_313088.html&#34;&gt;中华人民共和国个人信息保护法&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中国人大网&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-08-20&#34;&gt;2021 年 8 月 20 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>泰国反对党领袖 iPhone 上的 Paragon 间谍软件与五次入侵</title>
 <link>https://anoni.net/news/zh-cn/2026/12/paragon-thailand-spyware/</link>
@@ -1805,166 +1892,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;新华网（转载人民日报）&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-04-08&#34;&gt;2025 年 4 月 8 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>AI 找到的格密码攻击与 NSA 加速后量子转换的要求</title>
-<link>https://anoni.net/news/zh-cn/2026/12/nsa-pqc-lattice/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/12/nsa-pqc-lattice</guid>
-<pubDate>Mon, 07 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>Anthropic 公开 AI 模型找到的格密码攻击，NSA 要求国家安全系统加速转换到后量子密码，各种加密都不安全的传言跟着出现。Anthropic 与 OpenAI 的联合声明写明 NSA 提到的发现是两家公司的研究人员另外找到的，与论文无关。到 12 月 5 日，公开资料里没有任何在用的加密被实际破解的记录，普通用户可以先保持浏览器、Signal 与 Tor Browser 更新。</description>
-<content:encoded>&lt;p&gt;整理 18 篇原文，来自 Anthropic、CIRG、Cloudflare 等 14 个出处&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;11 月 30 日 Anthropic 公开四篇格密码（lattice cryptography）的数学论文，两天后美国国家安全局（NSA）要求国家安全系统加速转换到后量子密码。CNBC 在报道里把两件事写在一起，用“crack”（破解）形容模型找到的方法，各种加密都不安全的传言跟着出现。根据 12 月 5 日 Anthropic 与 OpenAI 的联合声明，NSA 提到的发现是两家的研究人员另外找到的弱点，与这几篇论文无关。到 12 月 5 日，公开资料里仍没有任何在用的加密被实际破解的记录。&lt;/p&gt;
-&lt;p&gt;普通用户要留意今天的加密连接被录下、日后才被解密的风险。手边的 Signal 与浏览器多半已经用上对应的保护。&lt;/p&gt;
-&lt;p&gt;后量子密码是设计来抵抗未来量子计算机的加密，格密码是其中主要的一类，美国国家标准与技术研究院（NIST）的后量子标准 ML-KEM 与 ML-DSA 都以它为基础。依 Anthropic 公开的说明，四篇论文的结果由内部一个研究用的 Claude 模型找到。&lt;/p&gt;
-&lt;p&gt;Anthropic 事先把结果交给审查密码学事件的团体 CIRG（Cryptography Incident Review Group）的几位成员。在 CIRG 的评估里，Anthropic 最主要的结果是一个攻击部分格问题的量子算法，执行它需要大规模的量子计算机。套用到两项标准时，它需要的计算量远多于既有的最佳攻击，而既有的攻击本来就远远无法实际执行。CIRG 也预期新攻击会再被改进。&lt;/p&gt;
-&lt;p&gt;Cloudflare 在 12 月 1 日的文章里估算，新算法需要至少数十亿个经过纠错、能稳定运算的逻辑量子比特，而当时的量子计算机只有约数千个量子比特。Cloudflare 的结论是 Anthropic 的研究纯属理论，不影响已经部署的加密系统。&lt;/p&gt;
-&lt;p&gt;NSA 在 12 月 2 日要求国家安全系统的拥有者、运营者与供应商立即加速转换，Bitsight 整理了这份要求的内容。同一天 NSA 也发布新闻稿，并与另外两个联邦机关发表联合声明。根据 Tailscale 与 Cloudflare 的引述，AI 实验室私下披露了会影响部分现行加密的发现，官方目前的评估是不构成立即而广泛的威胁。&lt;/p&gt;
-&lt;p&gt;Anthropic 与 OpenAI 的联合声明里写，两家的研究人员测试未发布的模型时，各自发现部分保护互联网的密码学有弱点。弱点在底层数学里一直存在，不影响 NIST 的后量子标准，对公众也不是立即的威胁。两家不公开方法与发现的确切时间，并把自己系统的转换从数年后提前到 2027 年上半年，关键系统更早完成。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;一位密码学家与信息安全公司 Bitsight 都从 NSA 要求盘点的算法清单推测受影响的范围。清单要检查的椭圆曲线不含 P-384、P-521，另外加上 EdDSA，浏览器与 SSH 常用的 P-256、X25519 都落在这个范围。密码学家在一篇注明匆忙写成的文章里推论，X25519 等 256 位的椭圆曲线很可能已被破解，或比原本认为的弱得多。&lt;/p&gt;
-&lt;p&gt;他的依据是 NSA 在过渡期仍允许 P-384 与 RSA，被要求离开的只有 256 位的曲线。发现又是由 AI 公司披露，他因此判断这是经典计算机（普通的计算机，相对于量子计算机）的攻击。Bitsight 对同一份清单的读法不同，认为那是盘点用的检查表，不代表清单上的算法已被破解。Anthropic 与 OpenAI 的联合声明也没有指名算法，密码学家与 Bitsight 的读法都还是推论。&lt;/p&gt;
-&lt;p&gt;普通用户这端能处理“现在收集、未来解密”（harvest now, decrypt later）的风险，也就是有人今天录下加密的连接，等找到方法再解开。浏览器采用的 X25519MLKEM768 是混合密钥交换，同时用经典的 X25519 与格密码的 ML-KEM 生成密钥。依 Bitsight 的说明，混合的做法只要其中一种算法仍然安全，连接就仍然安全。&lt;/p&gt;
-&lt;p&gt;密码学家担心 X25519 那一半，根据 Anthropic 与 OpenAI 的联合声明，另一半的 ML-KEM 不受这些发现影响。Signal 的 PQXDH 同样并用 X25519 与后量子算法。依 Bitsight 与 Signal 的说明，用上混合密钥交换的连接要两半都被破解，录下的内容才会被解开。&lt;/p&gt;
-&lt;p&gt;混合密钥交换保护连接内容不被读取。网站证书与签名等身份验证多半还没换成后量子算法，密码学家也建议身份验证提早转换。&lt;/p&gt;
-&lt;p&gt;2027 年 3 月 15 日后，网站没换证书，Chrome 用户会看到整页的警告。Chrome 在 12 月 3 日公告，届时不再信任使用 P-256 密钥的证书颁发机构。&lt;/p&gt;
-&lt;p&gt;Chrome 与 Edge 从 131 版、桌面版 Firefox 从 132 版、Safari 从 26 版、Tor Browser 从 15.0 版起，都默认使用 X25519MLKEM768。浏览器要连到也支持的网站才会用上。新版的 Signal 支持新协议，保持 Signal 更新就会用上。&lt;/p&gt;
-&lt;p&gt;Tor 网络本身的中继节点（relay，转发 Tor 流量的服务器）在 TLS 连接上也支持同一种混合密钥交换，依 Tor 开发者在论坛的说明，2026 年 6 月约有四成五支持。Tor Browser 连进 Tor 网络的这一段也已支持，连到的入口中继节点支持时才会用上。论坛文章把它描述为 Tor 协议最外层的加密，依这个描述推论，负责匿名的各层加密当时仍用传统的密钥交换。&lt;/p&gt;
-&lt;p&gt;中国大陆的商用密码标准研究院在 2025 年 2 月 5 日发布公告，IT之家报道了公告的内容。为应对量子计算的威胁，研究院当时宣布将面向全球陆续征集新一代公钥密码算法、密码杂凑算法与分组密码算法，再评估遴选优胜算法并开展标准化工作。&lt;/p&gt;
-&lt;p&gt;香港金融管理局（金管局）在 2026 年 7 月 27 日公布银行业的量子准备度指数，首次评分是满分 10 分里的 2.3 分，受访的银行约有一半还没有正式的后量子规划。金管局的目标是 2030 年让整体准备度达到 10 分，11 月 2 日又与香港科技大学推出协助银行规划转换的工具包。&lt;/p&gt;
-&lt;p&gt;新加坡金融管理局（MAS）在 2024 年 2 月通告金融机构，依 The Register 的报道，内容包括盘点使用中的加密方案、保持日后采用后量子密码的弹性。这些要求针对金融机构，个人用户的做法不变。&lt;/p&gt;
-&lt;p&gt;前面提到的密码学家给普通读者的建议是确保手边的东西都能更新。普通用户保持浏览器、操作系统、Signal 与 Tor Browser 更新，之后的连接就会用上这些保护。不必因为这波新闻换掉手边的工具。&lt;/p&gt;
-&lt;p&gt;用 age（开源的文件加密工具）保存长期文件的人，可以更新到 1.4.0 版，&lt;code&gt;age-keygen&lt;/code&gt; 默认会生成后量子的接收者密钥。旧文件用新密钥重新加密才有同样的保护。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（18 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/anthropics/formal-math/tree/main/lattices&#34;&gt;formal-math/lattices&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Anthropic&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://cirg.org/statements/1/&#34;&gt;Initial Assessment of Anthropic’s Findings on Lattice Cryptography&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;CIRG&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.cloudflare.com/pq-is-still-safe/&#34;&gt;Post-quantum cryptography is still safe&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Cloudflare&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;2026 年 12 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html&#34;&gt;NSA urges faster encryption upgrades as AI discovery raises security risks&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;CNBC&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.anthropic.com/news/joint-statement-cryptography&#34;&gt;Joint statement from Anthropic and OpenAI on recent advances in cryptography&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Anthropic&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-05&#34;&gt;2026 年 12 月 5 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/blog/pqc-key-exchange&#34;&gt;Post-quantum key exchange in Tailscale v1.106&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.bitsight.com/blog/what-the-nsa-post-quantum-pqc-advisory-means-for-security-teams&#34;&gt;The Post-Quantum Push: What the NSA Advisory Means, and What It Doesn&amp;#39;t&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Bitsight&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://words.filippo.io/nsa-advisory/&#34;&gt;What to Make of the NSA Advisory&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;words.filippo.io&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developers.cloudflare.com/ssl/post-quantum-cryptography/pqc-support/&#34;&gt;PQC support&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Cloudflare&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://signal.org/blog/pqxdh/&#34;&gt;Quantum Resistance and the Signal Protocol&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Signal&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-09-19&#34;&gt;2023 年 9 月 19 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://signal.org/blog/spqr/&#34;&gt;Signal Protocol and Post-Quantum Ratchets&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Signal&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-10-02&#34;&gt;2025 年 10 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://forum.torproject.org/t/tor-relays-post-quantum-cryptography-in-tors-tls-layer-help-needed/21288&#34;&gt;[tor-relays] Post-Quantum Cryptography in Tor&amp;#39;s TLS Layer: Help needed!&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Tor Project Forum&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-02-27&#34;&gt;2026 年 2 月 27 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.google/security/keeping-https-connections-safe-in-chrome/&#34;&gt;Keeping HTTPS connections safe in Chrome&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/FiloSottile/age/releases/tag/v1.4.0&#34;&gt;age v1.4.0: post-quantum by default&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;2026 年 12 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com/0/829/621.htm&#34;&gt;为应对量子计算威胁，我国征集新一代商用密码算法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;IT之家&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-02-09&#34;&gt;2025 年 2 月 9 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/07/20260727-3/&#34;&gt;HKMA launches quantum preparedness whitepaper and index to support banking sector’s readiness for quantum era&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;香港金融管理局&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-27&#34;&gt;2026 年 7 月 27 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-6/&#34;&gt;HKMA and HKUST launch PQC Toolkit to support banks’ quantum preparedness&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;香港金融管理局&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-02&#34;&gt;2026 年 11 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.theregister.com/2024/02/21/mas_warns_quantum_computing/&#34;&gt;Singapore&amp;#39;s monetary authority advises banks to get busy protecting against quantum decryption&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;The Register&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-02-21&#34;&gt;2024 年 2 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
