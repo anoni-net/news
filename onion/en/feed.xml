@@ -6,7 +6,156 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:10:00 +0800</lastBuildDate>
+<item>
+<title>Weekly brief, 2026 week 51</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/weekly-brief-2026-w51/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/weekly-brief-2026-w51</guid>
+<pubDate>Sat, 19 Dec 2026 00:10:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>Seven stories from 3 to 11 December: vulnerability fixes in TeamViewer and Windows BitLocker, security incidents at four companies in Taiwan including Taiwan Life and Concord Securities, the local database key in Session Desktop, look-alike address scams in cryptocurrency, vulnerabilities in the border systems of six countries, the UN Refugee Agency data breach, and Hong Kong&#39;s press freedom index.</description>
+<content:encoded>&lt;p&gt;Based on 15 sources, including TeamViewer, Microsoft Security Response Center, Privacy Guides&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;This week has seven stories, continuing from the previous issue, from announcements and articles dated between 3 and 11 December.&lt;/p&gt;
+&lt;h2 id=&#34;teamviewer-bitlocker&#34;&gt;TeamViewer and Windows BitLocker vulnerability fixes&lt;/h2&gt;
+&lt;p&gt;Anyone who uses TeamViewer to control a computer or phone remotely needs to update the client to the fixed versions announced on 7 December. According to TeamViewer&#39;s security bulletin, this chain of vulnerabilities (&lt;code&gt;CVE-2026-125690&lt;/code&gt;) could let an attacker run code on affected devices over a network. It has the maximum CVSS (Common Vulnerability Scoring System) base score of 10.0, and the affected products are TeamViewer Remote, TeamViewer Tensor and TeamViewer ONE. As of the bulletin, TeamViewer had found no sign that the vulnerability had been exploited.&lt;/p&gt;
+&lt;p&gt;The fixed version for the desktop clients (Windows, Linux and macOS) is 15.84.7, and for the 15.64 series used on Windows 7 and 8 it is 15.64.12. Quick Support for Android and iOS, and Host for Android, also have their own fixed versions. TeamViewer has also added a temporary server-side measure under which devices that have not yet been updated only accept connections from partners that have connected to them successfully before. The bulletin states that this measure does not replace the update, and for devices that cannot be updated immediately, TeamViewer recommends stopping the TeamViewer applications and services in the meantime.&lt;/p&gt;
+&lt;p&gt;Windows users need to install the December security updates and restart to fix a remote code execution vulnerability in BitLocker (&lt;code&gt;CVE-2026-124157&lt;/code&gt;). BitLocker is the disk encryption built into Windows, and according to data from the Microsoft Security Response Center (MSRC), the affected versions cover Windows 10, Windows 11 and Windows Server 2016 to 2025. A Privacy Guides news item cites Microsoft&#39;s explanation that an attacker would need to set up a malicious server and get the user to connect to it from an affected computer before being able to run code on that computer. Privacy Guides also writes that the vulnerability cannot be used to decrypt an encrypted drive.&lt;/p&gt;
+&lt;h2 id=&#34;tw-security-incidents&#34;&gt;Security incidents at Taiwan Life, Concord Securities, Holiday KTV and ADDCN Technology&lt;/h2&gt;
+&lt;p&gt;Some customers of the insurer Taiwan Life have had their names, national ID numbers, addresses and phone numbers obtained without authorisation, and the company&#39;s notice on its website on 6 December warns that this data may be used for impersonation or fraud. On the same day, CTBC Financial Holding filed a material information announcement on behalf of its subsidiary Taiwan Life on the Market Observation Post System, Taiwan&#39;s disclosure site for listed companies, stating that the mobile insurance proposal system had been queried without authorisation on 4 December. The notice on Taiwan Life&#39;s website instead says that a proposal generation system the company used previously was accessed without authorisation. According to iThome, Taiwan Life&#39;s initial estimate is that around 540,000 customer records were accessed abnormally.&lt;/p&gt;
+&lt;p&gt;Taiwan Life&#39;s notice states that the company will not ask customers by phone, text message or messaging app for bank account details, online member transaction passwords or one-time verification codes. The notice advises anyone who receives an unfamiliar call, text message or email about a service they did not apply for themselves to check with Taiwan Life&#39;s official customer service. The hotline for enquiries about the data incident is 0800-213-269.&lt;/p&gt;
+&lt;p&gt;Some customers of Concord Securities received fraudulent emails, and the company&#39;s material information announcement on 10 December states that analysis then found its systems had been accessed without authorisation. Concord Securities has made an initial report to the regulator and started a forensic investigation.&lt;/p&gt;
+&lt;p&gt;Holiday KTV announced on 9 December that its IT department had detected, during routine maintenance, that some of the company&#39;s internal systems had been hacked. Some internal systems have been suspended, while in-store operations, bookings and checkout systems continue to run normally. As of the announcement, Holiday KTV had initially found no leak of member personal data or core confidential files, and the forensic investigation was continuing.&lt;/p&gt;
+&lt;p&gt;ADDCN Technology announced on 3 December that one of its websites had seen abnormal traffic between 29 November and 2 December, and that the company was checking whether any data had been read abnormally. According to the announcement, the logs also contain traffic from normal use, and the actual scope of the impact was still being checked as of the announcement. ADDCN Technology will notify those concerned as required by law, depending on the results.&lt;/p&gt;
+&lt;h2 id=&#34;session-desktop-database-key&#34;&gt;The local database key in Session Desktop&lt;/h2&gt;
+&lt;p&gt;People who use Session Desktop without setting an app password have the key to the local message database stored in a configuration file in the Session profile folder, according to a Session blog post on 9 December. Session is a messaging app that encrypts messages end to end and sends them through onion routing. In the post, the Session team was responding to a report published the day before, and wrote that the design was inherited from Signal Desktop, which used the same approach until 2024.&lt;/p&gt;
+&lt;p&gt;Messages in transit over the network are not affected, and the Android and iOS apps already store the key in the operating system&#39;s protected key storage. Ways someone could get hold of the configuration file include malware that collects files from the computer, unencrypted backups, and a lost or stolen computer without full-disk encryption.&lt;/p&gt;
+&lt;p&gt;Desktop users can set an app password by going to Settings, then Privacy, then Set Password under Passwords, after which the database is re-encrypted with a key derived from the password. A forgotten app password cannot be reset, and Session recommends saving the account&#39;s recovery password first. Backups made before setting the password can still be opened with the old key, and Session recommends deleting or re-encrypting them.&lt;/p&gt;
+&lt;p&gt;Session also writes that an update was still in testing as of 9 December. The update will move the key into the operating system&#39;s key storage and prompt users to set an app password. On Windows, the operating system&#39;s key storage does not stop other programs running as the same user from reading the key. Session states that an app password remains the strongest protection.&lt;/p&gt;
+&lt;h2 id=&#34;look-alike-address-scam&#34;&gt;Look-alike address scams in cryptocurrency&lt;/h2&gt;
+&lt;p&gt;Cryptocurrency users who copy a recipient address from their own transaction history may send money to a look-alike address prepared by a scammer. According to a post on 11 December on the security blog Schneier on Security, the scammer generates a new address whose first and last few characters match an address the victim has paid before. The scammer then sends a worthless transfer from that address to the victim, so that the fake address appears in the victim&#39;s transaction history.&lt;/p&gt;
+&lt;p&gt;A report cited in the post counts at least 89 million USDT (a stablecoin pegged to the US dollar) sent to 3,817 look-alike addresses in under three years. The report states that its counting rules are strict, so the figure is a lower bound.&lt;/p&gt;
+&lt;h2 id=&#34;border-systems&#34;&gt;Vulnerabilities in the passport, visa and immigration systems of six countries&lt;/h2&gt;
+&lt;p&gt;People who have left their data in the passport, visa or immigration systems of Ethiopia, Fiji, Ghana, Nigeria, Sri Lanka and Zambia could have had it exposed to attackers through vulnerabilities in those systems. According to Ars Technica, republishing a WIRED report, the vulnerabilities found by one researcher could also have let an attacker approve or deny visa applications or extend visa durations in some of the systems. The systems in all six countries have been fixed, and the researcher presented the findings at the Black Hat Europe security conference in London. The report quotes the researcher as saying that the problems all came down to basic oversights like missing authentication checks.&lt;/p&gt;
+&lt;p&gt;Millions of people were affected, according to Ars Technica. According to the researcher, they include leaders, officials or members of royal families from the United States, the United Kingdom, Germany, France, Denmark and Sweden, as well as business executives. According to the same report, the researcher found signs in the Nigerian and Sri Lankan systems that others had already accessed them. As of the report on 11 December, none of the six countries had said whether they would notify the people whose data was exposed.&lt;/p&gt;
+&lt;h2 id=&#34;unhcr-data-breach&#34;&gt;The UN Refugee Agency data breach&lt;/h2&gt;
+&lt;p&gt;A data breach at the UN Refugee Agency (UNHCR) affected around 660,000 people in at least 11 countries, and UNHCR wrote that many of them are refugees already facing difficult circumstances. According to The Record on 7 December, UNHCR wrote in a statement that its Integrated Refugee Health Information System (iRHIS) had been breached through a vulnerability. iRHIS is used to track health and nutrition data, and 140,000 of the people affected had health data exposed. A UNHCR spokesperson told The Record that the exposed data includes names, email addresses, employment and other personal details, and for some people their health conditions and the care they received.&lt;/p&gt;
+&lt;p&gt;The people affected live in Bangladesh, Burkina Faso, Burundi, Cameroon, the Democratic Republic of the Congo, Ethiopia, Kenya, the Republic of the Congo, Rwanda, South Sudan and Tanzania. UNHCR&#39;s statement says it does not yet know who was behind the attack, and as of The Record&#39;s report on 7 December no hacking group had claimed responsibility. According to The Record, a website has been set up where people who may be affected can contact UNHCR and get the latest updates on the investigation.&lt;/p&gt;
+&lt;h2 id=&#34;hong-kong-press-freedom-index&#34;&gt;Hong Kong&#39;s press freedom index&lt;/h2&gt;
+&lt;p&gt;Hong Kong residents&#39; rating of press freedom has fallen to the lowest level since the Hong Kong Journalists Association (HKJA) began its index. According to Hong Kong Free Press (HKFP), the public score published by the HKJA on 10 December was 40.2, two percentage points lower than the previous survey in 2024. It is the first statistically significant fall in the public score in seven years, and the public survey was not carried out in 2025 because of what the HKJA called environmental and budget factors.&lt;/p&gt;
+&lt;p&gt;The index based on a survey of journalists fell from 28.9 to 28.1, and the journalists surveyed felt that both self-censorship and difficulty in obtaining information had increased. According to the same report, more than 60% of the journalists surveyed said that critical reporting under current laws was difficult occasionally or frequently.&lt;/p&gt;
+&lt;p&gt;The Hong Kong Federation of Journalists issued a statement saying that it &#34;expresses its firm opposition and strongly condemns&#34; the index, and HKFP describes the federation as a pro-Beijing press group. According to HKFP on 11 December, the federation accused the HKJA of smearing the state of press freedom in Hong Kong and of exploiting the fire at Wang Fuk Court in Tai Po to incite opposition. The Wang Fuk Court fire in November 2025 killed 168 people. The federation also said the survey had no credibility or scientific basis.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (15)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/&#34;&gt;Critical Vulnerability Chain in TeamViewer Clients&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;TeamViewer&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-07&#34;&gt;7 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124157&#34;&gt;Windows BitLocker Remote Code Execution Vulnerability&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Microsoft Security Response Center&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-08&#34;&gt;8 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.privacyguides.org/news/2026/12/09/windows-bitlocker-vulnerability-allows-an-attacker-to-run-malicious-code-on-your-machine/&#34;&gt;Windows BitLocker Vulnerability Allows an Attacker to Run Malicious Code on Your Machine&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Privacy Guides&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-09&#34;&gt;9 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.taiwanlife.com/news/portalnews/1366&#34;&gt;台灣人壽個人資料安全事件暨保戶權益公告&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;台灣人壽&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-06&#34;&gt;6 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=1&amp;amp;SPOKE_TIME=134950&amp;amp;SPOKE_DATE=20261206&amp;amp;COMPANY_ID=2891&#34;&gt;代子公司台灣人壽公告發生資通安全事件&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中信金控（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-06&#34;&gt;6 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/181080&#34;&gt;台灣人壽行動投保系統遭未授權查詢，已啟動資安鑑識&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-07&#34;&gt;7 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=1&amp;amp;SPOKE_TIME=195314&amp;amp;SPOKE_DATE=20261210&amp;amp;COMPANY_ID=6016&#34;&gt;公告本公司發生資通安全事件&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;康和證券（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;10 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=2&amp;amp;SPOKE_TIME=173559&amp;amp;SPOKE_DATE=20261209&amp;amp;COMPANY_ID=9943&#34;&gt;公告本公司部分資訊系統遭受網路入侵事件&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;好樂迪（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-09&#34;&gt;9 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=1&amp;amp;SPOKE_TIME=181322&amp;amp;SPOKE_DATE=20261203&amp;amp;COMPANY_ID=5287&#34;&gt;本公司資訊安全事件說明&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;數字科技（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://getsession.org/blog/how-session-desktop-stores-your-data&#34;&gt;How Session Desktop Stores Your Data&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Session&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-09&#34;&gt;9 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html&#34;&gt;Stealing Cryptocurrency Using Look-Alike Addresses&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Schneier on Security&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-11&#34;&gt;11 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/&#34;&gt;The passport data of world leaders was exposed by flaws in border systems&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Ars Technica&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-11&#34;&gt;11 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees&#34;&gt;UN Refugee Agency says 660,000 impacted by data breach&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-07&#34;&gt;7 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://hongkongfp.com/2026/12/10/hong-kong-press-freedom-index-hits-record-low-among-public-journalists-group-finds/&#34;&gt;Hong Kong press freedom index hits record low among public, journalists’ group finds&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Hong Kong Free Press&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;10 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://hongkongfp.com/2026/12/11/pro-beijing-press-group-accuses-journalists-union-of-exploiting-tai-po-fire-in-press-freedom-report/&#34;&gt;Pro-Beijing press group accuses journalists’ union of ‘exploiting’ Tai Po fire in press freedom report&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Hong Kong Free Press&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-11&#34;&gt;11 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Teen social media restrictions and age checks in the UK, Australia and South Korea</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/teen-social-media-uk-au-kr/</link>
@@ -1875,94 +2024,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;National People&amp;#39;s Congress&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2018-06-12&#34;&gt;12 June 2018&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>UltraMob, spyware listed on the App Store for about six months, and the permissions it obtained on iPhones</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/appstore-spyware/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/appstore-spyware</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>A piece of spyware that researchers describe as disguised as a telecom utility was on the App Store from April until Apple removed it on 7 October, after the researchers reported it. It targeted users in Italy, and the researchers found no victims. It asked for access to the microphone, location, contacts and photos through features that looked ordinary, and a system update only blocks the part that read WhatsApp data, so installing only the apps you need, reviewing permissions and reporting apps to Apple are what readers can do on their side.</description>
-<content:encoded>&lt;p&gt;Based on 9 sources, including Osservatorio Nessuno, 404 Media, Gizmodo&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;A piece of spyware that researchers describe as disguised as a telecom utility was available on the App Store for about six months, asking users for access to the microphone, contacts, photos and more through features that looked ordinary. Osservatorio Nessuno, an Italian digital rights group, named it UltraMob in its report. Its iOS app, called MySupport, was removed by Apple after the researchers reported it. Both the app and the phishing pages were built around Italian mobile carriers, and the researchers attribute the spyware to an Italian spyware vendor, so readers elsewhere should watch for how it obtained permissions.&lt;/p&gt;
-&lt;p&gt;According to the researchers, MySupport claimed to check cell tower signal, call quality and network speed, and used several ordinary-looking features to ask for permissions. An &#34;audio test&#34; played a recording of spoken numbers and asked the user to repeat them, which gave the app the microphone, while features for removing duplicate contacts and duplicate photos were used to obtain access to contacts and the photo library. The spyware inside the app only started and connected to the operator&#39;s server after the user entered a redemption code for a &#34;Pro&#34; version and ran an iOS shortcut (an automated sequence of actions in the Shortcuts app). The researchers believe this mechanism was meant to keep the spyware from activating for everyone who downloaded the app and to switch it on only for specific targets, and that the operator may have given the code to the target separately by phone or text message.&lt;/p&gt;
-&lt;p&gt;Once the spyware received a command from the operator, it began recording, and kept recording while the app was in the background or the phone was locked. Recording stopped when the phone was unlocked, which Gizmodo reported was to keep the user from seeing the orange microphone indicator. The spyware also tracked location continuously and sent all contacts, along with the photos and videos in the photo library, back to the operator. The final version added code to read the WhatsApp chat database using an iOS vulnerability that was already public, and Gizmodo reported that iPhones updated to the latest version were not affected by this exploit.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;Without either the redemption code or the shortcut, the spyware does not start, so an app left on a phone after the store removal does nothing unless the operator supplies a code separately. Gizmodo cites a market estimate of fewer than 5,000 downloads, which puts the risk for most readers on the low side. The researchers found no victims, and it is not known whether anyone was actually monitored.&lt;/p&gt;
-&lt;p&gt;The Freedom of the Press Foundation (FPF), a press freedom organisation, advises everyone to install only the apps they need, delete the ones they do not use, look through app permissions once, and install system updates promptly. System updates fix vulnerabilities, but permissions the user has agreed to are outside what an update changes, so an update only blocks the part that read WhatsApp data. If the user has already granted the permissions and the app has been activated, the recordings, location, contacts and photos can still be taken.&lt;/p&gt;
-&lt;p&gt;For people worried that they might be targeted, the researchers list two checks: which apps have access to the microphone, contacts, photos and location under Settings &amp;gt; Privacy &amp;amp; Security, and whether the Shortcuts app contains any shortcut you did not create yourself. On the same screen, App Privacy Report, built in since iOS 15.2, records how many times and when each app accessed data such as the microphone and location once you turn it on. Going by the way the researchers describe the recording, we would expect an app using the microphone in the background to show up in that record, though neither Apple nor the researchers mention this use. The record starts only when you turn it on, so access from before that point cannot be found.&lt;/p&gt;
-&lt;p&gt;According to the researchers, MySupport&#39;s screenshots on the App Store may not have revealed anything unusual. By the same reasoning, the reviewers who tried the app may also have seen only a utility. Going by Gizmodo&#39;s account of Apple&#39;s reply to 404 Media, Apple found hidden code in the app that collected user data without disclosing it, and removed it on 7 October for breaking its rules. The operators used phishing pages imitating carriers, lottery sites and others to lure people into installing the Android version of UltraMob manually; it never went through Google Play, while the iOS version passed review.&lt;/p&gt;
-&lt;p&gt;In July 2026 the Beijing News reported a warning from mainland China&#39;s Ministry of Public Security cybersecurity bureau about Android trojans posing as education and training apps, advising people to refuse requests for device administrator, background running or accessibility permissions during installation. The same report quoted China&#39;s National Computer Virus Emergency Response Center advising people to install apps only from official websites or regular app stores, and a 2023 Association of Banks in Singapore release quoted Singapore police advising against downloading suspicious APK files from third-party or dubious sites. Both warnings deal with Android apps installed from outside the official stores and would not have covered MySupport, which came through the App Store and asked for permissions through ordinary-looking features. On iPhones, the permission check described above applies even to apps from the official store.&lt;/p&gt;
-&lt;p&gt;If a check turns up anything suspicious, or if you have been asked to enter a redemption code or run a shortcut from an unknown source, the researchers recommend not deleting the app if you can avoid it. Keeping the phone as it is allows specialists to carry out a forensic analysis and helps document the abuse. Support organisations you can contact include the Digital Security Helpline run by the non-profit Access Now, which we mentioned in our article on &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/10/apple-threat-notifications/&#34;&gt;Apple threat notifications&lt;/a&gt;. If you come across a suspicious app on the App Store, you can also report it to Apple at &lt;code&gt;reportaproblem.apple.com&lt;/code&gt;, and according to Apple&#39;s help page, apps found to be malicious will be removed.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (9)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://osservatorionessuno.org/blog/2026/11/ultramob-android-and-ios-spyware-framework/&#34;&gt;UltraMob: Android and iOS Spyware framework&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Osservatorio Nessuno&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/&#34;&gt;Government Malware Was Just Sitting on the Apple App Store for Months&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;404 Media&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://gizmodo.com/spyware-from-an-italian-surveillance-firm-sat-on-apples-app-store-for-months-2000847468&#34;&gt;Spyware From an Italian Surveillance Firm Sat on Apple’s App Store for Months&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Gizmodo&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;1 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/for-months-malware-stayed-on-apples-app-store/&#34;&gt;For months, malware stayed on Apple’s App Store&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://piyolog.hatenadiary.jp/entry/2026/12/04/172241&#34;&gt;App Storeで見つかったスパイウェアUltraMobについてまとめてみた&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;piyolog&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-04&#34;&gt;4 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/122712&#34;&gt;Maintaining a safe App Store experience&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-17&#34;&gt;17 September 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/102188&#34;&gt;About App Privacy Report&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-19&#34;&gt;19 December 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://m.bjnews.com.cn/detail/1783669220169821.html&#34;&gt;公安部网安局：警惕仿冒教育培训类App的手机木马病毒&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;新京报&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-10&#34;&gt;10 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.abs.org.sg/docs/library/major-retail-banks-in-singapore-have-enhanced-their-security-measures-against-malware-scams.pdf&#34;&gt;Major retail banks in Singapore have enhanced their security measures against malware scams&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Association of Banks in Singapore&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2023-09-18&#34;&gt;18 September 2023&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

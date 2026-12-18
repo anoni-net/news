@@ -6,7 +6,156 @@
 <atom:link href="https://anoni.net/news/zh-cn/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从科技与开源的角度，导读国际隐私、匿名网络与网络审查的新闻，每篇附上原文与导读观点。</description>
 <language>zh-CN</language>
-<lastBuildDate>Sat, 19 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 00:10:00 +0800</lastBuildDate>
+<item>
+<title>每周短讯 2026 第 51 周</title>
+<link>https://anoni.net/news/zh-cn/2026/12/weekly-brief-2026-w51/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/12/weekly-brief-2026-w51</guid>
+<pubDate>Sat, 19 Dec 2026 00:10:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>12 月 3 日到 12 月 11 日的 7 则新闻：TeamViewer 与 Windows BitLocker 的漏洞修复、台湾人寿与康和证券等四家公司的信息安全事件、Session 桌面版的本地数据库密钥、加密货币的相似地址诈骗、六国出入境系统的漏洞、联合国难民署的数据泄露，以及香港的新闻自由指数。</description>
+<content:encoded>&lt;p&gt;整理 15 篇原文，来自 TeamViewer、Microsoft Security Response Center、Privacy Guides 等 14 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;第 51 周收 7 则，接续上一期，公告与文章的日期在 12 月 3 日到 12 月 11 日之间。&lt;/p&gt;
+&lt;h2 id=&#34;teamviewer-bitlocker&#34;&gt;TeamViewer 与 Windows BitLocker 的漏洞修复&lt;/h2&gt;
+&lt;p&gt;用 TeamViewer 远程操作电脑或手机的人，需要把客户端更新到 12 月 7 日公告的修复版本。依 TeamViewer 的安全公告，这组串联起来的漏洞（&lt;code&gt;CVE-2026-125690&lt;/code&gt;）让攻击者可以通过网络在受影响的设备上执行代码。漏洞在 CVSS（通用漏洞评分系统）的基础分数是最高的 10.0 分，受影响的产品是 TeamViewer Remote、TeamViewer Tensor 与 TeamViewer ONE。到公告发布时，TeamViewer 没有发现漏洞被利用的迹象。&lt;/p&gt;
+&lt;p&gt;桌面版（Windows、Linux、macOS）的修复版本是 15.84.7，给 Windows 7 与 8 使用的 15.64 系列是 15.64.12。Android 与 iOS 的 Quick Support，以及 Android 的 Host 也各有修复版本。TeamViewer 另外在服务器端加了一道临时措施，还没更新的设备只接受曾经成功连接过的对象。公告写明这项措施不能取代更新，无法立即更新的设备，TeamViewer 建议先停止 TeamViewer 的程序与服务。&lt;/p&gt;
+&lt;p&gt;Windows 用户要安装 12 月的安全更新并重启，修复 BitLocker 的一个远程代码执行漏洞（&lt;code&gt;CVE-2026-124157&lt;/code&gt;）。BitLocker 是 Windows 内置的磁盘加密功能，依 Microsoft 安全响应中心（MSRC）的资料，受影响的版本涵盖 Windows 10、Windows 11 与 Windows Server 2016 到 2025。Privacy Guides 的新闻引用 Microsoft 的说明，攻击者要架设恶意服务器并诱使用户从受影响的电脑连接到该服务器，才能在这台电脑上执行代码。Privacy Guides 也写到，这个漏洞不能用来解密已加密的磁盘。&lt;/p&gt;
+&lt;h2 id=&#34;tw-security-incidents&#34;&gt;台湾人寿、康和证券、好乐迪与数字科技的信息安全事件&lt;/h2&gt;
+&lt;p&gt;台湾人寿有部分客户的姓名、身份证号、地址与电话遭未经授权获取，公司网站 12 月 6 日的公告提醒，这些数据可能被用来冒名联系或诈骗。中信金控同一天代子公司台湾人寿在公开信息观测站发布重大讯息，写到移动投保建议书系统在 12 月 4 日遭未经授权查询。台湾人寿网站的公告写的则是先前使用的建议书生成系统遭未经授权访问。依 iThome 的报道，台湾人寿初步估计约有 54 万笔客户数据遭异常访问。&lt;/p&gt;
+&lt;p&gt;台湾人寿的公告写到，公司不会用电话、短信或即时通讯软件要求客户提供银行账户、网络会员交易密码或一次性验证码。没有亲自申请服务却接到不明的电话、短信或电子邮件时，公告建议通过台湾人寿的官方客服核实。个人信息事件的咨询专线是 0800-213-269。&lt;/p&gt;
+&lt;p&gt;康和证券有部分客户收到诈骗邮件，公司在 12 月 10 日的重大讯息写到，分析后发现系统遭未经授权访问。康和证券已向主管机关初步通报并启动信息安全取证。&lt;/p&gt;
+&lt;p&gt;好乐迪 12 月 9 日公告，信息部门在例行维护时检测到公司内部部分信息系统遭黑客入侵。部分内部系统暂停服务，门店的营运、订位与收银系统维持正常运作。到公告发布时，好乐迪初步没有发现会员个人信息或核心机密文件泄露，仍在进行信息安全取证。&lt;/p&gt;
+&lt;p&gt;数字科技 12 月 3 日公告，旗下一个网站在 11 月 29 日到 12 月 2 日之间出现异常流量，公司正在清查是否有数据遭异常读取。依公告，日志里混有正常使用的流量，实际影响范围到公告发布时还在清查。数字科技会依清查结果依法通知相关对象。&lt;/p&gt;
+&lt;h2 id=&#34;session-desktop-database-key&#34;&gt;Session 桌面版的本地数据库密钥&lt;/h2&gt;
+&lt;p&gt;在电脑上使用 Session 桌面版、没有设置应用密码的人，本地消息数据库的密钥放在 Session 配置文件夹（profile folder）里的一个配置文件，这是 Session 12 月 9 日在博客写的。Session 是端到端加密、经洋葱路由传送消息的即时通讯软件。Session 的团队在这篇文章回应前一天的一篇报道，写到这个设计沿用自 Signal 桌面版，Signal 到 2024 年都用同样的做法。&lt;/p&gt;
+&lt;p&gt;消息在网络上传送的过程不受影响，Android 与 iOS 版也已经把密钥存在操作系统保护的密钥存储区。能获取配置文件的途径包括恶意软件收集电脑上的文件、没有加密的备份，以及没有启用全盘加密的电脑丢失或失窃。&lt;/p&gt;
+&lt;p&gt;桌面版的用户可以在英文界面 Settings 里的 Privacy，从 Passwords 选 Set Password 设置应用密码，数据库会改用从密码推导出的密钥重新加密。忘记应用密码无法重置，Session 建议先保存好账号的恢复密码（recovery password）。设置密码之前做的备份仍然可以用旧的密钥打开，Session 建议删除或重新加密。&lt;/p&gt;
+&lt;p&gt;Session 也写到，有一项更新到 12 月 9 日还在测试。这项更新会把密钥移进操作系统的密钥存储区，并提示用户设置应用密码。在 Windows 上，操作系统的密钥存储无法阻止以同一个用户身份运行的其他程序读取密钥。Session 写明应用密码仍是最强的保护。&lt;/p&gt;
+&lt;h2 id=&#34;look-alike-address-scam&#34;&gt;加密货币的相似地址诈骗&lt;/h2&gt;
+&lt;p&gt;从自己的交易记录复制收款地址的加密货币用户，可能把钱转进诈骗者准备的相似地址。依信息安全博客 Schneier on Security 12 月 11 日的文章，诈骗者会生成一个新地址，开头与结尾几个字符跟受害者付过款的地址相同。诈骗者再从这个地址转一笔没有价值的款项给受害者，让假地址出现在受害者的交易记录里。&lt;/p&gt;
+&lt;p&gt;文章引用的一份报告统计，不到三年内至少有 8,900 万 USDT（与美元挂钩的稳定币）转进 3,817 个相似地址。报告写明计算规则严格，这个数字是下限。&lt;/p&gt;
+&lt;h2 id=&#34;border-systems&#34;&gt;六国护照、签证与移民系统的漏洞&lt;/h2&gt;
+&lt;p&gt;在埃塞俄比亚、斐济、加纳、尼日利亚、斯里兰卡与赞比亚的护照、签证或移民系统留下数据的人，这些系统的漏洞曾让攻击者有机会获取他们的数据。依 Ars Technica 转载 WIRED 的报道，一位研究者发现的漏洞可能让攻击者在部分系统里还能批准或拒绝签证申请、延长签证期限。六国的系统都已经修复，研究者在伦敦的 Black Hat Europe 信息安全会议发表这些发现。报道引述研究者的说法，问题都出在缺少身份验证检查这类基本疏失。&lt;/p&gt;
+&lt;p&gt;受影响的有数百万人，数字出自 Ars Technica 的报道。依研究者的说法，其中包括美国、英国、德国、法国、丹麦与瑞典的领导人、官员或王室成员，也有企业高管。依同一篇报道，研究者在尼日利亚与斯里兰卡的系统里发现其他人已经访问过的迹象。到 12 月 11 日的报道为止，六国都没有说明是否会通知数据暴露的人。&lt;/p&gt;
+&lt;h2 id=&#34;unhcr-data-breach&#34;&gt;联合国难民署的数据泄露&lt;/h2&gt;
+&lt;p&gt;联合国难民署（UNHCR）的数据泄露事件影响至少 11 个国家约 66 万人，UNHCR 写到其中很多是处境已经很艰难的难民。依 The Record 12 月 7 日的报道，UNHCR 在声明里写到，整合难民健康信息系统（iRHIS）因为一个漏洞遭入侵。iRHIS 用来追踪健康与营养数据，受影响的人里有 14 万人的健康数据泄露。UNHCR 发言人告诉 The Record，泄露的数据包括姓名、电子邮件、工作与其他个人数据，部分人还包括健康状况与接受护理的记录。&lt;/p&gt;
+&lt;p&gt;受影响的人住在孟加拉国、布基纳法索、布隆迪、喀麦隆、刚果民主共和国、埃塞俄比亚、肯尼亚、刚果共和国、卢旺达、南苏丹与坦桑尼亚。UNHCR 的声明写到还不知道攻击者是谁，到 12 月 7 日的报道为止也没有黑客团体出面宣称。依 The Record 的报道，已有网站供可能受影响的人联系 UNHCR、获取调查的最新进展。&lt;/p&gt;
+&lt;h2 id=&#34;hong-kong-press-freedom-index&#34;&gt;香港的新闻自由指数&lt;/h2&gt;
+&lt;p&gt;香港市民对新闻自由的评分，降到香港记者协会（记协）这项指数开办以来最低。依香港自由新闻（HKFP）的报道，记协 12 月 10 日公布的公众评分是 40.2，比 2024 年的上一次调查低两个百分点。公众评分是七年来第一次在统计上显著下降，公众调查在 2025 年因为记协所说的环境与预算因素没有进行。&lt;/p&gt;
+&lt;p&gt;以记者为对象的指数从 28.9 降到 28.1，受访记者认为自我审查与获取信息困难的程度都上升。依同一篇报道，超过六成受访记者表示，在现行法律下做批判性报道有时或经常有困难。&lt;/p&gt;
+&lt;p&gt;香港新闻工作者联会发表声明，表示坚决反对并强烈谴责这份指数，HKFP 称联会为亲北京的新闻团体。依 HKFP 12 月 11 日的报道，联会指控记协抹黑香港的新闻自由状况，并借大埔宏福苑火灾煽动对立。宏福苑火灾在 2025 年 11 月发生，造成 168 人死亡。联会也认为这份调查没有可信度与科学根据。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（15 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/&#34;&gt;Critical Vulnerability Chain in TeamViewer Clients&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;TeamViewer&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-07&#34;&gt;2026 年 12 月 7 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-124157&#34;&gt;Windows BitLocker Remote Code Execution Vulnerability&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Microsoft Security Response Center&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-08&#34;&gt;2026 年 12 月 8 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.privacyguides.org/news/2026/12/09/windows-bitlocker-vulnerability-allows-an-attacker-to-run-malicious-code-on-your-machine/&#34;&gt;Windows BitLocker Vulnerability Allows an Attacker to Run Malicious Code on Your Machine&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Privacy Guides&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-09&#34;&gt;2026 年 12 月 9 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.taiwanlife.com/news/portalnews/1366&#34;&gt;台灣人壽個人資料安全事件暨保戶權益公告&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;台灣人壽&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-06&#34;&gt;2026 年 12 月 6 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=1&amp;amp;SPOKE_TIME=134950&amp;amp;SPOKE_DATE=20261206&amp;amp;COMPANY_ID=2891&#34;&gt;代子公司台灣人壽公告發生資通安全事件&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中信金控（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-06&#34;&gt;2026 年 12 月 6 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/181080&#34;&gt;台灣人壽行動投保系統遭未授權查詢，已啟動資安鑑識&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-07&#34;&gt;2026 年 12 月 7 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=1&amp;amp;SPOKE_TIME=195314&amp;amp;SPOKE_DATE=20261210&amp;amp;COMPANY_ID=6016&#34;&gt;公告本公司發生資通安全事件&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;康和證券（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;2026 年 12 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=2&amp;amp;SPOKE_TIME=173559&amp;amp;SPOKE_DATE=20261209&amp;amp;COMPANY_ID=9943&#34;&gt;公告本公司部分資訊系統遭受網路入侵事件&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;好樂迪（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-09&#34;&gt;2026 年 12 月 9 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=1&amp;amp;SPOKE_TIME=181322&amp;amp;SPOKE_DATE=20261203&amp;amp;COMPANY_ID=5287&#34;&gt;本公司資訊安全事件說明&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;數字科技（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://getsession.org/blog/how-session-desktop-stores-your-data&#34;&gt;How Session Desktop Stores Your Data&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Session&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-09&#34;&gt;2026 年 12 月 9 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.schneier.com/blog/archives/2026/12/stealing-cryptocurrency-using-look-alike-addresses.html&#34;&gt;Stealing Cryptocurrency Using Look-Alike Addresses&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Schneier on Security&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-11&#34;&gt;2026 年 12 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/&#34;&gt;The passport data of world leaders was exposed by flaws in border systems&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Ars Technica&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-11&#34;&gt;2026 年 12 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/unhcr-says-660000-impacted-data-breach-refugees&#34;&gt;UN Refugee Agency says 660,000 impacted by data breach&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-07&#34;&gt;2026 年 12 月 7 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://hongkongfp.com/2026/12/10/hong-kong-press-freedom-index-hits-record-low-among-public-journalists-group-finds/&#34;&gt;Hong Kong press freedom index hits record low among public, journalists’ group finds&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Hong Kong Free Press&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;2026 年 12 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://hongkongfp.com/2026/12/11/pro-beijing-press-group-accuses-journalists-union-of-exploiting-tai-po-fire-in-press-freedom-report/&#34;&gt;Pro-Beijing press group accuses journalists’ union of ‘exploiting’ Tai Po fire in press freedom report&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Hong Kong Free Press&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-11&#34;&gt;2026 年 12 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>英国、澳大利亚与韩国的青少年社交媒体限制与年龄确认</title>
 <link>https://anoni.net/news/zh-cn/2026/12/teen-social-media-uk-au-kr/</link>
@@ -1837,87 +1986,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;中国人大网&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2018-06-12&#34;&gt;2018 年 6 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>App Store 上架约半年的间谍软件 UltraMob 与 iPhone 的权限授权</title>
-<link>https://anoni.net/news/zh-cn/2026/12/appstore-spyware/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/12/appstore-spyware</guid>
-<pubDate>Tue, 08 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>一款被研究者形容为伪装成电信工具的间谍软件，iOS 版从 4 月起在 App Store 上架，研究者通报后 Apple 在 10 月 7 日下架。传播对象是意大利的用户，研究者没有找到受害者。它用看似正常的功能请求麦克风、位置、联系人与相册的权限，系统更新只能挡下其中读取 WhatsApp 的一段，只装需要的 App、检查权限与向 Apple 举报是读者这一端能做的事。</description>
-<content:encoded>&lt;p&gt;整理 8 篇原文，来自 Osservatorio Nessuno、404 Media、Gizmodo 等 7 个出处&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;一款被研究者形容为伪装成电信工具的间谍软件在 App Store 上架约半年，它用看似正常的功能向用户请求麦克风、联系人与相册等权限。意大利数字权利团体 Osservatorio Nessuno 的报告把它命名为 UltraMob，iOS 版的 App 叫“MySupport”，研究者通报之后已由 Apple 下架。App 与钓鱼页都对应意大利的电信运营商，研究者把它归因于一家意大利的间谍软件厂商，其他地方的读者要留意它取得权限的手法。&lt;/p&gt;
-&lt;p&gt;依研究者的描述，MySupport 号称能检查基站信号、通话质量与网速，再用几项看似正常的功能请求权限。“音频测试”播放一段念出数字的声音、请用户复述，借此取得麦克风，“清除重复的联系人”与“清除重复的照片”则用来取得联系人与相册。App 里的间谍程序要等用户输入“Pro”版的兑换码并运行一个 iOS 快捷指令（Shortcuts，由一连串动作组成的自动化流程），才会启动并连上运营者的服务器。研究者认为这个机制是为了避免每个下载的人都被感染，只对特定对象启动，兑换码可能由运营者用电话或短信另外交给对方。&lt;/p&gt;
-&lt;p&gt;间谍程序收到运营者的指令后开始录音，App 退到后台或手机锁定时继续录。手机解锁时录音停止，Gizmodo 的报道写到，解锁时停止录音是为了不让用户看到橙色的麦克风指示灯。间谍程序也持续记录位置，并把全部联系人与相册里的照片与视频传回运营者。最后一版加入读取 WhatsApp 聊天数据库的程序，利用的是一个已经公开的 iOS 漏洞，Gizmodo 的报道写到更新到最新版的 iPhone 不受这段漏洞利用影响。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;兑换码与快捷指令缺其中一项，间谍程序就不会启动，所以下架后仍留在手机里的 App 没有运营者另外给的兑换码就没有作用。Gizmodo 引用的市场估计是下载次数少于 5,000 次，对多数读者来说风险较低。研究者没有找到受害者，是否有人被监控目前并不清楚。&lt;/p&gt;
-&lt;p&gt;新闻自由组织 Freedom of the Press Foundation（FPF）给每个人的建议是只装需要的 App、把不使用的 App 删掉、看过一次 App 的权限，并尽快安装系统更新。系统更新修补的是漏洞，用户按下同意的权限不在修补的范围内，所以更新只能挡下读取 WhatsApp 数据的那一段。用户已经授权、App 也被启用的话，录音、位置、联系人与相册仍会被取得。&lt;/p&gt;
-&lt;p&gt;研究者给担心自己成为目标的人列出的检查，是“设置”中的“隐私与安全性”里哪些 App 取得麦克风、联系人、照片与位置，以及“快捷指令”App 里有没有不是自己创建的快捷指令。同一页的 App Privacy Report 从 iOS 15.2 起内置，开启之后会记录各 App 访问麦克风、位置等数据的次数与时间。我们依研究者描述的录音方式推想，在后台访问麦克风的 App 可能会出现在记录里，Apple 与研究者都没有提过这个用法。记录要开启之后才开始，开启之前的访问无法查到。&lt;/p&gt;
-&lt;p&gt;依研究者的描述，单看 App Store 上的截图可能无法看出 MySupport 的异状。照这点推想，审核人员试用时看到的也可能只是一款工具 App。依 Gizmodo 转述 Apple 给 404 Media 的回复，Apple 查出 App 含有未披露就收集用户数据的隐藏代码，在 10 月 7 日以违反规范为由下架。运营者以仿冒电信运营商、乐透等网站的钓鱼页诱导用户手动安装 UltraMob 的 Android 版，没有经过 Google Play，iOS 版则通过了审核。&lt;/p&gt;
-&lt;p&gt;拒绝来路不明 App 的高风险权限请求，中国大陆的预警也是这个建议。新京报 7 月 10 日报道了公安部网络安全保卫局的预警，预警的内容是请民众一律拒绝仿冒教育培训类 App 的 Android 木马提出的设备管理器、后台运行与无障碍功能权限请求。MySupport 的 iOS 版则是从 App Store 安装，iPhone 用户同样适用上文的权限检查。&lt;/p&gt;
-&lt;p&gt;检查时发现可疑迹象，或曾被要求输入兑换码、运行来路不明的快捷指令的人，研究者建议可以的话先不要删掉 App。保留手机能让专业人员做取证，也能留下滥用的记录。可以联系的支持组织包括非营利组织 Access Now 的数字安全求助专线，本站介绍 &lt;a href=&#34;https://anoni.net/news/zh-cn/2026/10/apple-threat-notifications/&#34; target=&#34;_blank&#34;&gt;Apple 威胁通知&lt;/a&gt;时提到过。在 App Store 遇到可疑的 App，也可以到 &lt;code&gt;reportaproblem.apple.com&lt;/code&gt; 向 Apple 举报，Apple 的说明页写到查出是恶意的 App 会被下架。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（8 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://osservatorionessuno.org/blog/2026/11/ultramob-android-and-ios-spyware-framework/&#34;&gt;UltraMob: Android and iOS Spyware framework&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Osservatorio Nessuno&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.404media.co/government-malware-was-just-sitting-on-the-apple-app-store-for-months/&#34;&gt;Government Malware Was Just Sitting on the Apple App Store for Months&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;404 Media&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://gizmodo.com/spyware-from-an-italian-surveillance-firm-sat-on-apples-app-store-for-months-2000847468&#34;&gt;Spyware From an Italian Surveillance Firm Sat on Apple’s App Store for Months&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Gizmodo&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;2026 年 12 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/for-months-malware-stayed-on-apples-app-store/&#34;&gt;For months, malware stayed on Apple’s App Store&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://piyolog.hatenadiary.jp/entry/2026/12/04/172241&#34;&gt;App Storeで見つかったスパイウェアUltraMobについてまとめてみた&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;piyolog&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-04&#34;&gt;2026 年 12 月 4 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/122712&#34;&gt;Maintaining a safe App Store experience&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-17&#34;&gt;2026 年 9 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/102188&#34;&gt;About App Privacy Report&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-19&#34;&gt;2025 年 12 月 19 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://m.bjnews.com.cn/detail/1783669220169821.html&#34;&gt;公安部网安局：警惕仿冒教育培训类App的手机木马病毒&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;新京报&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-10&#34;&gt;2026 年 7 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
