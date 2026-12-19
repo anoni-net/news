@@ -37,3 +37,5 @@
     - 照錄：「As of the last test on 2026-12-03, https://google.com is 100% blocked in mainland China」
     - 來源：GreatFire，<https://en.greatfire.org/https/www.google.com>、<https://en.greatfire.org/https/google.com>
 - 事實（二手）：2014 年 12 月底的報導已寫 Gmail 與 Google 搜尋在中國被封鎖，見上方 Gmail 一節的 PBS NewsHour 來源（標題含 Google Search）
+- 事實：Google 搜索帮助页的简体版（`?hl=zh-Hans`，2026-12-19 读取）写「AI 概览是一项核心的 Google 搜索功能……您无法关闭此类功能。不过，您可以在执行搜索后选择“网页”过滤条件」，AI 模式的帮助页简体版标题是「AI 模式获取 AI 生成的回答」。英文版的 AI Overviews 与 AI Mode 提供地区清单，语言有 Chinese (Simplified)，国家与地区清单没有 China，所以简体中文是供海外使用的语言，不能推论为中国境内可用
+    - 来源：Google，<https://support.google.com/websearch/answer/14901683?hl=zh-Hans>、<https://support.google.com/websearch/answer/16011537?hl=zh-Hans>、英文版 <https://support.google.com/websearch/answer/14901683?hl=en>、<https://support.google.com/websearch/answer/16011537?hl=en>，頁面沒有日期
