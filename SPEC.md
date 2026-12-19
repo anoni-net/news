@@ -109,7 +109,7 @@ authors:
 
 | 欄位 | 必填 | 說明 |
 |---|---|---|
-| `title` | 是 | 用名詞片語，套貢獻者百科的標題句構。照錄原文標題時不在此限 |
+| `title` | 是 | 用名詞片語，套寫作風格規範的標題句構。照錄原文標題時不在此限 |
 | `description` | 是 | 一兩句話，用在列表頁、RSS、Bluesky 與文章頁標題下方的導言。`<meta name="description">` 從這裡截取，見「標題與描述」 |
 | `date` | 是 | 發布的時間，決定網址裡的年月，發布之後不能改。晚於現在（台北時間）就是排程中，見「排程發布」。可以帶時間，例如 `2026-09-28T00:00:00+08:00`，同一天發布多篇時由時間決定排序，頁面上只顯示日期。有更正時寫成 `date: {created: 2026-09-18, updated: 2026-09-20}`，`updated` 是實際改稿的時間，不能晚於現在 |
 | `slug` | 是 | 小寫英文、數字與連字號，3 到 60 個字元，同一個年月內不重複。Material 的 blog 預設從標題產生 slug，寫明才能確保換工具後網址不變 |
@@ -575,7 +575,7 @@ night-owl:
 
 ### 發布權限
 
-能合併 PR 的人就能發布，也就是對本 repo 有寫入以上權限的維護者。`main` 的分支保護要求 `check` 通過、PR 的分支跟 `main` 同步，管理員也一樣（見「驗證與 CI」），不要求其他人核可，跟文件站貢獻者百科「請求至少一位非作者 review」的做法不同。稿件的品質靠合併前的審稿流程把關（見 `guides/ai-workflow.md`「審稿的輪數」），三個語系由維護者在上線前審過。審稿者的身分不顯示在網站上。
+能合併 PR 的人就能發布，也就是對本 repo 有寫入以上權限的維護者。`main` 的分支保護要求 `check` 通過、PR 的分支跟 `main` 同步，管理員也一樣（見「驗證與 CI」），不要求其他人核可，跟貢獻者百科「請求至少一位非作者 review」的做法不同。稿件的品質靠合併前的審稿流程把關（見 `guides/ai-workflow.md`「審稿的輪數」），三個語系由維護者在上線前審過。審稿者的身分不顯示在網站上。
 
 ## 網址
 
@@ -1007,7 +1007,7 @@ iPhone 與 Mac 的「增加對比」是另一個設定，瀏覽器不強制改�
 
 `main` 設了分支保護：`check` 必須通過才能合併，PR 的分支落後 `main` 時要先更新（PR 頁面的「Update branch」，或 `gh pr update-branch`）再執行一次 CI，管理員也一樣。規則改嚴的 PR 合併之後，其他開著的 PR 要照新規則重新執行 CI，不會帶著舊的綠燈合併進來。2026-09-27 就發生過，原文網站圖示的檢查合併之後，三篇在那之前通過 CI 的文章接著合併，`main` 的部署失敗了約半小時。
 
-GitHub Actions 在 PR 上執行 `--check`、`pytest`，並用文件站的 `docs_style_lint.py` 掃 `posts/`、`history/` 底下全部的 Markdown 與 `README.md`。檔案一律傳完整路徑，linter 才能從 `/zh-CN/` 與 `/en/` 認出語系。
+GitHub Actions 在 PR 上執行 `--check`、`pytest`，並用文件站的 `docs_style_lint.py` 掃 `posts/`、`history/`、`guides/`、`notes/` 底下全部的 Markdown，以及 `README.md`、`AGENTS.md`、`SPEC.md` 與從 front matter 抽出的標題、`description` 與「同一天還有」。檔案一律傳完整路徑，linter 才能從 `/zh-CN/` 與 `/en/` 認出語系。
 
 ## 部署
 

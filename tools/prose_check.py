@@ -16,7 +16,8 @@ guides/ 規定的段落句數要靠逐句讀，2026-10 一篇導讀的第一輪�
 - 「（本文的推論）」這類括號標籤，改在句子裡交代依據
 - 「本文」超過 2 次
 - 交代資料缺口的句子（查不到、沒有寫、查閱時……）超過 2 句，查證過程寫在 map.md 與 PR 內文
-- 連續 3 段以上用「依」或「根據」開頭，段落跟著文件排
+- 用「依」或「根據」開頭的段落。寫作風格規範「敘事結構」寫明段落不用出處開頭，先寫重點，出處放進句子裡。
+  2026-12-19 以前只列連續 3 段以上的情況
 - zh-TW 的導讀超過 1,500 字（只數漢字），照「主線與取捨」檢查每段接不接得回主線，短訊不算
 - 連同括號超過 80 個漢字的句子。括號裡的逗號不算分句，出處與查證日期塞進括號時，上面的長句檢查抓不到
 - 寫出處或轉述的括號，例如「（依……保存的說明頁）」，出處改寫在句子裡，頁面與日期放在 sources
@@ -48,11 +49,11 @@ SKIP_PREFIXES = ("#", "- ", "* ", "+ ", "|", ">", "!!!", "???")
 FENCES = ("```", "~~~")
 MAX_SELF_REFERENCES = 2
 MAX_GAP_SENTENCES = 2
-MAX_SOURCE_LEADS = 2
 MAX_HAN = 1500
 SELF_LABEL = re.compile(r"（本文[^（）]{0,8}）")
 GAP = re.compile(r"查不到|找不到|沒有查到|沒有核對|查閱時|無法確認|沒有寫|沒有提到|沒有說明|沒有列出|沒有交代")
-SOURCE_LEAD = re.compile(r"^(?:依|根據)")
+# 「依然」、「依舊」不是出處
+SOURCE_LEAD = re.compile(r"^(?:依據?|根據)(?!然|舊)")
 HAN = re.compile(r"[\u4e00-\u9fff]")
 MAX_SENTENCE_HAN = 80
 PAREN = re.compile(r"（[^（）]*）")
@@ -172,7 +173,7 @@ def is_brief(path: Path) -> bool:
 
 
 def transcription(path: Path, blocks: list[tuple[int, str]]) -> list[str]:
-    """轉述感的四項計數，見模組說明。只用在中文的稿件。"""
+    """轉述感的各項計數，見模組說明。只用在中文的稿件。"""
     found = []
     for line, text in blocks:
         for label in SELF_LABEL.findall(text):
@@ -184,14 +185,9 @@ def transcription(path: Path, blocks: list[tuple[int, str]]) -> list[str]:
     if len(gaps) > MAX_GAP_SENTENCES:
         shown = "、".join(str(line) for line in gaps)
         found.append(f"{path}：交代資料缺口的句子有 {len(gaps)} 句（第 {shown} 行的段落），一篇以 {MAX_GAP_SENTENCES} 句為限")
-    run: list[int] = []
-    for line, text in blocks + [(0, "")]:
+    for line, text in blocks:
         if SOURCE_LEAD.match(text):
-            run.append(line)
-            continue
-        if len(run) > MAX_SOURCE_LEADS:
-            found.append(f"{path}:{run[0]}：連續 {len(run)} 段用「依」或「根據」開頭，段落改依讀者的疑問排")
-        run = []
+            found.append(f"{path}:{line}：段落用「依」或「根據」開頭，先寫這段的重點，出處放進句子裡")
     for line, text in blocks:
         _, pieces = mask(text)
         for sentence in split_sentences(text, english=False):

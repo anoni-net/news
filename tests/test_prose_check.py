@@ -109,7 +109,13 @@ def test_transcription_counts(tmp_path):
     assert f"{path}:12：括號標籤 （本文的推論），改在句子裡交代推論的依據" in found
     assert f"{path}：「本文」出現 3 次，一篇以 2 次為限" in found
     assert any("交代資料缺口的句子有 3 句" in item for item in found)
-    assert f"{path}:6：連續 3 段用「依」或「根據」開頭，段落改依讀者的疑問排" in found
+    for line in (6, 8, 10):
+        assert f"{path}:{line}：段落用「依」或「根據」開頭，先寫這段的重點，出處放進句子裡" in found
+
+
+def test_source_lead_skips_yiran(tmp_path):
+    path = write(tmp_path, "posts/a.md", "依然可以使用。\n\n依舊沒有修正。\n")
+    assert not any("出處" in item for item in body_items(path))
 
 
 def test_length_only_for_zh_tw_posts(tmp_path):

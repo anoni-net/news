@@ -32,7 +32,7 @@
 - 來源：OONI API，<https://api.ooni.org/api/v1/aggregation?probe_cc=CN&test_name=web_connectivity&domain=dns.quad9.net&since=2026-07-23&until=2026-10-23>（依網址與 ASN 分組時加 `axis_x=input`、`axis_x=probe_asn`），查詢日 2026-10-23
 - 一手（OONI 的量測資料）
 
-### CN-4　9.9.9.9 的一般 DNS 查詢：查不到可用的量測結果
+### CN-4　9.9.9.9 一般 DNS 查詢的量測結果（查不到可用的資料）
 
 - 事實：GreatFire 量測的是網址能不能連線，沒有量測向 9.9.9.9 發出的一般 DNS 查詢。OONI 的 DNS 檢查實驗（dnscheck）在同一期間對 `dot://9.9.9.9:853/` 等加密 DNS 位址有量測，但公開 API 的彙總把中國大陸的每一筆都標成失敗、沒有異常判定，連中國大陸本地的 `dot://dns.alidns.com/dns-query` 也一樣，所以這些數字不能拿來判斷有沒有受到干擾。查到的資料無法判斷 9.9.9.9 的一般 DNS 查詢在中國大陸是否受到干擾
 - 來源：OONI API，<https://api.ooni.org/api/v1/aggregation?probe_cc=CN&test_name=dnscheck&since=2026-07-23&until=2026-10-23&axis_x=input>，查詢日 2026-10-23
