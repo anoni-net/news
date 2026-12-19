@@ -1,4 +1,4 @@
-# 標榜加密的儲存裝置：販售範圍與認證
+# 標榜加密的儲存裝置在亞洲的販售範圍與認證
 
 範圍是加密隨身碟、外接 SSD 這類儲存裝置在亞洲各地的販售範圍、產品認證與標示規範。第一次整理是寫 Lenovo ThinkPlus FU100 指紋隨身碟那篇的時候，查證日期都是 2026-11-08。組織遺失儲存媒體時的通報與通知義務見 `data-breach-notification.md`，《密碼法》第 31 條第 2 款見 `provider-assistance-obligations-asia.md`。
 
