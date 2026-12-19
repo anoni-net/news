@@ -1,6 +1,6 @@
 ---
 title: 冒充 Gmail 附件预览的钓鱼邮件
-description: Cisco Talos 披露一批发给台湾学术界、智库与公民社会政策社群的钓鱼邮件。邮件用图片在正文仿制 Gmail 的附件卡片，点击后会在 Windows 电脑上启动感染。在浏览器打开时假卡片与真附件几乎分不出来，经常收到演讲邀请或机构来信的人可以留意。
+description: Cisco Talos 披露一批发给台湾学术界、智库与公民社会政策社区的钓鱼邮件。邮件用图片在正文仿制 Gmail 的附件卡片，点击后会在 Windows 电脑上启动感染。在浏览器打开时假卡片与真附件几乎分不出来，经常收到演讲邀请或机构来信的人可以留意。
 date: 2026-10-09T00:10:00+08:00
 slug: gmail-attachment-preview-phishing
 categories:
