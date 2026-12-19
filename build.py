@@ -1961,6 +1961,10 @@ def build_target(target: Target, posts: list[Post], config: dict, env: Environme
         news_sitemap = env.get_template("news-sitemap.xml.j2").render(
             publication=PUBLISHER_NAME, items=news_sitemap_items(posts, target, current_time()))
         (target.out / "news-sitemap.xml").write_text(news_sitemap, encoding="utf-8")
+        # IndexNow 的金鑰檔，搜尋引擎用它確認送出網址的是本站，見 SPEC.md「IndexNow」
+        if "indexnow" in config:
+            key = config["indexnow"]["key"]
+            (target.out / f"{key}.txt").write_text(key, encoding="utf-8")
 
     if not target.clearnet:
         robots = env.get_template("robots.txt.j2").render(sitemap=target.abs_url("sitemap.xml"))
