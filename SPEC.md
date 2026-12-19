@@ -985,6 +985,21 @@ iPhone 與 Mac 的「增加對比」是另一個設定，瀏覽器不強制改�
 
 上線後在 Search Console 另外提交 `/news/news-sitemap.xml`。官網 repo 的 `robots.txt` 可以一起列出，不列也不影響 Search Console 的提交。
 
+2026-12-19 查過，11 月起 `/news/` 在 Discover、Google 新聞與新聞分頁的曝光都是 0，這份 sitemap 目前沒有帶來可量到的效果。
+
+### IndexNow
+
+2026-12-19 抽查 12-08 之後發布的 15 篇正體導讀，Bing 有 13 篇還沒發現，Google 也有一批 12-07 之後發布的導讀停在「已找到 - 目前尚未建立索引」。新文章上線後用 [IndexNow](https://www.indexnow.org/) 主動送出網址，不必等搜尋引擎來讀 sitemap，Bing 的索引也用在 DuckDuckGo。Google 不參與 IndexNow，Google 那一側仍靠 sitemap 與站內連結。
+
+- 金鑰寫在 `site.toml` 的 `[indexnow]`，建置時寫成 clearnet 根目錄的 `<金鑰>.txt`（`https://anoni.net/news/<金鑰>.txt`），內容就是金鑰。IndexNow 規定金鑰檔所在的目錄底下的網址才能送出，放在 `/news/` 底下剛好涵蓋整個新聞導讀。金鑰本來就要公開，不是秘密。onion 與 ipfs 不放
+- 送出的範圍跟 News sitemap 相同：兩天內發布的導讀，加上兩天內更正（`date.updated`）的導讀，三個語系都送。有新發布的文章時，連同三個語系的首頁一起送。排程中的不送
+- 由 deploy workflow 的 `indexnow` job 執行 `tools/indexnow_submit.py`，只在 `build` 分支有新的 commit 時執行，同一篇在兩天內只會隨著幾次重建送出幾次。每小時的重建沒有變動時不送
+- 送出前確認金鑰檔回應 200、內容等於金鑰，再確認各網址回應 200，各最多等 15 分鐘。還沒上線的略過，留給下一次重建。送到 `api.indexnow.org` 一處，參與的搜尋引擎彼此共用
+- 獨立成一個 job，失敗不影響網站上線，錯誤留在 workflow 的紀錄
+- 金鑰檔不收進網址合約，它不是給讀者的頁面
+
+上線前已經過去的文章，2026-12-19 用 Bing Webmaster Tools 的 API 一次送出了 sitemap 的 837 個網址。
+
 ### 內容品質
 
 只摘要別人的新聞，搜尋引擎可能判定為內容單薄或轉貼。能拉開差距的是每篇都有的導讀觀點。寫得夠不夠深入，建置程式查不到，要靠審稿。

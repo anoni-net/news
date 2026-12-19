@@ -28,6 +28,8 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    outputs:
+      pushed: ${{ steps.push.outputs.pushed }}
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v6
@@ -55,6 +57,7 @@ jobs:
         run: uv run build.py --check
 
       - name: 推到 build 分支
+        id: push
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -72,6 +75,7 @@ jobs:
           fi
           git commit -q -m "build: ${GITHUB_SHA} (${GITHUB_EVENT_NAME})"
           git push origin build
+          echo "pushed=true" >> "$GITHUB_OUTPUT"
 
   # 新文章上線後發到 Bluesky 的 @news.anoni.net，規則見 SPEC.md「Bluesky」。
   # 獨立成一個 job，失敗不影響網站上線。已經發過的文章每一輪都會略過，
@@ -89,3 +93,18 @@ jobs:
         env:
           BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
         run: uv run tools/bluesky_post.py
+
+  # 新文章上線後通知 IndexNow（Bing、Yandex 等），規則見 SPEC.md「IndexNow」。
+  # 只在 build 分支有新的 commit 時執行，每小時的重建沒有變動就不送。失敗不影響網站上線
+  indexnow:
+    needs: deploy
+    if: needs.deploy.outputs.pushed == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: 通知 IndexNow
+        run: uv run tools/indexnow_submit.py

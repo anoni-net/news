@@ -34,6 +34,11 @@ Tails = "Tails"
 CryptPad = "CryptPad"
 OONI = "OONI"
 
+# 新文章上線時通知 IndexNow（Bing、Yandex、Seznam、Naver 等），規則見 SPEC.md「IndexNow」。
+# 金鑰本來就要公開放在網站上（/news/<key>.txt），不是秘密。換金鑰時直接改這裡
+[indexnow]
+key = "d40730a25ecbf2a13f75cbbfea28ec5d"
+
 [targets.clearnet]
 out = "public/clearnet"
 # 完整網址的前綴，用在 canonical、RSS、sitemap、Open Graph 與 JSON-LD
