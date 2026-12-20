@@ -6,7 +6,148 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Sun, 20 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Ways around AI Overviews in Google Search</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/google-ai-overviews/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/google-ai-overviews</guid>
+<pubDate>Mon, 21 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>As of 19 December, Google&#39;s help page still says AI Overviews, the AI-generated answers above search results, cannot be turned off. People who want only links can pick the Web filter after searching, set a search URL with the udm=14 parameter as the default search engine, or install Just the Links, an open-source extension from EFF. Each option differs in effort and in what it leaves uncovered.</description>
+<content:encoded>&lt;p&gt;Based on 18 sources, including EFF, Google, GitHub&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;Ask Google Search a question and the top of the results often opens with an answer compiled by generative AI, which Google calls AI Overviews. As of 19 December, Google&#39;s help page still says AI Overviews cannot be turned off, and the places where they are offered include Taiwan, with Traditional Chinese among the languages. For people who want only links, the help page points to the Web filter after a search. In the same week EFF (the Electronic Frontier Foundation, a US digital rights organisation) released Just the Links, an open-source browser extension, and Google announced that schools and parents will be able to choose a version of Search without AI features.&lt;/p&gt;
+&lt;p&gt;AI Overviews and AI Mode are two separate features. The first appears at the top of ordinary search results, and the second is a separate tab that answers questions conversationally. The Web filter and Just the Links remove AI Overviews.&lt;/p&gt;
+&lt;p&gt;The Web filter can also be requested through the address with &lt;code&gt;udm=14&lt;/code&gt;, a parameter added to the end of a Google search URL that makes Google show the Web filter results straight away. Setting a URL with this parameter as the browser&#39;s default search engine saves switching by hand on every search, and queries still go directly to Google. Once installed, Just the Links reads and changes the content of Google and Bing search pages, rewriting the search URL so that AI Overviews do not appear. It supports the major desktop browsers, Firefox on Android and Safari on iOS, and its interface is in English only, while EFF says it does not collect or share any data.&lt;/p&gt;
+&lt;p&gt;Administrators at K-12 schools will be able to choose, for accounts in their schools, a version of Search without AI Overviews, AI Mode and Lens (searching with the camera or an image), and parents will be able to make the same choice for their children&#39;s accounts through Family Link, Google&#39;s parental control tool. The US Federal Trade Commission (FTC) alleged that Google turned on the Gemini chatbot and the chat feature in Search by default for children under 13 without adequately notifying parents or obtaining their consent, and Google agreed to pay $1 billion to settle. Google&#39;s blog says these options will roll out over the coming months, and the settlement order takes effect only once the US District Court for the Northern District of California approves it.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;AI Overviews have no switch in Google&#39;s settings, and Google&#39;s help page describes them as a core Search feature. The Web filter is the method listed on the help page, and the other options either send the search to Google in a different way or use another search engine. Setting &lt;code&gt;udm=14&lt;/code&gt; as the default search engine and installing Just the Links both depend on how Google handles URL parameters, and according to the FAQ on udm14.com, Google sometimes introduces breaking changes. Just the Links blocks only the AI Overview above the links, and according to EFF&#39;s page for the extension, the results themselves may still be AI-generated content.&lt;/p&gt;
+&lt;p&gt;The options for parents and schools come from the order the FTC proposed, which covers only users under 13 and leaves general users outside its scope. In a post on 17 December, EFF called for everyone to be able to make this choice without signing in or installing an extension, and wrote that simply sending users to the web view is not enough because it also strips out features such as the calculator and map previews. Google wrote on its blog that it continues to believe responsibly designed, student-appropriate AI features in Search can have a positive impact on learning, and leaves the decision to enable them to schools.&lt;/p&gt;
+&lt;p&gt;Switching to another search engine is also an option, and DuckDuckGo&#39;s help pages say all its AI features can be turned off in settings, while a separate address, &lt;code&gt;noai.duckduckgo.com&lt;/code&gt;, has them all off by default. Signed-out Google searches are not associated with an account but may still be used to train generative AI models, whereas DuckDuckGo&#39;s privacy policy states that it does not save search history. We covered how the two differ on search history in &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/google-search-history/&#34; target=&#34;_blank&#34;&gt;Google&#39;s staged rollout of an AI training checkbox for Search Services History&lt;/a&gt;.&lt;/p&gt;
+&lt;p&gt;As of 19 December, the regions that Google&#39;s help pages list for both AI Overviews and AI Mode include Hong Kong, Macao, Taiwan, Japan, South Korea, Singapore and India, with Simplified Chinese, Traditional Chinese, Japanese, Korean and Hindi among the supported languages. Mainland China appears on neither list even though Simplified Chinese does, so the language list says nothing about availability there. A third-party measurement by GreatFire found &lt;code&gt;www.google.com&lt;/code&gt; 100% blocked in mainland China as of its last test on 20 November 2026, though it only tests whether that address can be reached.&lt;/p&gt;
+&lt;p&gt;With any of these methods on Google Search, queries still go to Google and the AI Mode tab is still there. Methods that rewrite the URL, such as &lt;code&gt;udm=14&lt;/code&gt; and Just the Links, may also stop working if Google changes Search. From 16 December, according to Privacy Guides and other sites, the desktop version asks people who are not signed in to do so from the fourth page of results onward, and Google has not publicly explained why. For people who only occasionally want links, clicking the Web filter after a search is enough, with nothing to install.&lt;/p&gt;
+&lt;p&gt;People who want to avoid AI Overviews on every search can follow the steps on pages such as tenbluelinks.org to set &lt;code&gt;udm=14&lt;/code&gt; as their default search engine. The other choice is to install Just the Links, which, according to EFF, only changes the search URL and leaves the rest of the search untouched. The cost is one more extension in the browser that can read and change search pages.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (18)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/deeplinks/2026/12/just-links-giving-you-control-over-ai-overviews&#34;&gt;Just the Links: Giving You Control Over AI Overviews&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-14&#34;&gt;14 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.google.com/websearch/answer/14901683?hl=zh-Hant&#34;&gt;Google 搜尋提供 AI 摘要，查資料更快更輕鬆&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/websearch/answer/14901683?hl=en&#34;&gt;Find information in faster &amp;amp; easier ways with AI Overviews in Google Search&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/press/releases/eff-launches-tool-help-people-take-control-ai&#34;&gt;EFF Launches Tool to Help People Take Control of AI&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-14&#34;&gt;14 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://eff.org/jtl&#34;&gt;Just the Links – EFF&amp;#39;s AI Overview Blocker&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/EFForg/just-the-links&#34;&gt;Just the Links — EFF&amp;#39;s AI Overview Blocker&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.google/products-and-platforms/products/education/ai-products-controls/&#34;&gt;Providing schools and parents controls for AI products&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-16&#34;&gt;16 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-will-require-google-pay-record-1-billion-settle-charges-it-violated-childrens-privacy-law&#34;&gt;FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children’s Privacy Law by Turning its Gemini Service on by Default for Children&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Federal Trade Commission&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.eff.org/deeplinks/2026/12/google-dont-stop-schools-give-everyone-choice-over-ai-search&#34;&gt;Google, Don’t Stop with Schools. Give Everyone a Choice Over AI in Search.&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;EFF&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-17&#34;&gt;17 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/websearch/answer/16011537?hl=en&#34;&gt;Get AI-powered responses with AI Mode in Google Search&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/eff-drops-an-ai-summary-blocking-extension/&#34;&gt;EFF drops an AI summary blocking extension&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-16&#34;&gt;16 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tenbluelinks.org/&#34;&gt;How to Turn Off Google AI Overview and Set &amp;#34;Web&amp;#34; as Default&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;tenbluelinks.org&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://udm14.com/&#34;&gt;&amp;amp;udm=14 | the disenshittification Konami code&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Tedium&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://duckduckgo.com/duckduckgo-help-pages/ai-features/about-noaiduckduckgocom&#34;&gt;About noai.duckduckgo.com&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;DuckDuckGo&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://duckduckgo.com/duckduckgo-help-pages/ai-features/opting-out-of-ai&#34;&gt;Opting Out of DuckDuckGo AI Features&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;DuckDuckGo&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.privacyguides.org/news/2026/12/18/google-limits-search-for-logged-out-users/&#34;&gt;Google Limits Search For Logged-Out Users&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Privacy Guides&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-18&#34;&gt;18 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.seroundtable.com/google-search-login-30-results-42783.html&#34;&gt;Google Search Now Forcing Login After 30 Results - Breaking More Tools&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Search Engine Roundtable&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-16&#34;&gt;16 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/www.google.com&#34;&gt;Is https://www.google.com blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>AI advice in Hong Kong&#39;s updated privacy guidance for social media users</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/hong-kong-social-media-privacy-guide/</link>
@@ -1917,116 +2058,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cyberspace Administration of China&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-29&#34;&gt;29 December 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Google&#39;s staged rollout of an AI training checkbox for Search Services History</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/google-search-history/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/google-search-history</guid>
-<pubDate>Wed, 09 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Google has announced a checkbox in Search Services History that lets users keep their history while keeping future activity out of generative AI model training. The setting is rolling out globally over the coming months. According to the help page checked on 6 December, people who have Search Services History but do not yet see the checkbox can turn the history off, after which new activity is not used for training (except where they provide feedback or it is necessary for safety purposes). The new setting covers only future activity, and data already selected for training datasets is retained for up to 4 years.</description>
-<content:encoded>&lt;p&gt;Based on 13 sources, including Google, The Record, TechCrunch&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;While Search Services History is on, activity in Google Search, Maps or Shopping may be used to train Google&#39;s generative AI models, and the only way to opt out has been to turn the history off altogether. On 30 November Google announced a new setting that lets users keep the history while keeping future activity out of training. The announcement says the setting will roll out globally over the coming months without giving a date for any region, and according to the English help page it may not have reached a given account yet.&lt;/p&gt;
-&lt;p&gt;Search Services History, a setting Google split off from Web &amp;amp; App Activity, controls whether activity in seven services, namely Search, Maps, Shopping, Flights, Hotels, Translate and News, is saved to the Google Account. With it on, users can look back at past searches and resume earlier conversations in AI Mode (the AI feature in Google Search that answers questions conversationally). According to the help page, turning it off means new activity is neither saved to the account nor used to train generative AI models, unless the user provides feedback or it is necessary for safety purposes. Features that rely on past activity may become less personalized or stop working.&lt;/p&gt;
-&lt;p&gt;Until now, users had to choose between keeping their history and opting out of training. In June Google emailed users that Search Services History and saved media such as images and audio recordings would be used to develop and improve its services, including AI models; the contents of the email come from a TechCrunch report in July. The Record reported that many people missed the email, whose subject line did not mention AI.&lt;/p&gt;
-&lt;p&gt;The new setting is on the Search Services History page in My Google Activity, and the training checkbox is labelled &#34;Allow model training with your Search Services History&#34;. As of 6 December, the Traditional Chinese version of the help page did not yet include this checkbox. With it unchecked, future history is not used to train Google&#39;s generative AI models, except where the user submits feedback or it is necessary for safety purposes. A second checkbox, which is off unless the user turns it on, covers human review of saved images and audio; with it off, that material may still be used for training but is not passed to human reviewers.&lt;/p&gt;
-&lt;p&gt;Both checkboxes apply only to the seven services above, and activity in Gemini and YouTube is managed by their own settings (for Gemini, see our &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/11/gemini-chat-training/&#34; target=&#34;_blank&#34;&gt;Scope and opt-out of model training on Gemini personal account chats&lt;/a&gt;). The new setting covers future activity only, so history saved while the box was checked can still be used for training unless the user deletes it from Search Services History. Anything already selected for a training dataset stays there even if the history is deleted, because, according to the help page, it is no longer connected to the account.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;People who already see the checkbox can confirm that the history is still on and then uncheck it, and for those who do not see it yet, turning the history off is the only option until it appears. According to the help page, accounts still on the older Web &amp;amp; App Activity setting are governed by that setting. Deleting an item that the timeline marks &#34;This activity is eligible for model training&#34; keeps it from being selected for training later, though anything already in a training dataset is retained for up to 4 years. Search Services History on Google Accounts obtained through a school is not used to train generative AI models in the first place, and work account users should first check whether an administrator has already disabled training.&lt;/p&gt;
-&lt;p&gt;The checkbox covers generative AI models, meaning models that produce new content. According to the help page, history can still be used outside training to respond to feedback, debug issues, keep Google safe and comply with legal obligations. Traditional machine learning models that do not generate new content, such as those for spell check and search ranking, are also outside the checkbox&#39;s scope. History used for training may be reviewed by humans, and Google describes two safeguards: disconnecting the data from the account before training or review, and filters designed to automatically remove a broad range of identifying information and sensitive personal information.&lt;/p&gt;
-&lt;p&gt;People who do not want their searches kept in their Google Account can sign out before searching; according to Google&#39;s help page, signed-out activity is not associated with any account but may still be used to train Google&#39;s generative AI models. For people who switch to DuckDuckGo, search history is not saved under its privacy policy, and the only queries kept are anonymous ones disconnected from identifiers such as IP addresses. SearXNG is an open-source metasearch engine (a tool that passes queries on to other search engines and combines the results), and people concerned about logs can take its source code and run it themselves. On a public instance run by someone else, queries pass through that operator&#39;s server, and whether logs are kept is up to the operator.&lt;/p&gt;
-&lt;p&gt;Google lists no exclusions from the rollout and gives no date for any region, and the rules on training with users&#39; personal data differ across Asia. Under guidance that Singapore&#39;s Personal Data Protection Commission (PDPC) issued on 20 July 2026, organisations relying on consent to train generative AI models on users&#39; personal data may not use a general notice and are encouraged to offer an easily accessible opt-out where practicable. As of 23 October 2026, Taiwan&#39;s Personal Data Protection Act had no provision on AI training, and its Article 20 confined private-sector use of personal data to the specific purpose of collection, so training beyond the purpose people were told about would need another legal basis. South Korea&#39;s amendment for AI development, passed on 20 August 2026, permits using personal information only where pseudonymised or anonymised data would not suffice, there is a public or social need and the Personal Information Protection Commission approves; taking effect six months after promulgation, it was not yet in force as of 23 October 2026.&lt;/p&gt;
-&lt;p&gt;For people who rely on their search history but do not want it used for generative AI training, the new checkbox is the most direct option, at the cost of the history staying in the account. For those who do not need the history, turning it off or switching to another search engine keeps future activity out of the Google Account.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (13)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.google/products-and-platforms/products/search/search-services-history-controls/&#34;&gt;Opt out of AI training for Google Search history&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/websearch/answer/18989250?hl=en&#34;&gt;Manage how your Search Services History is used to train Google generative AI models&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/websearch/answer/17024959?hl=en&#34;&gt;Find &amp;amp; manage Search Services History&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.google.com/websearch/answer/17024959?hl=zh-Hant&#34;&gt;尋找及管理搜尋服務記錄&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://policies.google.com/privacy?hl=en&#34;&gt;Privacy Policy – Privacy &amp;amp; Terms – Google&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/websearch/answer/17025248?hl=en&#34;&gt;Get started with Search Services History &amp;amp; Search Services Personalization&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/google-allows-search-history-users-opt-out-ai-training&#34;&gt;Google to stop blocking search history for users who opt not to share it for AI training&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://techcrunch.com/2026/07/06/if-you-use-google-youre-training-its-ai-heres-how-to-opt-out/&#34;&gt;If you use Google, you&amp;#39;re training its AI. Here&amp;#39;s how to opt out.&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;TechCrunch&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-06&#34;&gt;6 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://duckduckgo.com/privacy&#34;&gt;DuckDuckGo Privacy Policy&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;DuckDuckGo&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://docs.searxng.org/user/about.html&#34;&gt;About SearXNG&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;SearXNG&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pdpc.gov.sg/assets/143cb9d4-532e-4cca-9a77-bcc0415ca294&#34;&gt;Advisory Guidelines on Use of Personal Data in Generative AI&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Personal Data Protection Commission, Singapore&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-20&#34;&gt;20 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021&#34;&gt;個人資料保護法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Laws &amp;amp; Regulations Database of the Republic of China (Taiwan)&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pipc.go.kr/np/cop/bbs/selectBoardArticle.do?bbsId=BS074&amp;amp;mCode=C020010000&amp;amp;nttId=12391&#34;&gt;안전한 인공지능 개발을 위한 개인정보 활용 특례 신설 「개인정보 보호법」 개정안 국회 본회의 통과&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Personal Information Protection Commission, South Korea&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-20&#34;&gt;20 August 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
