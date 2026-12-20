@@ -1876,3 +1876,19 @@ def test_cards_one_file_per_page(tmp_path):
     assert (tmp_path / "history" / "11-25.toml").exists()
     assert build.load_cards(tmp_path) == {"2026-09-18-test-post": entry, "history/11-25": entry}
     assert build.load_cards(tmp_path / "missing") == {}
+
+
+def test_break_after_punct_marks_line_breaks():
+    """首頁標語在標點後插入 <wbr>，句尾的標點後面不插，其他字元照常跳脫。
+    2026-12 iPhone 的 Safari 在 keep-all 之下整句不換行，換行點改由建置標出"""
+    out = str(build.break_after_punct("從科技與開源的角度，導讀國際隱私、匿名網路與審查新聞。"))
+    assert out == "從科技與開源的角度，<wbr>導讀國際隱私、<wbr>匿名網路與審查新聞。"
+    assert str(build.break_after_punct("A <b>，B")) == "A &lt;b&gt;，<wbr>B"
+    assert "<wbr>" not in str(build.break_after_punct("Privacy, anonymity and censorship news."))
+
+
+def test_front_page_tagline_has_break_points(fixture_site):
+    targets, _, _ = fixture_site
+    page = (targets["clearnet"].out / "index.html").read_text(encoding="utf-8")
+    tagline = re.search(r'<p class="masthead__tagline">(.*?)</p>', page).group(1)
+    assert "，<wbr>" in tagline
