@@ -253,12 +253,15 @@ p {
 }
 
 /* 標語只在標點後換行，「國際隱私」這類詞組不會被拆到兩行，每行長度再平均分配。
-   標語裡最長的一段是十個字，320px 也放得下 */
+   標語裡最長的一段是十個字，320px 也放得下。換行點由 build.py 的 break_after_punct
+   在標點後插入 <wbr>，不交給瀏覽器判斷：2026-12 iPhone 的 Safari 在 keep-all 之下
+   整句不換行，把頁面撐寬。overflow-wrap 是保險，找不到換行點時在框內折行 */
 .masthead__tagline {
     color: var(--c-header-link);
     max-width: 32em;
     margin: 0 0 1rem;
     word-break: keep-all;
+    overflow-wrap: anywhere;
     text-wrap: balance;
 }
 
