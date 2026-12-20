@@ -2431,6 +2431,14 @@ def icon(name: str) -> Markup:
                   f'aria-hidden="true" focusable="false">{body}</svg>')
 
 
+def break_after_punct(text: str) -> Markup:
+    """在中文的「，」、「、」、「。」後面插入 <wbr>，明確標出可以換行的位置。
+    首頁標語用 word-break: keep-all 讓詞組不被拆開，換行點原本交給瀏覽器判斷，
+    2026-12 iPhone 的 Safari 整句不換行、把頁面撐寬，改成由這裡標出換行點"""
+    escaped = str(Markup.escape(text))
+    return Markup(re.sub(r"([，、。])(?=.)", r"\1<wbr>", escaped))
+
+
 def make_env() -> Environment:
     env = Environment(
         loader=FileSystemLoader(ROOT / "templates"),
@@ -2451,6 +2459,7 @@ def make_env() -> Environment:
     # 原文標題是英文時標上 lang="en"，瀏覽器才會用英文的斷字與字型
     env.tests["cjk"] = lambda text: re.search(r"[\u3400-\u9fff]", str(text)) is not None
     env.filters["iso"] = lambda d: d.isoformat()
+    env.filters["break_after_punct"] = break_after_punct
     # <meta name="description"> 與 og:description 的長度上限，見 SPEC.md「標題與描述」
     env.filters["meta_description"] = pass_context(lambda ctx, text: meta_description(str(text), ctx["lang"].code))
     env.globals["icon"] = icon
