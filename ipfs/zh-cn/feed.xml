@@ -6,7 +6,64 @@
 <atom:link href="https://anoni.net/news/zh-cn/feed.xml" rel="self" type="application/rss+xml"/>
 <description>从科技与开源的角度，导读国际隐私、匿名网络与网络审查的新闻，每篇附上原文与导读观点。</description>
 <language>zh-CN</language>
-<lastBuildDate>Mon, 21 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>记者替消息来源评估通信渠道的时机</title>
+<link>https://anoni.net/news/zh-cn/2026/12/source-self-protection/</link>
+<guid isPermaLink="false">anoni-news:zh-cn/2026/12/source-self-protection</guid>
+<pubDate>Tue, 22 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社区</dc:creator>
+<description>一位记者问如何帮消息来源保护自己，新闻自由组织的数字安全培训者先谈风险评估。培训者建议记者在对方联系之前公开较安全的渠道，并写明不要用工作的账号、设备与网络。对方已经用普通电子邮件或电话联系时，换到安全的渠道只能保护之后的对话，先前的联系记录不会因此消失。</description>
+<content:encoded>&lt;p&gt;整理 5 篇原文，来自 Freedom of the Press Foundation、SecureDrop、Tor Project 等 4 个出处&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;记者能替消息来源做的保护，多半在对方第一次联系之前就要开始。一位记者写信问，消息来源问起如何保护自己时能给哪些建议，新闻自由组织的数字安全培训者在 12 月 16 日的专栏回复。记者的第一步是在联系页写出偏好的安全渠道，并写明不要用工作的账号、设备与网络联系。考虑向媒体提供消息的人，也可以照同一句提醒避开这些渠道。&lt;/p&gt;
+&lt;p&gt;消息来源用哪个渠道联系，多半跟着记者事先公开的那一个走。公开电子邮件地址就会收到电子邮件，公开 Signal 的联系方式就会收到 Signal 消息。雇主可能看见的渠道都不适合，除了工作的账号、设备与网络，也不要用公开的社交媒体账号联系。培训者建议在任何人联系之前就把联系页写好，放在容易找到的地方。&lt;/p&gt;
+&lt;p&gt;选哪个渠道要看风险评估，记者要防范的多半是消息来源的雇主。只要渠道不在雇主的掌控之内，记者就还有选择。有疑虑时尽量把消息来源移到较安全的渠道，培训者的理由是没有人知道哪一段对话会变得敏感。&lt;/p&gt;
+&lt;p&gt;较安全的渠道要有端到端加密，服务提供方也无法读取内容，Signal 与 WhatsApp 默认就有。加密保护的是内容，谁跟谁联系、什么时候、谈了多久这类元数据（metadata），许多有加密的平台并不保护。电子邮件的元数据在邮件存在期间都留在邮件服务那里，通话记录可能在电信运营商那里保留数月到数年。依培训者的说法，Signal 只保留账号的注册时间与最近一次登录的时间，服务提供方手上的联系记录因此很少。&lt;/p&gt;
+&lt;p&gt;对方已经用普通电子邮件或电话联系时，服务提供方能读取这些对话，对话也已经在服务提供方那里留下元数据的轨迹。记者常为了让对方自在而顺着对方的渠道，培训者则会告诉对方「This is the easiest way to reach me.」（这是最容易联系到我的方式），不一定要提到安全。换渠道的请求很多时候有效，但不是每次都有效。换渠道之后，先前的轨迹仍可能显示对方跟记者有联系，也可能影响记者如何使用对方的信息来发表。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
+&lt;p&gt;端到端加密只保护消息内容，普通的邮件与电话里谁在什么时候联系了谁，仍由邮件服务与电信运营商保存。这些记录在换渠道之前就已经存在，双方改用 Signal 也改变不了。&lt;/p&gt;
+&lt;p&gt;我们另外补充开源的投稿系统 SecureDrop，给连身份都要隐藏的消息来源参考，挑选与比对地址的方法见本站 12 月 11 日的&lt;a href=&#34;https://anoni.net/news/zh-cn/2026/12/secure-tipline/&#34;&gt;安全爆料渠道导读&lt;/a&gt;。SecureDrop 由媒体或非政府组织自行架设，接收匿名来源送来的文件，官网在普通浏览器打开时会提示要改用 Tor Browser 才能匿名连接。Tor 让接收端看不到用户的 IP，但没有使用网桥（不公开的 Tor 入口）时，网络服务商与公司的网管仍能知道有人连上了 Tor。在工作的网络上使用 Tor 本身就可能被雇主看见，跟避开工作网络是同一个道理。&lt;/p&gt;
+&lt;p&gt;技术上最安全的工具也不一定是对消息来源最好的选择，培训者举的例子是在禁用 Signal 的国家，消息来源很可能不会跟着换过去。记者要找的是对对方最不糟的选项。&lt;/p&gt;
+&lt;p&gt;培训者没有点名是哪些国家，中国大陆的情况是 GreatFire 到 2026 年 10 月 11 日的测量显示 signal.org 被 100% 封锁，自 2017 年 7 月起就有干扰记录。support.signal.org 与 updates.signal.org 同样列为封锁，但测的是网址是否能连接，不能直接当作 App 被禁。部分国家的网络服务商或国家防火墙会封锁直接连上 Tor 网络，Tor Project 的支持页（有简体中文版）对中国大陆的建议是先让 Tor Browser 的连接辅助自动尝试，不行再改用网桥。&lt;/p&gt;
+&lt;p&gt;培训者的建议是写给记者的，没有谈消息来源自行避开工作渠道能保护到什么程度。要通过 SecureDrop 投稿的人，可以在个人的设备与网络上，从 Tor Project 的下载页获取 Tor Browser 再连接。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（5 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/ask-a-security-trainer-how-to-tell-sources-to-protect-themselves/&#34;&gt;Ask a security trainer: How to tell sources to protect themselves&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-16&#34;&gt;2026 年 12 月 16 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://securedrop.org/&#34;&gt;Share and accept documents securely&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;SecureDrop&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.torproject.org/download/&#34;&gt;Download — Tor&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Tor Project&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/signal.org&#34;&gt;signal.org&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.torproject.org/tor-browser/circumvention/connecting-from-censored-regions/&#34;&gt;How to bypass censorship and connect to Tor from different countries or regions&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Tor Project&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Google 搜索避开 AI 概览的几种做法</title>
 <link>https://anoni.net/news/zh-cn/2026/12/google-ai-overviews/</link>
@@ -1940,100 +1997,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://openwrt.org/toh/arcadyan/astoria/aw1000&#34;&gt;Arcadyan / Astoria AW1000&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;OpenWrt Wiki&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>海外 WeChat 群组成员遭中国警方联系事件与研究员的监控推测</title>
-<link>https://anoni.net/news/zh-cn/2026/12/wechat-group-police/</link>
-<guid isPermaLink="false">anoni-news:zh-cn/2026/12/wechat-group-police</guid>
-<pubDate>Wed, 09 Dec 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net 社区</dc:creator>
-<description>在中国以外使用 WeChat 的人，群组里只要有一位成员用中国大陆号码注册，整个群组的对话就可能被中国当局监控。Citizen Lab 的研究员接受《卫报》采访时提出这项推测，起因是一个海外群组有成员被中国警方联系。Citizen Lab 过去的实验证实 +86 账号收发的消息会被过滤关键词，海外账号之间传送的文件也会被分析、用来扩充审查，这些研究没有证明数据被交给警方。</description>
-<content:encoded>&lt;p&gt;整理 10 篇原文，来自 Citizen Lab、WeChat、Signal 等 7 个出处&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;在中国以外使用 WeChat 的人，群组里只要有一位成员用中国大陆号码（国际区号 +86）注册，整个群组的对话就可能被中国当局监控。Citizen Lab 在 12 月 2 日发布的页面整理了研究员接受《卫报》采访时的这项推测，起因是一个讨论悼念活动的海外 WeChat 群组有成员被中国警方联系。群组里其他成员即使都是用中国大陆以外的手机号码注册的海外账号，也在这项推测的范围内。&lt;/p&gt;
-&lt;p&gt;研究员推测的经过是，WeChat 可能把这个群组通报给中国的某个政府单位，再由该单位查出成员的资料、指示地方的公安机关联系他们。&lt;/p&gt;
-&lt;p&gt;WeChat 的隐私政策写明，海外账号的数据存放在新加坡与马来西亚的服务器，香港与澳门用户的数据存放在香港。海外账号与 +86 账号聊天时，信息会分享给中国大陆版的微信（Weixin）并在中国大陆处理，范围以两边互通所需为限。政策也写到，WeChat 在法院或机关指示、或依法被强制时，可能把数据提供给具有管辖权的机关。&lt;/p&gt;
-&lt;p&gt;+86 账号收发的消息会在 WeChat 的服务器上比对关键词，含封锁关键词的消息发不出去，用户不会收到通知。这种过滤写在 Citizen Lab 那一页引用的一份报告里，账号之后改绑国际号码仍然会被过滤。同一份报告的测试发现，群组对话挡下的关键词比一对一的对话多。&lt;/p&gt;
-&lt;p&gt;群组里全是海外账号时，传送的文件与图片仍会被分析。Citizen Lab 在另一份报告的实验里，先在只有海外账号的群组传送从没出现过的敏感文件。之后把同一份文件传给 +86 账号，文件当场被挡下，没先在海外账号之间传过的文件则不会被即时挡下。报告的结论是先前那次传送时文件已被分析并列进用来拦截 +86 账号的审查清单，海外账号之间的传送本身则没有被拦截。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
-&lt;p&gt;从两份报告的范围来看，研究员的推测里有实验依据的部分是 +86 账号收发的消息会在服务器端比对关键词，以及海外账号之间传送的文件会被分析。另一份报告的实验只测了文件，没有测海外账号之间的文字消息。两份报告也都没有证明数据被交给执法机关，从群组被通报到公安机关联系成员的那一段不在报告的范围内。&lt;/p&gt;
-&lt;p&gt;《网络安全法》2025 年修正后的第三十条规定，网络运营者应当为公安机关、国家安全机关依法维护国家安全和侦查犯罪的活动提供技术支持和协助。这是对网络运营者的一般义务，条文本身没有写到这次联系或海外账号。下文提到的 Signal 与 SimpleX 的官网在中国大陆都无法直接连上，GreatFire 只检测网址能否连接，没有检测 App 的消息。signal.org 在 2026 年 10 月 11 日、simplex.chat 在 2026 年 11 月 17 日最近一次有结论的测试都失败，simplex.chat 只有 1 次有结论的测试。&lt;/p&gt;
-&lt;p&gt;从海外账号之间传送的文件会被列进用来拦截 +86 账号的审查清单这一点推想，海外账号的文件在经过 WeChat 的服务器时没有受到端到端加密的保护。端到端加密只在收发双方的设备上加密与解密，负责转送的服务器上只有加密过的数据，运营者无法读取内容。&lt;/p&gt;
-&lt;p&gt;Signal 与 SimpleX 都是采用端到端加密的通信 App，两者的隐私政策都写明运营者无法读取消息内容。注册 Signal 账号需要手机号码，SimpleX 传送消息时则不使用电话号码、电子邮件或用户名这类识别数据。&lt;/p&gt;
-&lt;p&gt;EFF 的数字安全指南 Surveillance Self-Defense 写到，端到端加密只保护内容，跟谁联系、在什么时候联系这类元数据（metadata）不在保护范围内。群组的对话会完整出现在每位成员的设备上，任何一位成员都能截图或转发。成员的手机或账号被他人获取时，对话也会跟着外泄。&lt;/p&gt;
-&lt;p&gt;需要在群组里讨论可能被中国当局视为敏感话题的人，可以跟成员商量改用端到端加密的通信软件，门槛是每位成员都要安装同一个 App。换了软件之后，运营者无法读取消息内容，元数据与成员端的外泄则是换软件也无法避免的风险。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（10 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://citizenlab.ca/chinese-police-contacted-members-of-wechat-group-discussing-melbourne-vigil/&#34;&gt;Chinese Police Contacted Members of WeChat Group Discussing Melbourne Vigil&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Citizen Lab&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://citizenlab.ca/2016/11/wechat-china-censorship-one-app-two-systems/&#34;&gt;One App, Two Systems: How WeChat uses one censorship policy in China and another internationally&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Citizen Lab&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2016-11-30&#34;&gt;2016 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://citizenlab.ca/2020/05/we-chat-they-watch/&#34;&gt;We Chat, They Watch: How International Users Unwittingly Build up WeChat’s Chinese Censorship Apparatus&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Citizen Lab&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2020-05-07&#34;&gt;2020 年 5 月 7 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.wechat.com/en/privacy_policy.html&#34;&gt;WECHAT PRIVACY POLICY&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;WeChat&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-06&#34;&gt;2026 年 8 月 6 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://signal.org/legal/&#34;&gt;Terms of Service &amp;amp; Privacy Policy&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;Signal&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://simplex.chat/privacy/&#34;&gt;SimpleX Privacy Policy&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;SimpleX Chat&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ssd.eff.org/module/communicating-others&#34;&gt;Communicating With Others&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;EFF Surveillance Self-Defense&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cac.gov.cn/2025-12/29/c_1768735112911946.htm&#34;&gt;中华人民共和国网络安全法（根据2025年10月28日修改决定修正）&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;国家互联网信息办公室&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-29&#34;&gt;2025 年 12 月 29 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/signal.org&#34;&gt;Is https://signal.org blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-11&#34;&gt;2026 年 10 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://en.greatfire.org/https/simplex.chat&#34;&gt;Is https://simplex.chat blocked in mainland China?&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出处&lt;/dt&gt;&lt;dd&gt;GreatFire&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-17&#34;&gt;2026 年 11 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
