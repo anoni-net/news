@@ -1138,7 +1138,7 @@ def due_watches(posts: list[Post], today: date,
 
 
 def watch_report(posts: list[Post], today: date) -> str:
-    """--watch 的輸出。到期的每筆一行 checkbox，可以直接貼進每週候選票的「追蹤中的事件」。"""
+    """--watch 的輸出。到期的每筆一行 checkbox，每週排題目之前逐筆回頭查。"""
     due, later = due_watches(posts, today)
     lines = [f"追蹤中的事件：{len(due)} 筆已到期或 {WATCH_AHEAD_DAYS} 天內到期（今天 {today}，台北時間）"]
     for item, post in due:
