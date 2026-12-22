@@ -6,7 +6,90 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>MediaTek 閉源 Wi-Fi 驅動 mt_wifi 的認證繞過與修補現況</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/mediatek-wifi-auth-bypass/</link>
+<guid isPermaLink="false">anoni-news:2026/12/mediatek-wifi-auth-bypass</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>研究者公開 MediaTek 閉源 Wi-Fi 驅動 mt_wifi 的一批漏洞，這個驅動裝在不少路由器的原廠韌體裡。他實測發現，在 Wi-Fi 訊號範圍內不知道密碼的裝置可以加入 WPA2 網路與只開 WPA3 的網路，問題出在路由器端。到 12 月 21 日，GL.iNet 先替 MT6000 等機型發布修補，研究者重測後認為只修了一部分。</description>
+<content:encoded>&lt;p&gt;整理 8 篇原文，來自 oss-security、subjective.work、GL.iNet Forum 等 6 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;路由器原廠韌體裡負責 Wi-Fi 登入的驅動程式出問題時，換一組密碼也無法阻止陌生人連進家裡的網路。一位研究者 12 月 12 日公開 MediaTek 閉源存取點（AP，路由器發出 Wi-Fi 訊號的那一端）驅動 mt_wifi 的一批漏洞。他在自己的路由器上實測，訊號範圍內不知道密碼的裝置可以加入 WPA2 網路與只開 WPA3 的網路，路由器也不必開啟 WPS。攻擊者必須在路由器的 Wi-Fi 訊號範圍內，問題也只在路由器端，手機與筆電等連上網路的裝置不必為此更新。&lt;/p&gt;
+&lt;p&gt;受影響的是用 MediaTek 晶片、原廠韌體又採用 mt_wifi 的路由器，研究者讀過 GL.iNet、ASUS、Xiaomi、TP-Link、Cudy 等品牌的韌體，提到這些品牌都有部分機型採用。他的實機測試只用了自己的一台 GL.iNet 路由器。TP-Link 12 月 19 日更新的公告寫到正在評估哪些產品受影響，取得 MediaTek 的修補之後會發布韌體更新。ASUS、Xiaomi 與 Cudy 的公告頁到 12 月 22 日都還沒有相關公告。&lt;/p&gt;
+&lt;p&gt;廠商之中只有 GL.iNet 的員工在官方論壇列出受影響機型，包含使用閉源 MediaTek 驅動韌體的 MT6000（Flint 2）、MT3000（Beryl AX）、X3000（Spitz AX）、XE3000（Puli AX）與 MT300N-V2（Mango）。Flint 4、Slate 7 Pro 等較新的機型，員工認為應該不受影響。MT6000 與 MT3000 另有 GL.iNet 提供的 op25 版韌體，以開源路由器系統 OpenWrt 為基礎、Wi-Fi 改用開源驅動 mt76，GL.iNet 目前評估不受影響。&lt;/p&gt;
+&lt;p&gt;GL.iNet 12 月 18 日先替 MT6000 發布修補版 4.11.5，員工隨後在同一則貼文補上 MT3000 的下載頁，X3000、XE3000 與 MT300N-V2 到 12 月 21 日還沒有修補版的消息。研究者當天重測後認為只擋住一部分，多數公開的攻擊已經無效，但提供 WPA2 的網路（只開 WPA2 或 WPA2 與 WPA3 混用）仍能無需密碼加入。只開 WPA3 的網路在他的測試中仍能借用其他裝置先前的 WPA3 登入紀錄加入，但條件比之前嚴苛得多。訊號範圍內的人也仍能讓路由器重新開機或停止回應。&lt;/p&gt;
+&lt;p&gt;MediaTek 12 月 18 日更新當月的安全公告，新增九筆 wlan 漏洞，類型包含認證繞過與可預測的亂數。類型與研究者公開的項目相近，但公告沒有寫兩者的關係。GL.iNet 員工 12 月 21 日在論壇提到 MediaTek 最近提供了修補，GL.iNet 正在驗證。&lt;/p&gt;
+&lt;p&gt;TP-Link 的使用者可以留意官方公告之後補上的機型與韌體。其他品牌的使用者可以留意自家機型的韌體更新說明，說明未提及也不能當成不受影響。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;研究者提到 mt_wifi 跟開源驅動 mt76 不同，Wi-Fi 的認證與四次交握（連線時用密碼協商出加密金鑰的步驟）都由驅動在系統核心裡處理，不交給開源程式 hostapd。他公開的登入漏洞就出在驅動的這段程式，最嚴重的一項讓不知道密碼的裝置繞過驗證完成交握。連上之後，那台裝置會取得網路位址，能跟路由器雙向傳輸。研究者的描述裡，他公開時的韌體上換更強的密碼、改成只開 WPA3、關掉 WPS 都無法阻止。&lt;/p&gt;
+&lt;p&gt;閉源驅動的修補要由 MediaTek 交給路由器廠商、再由廠商編進各機型的韌體，中間任何一環沒做，使用者的路由器就不會有修正。研究者提到，MediaTek 先前已在原始碼修補的一項漏洞，他查看的舊版驅動（7.6.x）韌體不論哪一家都沒有收進去。他比對後認為，GL.iNet 的 4.11.5 多半取自社群在他公開隔天發布的修補檔，修補檔錯的地方也跟著錯。GL.iNet 也提到 4.11.5 整合了社群的修補。&lt;/p&gt;
+&lt;p&gt;換成使用 mt76 的韌體，避開的是 mt_wifi 這批問題，研究者與 GL.iNet 都認為 mt76 不受這批認證繞過影響。研究者公開的登入手法在 hostapd 上都無效，他另外從程式碼與測試環境發現 OpenWrt 的 hostapd 有一處能讓已連線的裝置斷線，這項沒有在實機驗證。Wi-Fi 晶片上執行的韌體仍是 MediaTek 的閉源程式，研究者也在晶片韌體裡找到問題，oss-security 郵件列表上回信的人則寫到沒有核對 OpenWrt 內附的版本是否受影響。&lt;/p&gt;
+&lt;p&gt;GL.iNet 的更新說明寫 4.11.5 修補了 mt_wifi 的漏洞，研究者重測後認為只修了一部分，12 月 18 日在論壇勸人不要安裝 4.11.5。另一位論壇使用者回應，4.11.5 已經擋住研究者列出的多項攻擊，停在 4.11.4 等於讓這些漏洞繼續開著。GL.iNet 員工 12 月 19 日在論壇只提到正在重新檢視測試腳本，腳本看來更新過，已經不是原本的攻擊手法。研究者的建議沒有變，仍是盡快換成 OpenWrt 這類使用開源驅動的韌體，留在原廠韌體的人則可以留意 GL.iNet 驗證完 MediaTek 的修補之後推出的下一個版本。&lt;/p&gt;
+&lt;p&gt;換韌體也有代價，GL.iNet 員工 12 月 21 日提到 mt76 的無線效能還有一點不足，效能夠用的人可以試用 op25。研究者另外提到 op25 還沒修補他在 GL.iNet 韌體裡找到的另一個漏洞，那個漏洞出在 GL.iNet 處理連線裝置名稱的程式，跟 Wi-Fi 驅動無關。論壇上也有使用者回報改用之後少了 EasyMesh（多台路由器組成同一個 Wi-Fi 網路的功能）等原廠功能、穿牆的訊號變弱。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（8 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.openwall.com/lists/oss-security/2026/12/12/5&#34;&gt;MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;oss-security&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-12&#34;&gt;2026 年 12 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://subjective.work/blog/saenguine/en.html&#34;&gt;SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;subjective.work&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-12&#34;&gt;2026 年 12 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://subjective.work/blog/piskuit/en.html&#34;&gt;PiSKuit: WPA2/WPA3 Bypasses (and more) on GL.iNet&amp;#39;s Fixed Mediatek Driver&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;subjective.work&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-18&#34;&gt;2026 年 12 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://forum.gl-inet.com/t/wifi-auth-bypass-and-other-vulnerabilities-in-the-mediatek-wifi-driver/73842&#34;&gt;Wifi auth bypass and other vulnerabilities in the Mediatek Wifi driver&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GL.iNet Forum&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-12&#34;&gt;2026 年 12 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.openwall.com/lists/oss-security/2026/12/14/1&#34;&gt;Re: MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;oss-security&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-14&#34;&gt;2026 年 12 月 14 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://corp.mediatek.com/product-security-bulletin/December-2026&#34;&gt;December 2026 MediaTek Security Bulletin&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;MediaTek&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-18&#34;&gt;2026 年 12 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.tp-link.com/us/support/faq/5441/&#34;&gt;Security Advisory: Multiple Vulnerabilities in MediaTek SAEnguine mt_wifi Wireless Driver&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;TP-Link&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-19&#34;&gt;2026 年 12 月 19 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://piyolog.hatenadiary.jp/entry/2026/12/17/015201&#34;&gt;MediaTek の Wi-Fi ドライバーの脆弱性「SAEnguine」についてまとめてみた&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;piyolog&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-17&#34;&gt;2026 年 12 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>記者替消息來源評估通訊管道的時機</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/source-self-protection/</link>
@@ -1697,80 +1780,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://snowflake.torproject.org/&#34;&gt;Snowflake&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Tor Project&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>二手 5G 路由器裡登入他人 Tailscale 網路的設定</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/second-hand-router-tailscale/</link>
-<guid isPermaLink="false">anoni-news:2026/12/second-hand-router-tailscale</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>一位研究者在部落格寫到，他買的二手 5G 路由器到貨時已經登入別人的 Tailscale 網路，設定上讓對方有機會經由它上網、連進他家的區域網路。是否有人實際用過，作者自己也不知道。內容只有作者單方的紀錄。依作者的判斷，出廠重設應該能清掉別人的登入，韌體內建的客戶端程式卻無法清除。用過這類服務的人賣出設備之前，也要把設備從自己的帳號移除。</description>
-<content:encoded>&lt;p&gt;整理 8 篇原文，來自 euhe.eu、Hacker News、Tailscale 等 4 個出處&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;一位研究者 12 月 5 日在部落格寫到，他買的二手 5G 路由器到貨時已經登入一個陌生人的 Tailscale 網路，設定上讓那個網路裡的裝置有機會經由它上網、連進他家的區域網路。依作者的判斷，這台的出廠重設應該能清掉別人的登入，韌體內建的客戶端程式卻無法清除。用過這類遠端連線服務的人，賣出設備之前也要把設備從自己的帳號移除。紀錄只來自作者一人、沒有附截圖，Hacker News 討論區有人質疑內容的真實性，作者在討論串回覆內容屬實。&lt;/p&gt;
-&lt;p&gt;Tailscale 是把多台裝置連成私人網路（tailnet）的 VPN 服務，依作者從路由器讀出的設定，這台路由器被設成出口節點。出口節點讓網路裡的其他裝置經由它上網，作者寫那些流量會從他的 SIM 卡與行動網路的 IP 送出。路由器也被設成子網路由，經過核准之後，那些裝置就能連到作者家裡的其他設備。連線還設成不會因為金鑰到期而自動斷線，Tailscale 預設每 180 天要重新驗證一次。&lt;/p&gt;
-&lt;p&gt;作者認為 Tailscale 是賣家加上的，依據是路由器在網路裡的名稱被改成帶著他的姓氏，加入的日期也跟作者第一次向賣家詢問是同一天。賣家在回信中反問是什麼 Tailscale，也說那不是他的電子郵件。有沒有人實際用過這條連線，作者寫自己不知道，只有網路的擁有者能從 Tailscale 那一端查到。&lt;/p&gt;
-&lt;p&gt;路由器原本是澳洲電信商 Telstra 的 5G Modem 2（Arcadyan AW1000 Ultra），原文裡寫這款機器在二手市場常被裝上改過的韌體轉賣。韌體裡還有一個不需密碼就能取得最高權限的遠端登入服務（telnet），作者依防火牆規則判斷 tailnet 裡的人能直接連進來控制整台路由器。他也寫分不清哪些問題是賣家加的、哪些是改裝韌體原本就有的。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;路由器位在家中所有裝置與網際網路之間，上面的遠端連線服務一旦由別人掌握，對方就有機會從家中網路的內側連到每一台設備。依作者的描述，Tailscale 程式內建在這款機器韌體裡不能改動的一塊，出廠重設之後仍在。登入資料存在另一塊可以寫入的區域，作者判斷重設應該會清掉。開機啟動 telnet 的設定同樣放在不能改動的那一塊，重設可能也無法清除 telnet。&lt;/p&gt;
-&lt;p&gt;作者給同款機器的買家列了一組用指令列檢查的步驟。發現登入的是別人的帳號時，他建議先保存設定的輸出，再登出、停用 Tailscale 與 telnet、更改管理者密碼。他也寫這些步驟只關掉他注意到的入口，真正的解法是換掉韌體。有些路由器可以換成 OpenWrt 這類開源韌體，但 AW1000 Ultra 到 12 月 6 日不在 OpenWrt 的支援範圍，作者也提醒這台更換韌體失敗時可能無法開機。&lt;/p&gt;
-&lt;p&gt;買方登出之後，路由器要重新驗證才能再連上那個 tailnet。節點要從 tailnet 移除則只有對方的管理者能操作，買方能做的是切斷自己這一端。從管理頁面移除的裝置會立刻失去連線，只解除安裝客戶端則不會讓裝置離開 tailnet。照這點推想，用過 Tailscale 的人賣出設備之前要先移除它，否則沒重設就賣出的設備可能讓買方連進賣方的 tailnet。&lt;/p&gt;
-&lt;p&gt;裝過來路不明韌體的二手路由器，韌體可能被改過，一般使用者也無法自行檢查。因此不建議直接把它當成家裡的主要路由器。打算自行換成開源韌體的人，買之前可以先查 OpenWrt 的支援清單。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（8 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.euhe.eu/posts/second-hand-router-backdoor/&#34;&gt;My second-hand 5G router came with a Tailscale backdoor named after me&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;euhe.eu&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-05&#34;&gt;2026 年 12 月 5 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://news.ycombinator.com/item?id=50772179&#34;&gt;My second-hand 5G router came with a Tailscale backdoor named after me&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Hacker News&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-05&#34;&gt;2026 年 12 月 5 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/docs/features/exit-nodes&#34;&gt;Exit nodes&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/docs/features/subnet-routers&#34;&gt;Subnet routers&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/docs/features/access-control/key-expiry&#34;&gt;Key expiry&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/docs/reference/tailscale-cli&#34;&gt;Tailscale CLI&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/docs/features/access-control/device-management/how-to/remove&#34;&gt;Remove a device&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://openwrt.org/toh/arcadyan/astoria/aw1000&#34;&gt;Arcadyan / Astoria AW1000&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;OpenWrt Wiki&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

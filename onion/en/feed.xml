@@ -6,7 +6,112 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Tue, 22 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Authentication bypass in MediaTek&#39;s closed-source Wi-Fi driver mt_wifi, and the state of the fixes</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/mediatek-wifi-auth-bypass/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/mediatek-wifi-auth-bypass</guid>
+<pubDate>Wed, 23 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>A researcher has published a batch of vulnerabilities in mt_wifi, MediaTek&#39;s closed-source Wi-Fi driver, which ships in the stock firmware of many routers. In his tests, a device in range that did not know the password could join a WPA2 network, and a WPA3-only network as well. The problem is on the router side, and an attacker has to be within Wi-Fi range. As of 21 December, GL.iNet has released fixes first for the MT6000 and MT3000, and the researcher, after retesting, considers it only a partial fix.</description>
+<content:encoded>&lt;p&gt;Based on 11 sources, including oss-security, subjective.work, GL.iNet Forum&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;When the driver that handles Wi-Fi logins in a router&#39;s stock firmware is flawed, changing the password does not keep strangers off the home network. On 12 December a researcher published a batch of vulnerabilities in mt_wifi, MediaTek&#39;s closed-source access point driver, which runs on the side of a router that broadcasts the Wi-Fi signal. Testing on his own router, he found that a device in range that did not know the password could join both a WPA2 network and a WPA3-only network, without WPS being switched on. An attacker has to be within the router&#39;s Wi-Fi range, and the problem is confined to the router, so phones, laptops and other devices that connect to the network do not need updating because of it.&lt;/p&gt;
+&lt;p&gt;The affected routers are those with MediaTek chips whose stock firmware uses mt_wifi, and the researcher, having read firmware from GL.iNet, ASUS, Xiaomi, TP-Link, Cudy and other brands, says some models from each of them use it. His hands-on testing used only one GL.iNet router of his own. TP-Link&#39;s advisory, updated on 19 December, says the company is evaluating which products are affected and will release firmware updates once it has MediaTek&#39;s patches. As of 22 December, the advisory pages of ASUS, Xiaomi and Cudy did not mention these vulnerabilities.&lt;/p&gt;
+&lt;p&gt;Among the vendors, only GL.iNet has had staff list the affected models on its official forum: the MT6000 (Flint 2), MT3000 (Beryl AX), X3000 (Spitz AX), XE3000 (Puli AX) and MT300N-V2 (Mango) running firmware with the closed-source MediaTek driver. Newer models such as the Flint 4 and Slate 7 Pro should not be affected, in the staff member&#39;s view. For the MT6000 and MT3000, GL.iNet also offers op25 firmware, which is based on the open-source router system OpenWrt and uses the open-source Wi-Fi driver mt76, and GL.iNet currently assesses it as unaffected.&lt;/p&gt;
+&lt;p&gt;On 18 December GL.iNet released a fixed version, 4.11.5, for the MT6000 first, and staff later added a download page for the MT3000 to the same post; as of 21 December there was no word of fixes for the X3000, XE3000 or MT300N-V2. The researcher retested the same day and concluded that the update blocks only part of the problem: most of the attacks he had published no longer work, but a network offering WPA2 (WPA2 only, or mixed WPA2 and WPA3) can still be joined without the password. In his tests a WPA3-only network could still be joined by reusing another device&#39;s earlier WPA3 login, though under much stricter conditions than before. Anyone in range can also still make the router reboot or stop responding.&lt;/p&gt;
+&lt;p&gt;MediaTek updated its monthly security bulletin on 18 December, adding nine wlan vulnerabilities whose types include authentication bypass and predictable random numbers. Those types resemble the issues the researcher published, but the bulletin does not state how the two relate. On 21 December a GL.iNet staff member wrote on the forum that MediaTek had recently supplied a patch, which GL.iNet is validating.&lt;/p&gt;
+&lt;p&gt;TP-Link owners can check the company&#39;s advisory for the affected models and firmware it says will be added. Owners of other brands&#39; routers with MediaTek chips can watch the release notes of firmware updates for their own model, bearing in mind that a model left unmentioned is not thereby shown to be unaffected.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;Unlike the open-source driver mt76, mt_wifi handles Wi-Fi authentication and the four-way handshake (the step in which a connecting device and the router use the password to agree on encryption keys) inside the driver in the operating system kernel, rather than passing them to the open-source program hostapd, according to the researcher. The login vulnerabilities he published sit in that part of the driver, and the most serious one lets a device that does not know the password skip verification and complete the handshake. Once connected, that device is given a network address and can exchange traffic with the router in both directions. As the researcher describes it, on the firmware current when he published, a stronger password, a switch to WPA3 only, or turning off WPS would not have stopped it.&lt;/p&gt;
+&lt;p&gt;A fix for a closed-source driver has to be handed by MediaTek to the router makers and then built by each maker into the firmware for every model, and if any link in that chain is skipped, the user&#39;s router never gets the correction. The researcher notes that a vulnerability MediaTek had already fixed in its source code was missing from every firmware he looked at that uses the older 7.6.x driver, whichever vendor it came from. Having compared the two, he believes GL.iNet&#39;s 4.11.5 was most likely taken from a patch the community released the day after his disclosure, and that it repeats that patch&#39;s mistakes. GL.iNet&#39;s own account is also that 4.11.5 incorporates the community patch.&lt;/p&gt;
+&lt;p&gt;Disclosure timing is handled differently in Japan, Taiwan and mainland China, and only mainland China sets it by regulation. Japan relies on coordination, in which vulnerabilities in software products used in Japan can be reported to the Information-technology Promotion Agency (IPA), and JPCERT/CC (Japan Computer Emergency Response Team Coordination Center) contacts the developer and aims to publish 45 days after first trying to reach them, while IPA does not require finders to keep the information confidential. Under its own disclosure policy, TWCERT/CC (Taiwan Computer Emergency Response Team/Coordination Center) publishes a report&#39;s basic details within 90 days of confirming it is complete, may delay publication or limit detail after assessing the impact, and releases the full details once a fix or mitigation is confirmed. Mainland China&#39;s Regulations on the Management of Network Product Security Vulnerabilities, in force since September 2021, cover network product providers and operators within China and those who discover, collect or publish vulnerabilities, and bar publication before the provider offers a fix except after consulting the provider and reporting to two ministries.&lt;/p&gt;
+&lt;p&gt;Switching to firmware that uses mt76 avoids this particular batch of mt_wifi problems, and both the researcher and GL.iNet consider mt76 unaffected by the authentication bypasses. None of the login attacks he published work against hostapd, though from reading the code and in a test environment he separately found a way in OpenWrt&#39;s hostapd to disconnect devices that are already connected, which he has not verified on real hardware. The firmware running on the Wi-Fi chip itself is still MediaTek&#39;s closed-source code, and the researcher found problems there as well, while the author of a reply on the oss-security mailing list wrote that they had not checked whether the version bundled with OpenWrt is affected.&lt;/p&gt;
+&lt;p&gt;GL.iNet&#39;s release notes state that 4.11.5 fixes the mt_wifi vulnerabilities, while the researcher, after retesting, considers the fix partial, and on 18 December he advised on the forum against installing 4.11.5. Another forum user replied that 4.11.5 already blocks several of the attacks the researcher listed, and that staying on 4.11.4 leaves those vulnerabilities open. On 19 December a GL.iNet staff member wrote on the forum only that they were reviewing the test script again, and that it appeared to have been updated and was no longer the original attack method. The researcher&#39;s advice is unchanged, to move as soon as possible to firmware such as OpenWrt that uses an open-source driver, while those staying on stock firmware can watch for the next version GL.iNet releases once it has validated MediaTek&#39;s patch.&lt;/p&gt;
+&lt;p&gt;Changing firmware has its own costs, and on 21 December a GL.iNet staff member said mt76&#39;s wireless performance still falls a little short, suggesting that people for whom the performance is good enough try op25. The researcher also notes that op25 has not yet fixed another vulnerability he found in GL.iNet&#39;s firmware, which is in GL.iNet&#39;s code for handling the names of connected devices and has nothing to do with the Wi-Fi driver. Users on the forum have also reported that after switching they lost stock features such as EasyMesh (which lets several routers form a single Wi-Fi network) and that the signal through walls became weaker.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (11)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.openwall.com/lists/oss-security/2026/12/12/5&#34;&gt;MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;oss-security&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-12&#34;&gt;12 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://subjective.work/blog/saenguine/en.html&#34;&gt;SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;subjective.work&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-12&#34;&gt;12 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://subjective.work/blog/piskuit/en.html&#34;&gt;PiSKuit: WPA2/WPA3 Bypasses (and more) on GL.iNet&amp;#39;s Fixed Mediatek Driver&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;subjective.work&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-18&#34;&gt;18 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://forum.gl-inet.com/t/wifi-auth-bypass-and-other-vulnerabilities-in-the-mediatek-wifi-driver/73842&#34;&gt;Wifi auth bypass and other vulnerabilities in the Mediatek Wifi driver&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GL.iNet Forum&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-12&#34;&gt;12 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.openwall.com/lists/oss-security/2026/12/14/1&#34;&gt;Re: MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;oss-security&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-14&#34;&gt;14 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://corp.mediatek.com/product-security-bulletin/December-2026&#34;&gt;December 2026 MediaTek Security Bulletin&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;MediaTek&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-18&#34;&gt;18 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.tp-link.com/us/support/faq/5441/&#34;&gt;Security Advisory: Multiple Vulnerabilities in MediaTek SAEnguine mt_wifi Wireless Driver&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;TP-Link&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-19&#34;&gt;19 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://piyolog.hatenadiary.jp/entry/2026/12/17/015201&#34;&gt;MediaTek の Wi-Fi ドライバーの脆弱性「SAEnguine」についてまとめてみた&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;piyolog&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-17&#34;&gt;17 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ipa.go.jp/security/guide/vuln/ug65p90000019by0-att/partnership_guideline.pdf&#34;&gt;情報セキュリティ早期警戒パートナーシップガイドライン&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;IPA&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-01&#34;&gt;1 October 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.twcert.org.tw/tw/cp-103-2924-7b930-1.html&#34;&gt;TWCERT/CC漏洞揭露政策&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;TWCERT/CC&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-03-20&#34;&gt;20 March 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.gov.cn/zhengce/zhengceku/2021-07/14/content_5624965.htm&#34;&gt;三部门关于印发网络产品安全漏洞管理规定的通知&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中国政府网&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-07-14&#34;&gt;14 July 2021&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Assessing channels for sources before the first contact</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/source-self-protection/</link>
@@ -1959,88 +2064,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Advanced Television&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-11&#34;&gt;11 June 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>A second-hand 5G router with a stranger&#39;s Tailscale login still active</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/second-hand-router-tailscale/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/second-hand-router-tailscale</guid>
-<pubDate>Thu, 10 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>A researcher wrote on his blog that the second-hand 5G router he bought arrived logged into someone else&#39;s Tailscale network, configured so that the other side could use it to reach the internet and get into his home network. The author himself does not know whether anyone actually did, and the account comes from him alone. In his assessment, a factory reset should clear the other person&#39;s login, but not the client program built into the firmware. Anyone who has used this kind of service should also remove a device from their own account before selling it.</description>
-<content:encoded>&lt;p&gt;Based on 9 sources, including euhe.eu, Hacker News, Tailscale&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;A researcher wrote on his blog on 5 December that the second-hand 5G router he bought arrived logged into a stranger&#39;s Tailscale network, configured in a way that could let devices on that network use it to reach the internet and get into his home network. In the author&#39;s assessment, a factory reset on this unit should clear the other person&#39;s login, but not the client program built into the firmware. Anyone who has used this kind of remote access service should also remove a device from their own account before selling it. The account comes from the author alone and includes no screenshots; a commenter on Hacker News questioned whether it was genuine, and the author replied in the thread that it was true.&lt;/p&gt;
-&lt;p&gt;Tailscale is a VPN service that links several devices into a private network, called a tailnet. Going by the settings the author read from the router, it had been set up as an exit node, which lets other devices on the network send their internet traffic through it and out through his SIM card and mobile IP address. The router was also set up as a subnet router, so that, once the routes are approved, those devices can reach the other equipment in his home. The connection was also configured not to drop when its key expires, whereas Tailscale by default requires devices to re-authenticate every 180 days.&lt;/p&gt;
-&lt;p&gt;The author believes the seller added Tailscale, because the router&#39;s name on the network had been changed to include the author&#39;s surname, and it joined the network on the same day the author first contacted the seller. In his reply, the seller asked what Tailscale was and said the email address was not his. By the author&#39;s own account, he does not know whether anyone actually used the connection, and only the owner of the network could find that out from Tailscale&#39;s side.&lt;/p&gt;
-&lt;p&gt;The router was originally sold by the Australian carrier Telstra as the 5G Modem 2 (Arcadyan AW1000 Ultra), and according to the post, this model is often reflashed with modified firmware and resold on the second-hand market. The firmware also runs a remote login service (telnet) that grants the highest level of access without a password, and from the firewall rules the author concluded that anyone on the tailnet could connect directly and take control of the whole router. He also says he cannot tell which problems the seller added and which came with the modified firmware.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;A router sits between every device in a home and the internet, so whoever controls a remote access service on it may be able to reach each of those devices from inside the home network. According to the author, the Tailscale program on this model is built into a part of the firmware that cannot be modified, and it is still there after a factory reset. The login data is stored in a separate writable area, which the author judged a reset should clear. The setting that starts telnet at boot is also in the unmodifiable part, so going by that, a reset may not remove telnet either.&lt;/p&gt;
-&lt;p&gt;The author lists a set of command-line checks for buyers of the same model. If the login turns out to belong to someone else&#39;s account, he recommends first saving the output of the configuration, then logging out, disabling Tailscale and telnet, and changing the administrator password. He also writes that these steps only close the entry points he noticed, and that the real fix is replacing the firmware. Some routers can be switched to open-source firmware such as OpenWrt, but as of 6 December the AW1000 Ultra is not among the devices OpenWrt supports, and the author warns that a failed firmware replacement on this unit may leave it unable to boot.&lt;/p&gt;
-&lt;p&gt;Once the buyer logs out, the router has to be re-authenticated before it can rejoin that tailnet. Removing the node from the tailnet can only be done by the other side&#39;s administrators, so what a buyer can do is cut off their own end. A device removed from the admin console loses its connection immediately, while uninstalling the client alone does not take the device off the tailnet. It follows that anyone who has used Tailscale should remove a device before selling it; otherwise, a device sold without a reset could let the buyer into the seller&#39;s tailnet.&lt;/p&gt;
-&lt;p&gt;Some of the precautions for any home router also apply to a second-hand one. A 2015 study of home routers by the Hong Kong Computer Emergency Response Team Coordination Centre (HKCERT) recommends changing the factory password and switching off unneeded services, VPNs among them, though it does not cover second-hand units or resetting before sale. The same study warns against installing open-source firmware without sufficient knowledge, having found that some versions of the open-source firmware DD-WRT opened remote logins to the internet by default.&lt;/p&gt;
-&lt;p&gt;Firmware of unknown origin on a second-hand router may have been modified, and ordinary users have no way to inspect it themselves. For both reasons, it is not advisable to make such a router the main one at home straight away. Anyone planning to switch to open-source firmware can check OpenWrt&#39;s list of supported devices before buying.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (9)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.euhe.eu/posts/second-hand-router-backdoor/&#34;&gt;My second-hand 5G router came with a Tailscale backdoor named after me&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;euhe.eu&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-05&#34;&gt;5 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://news.ycombinator.com/item?id=50772179&#34;&gt;My second-hand 5G router came with a Tailscale backdoor named after me&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Hacker News&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-05&#34;&gt;5 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/docs/features/exit-nodes&#34;&gt;Exit nodes&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/docs/features/subnet-routers&#34;&gt;Subnet routers&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/docs/features/access-control/key-expiry&#34;&gt;Key expiry&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/docs/reference/tailscale-cli&#34;&gt;Tailscale CLI&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://tailscale.com/docs/features/access-control/device-management/how-to/remove&#34;&gt;Remove a device&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Tailscale&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://openwrt.org/toh/arcadyan/astoria/aw1000&#34;&gt;Arcadyan / Astoria AW1000&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;OpenWrt Wiki&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.hkcert.org/tc/blog/security-of-hong-kong-home-routers&#34;&gt;香港家用路由器的保安問題&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;HKCERT&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2015-05-29&#34;&gt;29 May 2015&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

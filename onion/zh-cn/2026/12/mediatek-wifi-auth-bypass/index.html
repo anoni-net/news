@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的认证绕过与修补现状 | anoni.net 新闻导读</title>
+<meta name="description" content="研究者公开 MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的一批漏洞，这个驱动装在不少路由器的原厂固件里。">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/mediatek-wifi-auth-bypass/">
+<link rel="alternate" hreflang="zh-Hant" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/mediatek-wifi-auth-bypass/">
+<link rel="alternate" hreflang="zh-Hans" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/mediatek-wifi-auth-bypass/">
+<link rel="alternate" hreflang="en" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/mediatek-wifi-auth-bypass/">
+<link rel="alternate" hreflang="x-default" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/mediatek-wifi-auth-bypass/">
+<link rel="stylesheet" href="/css/news.css?v=1ba82acae3">
+<link rel="icon" href="/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="anoni.net 新闻导读" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/feed.xml">
+<meta property="og:site_name" content="anoni.net 新闻导读">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:type" content="article">
+<meta property="og:title" content="MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的认证绕过与修补现状">
+<meta property="og:description" content="研究者公开 MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的一批漏洞，这个驱动装在不少路由器的原厂固件里。">
+<meta property="og:url" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/mediatek-wifi-auth-bypass/">
+<meta property="og:image" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/og-zh-cn.png?v=74a0aa1c7b">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="anoni.net 新闻导读">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="anoni.net 新闻导读">
+<meta property="article:published_time" content="2026-12-23T00:00:00+08:00">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的认证绕过与修补现状",
+  "description": "研究者公开 MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的一批漏洞，这个驱动装在不少路由器的原厂固件里。他实测发现信号范围内不知道密码的设备可以加入 WPA2 网络，只开 WPA3 的网络同样能被加入。问题在路由器这一端，攻击者要在 Wi-Fi 信号范围内。到 12 月 21 日，GL.iNet 先替 MT6000 等机型发布修补，研究者复测后认为只修了一部分。",
+  "datePublished": "2026-12-23T00:00:00+08:00",
+  "url": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/mediatek-wifi-auth-bypass/",
+  "mainEntityOfPage": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/mediatek-wifi-auth-bypass/",
+  "image": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/og-zh-cn.png",
+  "inLanguage": "zh-Hans",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "anoni.net",
+      "url": "http://anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/logo-512.png",
+        "width": 512,
+        "height": 512
+      }
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "anoni.net",
+    "url": "http://anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/logo-512.png",
+      "width": 512,
+      "height": 512
+    }
+  },
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers",
+      "url": "https://subjective.work/blog/saenguine/en.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "PiSKuit: WPA2/WPA3 Bypasses (and more) on GL.iNet's Fixed Mediatek Driver",
+      "url": "https://subjective.work/blog/piskuit/en.html"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Wifi auth bypass and other vulnerabilities in the Mediatek Wifi driver",
+      "url": "https://forum.gl-inet.com/t/wifi-auth-bypass-and-other-vulnerabilities-in-the-mediatek-wifi-driver/73842"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Re: MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/14/1"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "December 2026 MediaTek Security Bulletin",
+      "url": "https://corp.mediatek.com/product-security-bulletin/December-2026"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Security Advisory: Multiple Vulnerabilities in MediaTek SAEnguine mt_wifi Wireless Driver",
+      "url": "https://www.tp-link.com/us/support/faq/5441/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "MediaTek の Wi-Fi ドライバーの脆弱性「SAEnguine」についてまとめてみた",
+      "url": "https://piyolog.hatenadiary.jp/entry/2026/12/17/015201"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "网络产品安全漏洞管理规定",
+      "url": "https://www.gov.cn/zhengce/zhengceku/2021-07/14/content_5624965.htm"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "情報セキュリティ早期警戒パートナーシップガイドライン（2026 年版）",
+      "url": "https://www.ipa.go.jp/security/guide/vuln/ug65p90000019by0-att/partnership_guideline.pdf"
+    }
+  ],
+  "articleSection": "安全与诈骗"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "新闻导读",
+      "item": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "安全与诈骗",
+      "item": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/category/security/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的认证绕过与修补现状"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__home" href="/zh-cn/"><img class="site-header__logo" src="/logo-wordmark-white.svg?v=debd9394d0" alt="anoni.net" width="116" height="28"> <span class="site-header__product">新闻导读</span></a>
+  </div>
+</header>
+<main class="story-wrap">
+<article class="story" data-print-label="出自 anoni.net 新闻导读：" data-print-url="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/mediatek-wifi-auth-bypass/">
+  <header class="story__head">
+    <p class="story__date"><a class="cat cat--security" href="/zh-cn/category/security/">安全与诈骗</a>
+ <span aria-hidden="true">·</span> <time datetime="2026-12-23T00:00:00+08:00">2026 年 12 月 23 日 星期三</time></p>
+    <h1 class="story__title">MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的认证绕过与修补现状</h1>
+    <p class="story__dek">研究者公开 MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的一批漏洞，这个驱动装在不少路由器的原厂固件里。他实测发现信号范围内不知道密码的设备可以加入 WPA2 网络，只开 WPA3 的网络同样能被加入。问题在路由器这一端，攻击者要在 Wi-Fi 信号范围内。到 12 月 21 日，GL.iNet 先替 MT6000 等机型发布修补，研究者复测后认为只修了一部分。</p>
+    <p class="story__byline">
+      <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/assets/favicons/openwall.com-c05dca8e.png" width="16" height="16" alt="" decoding="async"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.36,14C16.44,13.34 16.5,12.68 16.5,12C16.5,11.32 16.44,10.66 16.36,10H19.74C19.9,10.64 20,11.31 20,12C20,12.69 19.9,13.36 19.74,14M14.59,19.56C15.19,18.45 15.65,17.25 15.97,16H18.92C17.96,17.65 16.43,18.93 14.59,19.56M14.34,14H9.66C9.56,13.34 9.5,12.68 9.5,12C9.5,11.32 9.56,10.65 9.66,10H14.34C14.43,10.65 14.5,11.32 14.5,12C14.5,12.68 14.43,13.34 14.34,14M12,19.96C11.17,18.76 10.5,17.43 10.09,16H13.91C13.5,17.43 12.83,18.76 12,19.96M8,8H5.08C6.03,6.34 7.57,5.06 9.4,4.44C8.8,5.55 8.35,6.75 8,8M5.08,16H8C8.35,17.25 8.8,18.45 9.4,19.56C7.57,18.93 6.03,17.65 5.08,16M4.26,14C4.1,13.36 4,12.69 4,12C4,11.31 4.1,10.64 4.26,10H7.64C7.56,10.66 7.5,11.32 7.5,12C7.5,12.68 7.56,13.34 7.64,14M12,4.03C12.83,5.23 13.5,6.57 13.91,8H10.09C10.5,6.57 11.17,5.23 12,4.03M18.92,8H15.97C15.65,6.75 15.19,5.55 14.59,4.44C16.43,5.07 17.96,6.34 18.92,8M12,2C6.47,2 2,6.5 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z" /></svg><img src="/assets/favicons/forum.gl-inet.com-f57791a6.png" width="16" height="16" alt="" decoding="async"></span> <span>整理 10 篇原文，来自 oss-security、subjective.work、GL.iNet Forum 等 8 个出处</span></a></span>
+      <span>导读：anoni.net 社区</span>
+    </p>
+<nav class="story__langs" role="navigation" aria-label="其他语言"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.87,15.07L10.33,12.56L10.36,12.53C12.1,10.59 13.34,8.36 14.07,6H17V4H10V2H8V4H1V6H12.17C11.5,7.92 10.44,9.75 9,11.35C8.07,10.32 7.3,9.19 6.69,8H4.69C5.42,9.63 6.42,11.17 7.67,12.56L2.58,17.58L4,19L9,14L12.11,17.11L12.87,15.07M18.5,10H16.5L12,22H14L15.12,19H19.87L21,22H23L18.5,10M15.88,17L17.5,12.67L19.12,17H15.88Z" /></svg> 其他语言：<a href="/2026/12/mediatek-wifi-auth-bypass/" hreflang="zh-Hant" lang="zh-Hant">正體中文</a>、<a href="/en/2026/12/mediatek-wifi-auth-bypass/" hreflang="en" lang="en">English</a></nav>
+  </header>
+  <div class="story__body content">
+<p>路由器原厂固件里负责 Wi-Fi 登录的驱动程序出问题时，换一组密码也无法阻止陌生人连进家里的网络。一位研究者 12 月 12 日公开 MediaTek 闭源接入点（AP，路由器发出 Wi-Fi 信号的那一端）驱动 mt_wifi 的一批漏洞。他在自己的路由器上实测，信号范围内不知道密码的设备可以加入 WPA2 网络与只开 WPA3 的网络，路由器也不必开启 WPS。攻击者必须在路由器的 Wi-Fi 信号范围内，问题也只在路由器端，手机与笔记本电脑等连上网络的设备不必为此更新。</p>
+<p>受影响的是用 MediaTek 芯片、原厂固件又采用 mt_wifi 的路由器，研究者读过 GL.iNet、ASUS、Xiaomi、TP-Link、Cudy 等品牌的固件，提到这些品牌都有部分机型采用。他的实机测试只用了自己的一台 GL.iNet 路由器。TP-Link 12 月 19 日更新的公告写到正在评估哪些产品受影响，取得 MediaTek 的修补之后会发布固件更新。ASUS、Xiaomi 与 Cudy 的公告页到 12 月 22 日都还没有相关公告。</p>
+<p>厂商之中只有 GL.iNet 的员工在官方论坛列出受影响机型，包含使用闭源 MediaTek 驱动固件的 MT6000（Flint 2）、MT3000（Beryl AX）、X3000（Spitz AX）、XE3000（Puli AX）与 MT300N-V2（Mango）。Flint 4、Slate 7 Pro 等较新的机型，员工认为应该不受影响。MT6000 与 MT3000 另有 GL.iNet 提供的 op25 版固件，以开源路由器系统 OpenWrt 为基础、Wi-Fi 改用开源驱动 mt76，GL.iNet 目前评估不受影响。</p>
+<p>GL.iNet 12 月 18 日先替 MT6000 发布修补版 4.11.5，员工随后在同一则帖子补上 MT3000 的下载页，X3000、XE3000 与 MT300N-V2 到 12 月 21 日还没有修补版的消息。研究者当天复测后认为只挡住一部分，多数公开的攻击已经无效，但提供 WPA2 的网络（只开 WPA2 或 WPA2 与 WPA3 混用）仍能无需密码加入。只开 WPA3 的网络在他的测试中仍能借用其他设备先前的 WPA3 登录记录加入，但条件比之前严苛得多。信号范围内的人也仍能让路由器重新启动或停止响应。</p>
+<p>MediaTek 12 月 18 日更新当月的安全公告，新增九条 wlan 漏洞，类型包含认证绕过与可预测的随机数。类型与研究者公开的项目相近，但公告没有写两者的关系。GL.iNet 员工 12 月 21 日在论坛提到 MediaTek 最近提供了修补，GL.iNet 正在验证。</p>
+<p>TP-Link 的用户可以留意官方公告之后补上的机型与固件。其他品牌的用户可以留意自家机型的固件更新说明，说明未提及也不能当成不受影响。</p>
+<h2 id="perspective">导读观点</h2>
+<p>研究者提到 mt_wifi 跟开源驱动 mt76 不同，Wi-Fi 的认证与四次握手（连接时用密码协商出加密密钥的步骤）都由驱动在系统内核里处理，不交给开源程序 hostapd。他公开的登录漏洞就出在驱动的这段代码，最严重的一项让不知道密码的设备绕过验证完成握手。连上之后，那台设备会取得网络地址，能跟路由器双向传输。研究者的描述里，他公开时的固件上换更强的密码、改成只开 WPA3、关掉 WPS 都无法阻止。</p>
+<p>闭源驱动的修补要由 MediaTek 交给路由器厂商、再由厂商编进各机型的固件，中间任何一环没做，用户的路由器就不会有修正。研究者提到，MediaTek 先前已在源代码修补的一项漏洞，他查看的旧版驱动（7.6.x）固件不论哪一家都没有收进去。他比对后认为，GL.iNet 的 4.11.5 多半取自社区在他公开隔天发布的补丁，补丁错的地方也跟着错。GL.iNet 也提到 4.11.5 整合了社区的补丁。</p>
+<p>换成使用 mt76 的固件，避开的是 mt_wifi 这批问题，研究者与 GL.iNet 都认为 mt76 不受这批认证绕过影响。研究者公开的登录手法在 hostapd 上都无效，他另外从代码与测试环境发现 OpenWrt 的 hostapd 有一处能让已连接的设备断线，这项没有在实机验证。Wi-Fi 芯片上运行的固件仍是 MediaTek 的闭源程序，研究者也在芯片固件里找到问题，oss-security 邮件列表上回信的人则写到没有核对 OpenWrt 内附的版本是否受影响。</p>
+<p>各地对漏洞公开时机的规定不同，中国大陆自 2021 年 9 月 1 日起施行的《网络产品安全漏洞管理规定》适用于第二条所列境内的网络产品提供者、网络运营者，以及从事漏洞发现、发布的组织或个人。第九条规定漏洞信息不得在提供者提供修补措施之前发布，提前发布需与提供者协商、报告工业和信息化部与公安部，并由两部组织评估后发布。第七条规定提供者在发现漏洞后 2 日内报送工信部的漏洞信息共享平台，并通知上游产品或组件的提供者。日本的协调制度以 JPCERT/CC 第一次尝试联系开发者的日期起算 45 天后为公开日的目标，IPA 不强制发现者保密。</p>
+<p>GL.iNet 的更新说明写 4.11.5 修补了 mt_wifi 的漏洞，研究者复测后认为只修了一部分，12 月 18 日在论坛劝人不要安装 4.11.5。另一位论坛用户回应，4.11.5 已经挡住研究者列出的多项攻击，停在 4.11.4 等于让这些漏洞继续开着。GL.iNet 员工 12 月 19 日在论坛只提到正在重新检视测试脚本，脚本看来更新过，已经不是原本的攻击手法。研究者的建议没有变，仍是尽快换成 OpenWrt 这类使用开源驱动的固件，留在原厂固件的人则可以留意 GL.iNet 验证完 MediaTek 的修补之后推出的下一个版本。</p>
+<p>换固件也有代价，GL.iNet 员工 12 月 21 日提到 mt76 的无线性能还有一点不足，性能够用的人可以试用 op25。研究者另外提到 op25 还没修补他在 GL.iNet 固件里找到的另一个漏洞，那个漏洞出在 GL.iNet 处理连接设备名称的程序，跟 Wi-Fi 驱动无关。论坛上也有用户反馈改用之后少了 EasyMesh（多台路由器组成同一个 Wi-Fi 网络的功能）等原厂功能、信号穿过墙壁后变弱。</p>
+  </div>
+<aside class="source-slip" id="sources" aria-labelledby="source-slip-heading">
+  <h2 class="source-slip__heading" id="source-slip-heading">原文（10 篇）</h2>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.openwall.com/lists/oss-security/2026/12/12/5"><img class="source-slip__icon" src="/assets/favicons/openwall.com-c05dca8e.png" width="16" height="16" alt="" loading="lazy" decoding="async">MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>oss-security</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-12">2026 年 12 月 12 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://subjective.work/blog/saenguine/en.html"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.36,14C16.44,13.34 16.5,12.68 16.5,12C16.5,11.32 16.44,10.66 16.36,10H19.74C19.9,10.64 20,11.31 20,12C20,12.69 19.9,13.36 19.74,14M14.59,19.56C15.19,18.45 15.65,17.25 15.97,16H18.92C17.96,17.65 16.43,18.93 14.59,19.56M14.34,14H9.66C9.56,13.34 9.5,12.68 9.5,12C9.5,11.32 9.56,10.65 9.66,10H14.34C14.43,10.65 14.5,11.32 14.5,12C14.5,12.68 14.43,13.34 14.34,14M12,19.96C11.17,18.76 10.5,17.43 10.09,16H13.91C13.5,17.43 12.83,18.76 12,19.96M8,8H5.08C6.03,6.34 7.57,5.06 9.4,4.44C8.8,5.55 8.35,6.75 8,8M5.08,16H8C8.35,17.25 8.8,18.45 9.4,19.56C7.57,18.93 6.03,17.65 5.08,16M4.26,14C4.1,13.36 4,12.69 4,12C4,11.31 4.1,10.64 4.26,10H7.64C7.56,10.66 7.5,11.32 7.5,12C7.5,12.68 7.56,13.34 7.64,14M12,4.03C12.83,5.23 13.5,6.57 13.91,8H10.09C10.5,6.57 11.17,5.23 12,4.03M18.92,8H15.97C15.65,6.75 15.19,5.55 14.59,4.44C16.43,5.07 17.96,6.34 18.92,8M12,2C6.47,2 2,6.5 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z" /></svg>SAEnguine: Wifi Auth Bypass (and more) on Mediatek Routers</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>subjective.work</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-12">2026 年 12 月 12 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://subjective.work/blog/piskuit/en.html"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.36,14C16.44,13.34 16.5,12.68 16.5,12C16.5,11.32 16.44,10.66 16.36,10H19.74C19.9,10.64 20,11.31 20,12C20,12.69 19.9,13.36 19.74,14M14.59,19.56C15.19,18.45 15.65,17.25 15.97,16H18.92C17.96,17.65 16.43,18.93 14.59,19.56M14.34,14H9.66C9.56,13.34 9.5,12.68 9.5,12C9.5,11.32 9.56,10.65 9.66,10H14.34C14.43,10.65 14.5,11.32 14.5,12C14.5,12.68 14.43,13.34 14.34,14M12,19.96C11.17,18.76 10.5,17.43 10.09,16H13.91C13.5,17.43 12.83,18.76 12,19.96M8,8H5.08C6.03,6.34 7.57,5.06 9.4,4.44C8.8,5.55 8.35,6.75 8,8M5.08,16H8C8.35,17.25 8.8,18.45 9.4,19.56C7.57,18.93 6.03,17.65 5.08,16M4.26,14C4.1,13.36 4,12.69 4,12C4,11.31 4.1,10.64 4.26,10H7.64C7.56,10.66 7.5,11.32 7.5,12C7.5,12.68 7.56,13.34 7.64,14M12,4.03C12.83,5.23 13.5,6.57 13.91,8H10.09C10.5,6.57 11.17,5.23 12,4.03M18.92,8H15.97C15.65,6.75 15.19,5.55 14.59,4.44C16.43,5.07 17.96,6.34 18.92,8M12,2C6.47,2 2,6.5 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z" /></svg>PiSKuit: WPA2/WPA3 Bypasses (and more) on GL.iNet&#39;s Fixed Mediatek Driver</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>subjective.work</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-18">2026 年 12 月 18 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://forum.gl-inet.com/t/wifi-auth-bypass-and-other-vulnerabilities-in-the-mediatek-wifi-driver/73842"><img class="source-slip__icon" src="/assets/favicons/forum.gl-inet.com-f57791a6.png" width="16" height="16" alt="" loading="lazy" decoding="async">Wifi auth bypass and other vulnerabilities in the Mediatek Wifi driver</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>GL.iNet Forum</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-12">2026 年 12 月 12 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.openwall.com/lists/oss-security/2026/12/14/1"><img class="source-slip__icon" src="/assets/favicons/openwall.com-c05dca8e.png" width="16" height="16" alt="" loading="lazy" decoding="async">Re: MediaTek mt_wifi AP driver: WPA2/WPA3 authentication bypass, SAE key recovery, pre-auth DoS, and more</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>oss-security</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-14">2026 年 12 月 14 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://corp.mediatek.com/product-security-bulletin/December-2026"><img class="source-slip__icon" src="/assets/favicons/corp.mediatek.com-2d3b405c.png" width="16" height="16" alt="" loading="lazy" decoding="async">December 2026 MediaTek Security Bulletin</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>MediaTek</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-18">2026 年 12 月 18 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.tp-link.com/us/support/faq/5441/"><img class="source-slip__icon" src="/assets/favicons/tp-link.com-bdef2f2a.png" width="16" height="16" alt="" loading="lazy" decoding="async">Security Advisory: Multiple Vulnerabilities in MediaTek SAEnguine mt_wifi Wireless Driver</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>TP-Link</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-19">2026 年 12 月 19 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="zh-Hant"><a href="https://piyolog.hatenadiary.jp/entry/2026/12/17/015201"><img class="source-slip__icon" src="/assets/favicons/piyolog.hatenadiary.jp-8b3395eb.png" width="16" height="16" alt="" loading="lazy" decoding="async">MediaTek の Wi-Fi ドライバーの脆弱性「SAEnguine」についてまとめてみた</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>piyolog</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-12-17">2026 年 12 月 17 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="zh-Hant"><a href="https://www.gov.cn/zhengce/zhengceku/2021-07/14/content_5624965.htm"><img class="source-slip__icon" src="/assets/favicons/gov.cn-1db19351.png" width="16" height="16" alt="" loading="lazy" decoding="async">网络产品安全漏洞管理规定</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>中国政府网</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2021-07-12">2021 年 7 月 12 日</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="zh-Hant"><a href="https://www.ipa.go.jp/security/guide/vuln/ug65p90000019by0-att/partnership_guideline.pdf"><img class="source-slip__icon" src="/assets/favicons/ipa.go.jp-d88935f7.png" width="16" height="16" alt="" loading="lazy" decoding="async">情報セキュリティ早期警戒パートナーシップガイドライン（2026 年版）</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>出处</dt><dd>IPA、JPCERT/CC</dd></div>
+      <div><dt>原文日期</dt><dd><time datetime="2026-10-01">2026 年 10 月 1 日</time></dd></div>
+    </dl>
+  </div>
+</aside>
+</article>
+<nav class="related cat--security" role="navigation" aria-labelledby="related-heading">
+  <h2 class="thread__heading" id="related-heading">同分类的其他导读</h2>
+  <p class="brief__category"><a class="cat cat--security" href="/zh-cn/category/security/">安全与诈骗</a>
+</p>
+  <ol class="thread__list">
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-12-14T00:00:00+08:00">2026 年 12 月 14 日</time>
+      <a class="thread__title" href="/zh-cn/2026/12/gmail-pop-send-as/">2027 年 1 月起停用的 Gmail 第三方邮箱功能</a>
+    </li>
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-12-13T00:05:00+08:00">2026 年 12 月 13 日</time>
+      <a class="thread__title" href="/zh-cn/2026/12/hong-kong-breach-notification/">香港个人资料外泄强制通报的修例方向</a>
+    </li>
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-12-10T00:00:00+08:00">2026 年 12 月 10 日</time>
+      <a class="thread__title" href="/zh-cn/2026/12/second-hand-router-tailscale/">二手 5G 路由器里登录他人 Tailscale 网络的设置</a>
+    </li>
+  </ol>
+  <p class="related__all"><a href="/zh-cn/category/security/">「安全与诈骗」的全部 35 篇导读</a></p>
+</nav>
+<p class="subscribe">想收到新的导读：<a href="/zh-cn/subscribe/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.18,15.64A2.18,2.18 0 0,1 8.36,17.82C8.36,19 7.38,20 6.18,20C5,20 4,19 4,17.82A2.18,2.18 0 0,1 6.18,15.64M4,4.44A15.56,15.56 0 0,1 19.56,20H16.73A12.73,12.73 0 0,0 4,7.27V4.44M4,10.1A9.9,9.9 0 0,1 13.9,20H11.07A7.07,7.07 0 0,0 4,12.93V10.1Z" /></svg> <span>RSS</span></a>、<a href="http://form.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/s/cmc9ceju1000dlj017fiathzq"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 6C22 4.9 21.1 4 20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6M20 6L12 11L4 6H20M20 18H4V8L12 13L20 8V18Z" /></svg> <span>订阅电子报</span></a>、<a href="https://bsky.app/profile/news.anoni.net"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg> <span>在 Bluesky 关注</span></a></p>
+<nav class="pager pager--story" aria-label="文章导览">
+  <a class="pager__item pager__item--older" href="/zh-cn/2026/12/source-self-protection/"><span class="pager__label">较旧的一篇 <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z" /></svg></span> <span class="pager__title">记者替消息来源评估通信渠道的时机</span></a>
+  <a class="pager__all" href="/zh-cn/">所有文章</a>
+</nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="site-footer__links" aria-label="页脚">
+      <a href="/zh-cn/subscribe/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.18,15.64A2.18,2.18 0 0,1 8.36,17.82C8.36,19 7.38,20 6.18,20C5,20 4,19 4,17.82A2.18,2.18 0 0,1 6.18,15.64M4,4.44A15.56,15.56 0 0,1 19.56,20H16.73A12.73,12.73 0 0,0 4,7.27V4.44M4,10.1A9.9,9.9 0 0,1 13.9,20H11.07A7.07,7.07 0 0,0 4,12.93V10.1Z" /></svg> RSS</a>
+      <a href="http://form.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/s/cmc9ceju1000dlj017fiathzq"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 6C22 4.9 21.1 4 20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6M20 6L12 11L4 6H20M20 18H4V8L12 13L20 8V18Z" /></svg> 订阅电子报</a>
+      <a href="https://bsky.app/profile/news.anoni.net"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg> 在 Bluesky 关注</a>
+      <a href="/zh-cn/history/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.5,8H12V13L16.28,15.54L17,14.33L13.5,12.25V8M13,3A9,9 0 0,0 4,12H1L4.96,16.03L9,12H6A7,7 0 0,1 13,5A7,7 0 0,1 20,12A7,7 0 0,1 13,19C11.07,19 9.32,18.21 8.06,16.94L6.64,18.36C8.27,20 10.5,21 13,21A9,9 0 0,0 22,12A9,9 0 0,0 13,3" /></svg> 导读历史</a>
+      <a href="/zh-cn/contribute/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14.06,9L15,9.94L5.92,19H5V18.08L14.06,9M17.66,3C17.41,3 17.15,3.1 16.96,3.29L15.13,5.12L18.88,8.87L20.71,7.04C21.1,6.65 21.1,6 20.71,5.63L18.37,3.29C18.17,3.09 17.92,3 17.66,3M14.06,6.19L3,17.25V21H6.75L17.81,9.94L14.06,6.19Z" /></svg> 投稿专栏</a>
+      <a href="/zh-cn/about/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M11,9H13V7H11M12,20C7.59,20 4,16.41 4,12C4,7.59 7.59,4 12,4C16.41,4 20,7.59 20,12C20,16.41 16.41,20 12,20M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M11,17H13V11H11V17Z" /></svg> 关于新闻导读</a>
+      <a href="/zh-cn/reading/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M21,4H3A2,2 0 0,0 1,6V19A2,2 0 0,0 3,21H21A2,2 0 0,0 23,19V6A2,2 0 0,0 21,4M3,19V6H11V19H3M21,19H13V6H21V19M14,9.5H20V11H14V9.5M14,12H20V13.5H14V12M14,14.5H20V16H14V14.5Z" /></svg> 阅读说明</a>
+      <a href="https://github.com/anoni-net/news/issues/new"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13,10H11V6H13V10M13,12H11V14H13V12M22,4V16A2,2 0 0,1 20,18H6L2,22V4A2,2 0 0,1 4,2H20A2,2 0 0,1 22,4M20,4H4V17.2L5.2,16H20V4Z" /></svg> 报告错误</a>
+      <a href="http://anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 5.69L17 10.19V18H15V12H9V18H7V10.19L12 5.69M12 3L2 12H5V20H11V14H13V20H19V12H22" /></svg> anoni.net 首页</a>
+    </nav>
+<nav class="site-footer__langs" role="navigation" aria-label="页脚的其他语言"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.87,15.07L10.33,12.56L10.36,12.53C12.1,10.59 13.34,8.36 14.07,6H17V4H10V2H8V4H1V6H12.17C11.5,7.92 10.44,9.75 9,11.35C8.07,10.32 7.3,9.19 6.69,8H4.69C5.42,9.63 6.42,11.17 7.67,12.56L2.58,17.58L4,19L9,14L12.11,17.11L12.87,15.07M18.5,10H16.5L12,22H14L15.12,19H19.87L21,22H23L18.5,10M15.88,17L17.5,12.67L19.12,17H15.88Z" /></svg> 其他语言：<a href="/2026/12/mediatek-wifi-auth-bypass/" hreflang="zh-Hant" lang="zh-Hant">正體中文</a>、<a href="/en/2026/12/mediatek-wifi-auth-bypass/" hreflang="en" lang="en">English</a></nav>
+    <p>文章以 <a href="https://creativecommons.org/licenses/by/4.0/deed.zh-hans">CC-BY 4.0</a> 授权，引用的原文著作权属于原作者。</p>
+  </div>
+</footer>
+</body>
+</html>
