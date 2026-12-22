@@ -30,7 +30,7 @@ uv sync
 uv run build.py                    # 產生 public/clearnet、public/onion 與 public/ipfs
 uv run build.py --check            # 產生之後執行 SPEC.md「驗證與 CI」的九項檢查
 uv run build.py --update-contract  # 每週短訊的 PR：把這一週新增的網址收進 url_contract.txt
-uv run build.py --watch            # 列出快到期、還沒有後續稿的追蹤事件，貼進每週候選票
+uv run build.py --watch            # 列出快到期、還沒有後續稿的追蹤事件，每週排題目之前執行
 uv run build.py --history          # 導讀歷史：列出 7 天內要上線、現況要重新查證的快照，以及 30 天內還沒寫的日期
 uv run tools/front_matter_text.py /tmp/fm  # 把 front matter 的標題、description 與「同一天還有」抽成 Markdown，給 linter 掃
 uv run tools/prose_check.py posts/<檔名>.md posts/zh-CN/<檔名>.md posts/en/<檔名>.md  # 送審前自查長句、長段落與轉述感，見 `guides/history.md`「交稿前」與 `guides/posts.md`「主線與取捨」
