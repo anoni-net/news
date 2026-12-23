@@ -3,7 +3,7 @@ title: About anoni.net News
 description: What anoni.net News covers, how it chooses stories, checks facts, corrects errors and follows up, how the three language versions differ, and how to report a problem.
 ---
 
-anoni.net News is written by anoni.net, an anonymity network community based in Taiwan. It covers international news on privacy, anonymity networks and internet censorship from the angle we know best, technology and the open-source ecosystem. Each piece opens with what happened and who is affected, then its Perspective section covers the technology involved, the first step readers can take now, and what it costs them.
+anoni.net News is written by anoni.net, an anonymity network community based in Taiwan. It covers international news on privacy, anonymity networks and internet censorship from the angle we know best, technology and the open-source ecosystem. Each piece opens with what happened and who is affected, then its Perspective section explains the technology and trade-offs involved and how we see the story. Our views are marked with "we", so readers can tell them from the facts.
 
 ## Coverage {#coverage}
 
@@ -17,7 +17,7 @@ There is also a companion series, [Same Day, Years Apart](../history/), with one
 
 ## Story selection {#selection}
 
-Candidates come from about thirty regular sources, including digital rights groups, security research teams, open-source projects and news outlets, plus daily picks from tech communities. Maintainers shortlist by headline, then read the original to confirm there is something useful to add. Priority goes to things readers can download, configure or follow today, and to technical or policy changes that alter how people already work. In financial privacy and press freedom stories technology is not always at the centre, so we pick them when they lead back to a tool or practice readers can use, such as encrypted messaging, device security or anonymous submission systems.
+Candidates come from about thirty regular sources, including digital rights groups, security research teams, open-source projects and news outlets, plus daily picks from tech communities. Maintainers shortlist by headline, then read the original to confirm there is something useful to add. Priority goes to stories that lead to a concrete project or technology, and to technical or policy changes that alter how people already work. In financial privacy and press freedom stories technology is not always at the centre, so we pick them when they bear on privacy, anonymity or censorship, such as who can obtain transaction records.
 
 ## Fact-checking {#fact-checking}
 
