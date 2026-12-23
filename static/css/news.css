@@ -913,6 +913,37 @@ p {
     outline: 0.375rem solid var(--c-surface);
 }
 
+/* 每週短訊的本期目錄，放在開頭那一句與第一則之間。
+   連結撐滿整列，上下留白讓觸控範圍至少 2.75rem，見 SPEC.md「小螢幕」 */
+.issue {
+    margin: 1.5rem 0 0;
+    padding: 0.875rem 1rem 0.375rem;
+    border-top: 3px solid var(--c-rule);
+    background: var(--c-surface);
+}
+
+.issue__heading {
+    margin: 0;
+    color: var(--c-headline);
+    font-weight: 700;
+}
+
+.issue__list {
+    margin: 0;
+    padding-left: 1.5rem;
+}
+
+.issue__item + .issue__item {
+    border-top: 1px solid var(--c-border);
+}
+
+.issue__item a {
+    display: block;
+    padding: 0.625rem 0;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
 /* 同一事件的導讀：整條事件線由舊到新，日期在上、標題在下，本篇不連結 */
 .thread {
     margin: 2rem 0 0;
@@ -1766,6 +1797,7 @@ p {
     .listen,
     .subscribe,
     .pager,
+    .issue,
     .thread,
     .tools,
     .related,

@@ -72,6 +72,7 @@ SLUG_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 ANCHOR_RE = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 FILENAME_RE = re.compile(r"^(\d{4}-\d{2}-\d{2})-(.+)\.md$")
 HEADING_RE = re.compile(r"^(#{1,6})\s+(.*?)\s*$")
+BRIEF_HEADING_RE = re.compile(r'<h2 id="([^"]+)">(.*?)</h2>', re.S)
 HEADING_ID_RE = re.compile(r"\{\s*#([^\s}]+)\s*\}$")
 HREF_RE = re.compile(r'(href)="([^"]*)"')
 
@@ -81,6 +82,9 @@ ASSETS_PREFIX = "https://assets.anoni.net/news/"
 # 在上限內取到句子結尾，front matter 寫了 meta_description 就用它。見 SPEC.md「標題與描述」
 META_DESCRIPTION_LIMIT = {"en": 155}
 META_DESCRIPTION_LIMIT_CJK = 100
+# 文章頁副標至少要有的長度。第一句比這個短時，多半只寫跟誰有關、還沒寫發生什麼事，接著放下一句
+DEK_MIN_CJK = 48
+DEK_MIN = {"en": 115}
 # 句子結尾的位置：句號、問號、驚嘆號，後面可能接著引號或括號。英文另外要求後面有空白、下一句以
 # 大寫、數字或引號開頭，並排除 U.S.、e.g.、i.e. 這類縮寫，避免在縮寫或版本號中間切開
 CJK_SENTENCE_END_RE = re.compile(r"[。！？][」』）]*")
@@ -411,6 +415,18 @@ def meta_description(text: str, lang_code: str) -> str:
         if cut >= limit // 2:
             return head[:cut].rstrip(" ，、；：,;") + "…"
     return head.rstrip() + "…"
+
+
+def dek(text: str, lang_code: str) -> str:
+    """文章頁的副標：description 的第一句，太短就接著放下一句。手機的第一個畫面要留給內文，
+    完整的 description 留在列表、RSS 與 Bluesky。見 SPEC.md「版面」。"""
+    text = " ".join(text.split())
+    minimum = DEK_MIN.get(lang_code, DEK_MIN_CJK)
+    end_re = EN_SENTENCE_END_RE if lang_code == "en" else CJK_SENTENCE_END_RE
+    for match in end_re.finditer(text):
+        if match.end() >= minimum:
+            return text[:match.end()]
+    return text
 
 
 def current_time() -> datetime:
@@ -764,6 +780,15 @@ def load_post(path: Path, authors: dict[str, dict], lang: Lang = DEFAULT_LANG) -
         meta_description=meta_desc,
         related_pages=related_pages,
     )
+
+
+def split_brief(body: str) -> tuple[str, list[tuple[str, str]], str]:
+    """每週短訊拆成開頭那一句、本期目錄（錨點與小標題）與各則新聞，目錄由模板放在兩者之間。
+    見 SPEC.md「每週短訊」。"""
+    lead, mark, rest = body.partition("<h2")
+    items = [(anchor, html.unescape(TAG_RE.sub("", title)).strip())
+             for anchor, title in BRIEF_HEADING_RE.findall(body)]
+    return lead, items, mark + rest
 
 
 def render_markdown(body: str) -> str:
@@ -1839,11 +1864,12 @@ def build_target(target: Target, posts: list[Post], config: dict, env: Environme
             # 預覽圖：指定的 image，沒有就用這篇的預覽卡片（只有 clearnet），og:image 與 JSON-LD 用同一張
             card = card_url(post_card(post), lang, cards) if target.clearnet and not post.image else None
             image = target.abs_url("assets/" + post.image_rel) if post.image else card
+            content = target.rewrite_html(localize_assets(post.html, target))
             # #sources 是模板產生的原文清單錨點，頂端那行出處連到這裡，跟內文的錨點一起收進合約
             write(Page(post.rel, post.rel + "index.html", False, post.anchors + ["sources"]), "post.html.j2",
                   lang, rels, post=post, newer=newer, older=older, thread=thread, followup=followup,
                   related=related, category_count=category_count,
-                  content=target.rewrite_html(localize_assets(post.html, target)),
+                  content=content, brief=split_brief(content) if post.categories == ["brief"] else None,
                   jsonld=jsonld(post, target, config, image),
                   og_image=image, og_card=card is not None)
             sitemap_urls.append((target.abs_url(post.rel), (post.updated or post.created).date().isoformat(),
@@ -2462,6 +2488,8 @@ def make_env() -> Environment:
     env.filters["break_after_punct"] = break_after_punct
     # <meta name="description"> 與 og:description 的長度上限，見 SPEC.md「標題與描述」
     env.filters["meta_description"] = pass_context(lambda ctx, text: meta_description(str(text), ctx["lang"].code))
+    # 文章頁的副標只放 description 的開頭，見 SPEC.md「版面」
+    env.filters["dek"] = pass_context(lambda ctx, text: dek(str(text), ctx["lang"].code))
     env.globals["icon"] = icon
     env.globals["categories"] = categories_table()
     env.globals["track"] = track

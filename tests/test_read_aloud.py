@@ -10,6 +10,7 @@ from __future__ import annotations
 import asyncio
 import functools
 import json
+import shutil
 import sys
 import tempfile
 import threading
@@ -23,9 +24,11 @@ sys.path.insert(0, str(ROOT))
 
 import build  # noqa: E402
 import layout_check  # noqa: E402
+from brief_fixture import add_brief  # noqa: E402
 
 FIXTURES = ROOT / "tests" / "fixtures"
 POST = "2026/09/layout-stress-test/"
+BRIEF = "2026/09/weekly-brief-2026-w38/"
 
 # 假的 speechSynthesis：speak() 排進佇列，__advance() 念完目前這一段，cancel() 清空佇列。
 # voices 是 null 時整個 API 拿掉，模擬不支援的瀏覽器
@@ -235,6 +238,12 @@ async def scenarios(ws_url, base):
         results["iOS 存過 super-compact"] = await b.eval("document.querySelector('[data-voice] option:checked').textContent")
         await b.eval(f"localStorage.setItem('anoni-news-listen', {json.dumps(stash)})")
 
+        # 每週短訊的本期目錄不念，題目在各則的小標題會念到
+        await b.open(BRIEF, voices)
+        await b.eval(CLICK)
+        await b.eval("for (let i = 0; i < 200 && __queued(); i++) __advance()")
+        results["短訊念過的段落"] = await b.eval("__spoken.map(s => s.text)")
+
         # 換頁之後沿用
         await b.open("2026/09/zkp-age-verification/", voices)
         results["換頁後的選單"] = await b.eval(
@@ -259,7 +268,10 @@ def results(tmp_path_factory):
     if not chrome:
         pytest.skip("沒有找到 Chrome")
     out = tmp_path_factory.mktemp("site")
-    targets, _, _ = build.build(FIXTURES / "posts", out, ["clearnet"])
+    fixtures = tmp_path_factory.mktemp("fixtures") / "fixtures"
+    shutil.copytree(FIXTURES, fixtures)
+    add_brief(fixtures / "posts")
+    targets, _, _ = build.build(fixtures / "posts", out, ["clearnet"])
     serve = tmp_path_factory.mktemp("serve")
     (serve / "news").symlink_to(targets["clearnet"].out.resolve())
     server = ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(layout_check.QuietHandler, directory=serve))
@@ -319,6 +331,11 @@ def test_reads_title_body_and_tables_but_not_code(results):
     assert any(text.startswith("Spain，1,234，554,500，5.8%") for text in spoken)
     # 原文清單、語系連結與訂閱行不在朗讀範圍
     assert not any(text.startswith(("其他語言", "想收到新的導讀")) for text in spoken)
+
+
+def test_brief_contents_are_not_read(results):
+    assert results["短訊念過的段落"] == ["每週短訊 2026 第 38 週", "這一期收 2 則。", "第一則 A&B", "第一則的內容。",
+                                   "第二則", "第二則的內容。"]
 
 
 def test_voice_menu_lists_local_voices_for_page_language(results):
