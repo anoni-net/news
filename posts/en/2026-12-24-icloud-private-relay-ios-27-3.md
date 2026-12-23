@@ -1,7 +1,7 @@
 ---
-title: Reported WebTransport leak in iCloud Private Relay on iOS 27.3
-short_title: iCloud Private Relay leak in iOS 27.3
-description: Researchers report that in iOS 27.3, websites using WebTransport can again obtain the real IP address of an iPhone with iCloud Private Relay on in Safari. As of 21 December, Apple had not responded to the report and had released no fix.
+title: Reported WebTransport leak in iCloud Private Relay on iOS 27.3, and the patch in 27.3.1
+short_title: iCloud Private Relay leak and the iOS 27.3.1 patch
+description: Researchers report that in iOS 27.3, websites using WebTransport can again obtain the real IP address of an iPhone with iCloud Private Relay on in Safari. On 21 December Apple released iOS 27.3.1, which patches a WebKit issue that could let a website determine a user's IP address with Private Relay on, and credits the researchers who made the report.
 date: 2026-12-24T00:00:00+08:00
 slug: icloud-private-relay-ios-27-3
 categories:
@@ -22,6 +22,10 @@ sources:
     url: https://www.privacyguides.org/news/2026/08/05/apples-private-relay-leaks-your-real-ip-address-in-safari/
     publisher: Privacy Guides
     date: 2026-08-05
+  - title: About the security content of iOS 27.3.1 and iPadOS 27.3.1
+    url: https://support.apple.com/en-us/150281
+    publisher: Apple
+    date: 2026-12-21
   - title: About the security content of iOS 27.3 and iPadOS 27.3
     url: https://support.apple.com/en-us/150141
     publisher: Apple
@@ -42,10 +46,6 @@ sources:
   - title: iOS and iPadOS 27 - Feature Availability
     url: https://www.apple.com/ios/feature-availability/
     publisher: Apple
-  - title: Apple發布iOS與iPadOS 27.3版，修補137個漏洞
-    url: https://www.ithome.com.tw/news/181365
-    publisher: iThome
-    date: 2026-12-16
   - title: How to install Tor Browser
     url: https://support.torproject.org/tormobile/tormobile-3/
     publisher: Tor Project
@@ -62,7 +62,7 @@ authors:
   - anoni-net
 ---
 
-On an iPhone updated to iOS 27.3 with iCloud Private Relay (part of the paid iCloud+ subscription) turned on in Safari, any website that sets up a connection using WebTransport may be able to obtain the device's real IP address. As of 21 December, Apple had not responded to this report and had released no fix, and Privacy Guides speculates that users may have to wait until 27.3.1. According to the researchers, versions 26.6.1 through 27.2.1 do not have this problem, while versions before 26.6.1 have the leak disclosed in August.
+On an iPhone updated to iOS 27.3 with iCloud Private Relay (part of the paid iCloud+ subscription) turned on in Safari, any website that sets up a connection using WebTransport may be able to obtain the device's real IP address. On 21 December Apple released iOS 27.3.1, whose security content page lists a WebKit issue in which a website may be able to determine a user's IP address with Private Relay turned on. The entry credits the same researchers who made this report, and does not mention WebTransport. According to the researchers, versions 26.6.1 through 27.2.1 do not have this problem, while versions before 26.6.1 have the leak disclosed in August.
 
 Two researchers reported the problem on X on 14 December, and the privacy information site Privacy Guides relayed it the next day. The author of the Privacy Guides article ran their own test on `leaks.psylo.app`, the test site for Psylo, a product made by the researchers' own company, and the WebTransport check appeared to show the real IP address as well.
 
@@ -72,7 +72,7 @@ WebTransport had the same problem in August, when the researchers made public th
 
 ## Perspective {#perspective}
 
-People who have already updated to 27.3 and have Private Relay on can start by using the Psylo test site mentioned above to check whether the WebTransport item shows their real IP address. For those who need to hide their IP address before a fix arrives, Privacy Guides suggests using a device-wide VPN. People who have not updated yet and are considering staying on a version between 26.6.1 and 27.2.1 should also weigh the 137 vulnerabilities patched in 27.3. One of them may let an app gain root privileges, and another may let an app log keystrokes in other apps.
+People who have Private Relay on can update to 27.3.1, then use the Psylo test site mentioned above to check that the WebTransport item no longer shows their real IP address. As of 23 December, we had not found any statement from the researchers or Privacy Guides confirming the fix. The update also patches a vulnerability in the backup feature that, according to Apple, may have been exploited in an attack against specific targeted individuals on versions before iOS 27.3.
 
 Even once this gap is fixed, the protection Apple lists covers only Safari's web browsing, DNS queries, and unencrypted traffic leaving the device. Judging from Apple's two explanations of the service, connections that other apps encrypt themselves fall outside that scope. The network provider and the first relay still receive the user's real IP address, and the temporary IP address that websites get still corresponds to an approximate region.
 
