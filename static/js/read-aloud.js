@@ -189,6 +189,8 @@
     for (var i = 0; i < nodes.length; i++) {
       var el = nodes[i];
       if (el.closest("pre")) continue;
+      // 每週短訊的本期目錄，題目在各則的小標題會念到
+      if (el.closest("nav")) continue;
       // 清單項目裡的段落、引文裡的段落，由外層一起念，不重複
       var outer = el.parentElement && el.parentElement.closest("li, blockquote, figcaption, tr");
       if (outer && body.contains(outer)) continue;
