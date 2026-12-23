@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="en" href="https://anoni.net/news/en/2026/12/weekly-brief-2026-w51/">
 <link rel="alternate" hreflang="x-default" href="https://anoni.net/news/2026/12/weekly-brief-2026-w51/">
 <meta http-equiv="onion-location" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/weekly-brief-2026-w51/">
-<link rel="stylesheet" href="/news/css/news.css?v=1ba82acae3">
+<link rel="stylesheet" href="/news/css/news.css?v=56b577066d">
 <link rel="icon" href="/news/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="anoni.net News" href="https://anoni.net/news/en/feed.xml">
 <meta property="og:site_name" content="anoni.net News">
@@ -168,7 +168,7 @@
   ]
 }
 </script>
-<script defer src="/news/js/read-aloud.js?v=e0dabe595f" data-anoni="read-aloud"></script>
+<script defer src="/news/js/read-aloud.js?v=76f5ff61c6" data-anoni="read-aloud"></script>
 </head>
 <body>
 <header class="site-header">
@@ -178,11 +178,10 @@
 </header>
 <main class="story-wrap">
 <article class="story" data-print-label="From anoni.net News: " data-print-url="https://anoni.net/news/en/2026/12/weekly-brief-2026-w51/">
-  <header class="story__head">
+  <header class="story__head" id="story-head">
     <p class="story__date"><a class="cat cat--brief" href="/news/en/category/brief/">Weekly Brief</a>
  <span aria-hidden="true">·</span> <time datetime="2026-12-19T00:10:00+08:00">Saturday, 19 December 2026</time></p>
     <h1 class="story__title">Weekly brief, 2026 week 51</h1>
-    <p class="story__dek">Seven stories from 3 to 11 December: vulnerability fixes in TeamViewer and Windows BitLocker, security incidents at four companies in Taiwan including Taiwan Life and Concord Securities, the local database key in Session Desktop, look-alike address scams in cryptocurrency, vulnerabilities in the border systems of six countries, the UN Refugee Agency data breach, and Hong Kong&#39;s press freedom index.</p>
     <p class="story__byline">
       <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/news/assets/favicons/teamviewer.com-da8f13b3.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/msrc.microsoft.com-57f209ee.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/privacyguides.org-9c0b097f.png" width="16" height="16" alt="" decoding="async"></span> <span>Based on 15 sources, including TeamViewer, Microsoft Security Response Center, Privacy Guides</span></a></span>
       <span>By anoni.net community</span>
@@ -204,6 +203,19 @@
   </header>
   <div class="story__body content">
 <p>This week has seven stories, continuing from the previous issue, from announcements and articles dated between 3 and 11 December.</p>
+
+<nav class="issue" role="navigation" aria-labelledby="issue-heading">
+  <p class="issue__heading" id="issue-heading">In this issue</p>
+  <ol class="issue__list">
+    <li class="issue__item"><a href="#teamviewer-bitlocker">TeamViewer and Windows BitLocker vulnerability fixes</a></li>
+    <li class="issue__item"><a href="#tw-security-incidents">Security incidents at Taiwan Life, Concord Securities, Holiday KTV and ADDCN Technology</a></li>
+    <li class="issue__item"><a href="#session-desktop-database-key">The local database key in Session Desktop</a></li>
+    <li class="issue__item"><a href="#look-alike-address-scam">Look-alike address scams in cryptocurrency</a></li>
+    <li class="issue__item"><a href="#border-systems">Vulnerabilities in the passport, visa and immigration systems of six countries</a></li>
+    <li class="issue__item"><a href="#unhcr-data-breach">The UN Refugee Agency data breach</a></li>
+    <li class="issue__item"><a href="#hong-kong-press-freedom-index">Hong Kong&#39;s press freedom index</a></li>
+  </ol>
+</nav>
 <h2 id="teamviewer-bitlocker">TeamViewer and Windows BitLocker vulnerability fixes</h2>
 <p>Anyone who uses TeamViewer to control a computer or phone remotely needs to update the client to the fixed versions announced on 7 December. According to TeamViewer's security bulletin, this chain of vulnerabilities (<code>CVE-2026-125690</code>) could let an attacker run code on affected devices over a network. It has the maximum CVSS (Common Vulnerability Scoring System) base score of 10.0, and the affected products are TeamViewer Remote, TeamViewer Tensor and TeamViewer ONE. As of the bulletin, TeamViewer had found no sign that the vulnerability had been exploited.</p>
 <p>The fixed version for the desktop clients (Windows, Linux and macOS) is 15.84.7, and for the 15.64 series used on Windows 7 and 8 it is 15.64.12. Quick Support for Android and iOS, and Host for Android, also have their own fixed versions. TeamViewer has also added a temporary server-side measure under which devices that have not yet been updated only accept connections from partners that have connected to them successfully before. The bulletin states that this measure does not replace the update, and for devices that cannot be updated immediately, TeamViewer recommends stopping the TeamViewer applications and services in the meantime.</p>

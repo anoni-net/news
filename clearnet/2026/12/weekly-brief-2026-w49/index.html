@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="en" href="https://anoni.net/news/en/2026/12/weekly-brief-2026-w49/">
 <link rel="alternate" hreflang="x-default" href="https://anoni.net/news/2026/12/weekly-brief-2026-w49/">
 <meta http-equiv="onion-location" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/weekly-brief-2026-w49/">
-<link rel="stylesheet" href="/news/css/news.css?v=1ba82acae3">
+<link rel="stylesheet" href="/news/css/news.css?v=56b577066d">
 <link rel="stylesheet" href="/news/css/fonts-tc.css?v=65bf3ba180">
 <link rel="icon" href="/news/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="anoni.net 新聞導讀" href="https://anoni.net/news/feed.xml">
@@ -134,7 +134,7 @@
   ]
 }
 </script>
-<script defer src="/news/js/read-aloud.js?v=e0dabe595f" data-anoni="read-aloud"></script>
+<script defer src="/news/js/read-aloud.js?v=76f5ff61c6" data-anoni="read-aloud"></script>
 <script data-anoni="before-send">
 (function () {
   // 網址只留這四個 utm_ 參數，其餘 query 與 # 之後的片段一律拿掉
@@ -237,11 +237,10 @@
 </header>
 <main class="story-wrap">
 <article class="story" data-print-label="出自 anoni.net 新聞導讀：" data-print-url="https://anoni.net/news/2026/12/weekly-brief-2026-w49/">
-  <header class="story__head">
+  <header class="story__head" id="story-head">
     <p class="story__date"><a class="cat cat--brief" href="/news/category/brief/">每週短訊</a>
  <span aria-hidden="true">·</span> <time datetime="2026-12-05T00:10:00+08:00">2026 年 12 月 5 日 星期六</time></p>
     <h1 class="story__title">每週短訊 2026 第 49 週</h1>
-    <p class="story__dek">11 月 11 日到 11 月 23 日的 5 則新聞，包括 Apache HTTP Server 2.4.71 修正的 HTTP/2 漏洞、GrapheneOS 的 RCS 訊息 App 概念驗證、Ladybird 瀏覽器的 alpha 版、Tor Browser 2026 年的使用者調查，以及 Stalwart 郵件伺服器的 Exchange 協定支援。</p>
     <p class="story__byline">
       <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/news/assets/favicons/httpd.apache.org-7a1b0ef8.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/gov.sg-ea01f39a.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/grapheneos.org-5378d298.png" width="16" height="16" alt="" decoding="async"></span> <span>整理 8 篇原文，來自 The Apache HTTP Server Project、Cyber Security Agency of Singapore、GrapheneOS 等 7 個出處</span></a></span>
       <span>導讀：anoni.net 社群</span>
@@ -263,6 +262,17 @@
   </header>
   <div class="story__body content">
 <p>第 49 週收 5 則，公告與文章的日期在 11 月 11 日到 11 月 23 日之間。</p>
+
+<nav class="issue" role="navigation" aria-labelledby="issue-heading">
+  <p class="issue__heading" id="issue-heading">本期目錄</p>
+  <ol class="issue__list">
+    <li class="issue__item"><a href="#apache-http2-2-4-71">Apache HTTP Server 2.4.71 修正的 HTTP/2 漏洞</a></li>
+    <li class="issue__item"><a href="#grapheneos-rcs">GrapheneOS 的 RCS 訊息 App 概念驗證</a></li>
+    <li class="issue__item"><a href="#ladybird-alpha">Ladybird 瀏覽器的 alpha 版</a></li>
+    <li class="issue__item"><a href="#tor-browser-user-survey">Tor Browser 2026 年的使用者調查</a></li>
+    <li class="issue__item"><a href="#stalwart-exchange">Stalwart 郵件伺服器的 Exchange 協定支援</a></li>
+  </ol>
+</nav>
 <h2 id="apache-http2-2-4-71">Apache HTTP Server 2.4.71 修正的 HTTP/2 漏洞</h2>
 <p>用 Apache HTTP Server 架站、而且啟用了 HTTP/2 模組 mod_http2 的人，需要更新到 11 月 11 日發布的 2.4.71。Apache 的安全公告把漏洞編號 <code>CVE-2026-119618</code> 列為 critical 等級，影響範圍是 2.4.55 到 2.4.70。漏洞出在 mod_http2 的 <code>assign_headers()</code> 函式，多個執行緒共用資源時沒有正確同步。公告寫到該缺陷會造成堆積記憶體損壞，可能讓攻擊者遠端執行程式碼。</p>
 <p>新加坡網路安全局（CSA）11 月 17 日發布警告。警告的內文寫漏洞據報（reportedly）已遭積極利用，網路上也已經有公開的概念驗證攻擊程式，但沒有說明消息的來源與受害的範圍。CSA 建議立即更新。</p>

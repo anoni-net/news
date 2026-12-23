@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="en" href="https://anoni.net/news/en/2026/12/weekly-brief-2026-w49/">
 <link rel="alternate" hreflang="x-default" href="https://anoni.net/news/2026/12/weekly-brief-2026-w49/">
 <meta http-equiv="onion-location" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/weekly-brief-2026-w49/">
-<link rel="stylesheet" href="/news/css/news.css?v=1ba82acae3">
+<link rel="stylesheet" href="/news/css/news.css?v=56b577066d">
 <link rel="icon" href="/news/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="anoni.net News" href="https://anoni.net/news/en/feed.xml">
 <meta property="og:site_name" content="anoni.net News">
@@ -133,7 +133,7 @@
   ]
 }
 </script>
-<script defer src="/news/js/read-aloud.js?v=e0dabe595f" data-anoni="read-aloud"></script>
+<script defer src="/news/js/read-aloud.js?v=76f5ff61c6" data-anoni="read-aloud"></script>
 <script data-anoni="before-send">
 (function () {
   // 網址只留這四個 utm_ 參數，其餘 query 與 # 之後的片段一律拿掉
@@ -236,11 +236,10 @@
 </header>
 <main class="story-wrap">
 <article class="story" data-print-label="From anoni.net News: " data-print-url="https://anoni.net/news/en/2026/12/weekly-brief-2026-w49/">
-  <header class="story__head">
+  <header class="story__head" id="story-head">
     <p class="story__date"><a class="cat cat--brief" href="/news/en/category/brief/">Weekly Brief</a>
  <span aria-hidden="true">·</span> <time datetime="2026-12-05T00:10:00+08:00">Saturday, 5 December 2026</time></p>
     <h1 class="story__title">Weekly brief, 2026 week 49</h1>
-    <p class="story__dek">Five stories from 11 to 23 November: the HTTP/2 vulnerability fixed in Apache HTTP Server 2.4.71, GrapheneOS&#39;s proof-of-concept RCS messaging app, the alpha of the Ladybird browser, the Tor Browser 2026 user survey, and Exchange protocol support in the Stalwart mail server.</p>
     <p class="story__byline">
       <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/news/assets/favicons/httpd.apache.org-7a1b0ef8.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/gov.sg-ea01f39a.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/grapheneos.org-5378d298.png" width="16" height="16" alt="" decoding="async"></span> <span>Based on 8 sources, including The Apache HTTP Server Project, Cyber Security Agency of Singapore, GrapheneOS</span></a></span>
       <span>By anoni.net community</span>
@@ -262,6 +261,17 @@
   </header>
   <div class="story__body content">
 <p>This week has five stories, from announcements and articles dated between 11 and 23 November.</p>
+
+<nav class="issue" role="navigation" aria-labelledby="issue-heading">
+  <p class="issue__heading" id="issue-heading">In this issue</p>
+  <ol class="issue__list">
+    <li class="issue__item"><a href="#apache-http2-2-4-71">The HTTP/2 vulnerability fixed in Apache HTTP Server 2.4.71</a></li>
+    <li class="issue__item"><a href="#grapheneos-rcs">GrapheneOS&#39;s proof-of-concept RCS messaging app</a></li>
+    <li class="issue__item"><a href="#ladybird-alpha">The alpha of the Ladybird browser</a></li>
+    <li class="issue__item"><a href="#tor-browser-user-survey">The Tor Browser 2026 user survey</a></li>
+    <li class="issue__item"><a href="#stalwart-exchange">Exchange protocol support in the Stalwart mail server</a></li>
+  </ol>
+</nav>
 <h2 id="apache-http2-2-4-71">The HTTP/2 vulnerability fixed in Apache HTTP Server 2.4.71</h2>
 <p>Anyone running Apache HTTP Server with mod_http2, the HTTP/2 module, enabled needs to update to version 2.4.71, released on 11 November. Apache's security advisory rates the vulnerability, <code>CVE-2026-119618</code>, as critical, and it affects versions 2.4.55 to 2.4.70. The flaw is in the <code>assign_headers()</code> function of mod_http2, where several threads share a resource without proper synchronisation. According to the advisory, the bug causes heap memory corruption and can lead to remote code execution by an attacker.</p>
 <p>The Cyber Security Agency of Singapore (CSA) issued an alert on 17 November. The body of the alert says the vulnerability is "reportedly being actively exploited" and that a proof-of-concept exploit is publicly available, but it does not say where this information came from or how widely the bug has been exploited. The CSA recommends updating immediately.</p>

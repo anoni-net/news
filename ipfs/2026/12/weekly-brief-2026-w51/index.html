@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="en" href="https://anoni.net/news/en/2026/12/weekly-brief-2026-w51/">
 <link rel="alternate" hreflang="x-default" href="https://anoni.net/news/2026/12/weekly-brief-2026-w51/">
 <meta http-equiv="onion-location" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/weekly-brief-2026-w51/">
-<link rel="stylesheet" href="/news/css/news.css?v=1ba82acae3">
+<link rel="stylesheet" href="/news/css/news.css?v=56b577066d">
 <link rel="stylesheet" href="/news/css/fonts-tc.css?v=65bf3ba180">
 <link rel="icon" href="/news/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="anoni.net 新聞導讀" href="https://anoni.net/news/feed.xml">
@@ -169,7 +169,7 @@
   ]
 }
 </script>
-<script defer src="/news/js/read-aloud.js?v=e0dabe595f" data-anoni="read-aloud"></script>
+<script defer src="/news/js/read-aloud.js?v=76f5ff61c6" data-anoni="read-aloud"></script>
 </head>
 <body>
 <header class="site-header">
@@ -179,11 +179,10 @@
 </header>
 <main class="story-wrap">
 <article class="story" data-print-label="出自 anoni.net 新聞導讀：" data-print-url="https://anoni.net/news/2026/12/weekly-brief-2026-w51/">
-  <header class="story__head">
+  <header class="story__head" id="story-head">
     <p class="story__date"><a class="cat cat--brief" href="/news/category/brief/">每週短訊</a>
  <span aria-hidden="true">·</span> <time datetime="2026-12-19T00:10:00+08:00">2026 年 12 月 19 日 星期六</time></p>
     <h1 class="story__title">每週短訊 2026 第 51 週</h1>
-    <p class="story__dek">12 月 3 日到 12 月 11 日的 7 則新聞：TeamViewer 與 Windows BitLocker 的漏洞修正、台灣人壽與康和證券等四家公司的資安事件、Session 桌面版的本機資料庫金鑰、加密貨幣的相似地址詐騙、六國出入境系統的漏洞、聯合國難民署的資料外洩，以及香港的新聞自由指數。</p>
     <p class="story__byline">
       <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/news/assets/favicons/teamviewer.com-da8f13b3.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/msrc.microsoft.com-57f209ee.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/privacyguides.org-9c0b097f.png" width="16" height="16" alt="" decoding="async"></span> <span>整理 15 篇原文，來自 TeamViewer、Microsoft Security Response Center、Privacy Guides 等 14 個出處</span></a></span>
       <span>導讀：anoni.net 社群</span>
@@ -205,6 +204,19 @@
   </header>
   <div class="story__body content">
 <p>第 51 週收 7 則，接續上一期，公告與文章的日期在 12 月 3 日到 12 月 11 日之間。</p>
+
+<nav class="issue" role="navigation" aria-labelledby="issue-heading">
+  <p class="issue__heading" id="issue-heading">本期目錄</p>
+  <ol class="issue__list">
+    <li class="issue__item"><a href="#teamviewer-bitlocker">TeamViewer 與 Windows BitLocker 的漏洞修正</a></li>
+    <li class="issue__item"><a href="#tw-security-incidents">台灣人壽、康和證券、好樂迪與數字科技的資安事件</a></li>
+    <li class="issue__item"><a href="#session-desktop-database-key">Session 桌面版的本機資料庫金鑰</a></li>
+    <li class="issue__item"><a href="#look-alike-address-scam">加密貨幣的相似地址詐騙</a></li>
+    <li class="issue__item"><a href="#border-systems">六國護照、簽證與移民系統的漏洞</a></li>
+    <li class="issue__item"><a href="#unhcr-data-breach">聯合國難民署的資料外洩</a></li>
+    <li class="issue__item"><a href="#hong-kong-press-freedom-index">香港的新聞自由指數</a></li>
+  </ol>
+</nav>
 <h2 id="teamviewer-bitlocker">TeamViewer 與 Windows BitLocker 的漏洞修正</h2>
 <p>用 TeamViewer 遠端操作電腦或手機的人，需要把用戶端更新到 12 月 7 日公告的修正版本。依 TeamViewer 的安全公告，這組串連起來的漏洞（<code>CVE-2026-125690</code>）讓攻擊者可以透過網路在受影響的裝置上執行程式碼。漏洞在 CVSS（通用漏洞評分系統）的基本分數是最高的 10.0 分，受影響的產品是 TeamViewer Remote、TeamViewer Tensor 與 TeamViewer ONE。到公告發布時，TeamViewer 沒有發現漏洞被利用的跡象。</p>
 <p>桌面版（Windows、Linux、macOS）的修正版本是 15.84.7，給 Windows 7 與 8 使用的 15.64 系列是 15.64.12。Android 與 iOS 的 Quick Support，以及 Android 的 Host 也各有修正版本。TeamViewer 另外在伺服器端加了一道臨時措施，還沒更新的裝置只接受曾經成功連線過的對象。公告寫明這項措施不能取代更新，無法立即更新的裝置，TeamViewer 建議先停止 TeamViewer 的程式與服務。</p>

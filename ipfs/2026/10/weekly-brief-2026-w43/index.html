@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="en" href="https://anoni.net/news/en/2026/10/weekly-brief-2026-w43/">
 <link rel="alternate" hreflang="x-default" href="https://anoni.net/news/2026/10/weekly-brief-2026-w43/">
 <meta http-equiv="onion-location" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/10/weekly-brief-2026-w43/">
-<link rel="stylesheet" href="/news/css/news.css?v=1ba82acae3">
+<link rel="stylesheet" href="/news/css/news.css?v=56b577066d">
 <link rel="stylesheet" href="/news/css/fonts-tc.css?v=65bf3ba180">
 <link rel="icon" href="/news/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="anoni.net 新聞導讀" href="https://anoni.net/news/feed.xml">
@@ -154,7 +154,7 @@
   ]
 }
 </script>
-<script defer src="/news/js/read-aloud.js?v=e0dabe595f" data-anoni="read-aloud"></script>
+<script defer src="/news/js/read-aloud.js?v=76f5ff61c6" data-anoni="read-aloud"></script>
 </head>
 <body>
 <header class="site-header">
@@ -164,11 +164,10 @@
 </header>
 <main class="story-wrap">
 <article class="story" data-print-label="出自 anoni.net 新聞導讀：" data-print-url="https://anoni.net/news/2026/10/weekly-brief-2026-w43/">
-  <header class="story__head">
+  <header class="story__head" id="story-head">
     <p class="story__date"><a class="cat cat--brief" href="/news/category/brief/">每週短訊</a>
  <span aria-hidden="true">·</span> <time datetime="2026-10-25T00:10:00+08:00">2026 年 10 月 25 日 星期日</time></p>
     <h1 class="story__title">每週短訊 2026 第 43 週</h1>
-    <p class="story__dek">10 月 1 日到 10 月 22 日的 5 則新聞與後續，包括 Session 通訊協定 v2 的進度、Thunderbird for iOS 的開發進度、CryptPad 2026.10.0、PipePipe 5.5.0，以及美國佛州州警遭訴的民權訴訟的案卷動態。</p>
     <p class="story__byline">
       <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/news/assets/favicons/getsession.org-bcdaa238.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/blog.thunderbird.net-e61199c8.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/github.com-90043607.png" width="16" height="16" alt="" decoding="async"></span> <span>整理 12 篇原文，來自 Session、Thunderbird、GitHub 等 8 個出處</span></a></span>
       <span>導讀：anoni.net 社群</span>
@@ -190,6 +189,17 @@
   </header>
   <div class="story__body content">
 <p>這一期收 5 則，3 則是之前導讀的後續，涵蓋 10 月 1 日到 10 月 22 日。</p>
+
+<nav class="issue" role="navigation" aria-labelledby="issue-heading">
+  <p class="issue__heading" id="issue-heading">本期目錄</p>
+  <ol class="issue__list">
+    <li class="issue__item"><a href="#session-v2">Session 通訊協定 v2 的進度</a></li>
+    <li class="issue__item"><a href="#thunderbird-ios">Thunderbird for iOS 的開發進度</a></li>
+    <li class="issue__item"><a href="#cryptpad">CryptPad 2026.10.0</a></li>
+    <li class="issue__item"><a href="#pipepipe">PipePipe 5.5.0</a></li>
+    <li class="issue__item"><a href="#flock-lawsuit">佛州州警遭訴的民權訴訟</a></li>
+  </ol>
+</nav>
 <h2 id="session-v2">Session 通訊協定 v2 的進度</h2>
 <p>不需要手機號碼就能註冊的通訊 App Session，10 月 13 日的部落格文章說明了新版通訊協定 v2 的進度。一對一訊息的前向保密（金鑰外洩時，過去的訊息仍無法解開）與後量子加密（能抵擋未來量子電腦攻擊的加密），已在共用函式庫 libsession 實作，後量子的部分會採用後量子演算法與現行演算法的混合設計。App 端到 10 月 23 日已發布的只有向前相容的處理，收到 v2 格式的訊息時會顯示要求更新的佔位訊息，還不能送出 v2 訊息。</p>
 <p>依同一篇文章，裝置群組（加入、移除與成員管理）還在開發，現有帳號的遷移計畫還在設計。帳號要等所有連結的裝置都支援 v2 才能切換，屆時可能需要手動確認。Session 10 月 8 日的募款文章寫 v2 還沒有發布日期。</p>

@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="en" href="https://anoni.net/news/en/2026/10/weekly-brief-2026-w42/">
 <link rel="alternate" hreflang="x-default" href="https://anoni.net/news/2026/10/weekly-brief-2026-w42/">
 <meta http-equiv="onion-location" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/10/weekly-brief-2026-w42/">
-<link rel="stylesheet" href="/news/css/news.css?v=1ba82acae3">
+<link rel="stylesheet" href="/news/css/news.css?v=56b577066d">
 <link rel="stylesheet" href="/news/css/fonts-tc.css?v=65bf3ba180">
 <link rel="icon" href="/news/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="anoni.net 新聞導讀" href="https://anoni.net/news/feed.xml">
@@ -184,7 +184,7 @@
   ]
 }
 </script>
-<script defer src="/news/js/read-aloud.js?v=e0dabe595f" data-anoni="read-aloud"></script>
+<script defer src="/news/js/read-aloud.js?v=76f5ff61c6" data-anoni="read-aloud"></script>
 </head>
 <body>
 <header class="site-header">
@@ -194,11 +194,10 @@
 </header>
 <main class="story-wrap">
 <article class="story" data-print-label="出自 anoni.net 新聞導讀：" data-print-url="https://anoni.net/news/2026/10/weekly-brief-2026-w42/">
-  <header class="story__head">
+  <header class="story__head" id="story-head">
     <p class="story__date"><a class="cat cat--brief" href="/news/category/brief/">每週短訊</a>
  <span aria-hidden="true">·</span> <time datetime="2026-10-17T00:10:00+08:00">2026 年 10 月 17 日 星期六</time></p>
     <h1 class="story__title">每週短訊 2026 第 42 週</h1>
-    <p class="story__dek">10 月 3 日到 10 月 11 日的 7 則新聞，包括 Telegram Desktop 已修正的檔案讀取漏洞、Bitwarden 商店版的授權變更、以 Android 17 為基礎的 LineageOS 24、Nitter 的資金與法律協助、以 ESP32-C3 製作的 DNS 廣告封鎖器、印度新德里的行動網路關閉與平台通知，以及 Psiphon 因加拿大 C-22 法案考慮離開。</p>
     <p class="story__byline">
       <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/news/assets/favicons/beaksec.github.io-ca605d50.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/github.com-90043607.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/community.bitwarden.com-e00b6948.png" width="16" height="16" alt="" decoding="async"></span> <span>整理 18 篇原文，來自 beaksec、GitHub、Bitwarden Community Forums 等 12 個出處</span></a></span>
       <span>導讀：anoni.net 社群</span>
@@ -220,6 +219,19 @@
   </header>
   <div class="story__body content">
 <p>這一期收 7 則，涵蓋 10 月 3 日到 10 月 11 日。</p>
+
+<nav class="issue" role="navigation" aria-labelledby="issue-heading">
+  <p class="issue__heading" id="issue-heading">本期目錄</p>
+  <ol class="issue__list">
+    <li class="issue__item"><a href="#telegram-desktop">Telegram Desktop 的檔案讀取漏洞</a></li>
+    <li class="issue__item"><a href="#bitwarden">Bitwarden 商店版的授權變更</a></li>
+    <li class="issue__item"><a href="#lineageos-24">LineageOS 24</a></li>
+    <li class="issue__item"><a href="#nitter">Nitter 的資金與法律協助</a></li>
+    <li class="issue__item"><a href="#esp32-adblock">以 ESP32-C3 製作的 DNS 廣告封鎖器</a></li>
+    <li class="issue__item"><a href="#india-shutdown">印度新德里的行動網路關閉與平台通知</a></li>
+    <li class="issue__item"><a href="#psiphon-c-22">Psiphon 與加拿大 C-22 法案</a></li>
+  </ol>
+</nav>
 <h2 id="telegram-desktop">Telegram Desktop 的檔案讀取漏洞</h2>
 <p>研究者 10 月 3 日公開 Telegram Desktop 7.2.8 及更早版本的漏洞，在 Telegram 以外的地方點一次特製連結，就可能讓本機檔案被送到攻擊者手上。被送出的檔案可能包括登入資訊，攻擊者可以藉此接管帳號，研究者只在 Windows 上確認過。研究者寫 Telegram 9 月 16 日在 GitHub 的一筆 commit 修正了這個問題，9 月 17 日發布的 7.2.9 包含這項修正，官方版本說明只寫了另一項顯示問題的修正。</p>
 <p>用 Telegram Desktop 的人可以確認版本是 7.2.9 或更新的版本。研究者另建議設定本機密碼，但提醒它只能讓被偷的登入資訊無法使用，擋不住檔案被讀取。</p>

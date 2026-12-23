@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="en" href="https://anoni.net/news/en/2026/10/weekly-brief-2026-w43/">
 <link rel="alternate" hreflang="x-default" href="https://anoni.net/news/2026/10/weekly-brief-2026-w43/">
 <meta http-equiv="onion-location" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/10/weekly-brief-2026-w43/">
-<link rel="stylesheet" href="/news/css/news.css?v=1ba82acae3">
+<link rel="stylesheet" href="/news/css/news.css?v=56b577066d">
 <link rel="icon" href="/news/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="anoni.net News" href="https://anoni.net/news/en/feed.xml">
 <meta property="og:site_name" content="anoni.net News">
@@ -153,7 +153,7 @@
   ]
 }
 </script>
-<script defer src="/news/js/read-aloud.js?v=e0dabe595f" data-anoni="read-aloud"></script>
+<script defer src="/news/js/read-aloud.js?v=76f5ff61c6" data-anoni="read-aloud"></script>
 <script data-anoni="before-send">
 (function () {
   // 網址只留這四個 utm_ 參數，其餘 query 與 # 之後的片段一律拿掉
@@ -256,11 +256,10 @@
 </header>
 <main class="story-wrap">
 <article class="story" data-print-label="From anoni.net News: " data-print-url="https://anoni.net/news/en/2026/10/weekly-brief-2026-w43/">
-  <header class="story__head">
+  <header class="story__head" id="story-head">
     <p class="story__date"><a class="cat cat--brief" href="/news/en/category/brief/">Weekly Brief</a>
  <span aria-hidden="true">·</span> <time datetime="2026-10-25T00:10:00+08:00">Sunday, 25 October 2026</time></p>
     <h1 class="story__title">Weekly brief, 2026 week 43</h1>
-    <p class="story__dek">Five stories and follow-ups from 1 to 22 October: progress on Session&#39;s Protocol v2, the development of Thunderbird for iOS, CryptPad 2026.10.0, PipePipe 5.5.0, and docket activity in a civil rights suit against two Florida state troopers in the US.</p>
     <p class="story__byline">
       <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/news/assets/favicons/getsession.org-bcdaa238.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/blog.thunderbird.net-e61199c8.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/github.com-90043607.png" width="16" height="16" alt="" decoding="async"></span> <span>Based on 12 sources, including Session, Thunderbird, GitHub</span></a></span>
       <span>By anoni.net community</span>
@@ -282,6 +281,17 @@
   </header>
   <div class="story__body content">
 <p>This issue collects five stories, three of them follow-ups to earlier articles, covering 1 to 22 October.</p>
+
+<nav class="issue" role="navigation" aria-labelledby="issue-heading">
+  <p class="issue__heading" id="issue-heading">In this issue</p>
+  <ol class="issue__list">
+    <li class="issue__item"><a href="#session-v2">Progress on Session Protocol v2</a></li>
+    <li class="issue__item"><a href="#thunderbird-ios">Development of Thunderbird for iOS</a></li>
+    <li class="issue__item"><a href="#cryptpad">CryptPad 2026.10.0</a></li>
+    <li class="issue__item"><a href="#pipepipe">PipePipe 5.5.0</a></li>
+    <li class="issue__item"><a href="#flock-lawsuit">Civil rights suit against Florida state troopers</a></li>
+  </ol>
+</nav>
 <h2 id="session-v2">Progress on Session Protocol v2</h2>
 <p>Session, a messaging app you can register for without a phone number, described the progress of its new Protocol v2 in a blog post on 13 October. Forward secrecy for one-to-one messages (past messages stay unreadable even if keys leak) and post-quantum encryption (encryption designed to resist attacks by future quantum computers) have been implemented in the shared library libsession, and the post-quantum part will use a hybrid design that combines a post-quantum algorithm with the current one. As of 23 October, the apps had shipped only forward-compatibility handling: a message in the v2 format shows up as a placeholder asking the user to update, and the apps cannot yet send v2 messages.</p>
 <p>According to the same post, device groups (joining, removal and membership management) are still in development, and the migration plan for existing accounts is still being designed. An account can only switch to v2 once all its linked devices support it, and the switch may then need to be confirmed manually. Session's fundraising post of 8 October states that v2 does not yet have a release date.</p>

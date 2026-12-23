@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="en" href="https://anoni.net/news/en/2026/11/weekly-brief-2026-w48/">
 <link rel="alternate" hreflang="x-default" href="https://anoni.net/news/2026/11/weekly-brief-2026-w48/">
 <meta http-equiv="onion-location" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/11/weekly-brief-2026-w48/">
-<link rel="stylesheet" href="/news/css/news.css?v=1ba82acae3">
+<link rel="stylesheet" href="/news/css/news.css?v=56b577066d">
 <link rel="stylesheet" href="/news/css/fonts-sc.css?v=48448a66b6">
 <link rel="icon" href="/news/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="anoni.net 新闻导读" href="https://anoni.net/news/zh-cn/feed.xml">
@@ -159,7 +159,7 @@
   ]
 }
 </script>
-<script defer src="/news/js/read-aloud.js?v=e0dabe595f" data-anoni="read-aloud"></script>
+<script defer src="/news/js/read-aloud.js?v=76f5ff61c6" data-anoni="read-aloud"></script>
 <script data-anoni="before-send">
 (function () {
   // 網址只留這四個 utm_ 參數，其餘 query 與 # 之後的片段一律拿掉
@@ -262,11 +262,10 @@
 </header>
 <main class="story-wrap">
 <article class="story" data-print-label="出自 anoni.net 新闻导读：" data-print-url="https://anoni.net/news/zh-cn/2026/11/weekly-brief-2026-w48/">
-  <header class="story__head">
+  <header class="story__head" id="story-head">
     <p class="story__date"><a class="cat cat--brief" href="/news/zh-cn/category/brief/">每周短讯</a>
  <span aria-hidden="true">·</span> <time datetime="2026-11-28T00:10:00+08:00">2026 年 11 月 28 日 星期六</time></p>
     <h1 class="story__title">每周短讯 2026 第 48 周</h1>
-    <p class="story__dek">11 月 14 日到 11 月 22 日的 6 则新闻，包括 uBlock Origin 元素选取器的漏洞、GPGME 的双重释放漏洞、Optimizely 客户网站被植入的恶意代码、SecureDrop Workstation 1.9.1 修复的 USB 漏洞、意大利个人数据保护机构对 Meta 的罚款，以及法国的社交平台 DNS 过滤设想与扩大 Pharos 权限的修正案。</p>
     <p class="story__byline">
       <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/news/assets/favicons/iter.ca-399488d7.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/github.com-90043607.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/lists.gnupg.org-16b2abfe.png" width="16" height="16" alt="" decoding="async"></span> <span>整理 13 篇原文，来自 iter.ca、uBlock Origin、GnuPG 等 10 个出处</span></a></span>
       <span>导读：anoni.net 社区</span>
@@ -288,6 +287,18 @@
   </header>
   <div class="story__body content">
 <p>第 48 周收 6 则，报道与公告的日期在 11 月 14 日到 11 月 22 日之间，其中法国的一则从 10 月的经过写起。</p>
+
+<nav class="issue" role="navigation" aria-labelledby="issue-heading">
+  <p class="issue__heading" id="issue-heading">本期目录</p>
+  <ol class="issue__list">
+    <li class="issue__item"><a href="#ublock-origin-element-picker">uBlock Origin 元素选取器的漏洞</a></li>
+    <li class="issue__item"><a href="#gpgme-double-free">GPGME 的双重释放漏洞</a></li>
+    <li class="issue__item"><a href="#optimizely-malware">Optimizely 客户网站被植入的恶意代码</a></li>
+    <li class="issue__item"><a href="#securedrop-workstation-usb">SecureDrop Workstation 1.9.1 修复的 USB 漏洞</a></li>
+    <li class="issue__item"><a href="#garante-meta-camera-roll">意大利个人数据保护机构对 Meta 的罚款</a></li>
+    <li class="issue__item"><a href="#france-dns-pharos">法国的社交平台 DNS 过滤设想与扩大 Pharos 权限的修正案</a></li>
+  </ol>
+</nav>
 <h2 id="ublock-origin-element-picker">uBlock Origin 元素选取器的漏洞</h2>
 <p>依项目在 GitHub 的安全公告，拦截广告与跟踪的浏览器扩展 uBlock Origin 在 1.75.2 与更早的版本有一个高严重度的漏洞，11 月 3 日发布的 1.75.4 已经修复。报告漏洞的研究者 11 月 15 日在博客公开细节，指出恶意网站能诱使扩展添加任意的受信任过滤规则（trusted filters）。依研究者的说明，这类规则可以把 JavaScript 注入网页，攻击者因此能在任何网站上执行自己的代码。研究者提到，只要网站能让用户在页面上点击一次就足以触发。</p>
 <p>研究者实际测试的是 Firefox 上采用旧规范 MV2（Manifest V2）的版本，并提到采用新规范 MV3 的 uBO Lite 也有类似但较轻的问题。11 月 22 日 1.77.0 的发布说明写的不同，报告的安全问题都不影响 uBO Lite。同一份说明也列出另一位研究者报告、在 1.76.2 修复的漏洞，两个漏洞都需要用户先访问攻击者控制的网页。</p>

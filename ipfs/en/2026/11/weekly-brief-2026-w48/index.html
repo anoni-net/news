@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="en" href="https://anoni.net/news/en/2026/11/weekly-brief-2026-w48/">
 <link rel="alternate" hreflang="x-default" href="https://anoni.net/news/2026/11/weekly-brief-2026-w48/">
 <meta http-equiv="onion-location" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/11/weekly-brief-2026-w48/">
-<link rel="stylesheet" href="/news/css/news.css?v=1ba82acae3">
+<link rel="stylesheet" href="/news/css/news.css?v=56b577066d">
 <link rel="icon" href="/news/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="anoni.net News" href="https://anoni.net/news/en/feed.xml">
 <meta property="og:site_name" content="anoni.net News">
@@ -158,7 +158,7 @@
   ]
 }
 </script>
-<script defer src="/news/js/read-aloud.js?v=e0dabe595f" data-anoni="read-aloud"></script>
+<script defer src="/news/js/read-aloud.js?v=76f5ff61c6" data-anoni="read-aloud"></script>
 </head>
 <body>
 <header class="site-header">
@@ -168,11 +168,10 @@
 </header>
 <main class="story-wrap">
 <article class="story" data-print-label="From anoni.net News: " data-print-url="https://anoni.net/news/en/2026/11/weekly-brief-2026-w48/">
-  <header class="story__head">
+  <header class="story__head" id="story-head">
     <p class="story__date"><a class="cat cat--brief" href="/news/en/category/brief/">Weekly Brief</a>
  <span aria-hidden="true">·</span> <time datetime="2026-11-28T00:10:00+08:00">Saturday, 28 November 2026</time></p>
     <h1 class="story__title">Weekly brief, 2026 week 48</h1>
-    <p class="story__dek">Six stories from 14 to 22 November: a vulnerability in uBlock Origin&#39;s element picker, a double free in GPGME, malware planted on Optimizely customers&#39; websites, the USB vulnerability fixed in SecureDrop Workstation 1.9.1, the Italian data protection authority&#39;s fine against Meta, and France&#39;s idea of DNS filtering for social media platforms along with an amendment extending Pharos&#39;s powers.</p>
     <p class="story__byline">
       <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/news/assets/favicons/iter.ca-399488d7.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/github.com-90043607.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/lists.gnupg.org-16b2abfe.png" width="16" height="16" alt="" decoding="async"></span> <span>Based on 13 sources, including iter.ca, uBlock Origin, GnuPG</span></a></span>
       <span>By anoni.net community</span>
@@ -194,6 +193,18 @@
   </header>
   <div class="story__body content">
 <p>Week 48 brings together six stories from reports and announcements dated between 14 and 22 November, and the one on France starts with what happened in October.</p>
+
+<nav class="issue" role="navigation" aria-labelledby="issue-heading">
+  <p class="issue__heading" id="issue-heading">In this issue</p>
+  <ol class="issue__list">
+    <li class="issue__item"><a href="#ublock-origin-element-picker">The uBlock Origin element picker vulnerability</a></li>
+    <li class="issue__item"><a href="#gpgme-double-free">A double free vulnerability in GPGME</a></li>
+    <li class="issue__item"><a href="#optimizely-malware">Malware injected into Optimizely customers&#39; websites</a></li>
+    <li class="issue__item"><a href="#securedrop-workstation-usb">The USB vulnerability fixed in SecureDrop Workstation 1.9.1</a></li>
+    <li class="issue__item"><a href="#garante-meta-camera-roll">The Italian data protection authority&#39;s fine on Meta</a></li>
+    <li class="issue__item"><a href="#france-dns-pharos">France&#39;s idea of DNS filtering for social media platforms, and the amendment extending Pharos</a></li>
+  </ol>
+</nav>
 <h2 id="ublock-origin-element-picker">The uBlock Origin element picker vulnerability</h2>
 <p>According to the project's security advisory on GitHub, uBlock Origin, a browser extension that blocks ads and trackers, had a high-severity vulnerability in version 1.75.2 and earlier, which was fixed in version 1.75.4, released on 3 November. The researcher who reported it published the details on their blog on 15 November, explaining that a malicious website could trick the extension into adding arbitrary trusted filters. According to the researcher, such filters can inject JavaScript into web pages, so an attacker could run their own code on any website. The researcher wrote that all it takes to trigger the attack is for the website to get the user to click once on the page.</p>
 <p>The version the researcher actually tested was the one for Firefox built on the older Manifest V2 (MV2) specification, and the researcher mentioned a similar but less problematic issue in uBO Lite, which uses the newer MV3 specification. The release notes for 1.77.0, published on 22 November, differ: they state that none of the reported security issues affect uBO Lite. The same notes also list a second vulnerability, reported by another researcher and fixed in 1.76.2, and in both cases the user had to visit a web page controlled by an attacker first.</p>

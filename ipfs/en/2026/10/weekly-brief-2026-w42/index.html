@@ -12,7 +12,7 @@
 <link rel="alternate" hreflang="en" href="https://anoni.net/news/en/2026/10/weekly-brief-2026-w42/">
 <link rel="alternate" hreflang="x-default" href="https://anoni.net/news/2026/10/weekly-brief-2026-w42/">
 <meta http-equiv="onion-location" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/10/weekly-brief-2026-w42/">
-<link rel="stylesheet" href="/news/css/news.css?v=1ba82acae3">
+<link rel="stylesheet" href="/news/css/news.css?v=56b577066d">
 <link rel="icon" href="/news/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
 <link rel="alternate" type="application/rss+xml" title="anoni.net News" href="https://anoni.net/news/en/feed.xml">
 <meta property="og:site_name" content="anoni.net News">
@@ -183,7 +183,7 @@
   ]
 }
 </script>
-<script defer src="/news/js/read-aloud.js?v=e0dabe595f" data-anoni="read-aloud"></script>
+<script defer src="/news/js/read-aloud.js?v=76f5ff61c6" data-anoni="read-aloud"></script>
 </head>
 <body>
 <header class="site-header">
@@ -193,11 +193,10 @@
 </header>
 <main class="story-wrap">
 <article class="story" data-print-label="From anoni.net News: " data-print-url="https://anoni.net/news/en/2026/10/weekly-brief-2026-w42/">
-  <header class="story__head">
+  <header class="story__head" id="story-head">
     <p class="story__date"><a class="cat cat--brief" href="/news/en/category/brief/">Weekly Brief</a>
  <span aria-hidden="true">·</span> <time datetime="2026-10-17T00:10:00+08:00">Saturday, 17 October 2026</time></p>
     <h1 class="story__title">Weekly brief, 2026 week 42</h1>
-    <p class="story__dek">Seven stories from 3 to 11 October: a now-patched file-reading flaw in Telegram Desktop, Bitwarden&#39;s app store builds moving to a commercial licence, LineageOS 24 based on Android 17, Nitter seeking funding and legal help, a DNS ad blocker built on an ESP32-C3, a mobile internet shutdown and a platform advisory in New Delhi, and Psiphon weighing a move out of Canada over Bill C-22.</p>
     <p class="story__byline">
       <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/news/assets/favicons/beaksec.github.io-ca605d50.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/github.com-90043607.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/community.bitwarden.com-e00b6948.png" width="16" height="16" alt="" decoding="async"></span> <span>Based on 18 sources, including beaksec, GitHub, Bitwarden Community Forums</span></a></span>
       <span>By anoni.net community</span>
@@ -219,6 +218,19 @@
   </header>
   <div class="story__body content">
 <p>This issue collects seven stories from 3 to 11 October.</p>
+
+<nav class="issue" role="navigation" aria-labelledby="issue-heading">
+  <p class="issue__heading" id="issue-heading">In this issue</p>
+  <ol class="issue__list">
+    <li class="issue__item"><a href="#telegram-desktop">File-reading flaw in Telegram Desktop</a></li>
+    <li class="issue__item"><a href="#bitwarden">Bitwarden&#39;s store builds move to a commercial licence</a></li>
+    <li class="issue__item"><a href="#lineageos-24">LineageOS 24</a></li>
+    <li class="issue__item"><a href="#nitter">Nitter seeks funding and legal help</a></li>
+    <li class="issue__item"><a href="#esp32-adblock">A DNS ad blocker built on an ESP32-C3</a></li>
+    <li class="issue__item"><a href="#india-shutdown">Mobile internet shutdown and a platform advisory in New Delhi</a></li>
+    <li class="issue__item"><a href="#psiphon-c-22">Psiphon and Canada&#39;s Bill C-22</a></li>
+  </ol>
+</nav>
 <h2 id="telegram-desktop">File-reading flaw in Telegram Desktop</h2>
 <p>A researcher disclosed on 3 October a flaw in Telegram Desktop 7.2.8 and earlier: a single click on a crafted link outside Telegram could send local files to an attacker. The files could include login data that let the attacker take over the account, and the researcher confirmed it only on Windows. The researcher writes that a Telegram commit on GitHub on 16 September fixed the problem and that 7.2.9, released on 17 September, includes the fix, though the official release notes mention only an unrelated rendering fix.</p>
 <p>Telegram Desktop users can check that they are on 7.2.9 or later. The researcher also suggests setting a local passcode, while noting that it only makes stolen login data unusable and does not stop files from being read.</p>
