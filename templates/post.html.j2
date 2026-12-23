@@ -20,10 +20,16 @@
 {% block content %}
 {# data-print-* 只給列印用，印在文章最後，見 SPEC.md「列印」 #}
 <article class="story{% if is_column %} story--column{% endif %}" data-print-label="{{ s.print_from.format(site=s.site_name) }}" data-print-url="{{ page_url }}">
-  <header class="story__head">
+{# id 給閱讀模式用。Readability 依文字量與 id、class 決定要不要收標題區，副標縮短之後少了這個 id，
+   日期、出處與署名常會被漏掉，見 SPEC.md「閱讀模式與朗讀」 #}
+  <header class="story__head" id="story-head">
     <p class="story__date">{% if post.categories %}{% with cat = post.categories[0] %}{% include "_category.html.j2" %}{% endwith %} <span aria-hidden="true">·</span> {% endif %}<time datetime="{{ post.created|iso }}">{{ post.created|full_date }}</time></p>
     <h1 class="story__title">{{ post.title }}</h1>
-    <p class="story__dek">{{ post.description }}</p>
+{# 副標只放 description 的開頭，手機的第一個畫面留給內文。每週短訊的 description 是題目清單，
+   跟下方的本期目錄重複，不放副標。見 SPEC.md「版面」與「每週短訊」 #}
+{% if not brief %}
+    <p class="story__dek">{{ post.description|dek }}</p>
+{% endif %}
     <p class="story__byline">
 {% set line = post|source_line %}
 {# 出處行列出的網站，圖示並排成一串放在行首，跟下方原文區塊的圖示呼應 #}
@@ -63,7 +69,24 @@
 {% endif %}
   </header>
   <div class="story__body content">
+{% if brief %}
+{% set lead, items, stories = brief %}
+{{ lead|safe }}
+{# 本期目錄標上 role，閱讀模式不會抽進正文，朗讀也跳過。只有一則時不需要 #}
+{% if items|length > 1 %}
+<nav class="issue" role="navigation" aria-labelledby="issue-heading">
+  <p class="issue__heading" id="issue-heading">{{ s.issue_heading }}</p>
+  <ol class="issue__list">
+{% for anchor, title in items %}
+    <li class="issue__item"><a href="#{{ anchor }}">{{ title }}</a></li>
+{% endfor %}
+  </ol>
+</nav>
+{% endif %}
+{{ stories|safe }}
+{% else %}
 {{ content|safe }}
+{% endif %}
   </div>
 {# 原文清單在 HTML 裡排在內文之後：手機照順序落在文末，桌機由 grid 放到右欄 #}
 {% include "_source_slip.html.j2" %}
