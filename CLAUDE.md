@@ -6,7 +6,7 @@
 
 ### `.claude/agents/`
 
-七個 subagent 對應 `guides/ai-workflow.md` 裡的角色。做法與回報格式寫在 `guides/ai-workflow.md`，agent 檔只掛上工具與模型，要調整角色先改那份。`news-reader` 刻意不讀 `AGENTS.md` 與 `guides/`，問題清單在 agent 檔另存一份，改 `guides/posts.md`「各方的考量」那一條時要一起改。
+七個 subagent 對應 `guides/ai-workflow.md` 裡的角色。做法與回報格式寫在 `guides/ai-workflow.md`，agent 檔只掛上工具與模型，要調整角色先改那份。`news-reader` 刻意不讀 `AGENTS.md` 與 `guides/`，問題清單在 agent 檔另存一份，改 `guides/posts.md`「模擬讀者」時要一起改。
 
 | agent | 角色 | 模型 | 時機 | 呼叫時要給 |
 |---|---|---|---|---|

@@ -12,7 +12,7 @@
 
 主軸是隱私、匿名網路與網路審查。在這個範圍裡，優先選能帶出具體專案或技術的新聞，例如開源工具的新發布或重大功能、附上方法與程式碼的研究、開放資料集與 API、數位安全的工具與流程。其次是會讓既有做法需要調整的變化，例如常用工具改變使用方式、加密與匿名工具面臨的政策變動、新的監控手法與檢測方式。
 
-金融隱私與新聞自由這兩類的新聞，科技不一定是主角，例如帳戶被凍結、記者被要求交出消息來源。這類新聞要能接回讀者可以使用的工具或做法才選，例如加密通訊、裝置安全或匿名投稿管道。
+金融隱私與新聞自由這兩類的新聞，科技不一定是主角，例如帳戶被凍結、記者被要求交出消息來源。這類新聞要跟隱私、匿名或審查有關才選，例如誰能調取交易紀錄、誰能取得記者的裝置與通訊。
 
 跟隱私、匿名與審查無關的科技新聞、版本公告、沒有技術面可談的政策聲明與閉源產品的行銷文不選。主要用途是追查特定個人的工具也不選，導讀容易成為濫用的操作說明。
 
@@ -24,7 +24,7 @@
 
 ## 專欄
 
-導讀的立場預設中立，專欄是作者署名、寫出自己看法的評論文章，從一個主題整理好幾則新聞，觀點屬於作者，不代表社群的立場。歡迎投稿，署名可以是本名或固定的筆名，題目與投稿的管道見網站上的[投稿專欄](https://anoni.net/news/contribute/)。格式見 [`SPEC.md`](./SPEC.md) 的「專欄」，寫法見 [`guides/column.md`](./guides/column.md)。
+導讀寫社群對一則新聞的看法，專欄是作者署名的評論文章，從一個主題整理好幾則新聞，觀點屬於作者，不代表社群的立場。歡迎投稿，署名可以是本名或固定的筆名，題目與投稿的管道見網站上的[投稿專欄](https://anoni.net/news/contribute/)。格式見 [`SPEC.md`](./SPEC.md) 的「專欄」，寫法見 [`guides/column.md`](./guides/column.md)。
 
 ## 語系
 
@@ -69,7 +69,7 @@ It is maintained by [anoni.net](https://anoni.net/), a community based in Taiwan
 
 The focus is privacy, anonymity networks and internet censorship. Within that scope we prefer news that leads to a concrete project or technology: a new release or major feature of an open-source tool, research published with its methods and code, open datasets and APIs, and digital security tools and practices. Next come changes that mean existing practice has to adapt, such as a widely used tool changing how it works, policy shifts affecting encryption and anonymity tools, and new surveillance techniques and ways to detect them.
 
-In financial privacy and press freedom stories, technology is not always at the centre, as when an account is frozen or a journalist is ordered to reveal a source. We pick these when they lead back to a tool or practice readers can use, such as encrypted messaging, device security or anonymous submission systems.
+In financial privacy and press freedom stories, technology is not always at the centre, as when an account is frozen or a journalist is ordered to reveal a source. We pick these when they bear on privacy, anonymity or censorship, such as who can obtain transaction records, or who can get at a journalist's devices and communications.
 
 We skip technology news unrelated to privacy, anonymity or censorship, release announcements, policy statements with no technical side to discuss, and marketing for closed-source products. We also skip tools whose main use is tracking down particular individuals, since a briefing on one could easily serve as a how-to for abuse.
 
@@ -81,7 +81,7 @@ A side column of the briefings, one entry a day, looking back at what happened o
 
 ## Columns
 
-Briefings stay neutral by default. Columns are signed opinion pieces that draw several stories together around one theme, and the views are the author's own, not the community's. Submissions are welcome, signed with a real name or a consistent pen name; see [Write a column](https://anoni.net/news/en/contribute/) on the site for topics and how to submit. The format is under "專欄" in [`SPEC.md`](./SPEC.md) and the writing guide is [`guides/column.md`](./guides/column.md) (both in Chinese).
+Briefings give the community's view of a single story. Columns are signed opinion pieces that draw several stories together around one theme, and the views are the author's own, not the community's. Submissions are welcome, signed with a real name or a consistent pen name; see [Write a column](https://anoni.net/news/en/contribute/) on the site for topics and how to submit. The format is under "專欄" in [`SPEC.md`](./SPEC.md) and the writing guide is [`guides/column.md`](./guides/column.md) (both in Chinese).
 
 ## Languages
 
