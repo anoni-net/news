@@ -3,13 +3,13 @@ title: Write a column
 description: anoni.net News welcomes column submissions on privacy, anonymity networks, internet censorship and the open source ecosystem behind them. This page covers suitable topics, how to write, bylines and how to submit.
 ---
 
-Columns are the signed pieces in anoni.net News where an author sets out their own view. Briefings gather what each side says without judging who is right; a column makes an argument, and the views belong to the author, not to the anoni.net community. We welcome submissions from researchers, project maintainers, people working in the field and readers who care about these issues.
+Columns are the signed pieces in anoni.net News where an author sets out their own view. Briefings give the community's view of a single story; a column draws an argument out of several, and its views belong to the author, not to the anoni.net community. We welcome submissions from researchers, project maintainers, people working in the field and readers who care about these issues.
 
 ## Suitable topics {#topics}
 
 The focus is the same as the briefings: privacy, anonymity networks and internet censorship, along with the open source ecosystem these tools depend on. A column fits when several news stories point to the same change and you have a view on that change, such as the effects you have seen in your work or as a user after a policy or platform rule changed, or a trade-off faced by a project you help maintain.
 
-A piece that only retells one story, without an argument of its own, is better suited to a briefing. As with the briefings, we do not take pieces whose main use is tracking down particular individuals or instructions that could be abused.
+A piece about a single story is better suited to a briefing. As with the briefings, we do not take pieces whose main use is tracking down particular individuals or instructions that could be abused.
 
 ## How to write {#writing}
 
