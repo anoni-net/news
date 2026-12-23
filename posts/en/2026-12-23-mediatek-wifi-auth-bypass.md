@@ -55,26 +55,26 @@ authors:
   - anoni-net
 ---
 
-When the driver that handles Wi-Fi logins in a router's stock firmware is flawed, changing the password does not keep strangers off the home network. On 12 December a researcher published a batch of vulnerabilities in mt_wifi, MediaTek's closed-source access point driver, which runs on the side of a router that broadcasts the Wi-Fi signal. Testing on his own router, he found that a device in range that did not know the password could join both a WPA2 network and a WPA3-only network, without WPS being switched on. An attacker has to be within the router's Wi-Fi range, and the problem is confined to the router, so phones, laptops and other devices that connect to the network do not need updating because of it.
+When the driver that handles Wi-Fi logins in a router's stock firmware is flawed, changing the password does not keep strangers off the home network. On 12 December a researcher published a batch of vulnerabilities in mt_wifi, MediaTek's closed-source access point driver, which runs on the side of a router that broadcasts the Wi-Fi signal. Testing on his own router, he found that a device in range that did not know the password could join both a WPA2 network and a WPA3-only network, without WPS (quick setup by button or PIN) being switched on. An attacker has to be within the router's Wi-Fi range, and the problem is confined to the router, so phones, laptops and other devices that connect to the network do not need updating because of it.
 
-The affected routers are those with MediaTek chips whose stock firmware uses mt_wifi, and the researcher, having read firmware from GL.iNet, ASUS, Xiaomi, TP-Link, Cudy and other brands, says some models from each of them use it. His hands-on testing used only one GL.iNet router of his own. Among the vendors, only GL.iNet has had staff list the affected models on its official forum. The table shows where each brand stands.
+The affected routers are those with MediaTek chips whose stock firmware uses mt_wifi, and the researcher, having read firmware from GL.iNet, ASUS, Xiaomi, TP-Link, Cudy and other brands, says some models from each of them use it. His hands-on testing used only one GL.iNet router of his own. Among the vendors, only GL.iNet has had staff list the affected models on its official forum (see the table for where each brand stands).
 
-| Model or brand | Status as of 22 December |
+| Model or brand | Status as of 21 December |
 |---|---|
-| GL.iNet MT6000 (Flint 2) | Fixed version 4.11.5 released on 18 December; the researcher found after retesting that it blocks only part of the problem |
-| GL.iNet MT3000 (Beryl AX) | Download page for the fix added after the MT6000 release |
-| GL.iNet X3000 (Spitz AX), XE3000 (Puli AX), MT300N-V2 (Mango) | Affected, with no word of a fix as of 21 December |
+| GL.iNet MT6000 (Flint 2) | Affected; fixed version 4.11.5 released on 18 December, judged by the researcher after retesting to block only part of the problem |
+| GL.iNet MT3000 (Beryl AX) | Affected; download page for the fix added after the MT6000 release |
+| GL.iNet X3000 (Spitz AX), XE3000 (Puli AX), MT300N-V2 (Mango) | Affected, with no word of a fix |
 | Newer GL.iNet models such as the Flint 4 and Slate 7 Pro | Should not be affected, according to GL.iNet staff |
-| TP-Link | Evaluating which products are affected |
-| ASUS, Xiaomi, Cudy | No mention of these vulnerabilities on their advisory pages |
+| TP-Link | Its 19 December advisory says it is evaluating which products are affected |
+| ASUS, Xiaomi, Cudy | As of 22 December, no mention of these vulnerabilities on their advisory pages |
 
-Version 4.11.5 blocks only some of the attacks. When the researcher retested on the day it came out, most of the attacks he had published no longer worked, but a network offering WPA2 (WPA2 only, or mixed WPA2 and WPA3) could still be joined without the password. In his tests a WPA3-only network could still be joined by reusing another device's earlier WPA3 login, though under much stricter conditions than before. Anyone in range can also still make the router reboot or stop responding.
+When the researcher retested on the day 4.11.5 came out, most of the attacks he had published no longer worked, but a network offering WPA2 (WPA2 only, or mixed WPA2 and WPA3) could still be joined without the password. In his tests a WPA3-only network could still be joined by reusing another device's earlier WPA3 login, though under much stricter conditions than before. Anyone in range can also still make the router reboot or stop responding.
 
 Owners of the MT6000 and MT3000 can also choose GL.iNet's op25 firmware, which is based on the open-source router system OpenWrt and uses the open-source Wi-Fi driver mt76. GL.iNet currently assesses it as unaffected.
 
 MediaTek updated its monthly security bulletin on 18 December, adding nine wlan vulnerabilities whose types include authentication bypass and predictable random numbers. Those types resemble the issues the researcher published, but the bulletin does not state how the two relate. On 21 December a GL.iNet staff member wrote on the forum that MediaTek had recently supplied a patch, which GL.iNet is validating.
 
-TP-Link's advisory, updated on 19 December, says the company will release firmware updates once it has MediaTek's patches, and owners can check it for the affected models and firmware it says will be added. Owners of other brands' routers with MediaTek chips can watch the release notes of firmware updates for their own model, bearing in mind that a model left unmentioned is not thereby shown to be unaffected.
+TP-Link owners can check the company's advisory for the affected models and firmware it says will be added, with firmware updates to follow once it has MediaTek's patches. Owners of other brands' routers with MediaTek chips can watch the release notes of firmware updates for their own model, bearing in mind that a model left unmentioned is not thereby shown to be unaffected.
 
 ## Perspective {#perspective}
 
