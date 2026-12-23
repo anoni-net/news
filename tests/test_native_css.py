@@ -64,6 +64,13 @@ async def scenarios(ws_url, base):
         results["高對比色塊"] = await b.eval(style(".cat", "background-color", "::before"))
         results["高對比字色"] = await b.eval(style("body", "color"))
 
+        # 手機上的表格：兩欄的整理表換行，三欄以上的在自己的範圍內橫向捲動
+        await b.call("Emulation.setEmulatedMedia", features=[])
+        await b.open(POST, "real")
+        results["手機表格"] = await b.eval(
+            "[...document.querySelectorAll('.story__body table')].map(t => [t.rows[0].cells.length, t.scrollWidth > t.clientWidth,"
+            " getComputedStyle(t.rows[1].cells[1]).whiteSpace, t.getBoundingClientRect().width <= t.parentElement.clientWidth])")
+
         # 增加對比：只改顏色，版面不變。比對同一頁在一般與增加對比時，每個元素的位置與大小
         await b.call("Emulation.setDeviceMetricsOverride", width=390, height=900, deviceScaleFactor=1, mobile=True)
         rects = "[...document.querySelectorAll('body *')].map(e => { const r = e.getBoundingClientRect(); return [r.x, r.y, r.width, r.height].map(Math.round).join(','); }).join(';')"
@@ -136,6 +143,10 @@ def test_forced_colors_keeps_header_and_category_marks(results):
     assert adjust == "none" and header_bg == "rgb(0, 62, 87)"
     # 分類色塊改用文字色，跟字色相同，不會變成透明或背景色
     assert results["高對比色塊"] == results["高對比字色"]
+
+
+def test_two_column_table_wraps_on_phones(results):
+    assert results["手機表格"] == [[5, True, "nowrap", True], [2, False, "normal", True]]
 
 
 def test_long_lists_skip_offscreen_layout(results):

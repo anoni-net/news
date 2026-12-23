@@ -70,7 +70,7 @@ Even once Part 2 is in force, it will not bind every provider straight away. The
 
 Regulations can require providers to retain metadata (records about communications other than their content) for up to six months, but cannot require them to retain the content of communications, web browsing history or social media activity. A ministerial order can contain only the kinds of provisions that such regulations could. A provider that receives an order may not disclose it without permission, and that includes the fact that it received one. Before issuing an order, the minister must decide whether any of it would be appropriate to make public.
 
-Windscribe has said it is moving its headquarters, and the announcement does not mention its servers in Canada. As of 22 December the company had not published its new location or a date for the move. Its concern is being forced to retain metadata about its users while being barred from telling them. The announcement also says the company would first have to receive an order, or be covered by regulations, before it had to start collecting data.
+Windscribe has said it is moving its headquarters, but as of 22 December it had not published the new location or a date for the move. Its concern is being forced to retain metadata about its users while being barred from telling them. The announcement also says the company would first have to receive an order, or be covered by regulations, before it had to start collecting data.
 
 ## Perspective {#perspective}
 

@@ -15,7 +15,9 @@ guides/ 規定的段落句數要靠逐句讀，2026-10 一篇導讀的第一輪�
 
 - 「（本文的推論）」這類括號標籤，改在句子裡交代依據
 - 「本文」超過 2 次
-- 交代資料缺口的句子（查不到、沒有寫、查閱時……）超過 2 句，查證過程寫在 map.md 與 PR 內文
+- 交代資料缺口的句子（查不到、沒有寫、查閱時……）超過 2 句，查證過程寫在 map.md 與 PR 內文。
+  導讀歷史只有兩段，description 只有兩三句，出現一句就列出，正體與簡體都檢查。2026-12-23 的導讀歷史
+  在 description 與內文各寫了一次「條文都沒有寫到手機密碼」，當時只數內文、上限 2 句，沒有攔到
 - 用「依」或「根據」開頭的段落。寫作風格規範「敘事結構」寫明段落不用出處開頭，先寫重點，出處放進句子裡。
   2026-12-19 以前只列連續 3 段以上的情況
 - zh-TW 的導讀超過 1,500 字（只數漢字），照「主線與取捨」檢查每段接不接得回主線，短訊不算
@@ -48,10 +50,14 @@ EN_END = re.compile(r"(?:(?<=[.!?])|(?<=[.!?][\"”’)])|(?<=[.!?][\"”’)]{2
 SKIP_PREFIXES = ("#", "- ", "* ", "+ ", "|", ">", "!!!", "???")
 FENCES = ("```", "~~~")
 MAX_SELF_REFERENCES = 2
-MAX_GAP_SENTENCES = 2
+MAX_GAP_SENTENCES = {"history": 0}
+DEFAULT_MAX_GAP_SENTENCES = 2
 MAX_HAN = 1500
 SELF_LABEL = re.compile(r"（本文[^（）]{0,8}）")
-GAP = re.compile(r"查不到|找不到|沒有查到|沒有核對|查閱時|無法確認|沒有寫|沒有提到|沒有說明|沒有列出|沒有交代")
+GAP = re.compile(
+    r"查不到|找不到|查[閱阅][時时]|[無无]法[確确][認认]"
+    r"|[沒没]有(?:查到|核[對对]|[寫写]|提到|[說说]明|列出|交代|[規规]定|明文)"
+)
 # 「依然」、「依舊」不是出處
 SOURCE_LEAD = re.compile(r"^(?:依據?|根據)(?!然|舊)")
 HAN = re.compile(r"[\u4e00-\u9fff]")
@@ -168,6 +174,16 @@ def long_sentences(text: str, where: str) -> list[str]:
     return found
 
 
+def gap_in_front_matter(text: str, where: str) -> list[str]:
+    """description 與「同一天還有」只有兩三句，不留給資料缺口。"""
+    _, pieces = mask(text)
+    return [
+        f"{where}：交代資料缺口的句子，改成讀者會遇到的事或整句拿掉：{unmask(sentence, pieces)[:40]}"
+        for sentence in split_sentences(text, english=False)
+        if GAP.search(sentence)
+    ]
+
+
 def is_brief(path: Path) -> bool:
     return "weekly-brief" in path.name
 
@@ -182,9 +198,11 @@ def transcription(path: Path, blocks: list[tuple[int, str]]) -> list[str]:
     if selves > MAX_SELF_REFERENCES:
         found.append(f"{path}：「本文」出現 {selves} 次，一篇以 {MAX_SELF_REFERENCES} 次為限")
     gaps = [line for line, text in blocks for sentence in split_sentences(text, english=False) if GAP.search(sentence)]
-    if len(gaps) > MAX_GAP_SENTENCES:
+    limit = MAX_GAP_SENTENCES.get(site_parts(path)[0], DEFAULT_MAX_GAP_SENTENCES)
+    if len(gaps) > limit:
         shown = "、".join(str(line) for line in gaps)
-        found.append(f"{path}：交代資料缺口的句子有 {len(gaps)} 句（第 {shown} 行的段落），一篇以 {MAX_GAP_SENTENCES} 句為限")
+        allowed = f"一篇以 {limit} 句為限" if limit else "導讀歷史不寫，改成讀者會遇到的事或整句拿掉"
+        found.append(f"{path}：交代資料缺口的句子有 {len(gaps)} 句（第 {shown} 行的段落），{allowed}")
     for line, text in blocks:
         if SOURCE_LEAD.match(text):
             found.append(f"{path}:{line}：段落用「依」或「根據」開頭，先寫這段的重點，出處放進句子裡")
@@ -214,6 +232,7 @@ def check(path: Path) -> list[str]:
     if not english:
         for text in meta_texts:
             found += long_sentences(text, f"{path}:front matter")
+            found += gap_in_front_matter(text, f"{path}:front matter")
     for line, text in blocks:
         where = f"{path}:{line}"
         count = len(split_sentences(text, english))

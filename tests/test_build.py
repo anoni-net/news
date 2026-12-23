@@ -127,6 +127,60 @@ def test_meta_description_long_first_sentence_gets_ellipsis():
     assert len(out) <= 155 and out.endswith("…") and not out.endswith(",…")
 
 
+def test_dek_keeps_first_sentence_only():
+    first = "研究者公開一批路由器漏洞，" + "也" * 40 + "。"
+    assert build.dek(first + "第二句寫修補的進度。", "zh-TW") == first
+    assert build.dek("一句話的描述。", "zh-TW") == "一句話的描述。"
+
+
+def test_dek_adds_next_sentence_when_first_is_short():
+    text = "與使用密碼管理器的人有關。" + "業者公告" + "也" * 40 + "。第三句。"
+    assert build.dek(text, "zh-TW") == text.removesuffix("第三句。")
+
+
+def test_dek_english():
+    first = "On 27 November the U.S. agency published version 2.0 of its tool, " + "and " * 15 + "that is all."
+    assert build.dek(first + " The second sentence follows.", "en") == first
+    assert build.dek("Relevant to anyone who uses it. " + first + " Third.", "en") == "Relevant to anyone who uses it. " + first
+
+
+def test_dek_on_page_and_full_description_elsewhere(tmp_path):
+    """文章頁的副標只有第一句，首頁、RSS 維持完整的 description。"""
+    import shutil
+    shutil.copytree(FIXTURES, tmp_path / "fixtures")
+    posts = tmp_path / "fixtures" / "posts"
+    path = posts / "2026-09-18-zkp-age-verification.md"
+    first, second = "第一句寫發生什麼事，" + "也" * 40 + "。", "第二句寫後來的進展。"
+    path.write_text(re.sub(r"^description: .*$", f"description: {first}{second}", path.read_text(encoding="utf-8"), flags=re.M),
+                    encoding="utf-8")
+    targets, _, _ = build.build(posts, tmp_path / "out", ["clearnet"])
+    out = targets["clearnet"].out
+    page = (out / "2026/09/zkp-age-verification/index.html").read_text(encoding="utf-8")
+    assert f'<p class="story__dek">{first}</p>' in page
+    # 閱讀模式靠這個 id 收進標題區，見 SPEC.md「閱讀模式與朗讀」
+    assert '<header class="story__head" id="story-head">' in page
+    assert f'<p class="brief__dek">{first}{second}</p>' in (out / "index.html").read_text(encoding="utf-8")
+    assert first + second in (out / "feed.xml").read_text(encoding="utf-8")
+
+
+def test_brief_has_issue_contents(tmp_path):
+    """每週短訊的本期目錄放在開頭那一句與第一則之間，不放副標，RSS 不放目錄。"""
+    from brief_fixture import add_brief
+    import shutil
+    shutil.copytree(FIXTURES, tmp_path / "fixtures")
+    posts = tmp_path / "fixtures" / "posts"
+    rel = add_brief(posts)
+    targets, _, _ = build.build(posts, tmp_path / "out")
+    for name, target in targets.items():
+        page = (target.out / rel / "index.html").read_text(encoding="utf-8")
+        assert "story__dek" not in page, name
+        nav = re.search(r'<nav class="issue" role="navigation".*?</nav>', page, re.S)
+        assert re.findall(r'<a href="#([^"]+)">(.*?)</a>', nav.group(0)) == [("first", "第一則 A&amp;B"), ("second", "第二則")]
+        assert page.index("這一期收 2 則。") < nav.start() < page.index('<h2 id="first">')
+        assert 'class="issue"' not in (target.out / "feed.xml").read_text(encoding="utf-8")
+        assert 'class="issue"' not in (target.out / "2026/09/zkp-age-verification/index.html").read_text(encoding="utf-8")
+
+
 def test_short_title_and_meta_description_override(tmp_path):
     text = GOOD.replace("authors:", "short_title: 短標\nmeta_description: 給搜尋結果的摘要。\nauthors:")
     post = build.load_post(write_post(tmp_path, text), AUTHORS)

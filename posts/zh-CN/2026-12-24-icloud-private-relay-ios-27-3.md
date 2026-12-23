@@ -1,6 +1,6 @@
 ---
-title: iCloud Private Relay 在 iOS 27.3 的 WebTransport 泄露报告
-description: 研究者报告，iOS 27.3 的 Safari 开着 iCloud Private Relay 时，使用 WebTransport 的网站又能获取真实 IP。到 12 月 21 日，Apple 没有回应这次的报告，也还没有修复版。
+title: iCloud Private Relay 在 iOS 27.3 的 WebTransport 泄露报告与 27.3.1 的修复
+description: 研究者报告，iOS 27.3 的 Safari 开着 iCloud Private Relay 时，使用 WebTransport 的网站又能获取真实 IP。Apple 12 月 21 日推出 iOS 27.3.1，修复一项开着 Private Relay 时网站可能获取用户 IP 的 WebKit 问题，致谢的是报告的研究者。
 date: 2026-12-24T00:00:00+08:00
 slug: icloud-private-relay-ios-27-3
 categories:
@@ -21,6 +21,10 @@ sources:
     url: https://www.privacyguides.org/news/2026/08/05/apples-private-relay-leaks-your-real-ip-address-in-safari/
     publisher: Privacy Guides
     date: 2026-08-05
+  - title: About the security content of iOS 27.3.1 and iPadOS 27.3.1
+    url: https://support.apple.com/en-us/150281
+    publisher: Apple
+    date: 2026-12-21
   - title: About the security content of iOS 27.3 and iPadOS 27.3
     url: https://support.apple.com/en-us/150141
     publisher: Apple
@@ -41,10 +45,6 @@ sources:
   - title: iOS and iPadOS 27 - Feature Availability
     url: https://www.apple.com/ios/feature-availability/
     publisher: Apple
-  - title: Apple發布iOS與iPadOS 27.3版，修補137個漏洞
-    url: https://www.ithome.com.tw/news/181365
-    publisher: iThome
-    date: 2026-12-16
   - title: How to install Tor Browser
     url: https://support.torproject.org/tormobile/tormobile-3/
     publisher: Tor Project
@@ -59,7 +59,7 @@ authors:
   - anoni-net
 ---
 
-iPhone 的 Safari 开着 iCloud Private Relay（iCloud+ 付费方案的一部分）、系统更新到 iOS 27.3 的人，访问的网站只要用 WebTransport 建立连接，就可能获取设备的真实 IP。到 12 月 21 日，Apple 没有回应这次的报告，也还没有修复版。Privacy Guides 推测可能要等到 27.3.1。依研究者的说法，26.6.1 到 27.2.1 没有这个问题，26.6.1 之前的版本有 8 月披露的泄露。
+iPhone 的 Safari 开着 iCloud Private Relay（iCloud+ 付费方案的一部分）、系统更新到 iOS 27.3 的人，访问的网站只要用 WebTransport 建立连接，就可能获取设备的真实 IP。Apple 12 月 21 日推出 iOS 27.3.1，安全性内容页列出一项 WebKit 的问题：开着 Private Relay 时，网站可能获取用户的 IP 地址。致谢的正是报告这次问题的研究者，说明里没有写到 WebTransport。依研究者的说法，26.6.1 到 27.2.1 没有这个问题，26.6.1 之前的版本有 8 月披露的泄露。
 
 两位研究者 12 月 14 日在 X 上报告这个问题，隐私信息网站 Privacy Guides 隔天转述。Privacy Guides 的文章作者用研究者自家产品 Psylo 的测试网站 `leaks.psylo.app` 自行测试，WebTransport 那一项似乎也显示了真实 IP。
 
@@ -69,7 +69,7 @@ WebTransport 在 8 月就出过同样的问题，研究者当时公开 WebKit �
 
 ## 导读观点 {#perspective}
 
-已经更新到 27.3、开着 Private Relay 的人，可以先用前面提到的 Psylo 测试网站，确认 WebTransport 那一项有没有显示真实 IP。修复之前需要隐藏 IP 的人，Privacy Guides 的建议是可以使用设备层级的 VPN。还没更新的人如果考虑停在 26.6.1 到 27.2.1 之间的版本，要一并考虑 27.3 修复的 137 个漏洞。其中一个可能让 App 获取最高权限，另一个可能让 App 记录其他 App 的按键。
+开着 Private Relay 的人，可以更新到 27.3.1，再用前面提到的 Psylo 测试网站确认 WebTransport 那一项不再显示真实 IP。到 12 月 23 日，我们没有找到研究者或 Privacy Guides 确认修好的说明。27.3.1 也修复一个备份功能的漏洞，Apple 表示在 iOS 27.3 之前的版本上，这个漏洞可能已被用于针对特定对象的攻击。
 
 即使这次的缺口修好，Apple 列出的保护范围也只有 Safari 的网页连接、DNS 查询与设备发出的未加密流量。从 Apple 的两份说明来看，其他 App 自己加密的连接不在这个范围内。网络运营商与第一层中继仍会收到用户的真实 IP，网站获取的临时 IP 也对应到大致的地区。
 
