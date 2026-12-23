@@ -132,3 +132,16 @@ def test_long_sentence_counts_parentheses_and_source_parens(tmp_path):
     assert any("一句 90 字，超過 80 字" in item for item in found)
     assert any("出處寫在括號裡 （依某網站保存的說明頁）" in item for item in found)
     assert not any("出處寫在括號裡" in item for item in body_items(write(tmp_path, "posts/b.md", "甲（2026 年 11 月 8 日查閱）。\n")))
+
+
+def test_gap_sentences_in_history_and_front_matter(tmp_path):
+    # 2026-12-23 的導讀歷史，description 與內文各一句，舊的規則沒有攔到
+    text = "台灣刑事訴訟法的緘默權與扣押條文都沒有寫到手機密碼。"
+    front = f"---\nsnapshots:\n  - date: 2026-12-23\n    description: 這一天，船員獲釋。{text}\n---\n\n"
+    for rel, body in (("history/12-23.md", text), ("history/zh-CN/12-23.md", "条文都没有写到手机密码。")):
+        found = prose_check.check(write(tmp_path, rel, body + "\n", front))
+        assert len([item for item in found if "資料缺口" in item]) == 2
+    # 導讀的內文維持兩句的額度，description 沒有
+    post = write(tmp_path, "posts/a.md", text + "\n", f"---\ndescription: {text}\n---\n\n")
+    found = [item for item in prose_check.check(post) if "資料缺口" in item]
+    assert len(found) == 1 and "front matter" in found[0]
