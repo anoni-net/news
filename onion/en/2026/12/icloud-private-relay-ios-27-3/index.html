@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iCloud Private Relay leak and the iOS 27.3.1 patch | anoni.net News</title>
+<meta name="description" content="Researchers report that in iOS 27.3, websites using WebTransport can again obtain the real IP address of an iPhone with iCloud Private Relay on in Safari.">
+<meta name="robots" content="max-image-preview:large">
+<link rel="canonical" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/icloud-private-relay-ios-27-3/">
+<link rel="alternate" hreflang="zh-Hant" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/icloud-private-relay-ios-27-3/">
+<link rel="alternate" hreflang="zh-Hans" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/zh-cn/2026/12/icloud-private-relay-ios-27-3/">
+<link rel="alternate" hreflang="en" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/icloud-private-relay-ios-27-3/">
+<link rel="alternate" hreflang="x-default" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/icloud-private-relay-ios-27-3/">
+<link rel="stylesheet" href="/css/news.css?v=20804cc573">
+<link rel="icon" href="/favicon.svg?v=48b9d7fc37" type="image/svg+xml">
+<link rel="alternate" type="application/rss+xml" title="anoni.net News" href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/feed.xml">
+<meta property="og:site_name" content="anoni.net News">
+<meta property="og:locale" content="en_US">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Reported WebTransport leak in iCloud Private Relay on iOS 27.3, and the patch in 27.3.1">
+<meta property="og:description" content="Researchers report that in iOS 27.3, websites using WebTransport can again obtain the real IP address of an iPhone with iCloud Private Relay on in Safari.">
+<meta property="og:url" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/icloud-private-relay-ios-27-3/">
+<meta property="og:image" content="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/og-en.png?v=2c12b09487">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="anoni.net News">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image:alt" content="anoni.net News">
+<meta property="article:published_time" content="2026-12-24T00:00:00+08:00">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "NewsArticle",
+  "headline": "Reported WebTransport leak in iCloud Private Relay on iOS 27.3, and the patch in 27.3.1",
+  "description": "Researchers report that in iOS 27.3, websites using WebTransport can again obtain the real IP address of an iPhone with iCloud Private Relay on in Safari. On 21 December Apple released iOS 27.3.1, which patches a WebKit issue that could let a website determine a user's IP address with Private Relay on, and credits the researchers who made the report.",
+  "datePublished": "2026-12-24T00:00:00+08:00",
+  "url": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/icloud-private-relay-ios-27-3/",
+  "mainEntityOfPage": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/icloud-private-relay-ios-27-3/",
+  "image": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/og-en.png",
+  "inLanguage": "en",
+  "author": [
+    {
+      "@type": "Organization",
+      "name": "anoni.net",
+      "url": "http://anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/logo-512.png",
+        "width": 512,
+        "height": 512
+      }
+    }
+  ],
+  "publisher": {
+    "@type": "Organization",
+    "name": "anoni.net",
+    "url": "http://anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/",
+    "logo": {
+      "@type": "ImageObject",
+      "url": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/logo-512.png",
+      "width": 512,
+      "height": 512
+    }
+  },
+  "citation": [
+    {
+      "@type": "CreativeWork",
+      "name": "Private Relay Flaw Returns in iOS 27.3",
+      "url": "https://www.privacyguides.org/news/2026/12/15/private-relay-flaw-returns-in-ios-27-3/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "IP and DNS Leaks in WebKit Affecting Proxy Browsers and Apple iCloud Private Relay",
+      "url": "https://mysk.blog/2026/08/04/webkit-proxy-icloud-private-relay-ip-leak/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Apple's Private Relay Leaks Your Real IP Address in Safari",
+      "url": "https://www.privacyguides.org/news/2026/08/05/apples-private-relay-leaks-your-real-ip-address-in-safari/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "About the security content of iOS 27.3.1 and iPadOS 27.3.1",
+      "url": "https://support.apple.com/en-us/150281"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "About the security content of iOS 27.3 and iPadOS 27.3",
+      "url": "https://support.apple.com/en-us/150141"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "About the security content of iOS 26.6.1 and iPadOS 26.6.1",
+      "url": "https://support.apple.com/en-us/148282"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "About iCloud Private Relay",
+      "url": "https://support.apple.com/en-us/102602"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Manage iCloud Private Relay for specific websites, networks or system settings",
+      "url": "https://support.apple.com/en-ie/102022"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "iCloud Private Relay & Privacy",
+      "url": "https://www.apple.com/legal/privacy/data/en/icloud-relay/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "iOS and iPadOS 27 - Feature Availability",
+      "url": "https://www.apple.com/ios/feature-availability/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "How to install Tor Browser",
+      "url": "https://support.torproject.org/tormobile/tormobile-3/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Free the internet. With Mullvad VPN.",
+      "url": "https://mullvad.net/en/vpn"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "App Review Guidelines",
+      "url": "https://developer.apple.com/app-store/review/guidelines/"
+    },
+    {
+      "@type": "CreativeWork",
+      "name": "Using alternative browser engines in Japan",
+      "url": "https://developer.apple.com/support/alternative-browser-engines-jp/"
+    }
+  ],
+  "articleSection": "Phones & Apps"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "News",
+      "item": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Phones & Apps",
+      "item": "http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/category/mobile/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Reported WebTransport leak in iCloud Private Relay on iOS 27.3, and the patch in 27.3.1"
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="site-header__home" href="/en/"><img class="site-header__logo" src="/logo-wordmark-white.svg?v=debd9394d0" alt="anoni.net" width="116" height="28"> <span class="site-header__product">News</span></a>
+  </div>
+</header>
+<main class="story-wrap">
+<article class="story" data-print-label="From anoni.net News: " data-print-url="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/icloud-private-relay-ios-27-3/">
+  <header class="story__head" id="story-head">
+    <p class="story__date"><a class="cat cat--mobile" href="/en/category/mobile/">Phones &amp; Apps</a>
+ <span aria-hidden="true">·</span> <time datetime="2026-12-24T00:00:00+08:00">Thursday, 24 December 2026</time></p>
+    <h1 class="story__title">Reported WebTransport leak in iCloud Private Relay on iOS 27.3, and the patch in 27.3.1</h1>
+    <p class="story__dek">Researchers report that in iOS 27.3, websites using WebTransport can again obtain the real IP address of an iPhone with iCloud Private Relay on in Safari.</p>
+    <p class="story__byline">
+      <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/assets/favicons/privacyguides.org-9c0b097f.png" width="16" height="16" alt="" decoding="async"><img src="/assets/favicons/mysk.blog-7b5f049a.png" width="16" height="16" alt="" decoding="async"><img src="/assets/favicons/support.apple.com-573bbc30.png" width="16" height="16" alt="" decoding="async"></span> <span>Based on 14 sources, including Privacy Guides, Mysk, Apple</span></a></span>
+      <span>By anoni.net community</span>
+    </p>
+<nav class="story__langs" role="navigation" aria-label="Other languages"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.87,15.07L10.33,12.56L10.36,12.53C12.1,10.59 13.34,8.36 14.07,6H17V4H10V2H8V4H1V6H12.17C11.5,7.92 10.44,9.75 9,11.35C8.07,10.32 7.3,9.19 6.69,8H4.69C5.42,9.63 6.42,11.17 7.67,12.56L2.58,17.58L4,19L9,14L12.11,17.11L12.87,15.07M18.5,10H16.5L12,22H14L15.12,19H19.87L21,22H23L18.5,10M15.88,17L17.5,12.67L19.12,17H15.88Z" /></svg> Also in <a href="/2026/12/icloud-private-relay-ios-27-3/" hreflang="zh-Hant" lang="zh-Hant">正體中文</a>, <a href="/zh-cn/2026/12/icloud-private-relay-ios-27-3/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav>
+  </header>
+  <div class="story__body content">
+<p>On an iPhone updated to iOS 27.3 with iCloud Private Relay (part of the paid iCloud+ subscription) turned on in Safari, any website that sets up a connection using WebTransport may be able to obtain the device's real IP address. On 21 December Apple released iOS 27.3.1, whose security content page lists a WebKit issue in which a website may be able to determine a user's IP address with Private Relay turned on. The entry credits the same researchers who made this report, and does not mention WebTransport. According to the researchers, versions 26.6.1 through 27.2.1 do not have this problem, while versions before 26.6.1 have the leak disclosed in August.</p>
+<p>Two researchers reported the problem on X on 14 December, and the privacy information site Privacy Guides relayed it the next day. The author of the Privacy Guides article ran their own test on <code>leaks.psylo.app</code>, the test site for Psylo, a product made by the researchers' own company, and the WebTransport check appeared to show the real IP address as well.</p>
+<p>Private Relay routes Safari's connections through two relays: the real IP address goes only to the first, operated by Apple, and the second, operated by a third party, generates a temporary IP address to connect to the website. Private Relay is designed so that no single party can know both who the user is and which sites they visit. WebTransport is a feature that lets a web page open a separate HTTP/3 connection to a server. According to the researchers' August article, the connection that WebKit (the web engine that every browser on iOS in practice uses) builds for this does not go through Private Relay, so the website receives the real IP address.</p>
+<p>WebTransport had the same problem in August, when the researchers made public three WebKit features that bypass proxy settings, the other two being DNS prefetching and a WebAuthn feature used in sign-in verification. In iOS 26.6.1 Apple fixed the part that leaked the IP address with Private Relay turned on, but WebKit still ignored the browser's proxy settings when building WebTransport connections. Privacy Guides' explanation is that 27.3 fixed the proxy settings issue, yet after that same change WebTransport once again bypasses Private Relay. Privacy Guides also relays the researchers' theory that the error may have come from merging two branches of Apple's code, each of which fixed one of the problems.</p>
+<h2 id="perspective">Perspective</h2>
+<p>People who have Private Relay on can update to 27.3.1, then use the Psylo test site mentioned above to check that the WebTransport item no longer shows their real IP address. As of 23 December, we had not found any statement from the researchers or Privacy Guides confirming the fix. The update also patches a vulnerability in the backup feature that, according to Apple, may have been exploited in an attack against specific targeted individuals on versions before iOS 27.3.</p>
+<p>Even once this gap is fixed, the protection Apple lists covers only Safari's web browsing, DNS queries, and unencrypted traffic leaving the device. Judging from Apple's two explanations of the service, connections that other apps encrypt themselves fall outside that scope. The network provider and the first relay still receive the user's real IP address, and the temporary IP address that websites get still corresponds to an approximate region.</p>
+<p>Private Relay has to be turned off on some networks, and it turns off automatically in places where it is not offered, after which network providers and websites can monitor activity in Safari. The first case covers networks that need to audit traffic, such as those of businesses and schools. As of 21 December, Taiwan, Hong Kong and Macao are among the places Apple lists as available, and mainland China is not on the list.</p>
+<p>Elsewhere in Asia, Apple's iOS 27 feature availability page lists Private Relay for places such as Japan, South Korea and Singapore, while the Philippines and Thailand are not on the list. Apple's support page says Private Relay turns off automatically when a user travels somewhere it isn't available, which would apply in those two countries if their absence from the list means the service is not offered there. Every browser on iOS in practice has to use WebKit, which is why the August leaks also reached other browsers with proxy features. Apple's App Store Review Guidelines describe entitlements for other browser engines only for the EU and Japan, and Apple's page for Japan says they apply to iOS 26.2 and later.</p>
+<p>For anyone who wants to use Tor (the onion routing network), as of 21 December there is no Tor Browser for iOS, and the Tor Project recommends the open-source Onion Browser instead. Because every browser on iOS in practice uses WebKit, Onion Browser cannot offer the same protection as Tor Browser, and the leak disclosed in August affected it at the time too.</p>
+<p>A device-wide VPN sends the whole phone's traffic into an encrypted tunnel at the system level without using the browser's proxy settings, and both the researchers and Privacy Guides say VPNs are not affected by these leaks. With Mullvad, for example, traffic and all DNS queries pass through the encrypted tunnel to its server first and then on to the website. Given the two-relay design described earlier, a single VPN provider that carries all the traffic can see both the real IP address and the sites visited. Apple hands the two relays to different operators to avoid this.</p>
+  </div>
+<aside class="source-slip" id="sources" aria-labelledby="source-slip-heading">
+  <h2 class="source-slip__heading" id="source-slip-heading">Sources (14)</h2>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.privacyguides.org/news/2026/12/15/private-relay-flaw-returns-in-ios-27-3/"><img class="source-slip__icon" src="/assets/favicons/privacyguides.org-9c0b097f.png" width="16" height="16" alt="" loading="lazy" decoding="async">Private Relay Flaw Returns in iOS 27.3</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Privacy Guides</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-12-15">15 December 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://mysk.blog/2026/08/04/webkit-proxy-icloud-private-relay-ip-leak/"><img class="source-slip__icon" src="/assets/favicons/mysk.blog-7b5f049a.png" width="16" height="16" alt="" loading="lazy" decoding="async">IP and DNS Leaks in WebKit Affecting Proxy Browsers and Apple iCloud Private Relay</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Mysk</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-08-04">4 August 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.privacyguides.org/news/2026/08/05/apples-private-relay-leaks-your-real-ip-address-in-safari/"><img class="source-slip__icon" src="/assets/favicons/privacyguides.org-9c0b097f.png" width="16" height="16" alt="" loading="lazy" decoding="async">Apple&#39;s Private Relay Leaks Your Real IP Address in Safari</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Privacy Guides</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-08-05">5 August 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://support.apple.com/en-us/150281"><img class="source-slip__icon" src="/assets/favicons/support.apple.com-573bbc30.png" width="16" height="16" alt="" loading="lazy" decoding="async">About the security content of iOS 27.3.1 and iPadOS 27.3.1</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Apple</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-12-21">21 December 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://support.apple.com/en-us/150141"><img class="source-slip__icon" src="/assets/favicons/support.apple.com-573bbc30.png" width="16" height="16" alt="" loading="lazy" decoding="async">About the security content of iOS 27.3 and iPadOS 27.3</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Apple</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-12-14">14 December 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://support.apple.com/en-us/148282"><img class="source-slip__icon" src="/assets/favicons/support.apple.com-573bbc30.png" width="16" height="16" alt="" loading="lazy" decoding="async">About the security content of iOS 26.6.1 and iPadOS 26.6.1</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Apple</dd></div>
+      <div><dt>Published</dt><dd><time datetime="2026-09-14">14 September 2026</time></dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://support.apple.com/en-us/102602"><img class="source-slip__icon" src="/assets/favicons/support.apple.com-573bbc30.png" width="16" height="16" alt="" loading="lazy" decoding="async">About iCloud Private Relay</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Apple</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://support.apple.com/en-ie/102022"><img class="source-slip__icon" src="/assets/favicons/support.apple.com-573bbc30.png" width="16" height="16" alt="" loading="lazy" decoding="async">Manage iCloud Private Relay for specific websites, networks or system settings</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Apple</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.apple.com/legal/privacy/data/en/icloud-relay/"><img class="source-slip__icon" src="/assets/favicons/apple.com-573bbc30.png" width="16" height="16" alt="" loading="lazy" decoding="async">iCloud Private Relay &amp; Privacy</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Apple</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://www.apple.com/ios/feature-availability/"><img class="source-slip__icon" src="/assets/favicons/apple.com-573bbc30.png" width="16" height="16" alt="" loading="lazy" decoding="async">iOS and iPadOS 27 - Feature Availability</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Apple</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://support.torproject.org/tormobile/tormobile-3/"><img class="source-slip__icon" src="/assets/favicons/support.torproject.org-f88d6334.png" width="16" height="16" alt="" loading="lazy" decoding="async">How to install Tor Browser</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Tor Project</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://mullvad.net/en/vpn"><img class="source-slip__icon" src="/assets/favicons/mullvad.net-21b79597.png" width="16" height="16" alt="" loading="lazy" decoding="async">Free the internet. With Mullvad VPN.</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Mullvad</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://developer.apple.com/app-store/review/guidelines/"><img class="source-slip__icon" src="/assets/favicons/developer.apple.com-30fa6887.png" width="16" height="16" alt="" loading="lazy" decoding="async">App Review Guidelines</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Apple</dd></div>
+    </dl>
+  </div>
+  <div class="source-slip__item">
+    <p class="source-slip__title" lang="en"><a href="https://developer.apple.com/support/alternative-browser-engines-jp/"><img class="source-slip__icon" src="/assets/favicons/developer.apple.com-30fa6887.png" width="16" height="16" alt="" loading="lazy" decoding="async">Using alternative browser engines in Japan</a></p>
+    <dl class="source-slip__meta">
+      <div><dt>Publisher</dt><dd>Apple</dd></div>
+    </dl>
+  </div>
+</aside>
+</article>
+<nav class="tools" role="navigation" aria-labelledby="tools-heading">
+  <h2 class="thread__heading" id="tools-heading">Related guides and tools</h2>
+  <ul class="thread__list">
+    <li class="thread__item">
+      <span class="thread__date">Docs</span>
+      <a class="thread__title" href="http://docs.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/tools/vpn-guide/">VPN: risks and how to choose</a>
+    </li>
+  </ul>
+</nav>
+<nav class="related cat--mobile" role="navigation" aria-labelledby="related-heading">
+  <h2 class="thread__heading" id="related-heading">More in this category</h2>
+  <p class="brief__category"><a class="cat cat--mobile" href="/en/category/mobile/">Phones &amp; Apps</a>
+</p>
+  <ol class="thread__list">
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-12-18T00:00:00+08:00">18 December 2026</time>
+      <a class="thread__title" href="/en/2026/12/apple-mic/">Apple Watch&#39;s beta Live Rewind, Siri Recap and nearby conversations</a>
+    </li>
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-12-12T00:00:00+08:00">12 December 2026</time>
+      <a class="thread__title" href="/en/2026/12/tw-5g-sa-suci/">New SIM requirements for 5G SA in Taiwan and the scope of SUCI encryption</a>
+    </li>
+    <li class="thread__item">
+      <time class="thread__date" datetime="2026-12-08T00:00:00+08:00">8 December 2026</time>
+      <a class="thread__title" href="/en/2026/12/appstore-spyware/">UltraMob, spyware listed on the App Store for about six months, and the permissions it obtained on iPhones</a>
+    </li>
+  </ol>
+  <p class="related__all"><a href="/en/category/mobile/">All 19 stories in Phones &amp; Apps</a></p>
+</nav>
+<p class="subscribe">Get new stories by <a href="/en/subscribe/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.18,15.64A2.18,2.18 0 0,1 8.36,17.82C8.36,19 7.38,20 6.18,20C5,20 4,19 4,17.82A2.18,2.18 0 0,1 6.18,15.64M4,4.44A15.56,15.56 0 0,1 19.56,20H16.73A12.73,12.73 0 0,0 4,7.27V4.44M4,10.1A9.9,9.9 0 0,1 13.9,20H11.07A7.07,7.07 0 0,0 4,12.93V10.1Z" /></svg> <span>RSS</span></a>, <a href="http://form.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/s/w21855zpca072rvgp0s2govj"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 6C22 4.9 21.1 4 20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6M20 6L12 11L4 6H20M20 18H4V8L12 13L20 8V18Z" /></svg> <span>newsletter</span></a> or <a href="https://bsky.app/profile/news.anoni.net"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg> <span>Bluesky</span></a></p>
+<nav class="pager pager--story" aria-label="Story navigation">
+  <a class="pager__item pager__item--older" href="/en/2026/12/mediatek-wifi-auth-bypass/"><span class="pager__label">Older story <svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4,11V13H16L10.5,18.5L11.92,19.92L19.84,12L11.92,4.08L10.5,5.5L16,11H4Z" /></svg></span> <span class="pager__title">Authentication bypass in MediaTek&#39;s closed-source Wi-Fi driver mt_wifi, and the state of the fixes</span></a>
+  <a class="pager__all" href="/en/">All stories</a>
+</nav>
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <nav class="site-footer__links" aria-label="Footer">
+      <a href="/en/subscribe/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M6.18,15.64A2.18,2.18 0 0,1 8.36,17.82C8.36,19 7.38,20 6.18,20C5,20 4,19 4,17.82A2.18,2.18 0 0,1 6.18,15.64M4,4.44A15.56,15.56 0 0,1 19.56,20H16.73A12.73,12.73 0 0,0 4,7.27V4.44M4,10.1A9.9,9.9 0 0,1 13.9,20H11.07A7.07,7.07 0 0,0 4,12.93V10.1Z" /></svg> RSS</a>
+      <a href="http://form.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/s/w21855zpca072rvgp0s2govj"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M22 6C22 4.9 21.1 4 20 4H4C2.9 4 2 4.9 2 6V18C2 19.1 2.9 20 4 20H20C21.1 20 22 19.1 22 18V6M20 6L12 11L4 6H20M20 18H4V8L12 13L20 8V18Z" /></svg> Newsletter</a>
+      <a href="https://bsky.app/profile/news.anoni.net"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M5.202 2.857C7.954 4.922 10.913 9.11 12 11.358c1.087-2.247 4.046-6.436 6.798-8.501C20.783 1.366 24 .213 24 3.883c0 .732-.42 6.156-.667 7.037-.856 3.061-3.978 3.842-6.755 3.37 4.854.826 6.089 3.562 3.422 6.299-5.065 5.196-7.28-1.304-7.847-2.97-.104-.305-.152-.448-.153-.327 0-.121-.05.022-.153.327-.568 1.666-2.782 8.166-7.847 2.97-2.667-2.737-1.432-5.473 3.422-6.3-2.777.473-5.899-.308-6.755-3.369C.42 10.04 0 4.615 0 3.883c0-3.67 3.217-2.517 5.202-1.026"/></svg> Follow on Bluesky</a>
+      <a href="/en/history/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13.5,8H12V13L16.28,15.54L17,14.33L13.5,12.25V8M13,3A9,9 0 0,0 4,12H1L4.96,16.03L9,12H6A7,7 0 0,1 13,5A7,7 0 0,1 20,12A7,7 0 0,1 13,19C11.07,19 9.32,18.21 8.06,16.94L6.64,18.36C8.27,20 10.5,21 13,21A9,9 0 0,0 22,12A9,9 0 0,0 13,3" /></svg> Same Day, Years Apart</a>
+      <a href="/en/contribute/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M14.06,9L15,9.94L5.92,19H5V18.08L14.06,9M17.66,3C17.41,3 17.15,3.1 16.96,3.29L15.13,5.12L18.88,8.87L20.71,7.04C21.1,6.65 21.1,6 20.71,5.63L18.37,3.29C18.17,3.09 17.92,3 17.66,3M14.06,6.19L3,17.25V21H6.75L17.81,9.94L14.06,6.19Z" /></svg> Write a column</a>
+      <a href="/en/about/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M11,9H13V7H11M12,20C7.59,20 4,16.41 4,12C4,7.59 7.59,4 12,4C16.41,4 20,7.59 20,12C20,16.41 16.41,20 12,20M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M11,17H13V11H11V17Z" /></svg> About</a>
+      <a href="/en/reading/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M21,4H3A2,2 0 0,0 1,6V19A2,2 0 0,0 3,21H21A2,2 0 0,0 23,19V6A2,2 0 0,0 21,4M3,19V6H11V19H3M21,19H13V6H21V19M14,9.5H20V11H14V9.5M14,12H20V13.5H14V12M14,14.5H20V16H14V14.5Z" /></svg> Reading options</a>
+      <a href="https://github.com/anoni-net/news/issues/new"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M13,10H11V6H13V10M13,12H11V14H13V12M22,4V16A2,2 0 0,1 20,18H6L2,22V4A2,2 0 0,1 4,2H20A2,2 0 0,1 22,4M20,4H4V17.2L5.2,16H20V4Z" /></svg> Report an error</a>
+      <a href="http://anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12 5.69L17 10.19V18H15V12H9V18H7V10.19L12 5.69M12 3L2 12H5V20H11V14H13V20H19V12H22" /></svg> anoni.net home</a>
+    </nav>
+<nav class="site-footer__langs" role="navigation" aria-label="Other languages (footer)"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.87,15.07L10.33,12.56L10.36,12.53C12.1,10.59 13.34,8.36 14.07,6H17V4H10V2H8V4H1V6H12.17C11.5,7.92 10.44,9.75 9,11.35C8.07,10.32 7.3,9.19 6.69,8H4.69C5.42,9.63 6.42,11.17 7.67,12.56L2.58,17.58L4,19L9,14L12.11,17.11L12.87,15.07M18.5,10H16.5L12,22H14L15.12,19H19.87L21,22H23L18.5,10M15.88,17L17.5,12.67L19.12,17H15.88Z" /></svg> Also in <a href="/2026/12/icloud-private-relay-ios-27-3/" hreflang="zh-Hant" lang="zh-Hant">正體中文</a>, <a href="/zh-cn/2026/12/icloud-private-relay-ios-27-3/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav>
+    <p>Stories are licensed under <a href="https://creativecommons.org/licenses/by/4.0/deed.en">CC-BY 4.0</a>. Copyright in the quoted sources stays with their authors.</p>
+  </div>
+</footer>
+</body>
+</html>

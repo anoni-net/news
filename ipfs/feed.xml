@@ -6,7 +6,110 @@
 <atom:link href="https://anoni.net/news/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>iCloud Private Relay 在 iOS 27.3 的 WebTransport 外洩回報與 27.3.1 的修補</title>
+<link>https://anoni.net/news/2026/12/icloud-private-relay-ios-27-3/</link>
+<guid isPermaLink="false">anoni-news:2026/12/icloud-private-relay-ios-27-3</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>研究者回報，iOS 27.3 的 Safari 開著 iCloud Private Relay 時，使用 WebTransport 的網站又能取得真實 IP。Apple 12 月 21 日推出 iOS 27.3.1，修補一項開著 Private Relay 時網站可能取得使用者 IP 的 WebKit 問題，致謝的是回報的研究者。</description>
+<content:encoded>&lt;p&gt;整理 12 篇原文，來自 Privacy Guides、Mysk、Apple 等 5 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;iPhone 的 Safari 開著 iCloud Private Relay（iCloud+ 付費方案的一部分）、系統更新到 iOS 27.3 的人，造訪的網站只要用 WebTransport 建立連線，就可能取得裝置的真實 IP。Apple 12 月 21 日推出 iOS 27.3.1，安全性內容頁列出一項 WebKit 的問題：開著 Private Relay 時，網站可能取得使用者的 IP 位址。致謝的正是回報這次問題的研究者，說明裡沒有寫到 WebTransport。依研究者的說法，26.6.1 到 27.2.1 沒有這個問題，26.6.1 之前的版本有 8 月揭露的外洩。&lt;/p&gt;
+&lt;p&gt;兩位研究者 12 月 14 日在 X 上回報這個問題，隱私資訊網站 Privacy Guides 隔天轉述。Privacy Guides 的文章作者用研究者自家產品 Psylo 的測試網站 &lt;code&gt;leaks.psylo.app&lt;/code&gt; 自行測試，WebTransport 那一項似乎也顯示了真實 IP。&lt;/p&gt;
+&lt;p&gt;Private Relay 把 Safari 的連線分成兩層中繼，真實 IP 只交給 Apple 營運的第一層，第三方營運的第二層再產生一個臨時 IP 去連網站。Apple 的設計目標是任何一方都無法同時知道使用者是誰、造訪了哪些網站。WebTransport 是網頁跟伺服器另外開一條 HTTP/3 連線的功能。研究者 8 月的文章提到，WebKit（iOS 上的瀏覽器實際上都使用的網頁引擎）建立這條連線時不經過 Private Relay，網站收到的因此是真實 IP。&lt;/p&gt;
+&lt;p&gt;WebTransport 在 8 月就出過同樣的問題，研究者當時公開 WebKit 有三個功能會繞過代理設定，另外兩個是 DNS 預先解析與一項 WebAuthn 登入驗證的功能。Apple 在 iOS 26.6.1 修補了開著 Private Relay 時外洩 IP 的部分，但 WebKit 建立 WebTransport 連線時仍不依照瀏覽器的代理設定。Privacy Guides 的說明是，27.3 修好了代理設定的問題，WebTransport 卻在同一次修改之後重新繞過 Private Relay。Privacy Guides 也轉述研究者的推測，可能是 Apple 程式碼裡各修一個問題的兩個分支合併時出錯。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;開著 Private Relay 的人，可以更新到 27.3.1，再用前面提到的 Psylo 測試網站確認 WebTransport 那一項不再顯示真實 IP。到 12 月 23 日，我們沒有找到研究者或 Privacy Guides 確認修好的說明。27.3.1 也修補一個備份功能的漏洞，Apple 表示在 iOS 27.3 之前的版本上，這個漏洞可能已被用於針對特定對象的攻擊。&lt;/p&gt;
+&lt;p&gt;即使這次的缺口修好，Apple 列出的保護範圍也只有 Safari 的網頁連線、DNS 查詢與裝置送出的未加密流量。從 Apple 的兩份說明來看，其他 App 自己加密的連線不在這個範圍內。網路業者與第一層中繼仍會收到使用者的真實 IP，網站取得的臨時 IP 也對應到大略的地區。&lt;/p&gt;
+&lt;p&gt;Private Relay 在某些網路上需要關閉，到了不提供的地區也會自動關閉，關閉後網路業者與網站都能監看 Safari 的活動。前者例如公司、學校這類要稽核流量的網路。到 12 月 21 日，Apple 列出的可用地區有台灣、香港與澳門，清單上沒有中國大陸。&lt;/p&gt;
+&lt;p&gt;想用 Tor 的人，到 12 月 21 日 iOS 上沒有 Tor Browser，Tor Project 推薦的是開源的 Onion Browser。iOS 上的瀏覽器實際上都使用 WebKit，Onion Browser 因此無法提供跟 Tor Browser 相同的保護，8 月揭露的外洩當時也影響到它。&lt;/p&gt;
+&lt;p&gt;裝置層級的 VPN 在系統層把整台手機的流量送進加密通道，不使用瀏覽器的代理設定，研究者與 Privacy Guides 都提到 VPN 不受這幾個外洩影響。以 Mullvad 為例，流量與所有 DNS 查詢都會經加密通道先送到它的伺服器，再連往網站。從前面寫的兩層中繼推算，只經過一家 VPN 業者時，同一家就能同時看到真實 IP 與造訪的網站。Apple 把兩層交給不同業者，就是為了避開這種情況。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（12 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.privacyguides.org/news/2026/12/15/private-relay-flaw-returns-in-ios-27-3/&#34;&gt;Private Relay Flaw Returns in iOS 27.3&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Privacy Guides&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-15&#34;&gt;2026 年 12 月 15 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://mysk.blog/2026/08/04/webkit-proxy-icloud-private-relay-ip-leak/&#34;&gt;IP and DNS Leaks in WebKit Affecting Proxy Browsers and Apple iCloud Private Relay&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Mysk&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-04&#34;&gt;2026 年 8 月 4 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.privacyguides.org/news/2026/08/05/apples-private-relay-leaks-your-real-ip-address-in-safari/&#34;&gt;Apple&amp;#39;s Private Relay Leaks Your Real IP Address in Safari&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Privacy Guides&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-05&#34;&gt;2026 年 8 月 5 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/150281&#34;&gt;About the security content of iOS 27.3.1 and iPadOS 27.3.1&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-21&#34;&gt;2026 年 12 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/150141&#34;&gt;About the security content of iOS 27.3 and iPadOS 27.3&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-14&#34;&gt;2026 年 12 月 14 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/148282&#34;&gt;About the security content of iOS 26.6.1 and iPadOS 26.6.1&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-14&#34;&gt;2026 年 9 月 14 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/102602&#34;&gt;About iCloud Private Relay&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-ie/102022&#34;&gt;Manage iCloud Private Relay for specific websites, networks or system settings&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.apple.com/legal/privacy/data/en/icloud-relay/&#34;&gt;iCloud Private Relay &amp;amp; Privacy&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.apple.com/ios/feature-availability/&#34;&gt;iOS and iPadOS 27 - Feature Availability&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.torproject.org/tormobile/tormobile-3/&#34;&gt;How to install Tor Browser&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Tor Project&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://mullvad.net/en/vpn&#34;&gt;Free the internet. With Mullvad VPN.&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Mullvad&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>MediaTek 閉源 Wi-Fi 驅動 mt_wifi 的認證繞過與修補現況</title>
 <link>https://anoni.net/news/2026/12/mediatek-wifi-auth-bypass/</link>
@@ -1720,66 +1823,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://hushline.app/&#34;&gt;Hush Line&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Hush Line&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>伊朗斷網時的同儕支援與衛星網路的限制</title>
-<link>https://anoni.net/news/2026/12/iran-shutdown-peer-support/</link>
-<guid isPermaLink="false">anoni-news:2026/12/iran-shutdown-peer-support</guid>
-<pubDate>Thu, 10 Dec 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>ASL19 與 Gazzetta 調查伊朗 2025 年 6 月的斷網，受訪者多半從親友與線上群組得知規避工具，知道有工具的人約四分之三幫過別人。人權組織研究者的評論則認為，衛星網路一樣會被政府與業者限制，只能當補充。</description>
-<content:encoded>&lt;p&gt;整理 5 篇原文，來自 Gazzetta、Rest of World、Access Now 等 5 個出處&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;斷網時，很多人是從身邊的人那裡知道該用什麼工具。科技與流亡媒體組織 ASL19 與研究機構 Gazzetta 2026 年 6 月公布的報告調查伊朗 2025 年 6 月的斷網，受訪者得知規避工具的管道有四成是朋友與家人，約四分之一是線上群組。人權組織的兩位研究者 12 月 3 日在 Rest of World 發表評論，認為常被當成出路的衛星網路一樣會被政府與業者限制。報告的建議集中在斷網之前，先裝好原理不同的工具，也先認識能幫忙設定的人。&lt;/p&gt;
-&lt;p&gt;2025 年 6 月的斷網切斷了大部分的國際流量，政府在國際出口部署深度封包檢測（DPI，逐筆分析連線、判斷要不要放行的技術）等手段，國際流量在高峰時下降約 90%。銀行、政府服務與主要國內平台所在的國家資訊網路（只連國內服務的境內網路）則照常運作。報告的資料來自斷網後的線上問卷，招募管道與樣本都有偏誤，比例只描述斷網中仍能斷續上網的人。&lt;/p&gt;
-&lt;p&gt;在這份調查裡，知道有規避工具的受訪者有 76% 至少以一種方式幫過別人，最常見的是推薦工具。幫忙的人不一定懂技術，可能只是跟親戚說「try this VPN」（試試這個 VPN），或轉發一個自己不完全理解的設定檔。受訪者也擔心免費 VPN 是陷阱、工具被植入惡意程式，也因為擔心被監控而限縮願意考慮的工具。&lt;/p&gt;
-&lt;p&gt;實際設定時，成功設定工具的受訪者有 71% 自行試錯，看說明文件的只有 1% 到 3%。危機中的壓力讓設定更難完成，有受訪者寫「I don’t know how to set it up so I deleted it.」（不知道怎麼設定，所以刪掉了）。&lt;/p&gt;
-&lt;p&gt;衛星網路要用的頻譜、執照與閘道（衛星與地面網路的連接點），依評論作者的分析都在下令或執行斷網的人能控制的範圍內。孟加拉的監管準則要求衛星流量經過境內的閘道，評論的說法是，這項規定等於內建了切斷開關。依 Access Now 的年度報告，2025 年在 7 個國家發生 14 次切斷低軌衛星網路的事件。&lt;/p&gt;
-&lt;p&gt;衛星比較能發揮作用的是事故造成的中斷，評論舉的例子是 2022 年東加火山噴發切斷唯一的海底電纜後，衛星連線曾繞過損壞處。衛星連線的承載量則遠小於損壞的電纜。業者改變使用條款、更新軟體或調整付費方案時，使用者很難申訴，也不容易改用其他業者。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;住在可能斷網地方的人可以趁網路正常時，先裝好原理不同的工具並確認能連上。例如一類把流量偽裝成一般的網頁連線，另一類經由志工的代理轉送。也可以先學會替家人設定，別人轉傳的設定檔，則要向認識的人確認來源。依報告的觀察，保持連線的人通常裝了不只一個工具並隨情況切換。&lt;/p&gt;
-&lt;p&gt;做了這些準備，工具仍可能被封鎖、伺服器被撤下、新的協定被偵測並限速。連上也不代表需求被滿足，想聯絡家人朋友的受訪者只有 38% 得到滿足。報告的解釋是同一個 VPN 能載入新聞頁面，卻無法維持需要持續低延遲的通話。&lt;/p&gt;
-&lt;p&gt;依報告出版前補寫的段落，由人組成的協助網路比工具難瓦解，每次打壓之後都會重新聚集。這種韌性也有限，會因性別、收入與居住地而分布不平均。&lt;/p&gt;
-&lt;p&gt;報告對開發者的建議是把協定之間的切換自動化，並加入一鍵匯入設定、用 QR code 轉移設定的功能，讓幫忙的人容易轉交。Psiphon 的官網寫到，一種協定被封鎖時軟體會自動調整。&lt;/p&gt;
-&lt;p&gt;評論作者認為衛星網路只能當補充的管道，無法取代開放而多元的網路基礎設施，依據是頻譜、閘道與服務條款都由政府與業者決定。伊朗政府干擾 Starlink 訊號、沒收設備的做法，本站 10 月在&lt;a href=&#34;https://anoni.net/news/2026/10/iran-filtering-starlink/&#34;&gt;伊朗網路過濾與 Starlink 的導讀&lt;/a&gt;寫過。&lt;/p&gt;
-&lt;p&gt;Tor Browser 連不上 Tor 網路時可以改用 Snowflake，經由不受審查地區的志工代理轉送連線。所在網路不受審查的讀者在瀏覽器裝上 Snowflake 擴充功能並啟用，就能成為其中一個代理，啟用前先看文件站 Snowflake 頁依所在地寫的風險提醒。推薦工具、轉交設定這一層的協助，仍要靠受影響的人身邊認識的人。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（5 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.gazzetta.xyz/iran-shutdown-report/&#34;&gt;Resilience runs through people: read the full report&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Gazzetta&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-01&#34;&gt;2026 年 6 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://restofworld.org/2026/satellite-internet-starlink-shutdown/&#34;&gt;Satellite internet is no safeguard against shutdowns&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Rest of World&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.accessnow.org/wp-content/uploads/2026/03/KeepItOn-Internet-Shutdowns-2025-Annual-Report.pdf&#34;&gt;Rising repression meets global resistance: Internet shutdowns in 2025&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Access Now&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://psiphon.ca/en/about.html&#34;&gt;About Us&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Psiphon&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://snowflake.torproject.org/&#34;&gt;Snowflake&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Tor Project&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

@@ -6,7 +6,123 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Wed, 23 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Reported WebTransport leak in iCloud Private Relay on iOS 27.3, and the patch in 27.3.1</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/icloud-private-relay-ios-27-3/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/icloud-private-relay-ios-27-3</guid>
+<pubDate>Thu, 24 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>Researchers report that in iOS 27.3, websites using WebTransport can again obtain the real IP address of an iPhone with iCloud Private Relay on in Safari. On 21 December Apple released iOS 27.3.1, which patches a WebKit issue that could let a website determine a user&#39;s IP address with Private Relay on, and credits the researchers who made the report.</description>
+<content:encoded>&lt;p&gt;Based on 14 sources, including Privacy Guides, Mysk, Apple&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;On an iPhone updated to iOS 27.3 with iCloud Private Relay (part of the paid iCloud+ subscription) turned on in Safari, any website that sets up a connection using WebTransport may be able to obtain the device&#39;s real IP address. On 21 December Apple released iOS 27.3.1, whose security content page lists a WebKit issue in which a website may be able to determine a user&#39;s IP address with Private Relay turned on. The entry credits the same researchers who made this report, and does not mention WebTransport. According to the researchers, versions 26.6.1 through 27.2.1 do not have this problem, while versions before 26.6.1 have the leak disclosed in August.&lt;/p&gt;
+&lt;p&gt;Two researchers reported the problem on X on 14 December, and the privacy information site Privacy Guides relayed it the next day. The author of the Privacy Guides article ran their own test on &lt;code&gt;leaks.psylo.app&lt;/code&gt;, the test site for Psylo, a product made by the researchers&#39; own company, and the WebTransport check appeared to show the real IP address as well.&lt;/p&gt;
+&lt;p&gt;Private Relay routes Safari&#39;s connections through two relays: the real IP address goes only to the first, operated by Apple, and the second, operated by a third party, generates a temporary IP address to connect to the website. Private Relay is designed so that no single party can know both who the user is and which sites they visit. WebTransport is a feature that lets a web page open a separate HTTP/3 connection to a server. According to the researchers&#39; August article, the connection that WebKit (the web engine that every browser on iOS in practice uses) builds for this does not go through Private Relay, so the website receives the real IP address.&lt;/p&gt;
+&lt;p&gt;WebTransport had the same problem in August, when the researchers made public three WebKit features that bypass proxy settings, the other two being DNS prefetching and a WebAuthn feature used in sign-in verification. In iOS 26.6.1 Apple fixed the part that leaked the IP address with Private Relay turned on, but WebKit still ignored the browser&#39;s proxy settings when building WebTransport connections. Privacy Guides&#39; explanation is that 27.3 fixed the proxy settings issue, yet after that same change WebTransport once again bypasses Private Relay. Privacy Guides also relays the researchers&#39; theory that the error may have come from merging two branches of Apple&#39;s code, each of which fixed one of the problems.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;People who have Private Relay on can update to 27.3.1, then use the Psylo test site mentioned above to check that the WebTransport item no longer shows their real IP address. As of 23 December, we had not found any statement from the researchers or Privacy Guides confirming the fix. The update also patches a vulnerability in the backup feature that, according to Apple, may have been exploited in an attack against specific targeted individuals on versions before iOS 27.3.&lt;/p&gt;
+&lt;p&gt;Even once this gap is fixed, the protection Apple lists covers only Safari&#39;s web browsing, DNS queries, and unencrypted traffic leaving the device. Judging from Apple&#39;s two explanations of the service, connections that other apps encrypt themselves fall outside that scope. The network provider and the first relay still receive the user&#39;s real IP address, and the temporary IP address that websites get still corresponds to an approximate region.&lt;/p&gt;
+&lt;p&gt;Private Relay has to be turned off on some networks, and it turns off automatically in places where it is not offered, after which network providers and websites can monitor activity in Safari. The first case covers networks that need to audit traffic, such as those of businesses and schools. As of 21 December, Taiwan, Hong Kong and Macao are among the places Apple lists as available, and mainland China is not on the list.&lt;/p&gt;
+&lt;p&gt;Elsewhere in Asia, Apple&#39;s iOS 27 feature availability page lists Private Relay for places such as Japan, South Korea and Singapore, while the Philippines and Thailand are not on the list. Apple&#39;s support page says Private Relay turns off automatically when a user travels somewhere it isn&#39;t available, which would apply in those two countries if their absence from the list means the service is not offered there. Every browser on iOS in practice has to use WebKit, which is why the August leaks also reached other browsers with proxy features. Apple&#39;s App Store Review Guidelines describe entitlements for other browser engines only for the EU and Japan, and Apple&#39;s page for Japan says they apply to iOS 26.2 and later.&lt;/p&gt;
+&lt;p&gt;For anyone who wants to use Tor (the onion routing network), as of 21 December there is no Tor Browser for iOS, and the Tor Project recommends the open-source Onion Browser instead. Because every browser on iOS in practice uses WebKit, Onion Browser cannot offer the same protection as Tor Browser, and the leak disclosed in August affected it at the time too.&lt;/p&gt;
+&lt;p&gt;A device-wide VPN sends the whole phone&#39;s traffic into an encrypted tunnel at the system level without using the browser&#39;s proxy settings, and both the researchers and Privacy Guides say VPNs are not affected by these leaks. With Mullvad, for example, traffic and all DNS queries pass through the encrypted tunnel to its server first and then on to the website. Given the two-relay design described earlier, a single VPN provider that carries all the traffic can see both the real IP address and the sites visited. Apple hands the two relays to different operators to avoid this.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (14)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.privacyguides.org/news/2026/12/15/private-relay-flaw-returns-in-ios-27-3/&#34;&gt;Private Relay Flaw Returns in iOS 27.3&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Privacy Guides&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-15&#34;&gt;15 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://mysk.blog/2026/08/04/webkit-proxy-icloud-private-relay-ip-leak/&#34;&gt;IP and DNS Leaks in WebKit Affecting Proxy Browsers and Apple iCloud Private Relay&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Mysk&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-04&#34;&gt;4 August 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.privacyguides.org/news/2026/08/05/apples-private-relay-leaks-your-real-ip-address-in-safari/&#34;&gt;Apple&amp;#39;s Private Relay Leaks Your Real IP Address in Safari&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Privacy Guides&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-05&#34;&gt;5 August 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/150281&#34;&gt;About the security content of iOS 27.3.1 and iPadOS 27.3.1&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-21&#34;&gt;21 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/150141&#34;&gt;About the security content of iOS 27.3 and iPadOS 27.3&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-14&#34;&gt;14 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/148282&#34;&gt;About the security content of iOS 26.6.1 and iPadOS 26.6.1&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-14&#34;&gt;14 September 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/102602&#34;&gt;About iCloud Private Relay&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-ie/102022&#34;&gt;Manage iCloud Private Relay for specific websites, networks or system settings&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.apple.com/legal/privacy/data/en/icloud-relay/&#34;&gt;iCloud Private Relay &amp;amp; Privacy&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.apple.com/ios/feature-availability/&#34;&gt;iOS and iPadOS 27 - Feature Availability&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.torproject.org/tormobile/tormobile-3/&#34;&gt;How to install Tor Browser&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Tor Project&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://mullvad.net/en/vpn&#34;&gt;Free the internet. With Mullvad VPN.&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Mullvad&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.apple.com/app-store/review/guidelines/&#34;&gt;App Review Guidelines&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.apple.com/support/alternative-browser-engines-jp/&#34;&gt;Using alternative browser engines in Japan&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Authentication bypass in MediaTek&#39;s closed-source Wi-Fi driver mt_wifi, and the state of the fixes</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/mediatek-wifi-auth-bypass/</link>
@@ -1982,88 +2098,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.torproject.org/tor-browser/circumvention/connecting-from-censored-regions/&#34;&gt;How to bypass censorship and connect to Tor from different countries or regions&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Tor Project&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Peer support during Iran&#39;s internet shutdown and the limits of satellite internet</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/iran-shutdown-peer-support/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/iran-shutdown-peer-support</guid>
-<pubDate>Thu, 10 Dec 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>A survey by ASL19 and Gazzetta of Iran&#39;s June 2025 internet shutdown found that most respondents learned about circumvention tools from friends, family and online groups, and that about three quarters of those who knew of such tools had helped someone else. A commentary by two human rights researchers argues that satellite internet can be restricted by governments and operators just the same, and can only serve as a supplement.</description>
-<content:encoded>&lt;p&gt;Based on 8 sources, including Gazzetta, Rest of World, Access Now&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;During an internet shutdown, many people find out which tools to use from the people around them. ASL19, a technology and exiled media organisation, and the research lab Gazzetta published a report in June 2026 on Iran&#39;s June 2025 shutdown, in which four in ten respondents said they had learned about circumvention tools from friends and family, about a quarter from online groups. In a commentary published in Rest of World on 3 December, two researchers at a human rights organisation argue that satellite internet, often presented as a way out, can be restricted by governments and operators just the same. The report&#39;s recommendations centre on the time before a shutdown, when people can install tools that work in different ways and get to know someone who can help set them up.&lt;/p&gt;
-&lt;p&gt;The shutdown cut off most international traffic. The government deployed deep packet inspection (DPI, which analyses connections one by one to decide whether to let them through) and other measures at the international gateways, and international traffic fell by about 90% at its peak. The National Information Network, a domestic network that connects only to services inside the country and hosts banks, government services and the main domestic platforms, kept running. The report&#39;s data come from an online survey conducted after the shutdown, and both recruitment and the sample are skewed, so its percentages describe only people who could still get online intermittently during the shutdown.&lt;/p&gt;
-&lt;p&gt;In the survey, 76% of respondents who knew about circumvention tools had helped someone else in at least one way, most commonly by recommending a tool. The people helping were not necessarily technical; it might be someone telling a relative to &#34;try this VPN&#34;, or forwarding a configuration file they did not fully understand. Respondents also worried that free VPNs were traps or that tools had been planted with malware, and their fear of surveillance shaped which tools they were willing to consider.&lt;/p&gt;
-&lt;p&gt;When it came to setting tools up, 71% of respondents who succeeded did so by trial and error on their own, and only 1% to 3% read documentation. The pressure of the crisis made setup harder still; one respondent wrote, &#34;I don&#39;t know how to set it up so I deleted it.&#34;&lt;/p&gt;
-&lt;p&gt;Satellite internet depends on spectrum, licences and gateways (the points where satellites connect to terrestrial networks), and in the commentary&#39;s analysis all of these are within reach of the people who order or carry out shutdowns. In Bangladesh, the regulator&#39;s guidelines require satellite traffic to pass through gateways inside the country, which in the authors&#39; words means satellite internet arrived &#34;with a built-in kill switch&#34;. According to Access Now&#39;s annual report, low Earth orbit satellite internet was shut down 14 times in 7 countries in 2025.&lt;/p&gt;
-&lt;p&gt;Satellites are of more use when an outage is caused by an accident. The commentary&#39;s example is the 2022 volcanic eruption in Tonga, which severed the country&#39;s only undersea cable; a satellite link was able to route around the damage. That link, however, carried far less than the damaged cable had. Users also have little recourse and no easy way to switch when an operator changes its terms of access, updates its software or adjusts its payment plans.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;People living where shutdowns may happen can use the time while the internet still works to install tools that work in different ways and check that they connect. One kind disguises traffic as an ordinary web connection, for example, while another relays it through volunteers&#39; proxies. It also helps to learn how to set tools up for family members, and to check with someone you know where a configuration file forwarded by others came from. In the report&#39;s observations, people who stayed connected usually had more than one tool installed and switched between them as conditions changed.&lt;/p&gt;
-&lt;p&gt;Even with these preparations, tools can still be blocked, servers taken down, and new protocols detected and throttled. Getting connected does not mean needs are met either: only 38% of respondents who wanted to reach family and friends said that need was met. The report&#39;s explanation is that the same VPN can load a news page but cannot sustain a call, which needs a continuous low-latency connection.&lt;/p&gt;
-&lt;p&gt;According to a section the authors added before publication, the networks of people who help each other are harder to break up than any tool and regroup after each round of repression. That resilience has limits too, and it is unevenly distributed by gender, income and where people live.&lt;/p&gt;
-&lt;p&gt;The report&#39;s recommendations to developers also include automating the switch between protocols and adding one-tap configuration import and QR code transfer of settings, so that helpers can pass configurations on more easily. According to Psiphon&#39;s website, the software adapts automatically when one protocol is blocked.&lt;/p&gt;
-&lt;p&gt;The commentary&#39;s authors conclude that satellite internet can only be a &#34;supplementary channel&#34;, and cannot replace open and pluralistic internet infrastructure. Their reasoning is that spectrum, gateways and terms of service are all decided by governments and operators. We covered the Iranian government&#39;s jamming of Starlink signals and confiscation of equipment in &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/10/iran-filtering-starlink/&#34;&gt;our October article on Iran&#39;s internet filtering and Starlink&lt;/a&gt;.&lt;/p&gt;
-&lt;p&gt;In several places in Asia, the gateways and licences that satellite internet relies on are likewise in the hands of governments. Bangladesh&#39;s licensing guidelines require at least one local gateway before service starts, and Starlink had set up four by September 2025. In Taiwan, an amendment to the Telecommunications Management Act passed in July 2026 allows operators building satellite-based public telecom networks to be exempted from the chairperson-nationality requirement and the foreign-ownership cap, but only with approval from the competent authority after it weighs national security and other matters. In India, Starlink received a Unified License in June 2025, but as of June 2026 SpaceX said its final licence had still not been granted.&lt;/p&gt;
-&lt;p&gt;When Tor Browser cannot connect to the Tor network, you can switch to Snowflake, which relays the connection through volunteer proxies in uncensored countries. Readers whose own connection is not censored can become one of these proxies by installing and enabling the Snowflake browser extension; before doing so, read the risk notes for different locations on the docs site&#39;s Snowflake page. Help at the level of recommending tools and passing on configurations still depends on people the affected users know.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (8)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.gazzetta.xyz/iran-shutdown-report/&#34;&gt;Resilience runs through people: read the full report&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Gazzetta&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-01&#34;&gt;1 June 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://restofworld.org/2026/satellite-internet-starlink-shutdown/&#34;&gt;Satellite internet is no safeguard against shutdowns&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Rest of World&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.accessnow.org/wp-content/uploads/2026/03/KeepItOn-Internet-Shutdowns-2025-Annual-Report.pdf&#34;&gt;Rising repression meets global resistance: Internet shutdowns in 2025&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Access Now&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://psiphon.ca/en/about.html&#34;&gt;About Us&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Psiphon&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://snowflake.torproject.org/&#34;&gt;Snowflake&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Tor Project&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.thedailystar.net/business/news/starlink-establishes-four-local-gateways-3982116&#34;&gt;Starlink establishes four local gateways&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Daily Star&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-09-09&#34;&gt;9 September 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.businesstoday.com.tw/article/category/183015/post/202607210017/&#34;&gt;星鏈Starlink能無痛落地？台灣海纜被切斷成孤島有解？電信管理法三讀通過、外資持股放寬影響多大&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;今周刊&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-23&#34;&gt;23 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.advanced-television.com/2026/06/11/confusion-over-starlink-in-india/&#34;&gt;Confusion over Starlink in India&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Advanced Television&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-11&#34;&gt;11 June 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
