@@ -33,7 +33,7 @@
     <nav class="topics" aria-label="{{ s.topics_label }}">
       <ul class="topics__list">
 {% for key in topics %}
-        <li><a href="{{ url(home ~ 'category/' ~ key ~ '/') }}"{{ track("home-topic-click") }}>{{ categories[key].short[lang.code] }}</a></li>
+        <li><a class="cat--{{ key }}" href="{{ url(home ~ 'category/' ~ key ~ '/') }}"{{ track("home-topic-click") }}>{{ categories[key].short[lang.code] }}</a></li>
 {% endfor %}
       </ul>
     </nav>

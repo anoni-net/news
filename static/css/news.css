@@ -317,6 +317,22 @@ p {
     text-underline-offset: 0.3em;
 }
 
+/* 色塊跟時間軸上的分類標籤是同一套，文字維持白色，不跟放大的產品名搶注意力 */
+.topics__list a::before {
+    content: "";
+    width: 0.55em;
+    height: 0.55em;
+    margin-right: 0.35em;
+    border-radius: 2px;
+    background: var(--cat);
+}
+
+/* 英文的分類名稱較長，字級與間距再收一點，手機三列、桌機一列放得下 */
+html:lang(en) .topics__list {
+    gap: 0 0.75rem;
+    font-size: 0.875rem;
+}
+
 /* ---------------------------------------------------------------- 列表：頭條與時間軸 */
 
 .list-heading {
@@ -1290,8 +1306,9 @@ p {
         margin-top: 0.75rem;
     }
 
-    .topics__list {
-        gap: 0 1.25rem;
+    .topics__list,
+    html:lang(en) .topics__list {
+        gap: 0 1rem;
     }
 
     .masthead__title {
@@ -1663,6 +1680,19 @@ p {
     margin: 0 0 0.375rem;
     font-size: 1rem;
 }
+
+/* 首頁刊頭的分類列在墨色底上，不論系統是不是深色模式都用較亮的那一組，數值跟上面相同，測試會比對 */
+.topics .cat--encryption { --cat: #5eead4; }
+.topics .cat--tracking { --cat: #fcd34d; }
+.topics .cat--surveillance { --cat: #fca5a5; }
+.topics .cat--censorship { --cat: #d8b4fe; }
+.topics .cat--mobile { --cat: #93c5fd; }
+.topics .cat--security { --cat: #f9a8d4; }
+.topics .cat--civil-society { --cat: #86efac; }
+.topics .cat--finance { --cat: #a5b4fc; }
+.topics .cat--press { --cat: #fdba74; }
+.topics .cat--brief { --cat: #cbd5e1; }
+.topics .cat--column { --cat: #f0abfc; }
 
 .cat {
     color: var(--cat);

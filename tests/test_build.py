@@ -1949,7 +1949,7 @@ def test_front_page_masthead_lists_topics(fixture_site):
         for code, base in (("zh-TW", ""), ("zh-CN", "zh-cn/"), ("en", "en/")):
             page = (target.out / base / "index.html").read_text(encoding="utf-8")
             nav = re.search(r'<nav class="topics".*?</nav>', page, re.S).group(0)
-            links = re.findall(r'<a href="[^"]*category/([a-z-]+)/"[^>]*>(.*?)</a>', nav)
+            links = re.findall(r'<a class="cat--[a-z-]+" href="[^"]*category/([a-z-]+)/"[^>]*>(.*?)</a>', nav)
             live = [key for key in table if (target.out / base / "category" / key).is_dir()]
             assert links == [(key, table[key]["short"][code]) for key in live] and links
             assert ('data-anoni-event="home-topic-click"' in nav) == (name == "clearnet")
@@ -1957,6 +1957,15 @@ def test_front_page_masthead_lists_topics(fixture_site):
             assert f'alt="{build.strings()[code]["site_name"]}"' in page
     other = (targets["clearnet"].out / "about/index.html").read_text(encoding="utf-8")
     assert "site-header__product" in other and 'class="topics"' not in other
+
+
+def test_masthead_topic_colours_match_dark_mode():
+    """刊頭的分類色塊跟深色模式的標籤同色，每個分類都有，對墨色底的對比至少 3:1（非文字元件的標準）。"""
+    css = (ROOT / "static" / "css" / "news.css").read_text(encoding="utf-8")
+    dark = dict(re.findall(r"^    \.cat--([a-z-]+) \{ --cat: (#\w+); \}", css, re.M))
+    masthead = dict(re.findall(r"^\.topics \.cat--([a-z-]+) \{ --cat: (#\w+); \}", css, re.M))
+    assert masthead == dark and set(masthead) == set(build.categories_table())
+    assert all(build.contrast(colour, "#003e57") >= 3 for colour in masthead.values())
 
 
 def test_category_short_names_are_required(tmp_path):
