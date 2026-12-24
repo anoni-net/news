@@ -31,6 +31,13 @@ categories:
 | Spain | 1,234 | 554,500 | 5.8% | Measured with TCP and TLS handshakes against a control vantage point |
 | Germany | 987 | 0 | 0% | Control |
 
+兩欄的整理表在手機上換行，不橫向捲動：
+
+| 機型 | 到 9 月 18 日的狀況 |
+|---|---|
+| Example MT6000、MT3000、MT300N-V2 | 已有修補版，研究者重測後認為只修了一部分，另有改用開源驅動的韌體 |
+| averyveryverylongidentifier_without_any_break_opportunity | 還沒有修補版 |
+
 ## 重現方式 {#reproduce}
 
 ```bash

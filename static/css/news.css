@@ -643,6 +643,30 @@ p {
     }
 }
 
+/* 兩欄的整理表（第一欄是比較的對象，第二欄是說明）在手機上放得下，照一般文字換行，不必左右滑。
+   三欄以上的表格維持上面的橫向捲動。不支援 :has() 的瀏覽器會略過這幾條，表格照樣可以捲動。
+   見 SPEC.md「版面」 */
+.content table:not(:has(tr > :nth-child(3))) {
+    display: table;
+    width: 100%;
+    margin: 1.5rem 0;
+    border-top: 3px solid var(--c-rule);
+    background: var(--c-surface);
+}
+
+.content table:not(:has(tr > :nth-child(3))) :is(th, td) {
+    min-width: 0;
+    padding: 0.625rem 0.875rem;
+    white-space: normal;
+    overflow-wrap: anywhere;
+}
+
+.content table:not(:has(tr > :nth-child(3))) :is(th, td):first-child {
+    width: 36%;
+    color: var(--c-headline);
+    font-weight: 700;
+}
+
 .content pre {
     background: var(--c-surface);
     padding: 0.75rem 1rem;

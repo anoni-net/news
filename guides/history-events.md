@@ -17,6 +17,9 @@
 
 ## 條目（照月日排序）
 
+- `01-01`｜事件｜事件日期 1983-01-01｜US｜ARPANET 的主機協定從 NCP 換成 TCP/IP，所有主機要在同一天轉換｜今天的網際網路沿用的協定從這一天起成為 ARPANET 的主機協定｜來源：「A Brief History of the Internet」https://www.internetsociety.org/internet/history-internet/brief-history-internet/ ，發布者：Internet Society（「the transition of the ARPANET host protocol from NCP to TCP/IP as of January 1, 1983」）。轉換計畫見 RFC 801 https://www.rfc-editor.org/rfc/rfc801.txt （1981-11）｜日期已對到一手來源（2026-12-24 核對，2027 寫稿時當 01-01 的 `also`）
+- `01-01`｜事件｜事件日期 1984-01-01｜US、FR（紐約與巴黎）｜衛星節目《Good Morning, Mr. Orwell》在紐約與巴黎同步直播，以小說《一九八四》的作者為名｜藝術家在小說設定的那一年，用衛星電視做跨國的現場演出｜來源：「NEW YORK DAY BY DAY」https://web.archive.org/web/20150524145650/http://www.nytimes.com/1984/01/02/nyregion/new-york-day-by-day-149698.html ，發布者：The New York Times（1984-01-02，「broadcast live at noon yesterday by satellite between New York and Paris」）｜日期已對到當時的報導（2026-12-24 核對，2027 寫稿時當 01-01 的 `also`）｜畫面：一開播就失去巴黎的衛星訊號，之後時斷時續，兩地的表演者即興演出，最後變成兩個不同的節目
+- 已用 2027 `01-01`｜事件｜事件日期 1988-01-01｜TW｜解除報禁，新的報社可以申請登記，報紙不再限三大張，《聯合報》當天增為六大張｜1960 年起報社維持 31 家的限制結束，但登記制與撤銷登記的處分到 1999 年出版法廢止才結束（見 `01-25`）｜來源：「變遷與挑戰：解禁後的台灣報業」https://scholars.lib.ntu.edu.tw/server/api/core/bitstreams/57f43e78-8d32-44f8-96a3-33f3aeb2e85a/content ，發布者：《新聞學研究》第 95 期（2008-04）。「檔案支援教學網－報禁」https://art.archives.gov.tw/tw/art/1558.html ，發布者：國家發展委員會檔案管理局（「至民國77年(1988)1月1日，報禁解除」）｜只有二手來源（日期對到檔案管理局的整理，2026-12-24 核對，新聞局 1987-12-01 的公告原文沒取得。六大張是報業協會的協議，不是政府規定。限張的起始年與開放後的家數各來源不一致）｜畫面：兩家大報把字體照相縮小以容納更多廣告，1987 年 1 月的雜誌調查有 63% 受訪者不知道有報禁
 - `01-25`｜法律與判決｜事件日期 1999-01-25｜TW｜出版法經總統令廢止（1930 年制定，最後一次修正是 1997-05-07 的第 8、46 條）｜戒嚴與威權時期出版登記的主要法源終止｜來源：「出版法 沿革」https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=P0030001 ，發布者：法務部全國法規資料庫（沿革第 8 項「中華民國八十八年一月二十五日總統華總一義字第 8800015690 號令公布廢止」）｜日期已對到一手來源
 - `01-29`｜法律與判決｜事件日期 2014-01-29｜TW｜總統令修正公布通保法第 1、5～7、12、13、15、16、18、27、32 條，增訂第 3-1、11-1、16-1、18-1、32-1 條，自公布後五個月施行｜2007 年後的修正，增訂條文含第 3-1、11-1、16-1、18-1、32-1 條（內容要對條文）｜來源：「通訊保障及監察法 沿革」https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=K0060044 ，發布者：法務部全國法規資料庫（沿革第 4 項）｜日期已對到一手來源
 - `03-19`｜事件｜事件日期 2004-03-19｜US｜Tor 0.0.2 釋出，公告寫這是 2002 年 9 月 0.0.1 之後的第一個 actual-release｜Tor 早期公開版本的一個節點（0.0.1 只有月份，沒有日）｜來源：「Tor 0.0.2 is out」https://archive.torproject.org/websites/lists.torproject.org/pipermail/tor-announce/2004-March/000053.html ，發布者：Tor 專案 tor-announce 郵件列表（Fri Mar 19 09:18:18 UTC 2004，副本 tor002.txt）｜日期已對到一手來源（Tor 的 2002-09-20 alpha 版與 2003 年開放原始碼釋出日沒有一手來源，不列）
@@ -127,6 +130,11 @@
 - `12-28`｜法律與判決｜事件日期 2012-12-28｜CN｜全國人大常委會通過《關於加強網絡信息保護的決定》，要求網路服務業者與用戶簽約時取得真實身分資訊｜網路實名制從部門規章升到法律層級，同時是中國第一個保護網路個人資訊的立法｜來源：「National People’s Congress Standing Committee Decision Concerning Strengthening Network Information Protection」https://digichina.stanford.edu/work/national-peoples-congress-standing-committee-decision-concerning-strengthening-network-information-protection ，發布者：Stanford DigiChina（翻譯），中文轉載 https://www.cac.gov.cn/2015-02/05/c_1114266581.htm ，發布者：國家網信辦｜日期已對到一手來源（國家網信辦轉載的全文寫 2012-12-28 通過，第六條「要求用户提供真实身份信息」2026-12-22 核對，2026 寫稿時當 12-28 的 `also`） <!-- docs-style-lint: disable-line -->
 - 已用 2026 `12-29`｜事件｜事件日期 1896-12-29｜PH（馬尼拉）｜被判死刑的菲律賓作家在聖地牙哥堡跟母親、姊妹道別，看守怕他遞出文字而不讓他靠近親人，他說要把用過的酒精爐具留給妹妹，再用英文說「There is something inside.」，家人後來從爐具裡取出一張寫著詩的紙｜被關押的人把文字帶出監獄的案例，抄本寄到香港，1897 年在香港印行。台灣的對照是釋字第 756 號（2017-12-01）與現行《監獄行刑法》第 74 條的書信檢查｜來源：「Light and Sound Complex」https://npdc.gov.ph/rizal-park/light-and-sound-complex/ ，發布者：菲律賓國家公園發展委員會（NPDC），「Lineage, Life and Labors of José Rizal, Philippine Patriot」https://www.gutenberg.org/cache/epub/6867/pg6867.txt ，發布者：Project Gutenberg（Craig，1913），「EL ÚLTIMO ADIÓS: REVOLUCIÓN Y RUPTURA」https://www.bne.es/es/Micrositios/Exposiciones/Rizal/resources/documentos/rizal_seccion_6.pdf ，發布者：西班牙國家圖書館，「My Last Farewell: Rizal’s Last Poem in English」https://www.joserizal.com/works/my-last-farewell/ ，發布者：joserizal.com（香港印行），「司法院 106.12.01 釋字第756號」https://laws.gov.taipei/law/Judge/CourtContent/D,756 ，發布者：臺北市法規查詢系統，「監獄行刑法」https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0040001 ，發布者：全國法規資料庫｜只有二手來源（2026-12-22 查證。會面的日期出自 NPDC 與 Vera Files，Craig 沒寫日期。器物是燈或爐、何時交到家人手上，各來源不一致，詩的寫作日期沒有一手證據，西班牙國家圖書館寫「據信」是行刑前一天，都不寫成事實。小說是否正式被禁沒有一手來源，Craig 寫審查官建議禁止、總督沒有採納）｜畫面：用看守聽不懂的英文說話，家人用髮夾從酒精槽取出摺緊的紙，紙寬 9.5 公分、高 15 公分，兩面書寫
 - `12-29`｜法律與判決｜事件日期 2011-12-29｜KR｜憲法法院以 6 比 2 認定，把公職選舉法第 93 條第 1 項的選前文宣禁令（投票日前 180 天起）套用到網站貼文與電子郵件違憲（2007헌마1001 等併案）｜第 93 條第 1 項的選前文宣禁令不能再套用到網站貼文與電子郵件（之後的修法只見搜尋摘要，未核對）｜來源：「27. Prohibition of Internet Use for Political Expression and Election Campaign」https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2015/03/English-Summary-of-Decision.pdf ，發布者：南韓憲法法院的英文判決摘要，Columbia 大學轉載｜日期已對到一手來源（憲法法院的英文判決摘要，韓文主文沒取得，2026-12-22 核對，2026 寫稿時當 12-29 的 `also`）｜場景線索：判決前 20 天，一名公眾人物因推特上的投票認證照被告發（首爾新聞轉載韓聯社，2011-12-09）
+- 已用 2026 `12-30`｜事件｜事件日期 1997-12-30｜CN｜《计算机信息网络国际联网安全保护管理办法》施行，用戶辦理入網要填公安部監製的備案表，業者把用戶情況報當地公安備案，發現禁止的內容要保留紀錄並在 24 小時內報告｜上網登記與業者通報義務寫進全國性的辦法，今天的對照是 2022-08-01 施行的《互联网用户账号信息管理规定》第九條的真實身分認證，以及 2025-07-15 施行的網號與網證（台胞證可以申領）｜來源：「计算机信息网络国际联网安全保护管理办法」https://www.gov.cn/gongbao/content/2011/content_1860856.htm ，發布者：國務院公報（2011 年修訂後的文本），「New PRC Internet Regulation」https://irp.fas.org/world/china/netreg.htm ，發布者：美國駐北京大使館（1998-01，FAS 轉載），「China's New Internet Regulations: Two Steps Forward, One Step Back」http://som.csudh.edu/cis/devnat/nations/china/chinah.html ，發布者：Communications of the ACM（1997-12，描述施行前的做法）｜日期已對到一手來源（2026-12-22 查證。12-30 是施行日，1997-12-11 國務院批准、12-16 公安部發布，網信辦的頁面與大使館譯文把 12-30 寫成發布日。2011-01-08 修訂過，之後是否仍有效沒查到）｜畫面：網咖用電腦前要先填表，北京的業者對大使館說沒有實際可行的方法監看數十萬用戶，官員說查出哪些帳號連過受限的網站相當容易
+- `12-30`｜事件｜事件日期 2008-12-30｜DE（柏林）｜研究者在第 25 屆 Chaos Communication Congress 發表用 MD5 碰撞做出的偽造憑證機構憑證，當時常見的瀏覽器都會信任它簽發的網站憑證（效期刻意設在 2004 年，避免被濫用）｜MD5 簽章的弱點從理論變成可以實際冒充任何 HTTPS 網站的攻擊｜來源：「MD5 considered harmful today」https://marc-stevens.nl/research/hashclash/rogue-ca/ ，發布者：研究團隊的網頁（「This work was presented on December 30, 2008」）｜日期已對到一手來源（2026-12-22 核對，2026 寫稿時當 12-30 的 `also`。跟台灣讀者的關係沒查）｜畫面：用約 200 台 PlayStation 3 組成的叢集運算
+- 已用 2026 `12-31`｜事件｜事件日期 1991-12-31｜DE｜東德電視台 DFF 依兩德統一條約第 36 條解散，最後剩下的頻道 DFF-Länderkette 在午夜收播｜曾由執政黨指揮的國家電視台停播，隔天由 MDR、NDR、ORB、SFB 接手德國東部各邦的節目。停播是統一後的組織解散，不是查禁，兩個頻道之一的頻率在 1990-12-15 已交給 ARD｜來源：「Art 36 EinigVtr」https://www.gesetze-im-internet.de/einigvtr/art_36.html ，發布者：德國聯邦司法部法規網站（期限 1991-12-31）。「Abschied vom DDR-Rundfunk – Ende und Neuanfang vor 30 Jahren」https://www.nordkurier.de/kultur/abschied-vom-ddr-rundfunk-ende-und-neuanfang-vor-30-jahren-1139775 ，發布者：Nordkurier（當天的畫面）。「In der Grauzone – Wie der Staatsrundfunk der DDR aufgelöst wurde: Phasen und Organisation」https://www.bpb.de/themen/deutschlandarchiv/191061/in-der-grauzone-wie-der-staatsrundfunk-der-ddr-aufgeloest-wurde-phasen-und-organisation/?p=all ，發布者：bpb（頻道與接手的機構）。「"Keine NATO-Sender mehr dulden"」https://www.bpb.de/themen/deutschlandarchiv/74942/keine-nato-sender-mehr-dulden/?p=all ，發布者：bpb（1961 年拆天線）｜日期已對到一手來源（2026-12-24 核對）｜畫面：主播在最後一集新聞結束時自己摘下麥克風，燈光熄滅。1961 年青年團拆掉一些人朝西的天線，1966 年很多人改成晚上裝到陽台、收播後再拆
+- `12-31`｜法律與判決｜事件日期 1974-12-31｜US｜總統簽署《隱私法》（S. 3418，Public Law 93-579）｜把聯邦機關蒐集與處理個人紀錄時保護隱私的基本原則寫成法律｜來源：「Statement on Signing the Privacy Act of 1974.」https://www.presidency.ucsb.edu/documents/statement-signing-the-privacy-act-1974 ，發布者：The American Presidency Project（「approved December 31, 1974」）｜日期已對到一手來源（2026-12-24 核對，2026 寫稿時當 12-31 的 `also`。生效日沒查，聲明標的日期是 1975-01-01）
+- `12-31`｜法律與判決｜事件日期 1947-12-31｜JP｜內務省廢止（昭和 22 年法律第 238 號，1947-12-26 公布）｜戰前依出版法檢閱出版物的政府機關從此不存在，當時圖書須在發行日 3 天前送交內務省｜來源：「内務省及び内務省の機構に関する勅令等を廃止する法律」https://ja.wikisource.org/wiki/内務省及び内務省の機構に関する勅令等を廃止する法律 ，發布者：Wikisource（非官方轉錄）。「国立国会図書館所蔵の発禁本」https://ndlsearch.ndl.go.jp/rnavi/humanities/post_100015 ，發布者：日本國立國會圖書館（只支持檢閱的職掌，沒有廢止日期）｜只有二手來源（2026-12-24 查，官方公報沒對到，2026 沒放進 `also`）
 
 ## 主題（只列月日與一句話，指回上面）
 
@@ -136,9 +144,11 @@
 - `12-20` 2013 報導 NSA 與 RSA 的 Dual_EC 預設合約
 - `12-23` 1968 普韋布洛號被奪的密碼設備與另外外洩的金鑰
 - `12-27` 2015 中國反恐法的技術接口與解密條款
+- `12-30` 2008 用 MD5 碰撞偽造的憑證機構憑證
 
 
 ### 審查與防火長城
+- `01-01` 1988 臺灣解除報禁
 - `11-29` 1934 戒嚴法的郵電與出版條款
 - `11-30` 1980 韓國言論統廢合與 TBC、DBS 停播
 - `12-01` 2010 Amazon 停止託管維基解密
@@ -154,6 +164,8 @@
 - `12-28` 2000 中國維護互聯網安全決定
 - `12-29` 1896 馬尼拉獄中藏在酒精爐具裡的詩稿
 - `12-29` 2011 南韓憲法法院與選前的網路言論禁令
+- `12-31` 1947 日本內務省廢止
+- `12-31` 1991 東德電視台 DFF 停播
 - `12-14` 2012 WCIT-12 國際電信規則
 - `12-09` 2014 瑞典警方搜索 The Pirate Bay 機房
 
@@ -177,6 +189,7 @@
 - `12-12` 1931 戶籍法
 - `12-25` 1946 憲法的秘密通訊自由與戶籍的並行（憲法面）
 - `12-28` 2012 中國網路實名的法律化
+- `12-30` 1997 中國網路用戶的公安備案表
 
 ### 資料外洩與個資法
 - `12-10` 1948 世界人權宣言第 12 條
@@ -184,6 +197,7 @@
 - `12-14` 1990 聯合國電腦化個資準則
 - `12-15` 1983 德國人口普查判決（資訊自決）
 - `12-20` 1996 香港個人資料（私隱）條例生效
+- `12-31` 1974 美國《隱私法》簽署
 - `11-28` 2010 外交電報外洩
 - `12-19` 2013 Target 支付卡外洩
 - `12-21` 2011 中國 CSDN 帳號外洩
@@ -209,6 +223,7 @@
 - `01-29` 2014 通保法修正
 
 ### 言論、媒體與電腦犯罪
+- `01-01` 1984 紐約與巴黎的衛星直播節目《Good Morning, Mr. Orwell》
 - `09-23` 1994 釋字第 364 號（廣電頻率）
 - `10-08` 1997 刑法增訂電腦相關條文（已有快照日）
 - `07-07` 2000 釋字第 509 號（誹謗罪）
@@ -232,6 +247,7 @@
 - `08-16` 2009 amnesia（Tails 前身）首次公告
 
 ### 網路基礎設施與斷線
+- `01-01` 1983 ARPANET 換用 TCP/IP
 - `12-26` 2006 恆春外海地震與呂宋海峽的海底電纜斷裂
 - `12-27` 1979 喀布爾的電纜管線井爆炸與電台佔領
 
@@ -255,7 +271,8 @@
 - 刑法第 100 條 1992 年修正的實質內容沒核對，只有日期
 - 臺灣第一條國際連線（TANet 與 JvNCnet，1991-12-03）：日期只出現在搜尋摘要，教育部下載檔是 Word 二進位，轉成文字後沒找到，已從條目移除。建議改查臺灣網路資訊中心的「臺灣網際網路發展年表」
 - 臺灣的 BBS 相關司法事件與早期網路管制，沒有找到可對月日的來源
-- 動員戡亂時期臨時條款廢止（1991-05-01）、報禁解除（1988-01-01）、釋字第 585 號沒有查
+- 動員戡亂時期臨時條款廢止（1991-05-01）、釋字第 585 號沒有查
+- 報禁解除（1988-01-01）2026-12-24 查過，已補進條目。新聞局 1987-12-01 的公告原文、廢止限張的法源文件，以及元旦當天的報紙原件還沒取得
 - 新加坡 SBA 類別執照制度 1996-07-15 生效與公報字號 S 306/1996：只在搜尋摘要，副本 sgreg.txt 沒有 15 日，07-11 與 07-15 並存，寫稿時要到公報核對。新加坡《電腦濫用法》（1993）、報業與印刷法（1974）沒查
 - 越南 2001 年第 55 號議定與 2015 年網路資訊安全法、柬埔寨沒查。東南亞涵蓋七國：菲律賓 2 筆，緬甸、印尼、泰國、越南、新加坡、馬來西亞各 1 筆，柬埔寨沒有
 - 泰國電腦相關犯罪法生效日（07-17 或 07-18）與馬來西亞電腦犯罪法施行日（2000-06-01 對 2000-06-30）各來源不同
