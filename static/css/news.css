@@ -240,7 +240,7 @@ p {
 .masthead {
     max-width: var(--frame);
     margin: 0 auto;
-    padding: 1.75rem 1rem 1.5rem;
+    padding: 0.5rem 1rem 0.25rem;
 }
 
 .masthead__title {
@@ -249,7 +249,7 @@ p {
     font-weight: 900;
     line-height: 1.1;
     letter-spacing: 0.12em;
-    margin: 0 0 0.75rem;
+    margin: 0 0 0.5rem;
 }
 
 /* 標語只在標點後換行，「國際隱私」這類詞組不會被拆到兩行，每行長度再平均分配。
@@ -259,7 +259,7 @@ p {
 .masthead__tagline {
     color: var(--c-header-link);
     max-width: 32em;
-    margin: 0 0 1rem;
+    margin: 0 0 0.25rem;
     word-break: keep-all;
     overflow-wrap: anywhere;
     text-wrap: balance;
@@ -271,20 +271,12 @@ p {
     text-underline-offset: 0.22em;
 }
 
-/* 刊頭最底下一列：左邊是最後更新，右邊是訂閱。窄螢幕放不下時訂閱換到下一行 */
-.masthead__bar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 0.25rem 1.5rem;
-}
-
 .masthead__subscribe {
     display: flex;
     flex-wrap: wrap;
     gap: 0 1.25rem;
-    margin: 0;
+    margin: 0 0 0 -0.25rem;
+    font-size: 0.9375rem;
 }
 
 .masthead__subscribe a {
@@ -298,13 +290,31 @@ p {
     text-underline-offset: 0.3em;
 }
 
-.masthead__updated {
-    display: inline-block;
+/* 刊頭最底下的分類，用短名稱。放不下就換行，不左右捲動，每一類都看得到 */
+.topics {
+    margin-top: 0.375rem;
+    padding-top: 0.125rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.topics__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.875rem;
     margin: 0;
-    padding-top: 0.6rem;
-    border-top: 3px solid var(--c-rule);
-    color: var(--c-header-link);
+    padding: 0;
+    list-style: none;
     font-size: 0.9375rem;
+}
+
+.topics__list a {
+    display: inline-flex;
+    align-items: center;
+    min-width: 2rem;
+    min-height: var(--touch);
+    font-weight: 700;
+    white-space: nowrap;
+    text-underline-offset: 0.3em;
 }
 
 /* ---------------------------------------------------------------- 列表：頭條與時間軸 */
@@ -1200,6 +1210,8 @@ p {
 
 .masthead__subscribe a:hover,
 .masthead__subscribe a:focus-visible,
+.topics__list a:hover,
+.topics__list a:focus-visible,
 .site-footer__links a:hover,
 .site-footer__links a:focus-visible,
 .pager a:not(.pager__item):hover,
@@ -1260,8 +1272,26 @@ p {
         font-size: 1.125rem;
     }
 
+    /* 標語在左、訂閱在右，分類在下一列橫跨整個寬度 */
     .masthead {
-        padding: 2.5rem 1rem 2rem;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: end;
+        gap: 0 2rem;
+        padding: 0.75rem 1rem 0.25rem;
+    }
+
+    .masthead__title,
+    .topics {
+        grid-column: 1 / -1;
+    }
+
+    .topics {
+        margin-top: 0.75rem;
+    }
+
+    .topics__list {
+        gap: 0 1.25rem;
     }
 
     .masthead__title {
@@ -1825,6 +1855,7 @@ p {
     .thread,
     .tools,
     .related,
+    .topics,
     .masthead__bar {
         display: none !important;
     }
