@@ -127,6 +127,8 @@
 - `12-28`｜法律與判決｜事件日期 2012-12-28｜CN｜全國人大常委會通過《關於加強網絡信息保護的決定》，要求網路服務業者與用戶簽約時取得真實身分資訊｜網路實名制從部門規章升到法律層級，同時是中國第一個保護網路個人資訊的立法｜來源：「National People’s Congress Standing Committee Decision Concerning Strengthening Network Information Protection」https://digichina.stanford.edu/work/national-peoples-congress-standing-committee-decision-concerning-strengthening-network-information-protection ，發布者：Stanford DigiChina（翻譯），中文轉載 https://www.cac.gov.cn/2015-02/05/c_1114266581.htm ，發布者：國家網信辦｜日期已對到一手來源（國家網信辦轉載的全文寫 2012-12-28 通過，第六條「要求用户提供真实身份信息」2026-12-22 核對，2026 寫稿時當 12-28 的 `also`） <!-- docs-style-lint: disable-line -->
 - 已用 2026 `12-29`｜事件｜事件日期 1896-12-29｜PH（馬尼拉）｜被判死刑的菲律賓作家在聖地牙哥堡跟母親、姊妹道別，看守怕他遞出文字而不讓他靠近親人，他說要把用過的酒精爐具留給妹妹，再用英文說「There is something inside.」，家人後來從爐具裡取出一張寫著詩的紙｜被關押的人把文字帶出監獄的案例，抄本寄到香港，1897 年在香港印行。台灣的對照是釋字第 756 號（2017-12-01）與現行《監獄行刑法》第 74 條的書信檢查｜來源：「Light and Sound Complex」https://npdc.gov.ph/rizal-park/light-and-sound-complex/ ，發布者：菲律賓國家公園發展委員會（NPDC），「Lineage, Life and Labors of José Rizal, Philippine Patriot」https://www.gutenberg.org/cache/epub/6867/pg6867.txt ，發布者：Project Gutenberg（Craig，1913），「EL ÚLTIMO ADIÓS: REVOLUCIÓN Y RUPTURA」https://www.bne.es/es/Micrositios/Exposiciones/Rizal/resources/documentos/rizal_seccion_6.pdf ，發布者：西班牙國家圖書館，「My Last Farewell: Rizal’s Last Poem in English」https://www.joserizal.com/works/my-last-farewell/ ，發布者：joserizal.com（香港印行），「司法院 106.12.01 釋字第756號」https://laws.gov.taipei/law/Judge/CourtContent/D,756 ，發布者：臺北市法規查詢系統，「監獄行刑法」https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0040001 ，發布者：全國法規資料庫｜只有二手來源（2026-12-22 查證。會面的日期出自 NPDC 與 Vera Files，Craig 沒寫日期。器物是燈或爐、何時交到家人手上，各來源不一致，詩的寫作日期沒有一手證據，西班牙國家圖書館寫「據信」是行刑前一天，都不寫成事實。小說是否正式被禁沒有一手來源，Craig 寫審查官建議禁止、總督沒有採納）｜畫面：用看守聽不懂的英文說話，家人用髮夾從酒精槽取出摺緊的紙，紙寬 9.5 公分、高 15 公分，兩面書寫
 - `12-29`｜法律與判決｜事件日期 2011-12-29｜KR｜憲法法院以 6 比 2 認定，把公職選舉法第 93 條第 1 項的選前文宣禁令（投票日前 180 天起）套用到網站貼文與電子郵件違憲（2007헌마1001 等併案）｜第 93 條第 1 項的選前文宣禁令不能再套用到網站貼文與電子郵件（之後的修法只見搜尋摘要，未核對）｜來源：「27. Prohibition of Internet Use for Political Expression and Election Campaign」https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2015/03/English-Summary-of-Decision.pdf ，發布者：南韓憲法法院的英文判決摘要，Columbia 大學轉載｜日期已對到一手來源（憲法法院的英文判決摘要，韓文主文沒取得，2026-12-22 核對，2026 寫稿時當 12-29 的 `also`）｜場景線索：判決前 20 天，一名公眾人物因推特上的投票認證照被告發（首爾新聞轉載韓聯社，2011-12-09）
+- 已用 2026 `12-30`｜事件｜事件日期 1997-12-30｜CN｜《计算机信息网络国际联网安全保护管理办法》施行，用戶辦理入網要填公安部監製的備案表，業者把用戶情況報當地公安備案，發現禁止的內容要保留紀錄並在 24 小時內報告｜上網登記與業者通報義務寫進全國性的辦法，今天的對照是 2022-08-01 施行的《互联网用户账号信息管理规定》第九條的真實身分認證，以及 2025-07-15 施行的網號與網證（台胞證可以申領）｜來源：「计算机信息网络国际联网安全保护管理办法」https://www.gov.cn/gongbao/content/2011/content_1860856.htm ，發布者：國務院公報（2011 年修訂後的文本），「New PRC Internet Regulation」https://irp.fas.org/world/china/netreg.htm ，發布者：美國駐北京大使館（1998-01，FAS 轉載），「China's New Internet Regulations: Two Steps Forward, One Step Back」http://som.csudh.edu/cis/devnat/nations/china/chinah.html ，發布者：Communications of the ACM（1997-12，描述施行前的做法）｜日期已對到一手來源（2026-12-22 查證。12-30 是施行日，1997-12-11 國務院批准、12-16 公安部發布，網信辦的頁面與大使館譯文把 12-30 寫成發布日。2011-01-08 修訂過，之後是否仍有效沒查到）｜畫面：網咖用電腦前要先填表，北京的業者對大使館說沒有實際可行的方法監看數十萬用戶，官員說查出哪些帳號連過受限的網站相當容易
+- `12-30`｜事件｜事件日期 2008-12-30｜DE（柏林）｜研究者在第 25 屆 Chaos Communication Congress 發表用 MD5 碰撞做出的偽造憑證機構憑證，當時常見的瀏覽器都會信任它簽發的網站憑證（效期刻意設在 2004 年，避免被濫用）｜MD5 簽章的弱點從理論變成可以實際冒充任何 HTTPS 網站的攻擊｜來源：「MD5 considered harmful today」https://marc-stevens.nl/research/hashclash/rogue-ca/ ，發布者：研究團隊的網頁（「This work was presented on December 30, 2008」）｜日期已對到一手來源（2026-12-22 核對，2026 寫稿時當 12-30 的 `also`。跟台灣讀者的關係沒查）｜畫面：用約 200 台 PlayStation 3 組成的叢集運算
 
 ## 主題（只列月日與一句話，指回上面）
 
@@ -136,6 +138,7 @@
 - `12-20` 2013 報導 NSA 與 RSA 的 Dual_EC 預設合約
 - `12-23` 1968 普韋布洛號被奪的密碼設備與另外外洩的金鑰
 - `12-27` 2015 中國反恐法的技術接口與解密條款
+- `12-30` 2008 用 MD5 碰撞偽造的憑證機構憑證
 
 
 ### 審查與防火長城
@@ -177,6 +180,7 @@
 - `12-12` 1931 戶籍法
 - `12-25` 1946 憲法的秘密通訊自由與戶籍的並行（憲法面）
 - `12-28` 2012 中國網路實名的法律化
+- `12-30` 1997 中國網路用戶的公安備案表
 
 ### 資料外洩與個資法
 - `12-10` 1948 世界人權宣言第 12 條
