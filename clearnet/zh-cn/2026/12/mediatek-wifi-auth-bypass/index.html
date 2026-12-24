@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的认证绕过与修补现状 | anoni.net 新闻导读</title>
-<meta name="description" content="研究者公开 MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的一批漏洞，这个驱动装在不少路由器的原厂固件里。">
+<meta name="description" content="研究者在自己的路由器上实测，MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的漏洞让信号范围内不知道密码的设备也能加入 WPA2 网络与只开 WPA3 的网络。">
 <meta name="robots" content="max-image-preview:large">
 <link rel="canonical" href="https://anoni.net/news/zh-cn/2026/12/mediatek-wifi-auth-bypass/">
 <link rel="alternate" hreflang="zh-Hant" href="https://anoni.net/news/2026/12/mediatek-wifi-auth-bypass/">
@@ -20,7 +20,7 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:type" content="article">
 <meta property="og:title" content="MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的认证绕过与修补现状">
-<meta property="og:description" content="研究者公开 MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的一批漏洞，这个驱动装在不少路由器的原厂固件里。">
+<meta property="og:description" content="研究者在自己的路由器上实测，MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的漏洞让信号范围内不知道密码的设备也能加入 WPA2 网络与只开 WPA3 的网络。">
 <meta property="og:url" content="https://anoni.net/news/zh-cn/2026/12/mediatek-wifi-auth-bypass/">
 <meta property="og:image" content="https://assets.anoni.net/news/og/2026/12/mediatek-wifi-auth-bypass-zh-cn-717f2645.png">
 <meta property="og:image:width" content="1200">
@@ -34,7 +34,7 @@
   "@context": "https://schema.org",
   "@type": "NewsArticle",
   "headline": "MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的认证绕过与修补现状",
-  "description": "研究者公开 MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的一批漏洞，这个驱动装在不少路由器的原厂固件里。他实测发现信号范围内不知道密码的设备可以加入 WPA2 网络，只开 WPA3 的网络同样能被加入。问题在路由器这一端，攻击者要在 Wi-Fi 信号范围内。到 12 月 21 日，GL.iNet 先替 MT6000 等机型发布修补，研究者复测后认为只修了一部分。",
+  "description": "研究者在自己的路由器上实测，MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的漏洞让信号范围内不知道密码的设备也能加入 WPA2 网络与只开 WPA3 的网络。这个驱动装在不少路由器的原厂固件里，问题出在路由器这一端。到 12 月 21 日，GL.iNet 先替 MT6000 等机型发布修补，研究者复测后认为只修了一部分。",
   "datePublished": "2026-12-23T00:00:00+08:00",
   "url": "https://anoni.net/news/zh-cn/2026/12/mediatek-wifi-auth-bypass/",
   "mainEntityOfPage": "https://anoni.net/news/zh-cn/2026/12/mediatek-wifi-auth-bypass/",
@@ -251,7 +251,7 @@
     <p class="story__date"><a class="cat cat--security" href="/news/zh-cn/category/security/">安全与诈骗</a>
  <span aria-hidden="true">·</span> <time datetime="2026-12-23T00:00:00+08:00">2026 年 12 月 23 日 星期三</time></p>
     <h1 class="story__title">MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的认证绕过与修补现状</h1>
-    <p class="story__dek">研究者公开 MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的一批漏洞，这个驱动装在不少路由器的原厂固件里。</p>
+    <p class="story__dek">研究者在自己的路由器上实测，MediaTek 闭源 Wi-Fi 驱动 mt_wifi 的漏洞让信号范围内不知道密码的设备也能加入 WPA2 网络与只开 WPA3 的网络。</p>
     <p class="story__byline">
       <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/news/assets/favicons/openwall.com-c05dca8e.png" width="16" height="16" alt="" decoding="async"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M16.36,14C16.44,13.34 16.5,12.68 16.5,12C16.5,11.32 16.44,10.66 16.36,10H19.74C19.9,10.64 20,11.31 20,12C20,12.69 19.9,13.36 19.74,14M14.59,19.56C15.19,18.45 15.65,17.25 15.97,16H18.92C17.96,17.65 16.43,18.93 14.59,19.56M14.34,14H9.66C9.56,13.34 9.5,12.68 9.5,12C9.5,11.32 9.56,10.65 9.66,10H14.34C14.43,10.65 14.5,11.32 14.5,12C14.5,12.68 14.43,13.34 14.34,14M12,19.96C11.17,18.76 10.5,17.43 10.09,16H13.91C13.5,17.43 12.83,18.76 12,19.96M8,8H5.08C6.03,6.34 7.57,5.06 9.4,4.44C8.8,5.55 8.35,6.75 8,8M5.08,16H8C8.35,17.25 8.8,18.45 9.4,19.56C7.57,18.93 6.03,17.65 5.08,16M4.26,14C4.1,13.36 4,12.69 4,12C4,11.31 4.1,10.64 4.26,10H7.64C7.56,10.66 7.5,11.32 7.5,12C7.5,12.68 7.56,13.34 7.64,14M12,4.03C12.83,5.23 13.5,6.57 13.91,8H10.09C10.5,6.57 11.17,5.23 12,4.03M18.92,8H15.97C15.65,6.75 15.19,5.55 14.59,4.44C16.43,5.07 17.96,6.34 18.92,8M12,2C6.47,2 2,6.5 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z" /></svg><img src="/news/assets/favicons/forum.gl-inet.com-f57791a6.png" width="16" height="16" alt="" decoding="async"></span> <span>整理 10 篇原文，来自 oss-security、subjective.work、GL.iNet Forum 等 8 个出处</span></a></span>
       <span>导读：anoni.net 社区</span>
@@ -272,19 +272,53 @@
     </aside>
   </header>
   <div class="story__body content">
-<p>路由器原厂固件里负责 Wi-Fi 登录的驱动程序出问题时，换一组密码也无法阻止陌生人连进家里的网络。一位研究者 12 月 12 日公开 MediaTek 闭源接入点（AP，路由器发出 Wi-Fi 信号的那一端）驱动 mt_wifi 的一批漏洞。他在自己的路由器上实测，信号范围内不知道密码的设备可以加入 WPA2 网络与只开 WPA3 的网络，路由器也不必开启 WPS。攻击者必须在路由器的 Wi-Fi 信号范围内，问题也只在路由器端，手机与笔记本电脑等连上网络的设备不必为此更新。</p>
-<p>受影响的是用 MediaTek 芯片、原厂固件又采用 mt_wifi 的路由器，研究者读过 GL.iNet、ASUS、Xiaomi、TP-Link、Cudy 等品牌的固件，提到这些品牌都有部分机型采用。他的实机测试只用了自己的一台 GL.iNet 路由器。TP-Link 12 月 19 日更新的公告写到正在评估哪些产品受影响，取得 MediaTek 的修补之后会发布固件更新。ASUS、Xiaomi 与 Cudy 的公告页到 12 月 22 日都还没有相关公告。</p>
-<p>厂商之中只有 GL.iNet 的员工在官方论坛列出受影响机型，包含使用闭源 MediaTek 驱动固件的 MT6000（Flint 2）、MT3000（Beryl AX）、X3000（Spitz AX）、XE3000（Puli AX）与 MT300N-V2（Mango）。Flint 4、Slate 7 Pro 等较新的机型，员工认为应该不受影响。MT6000 与 MT3000 另有 GL.iNet 提供的 op25 版固件，以开源路由器系统 OpenWrt 为基础、Wi-Fi 改用开源驱动 mt76，GL.iNet 目前评估不受影响。</p>
-<p>GL.iNet 12 月 18 日先替 MT6000 发布修补版 4.11.5，员工随后在同一则帖子补上 MT3000 的下载页，X3000、XE3000 与 MT300N-V2 到 12 月 21 日还没有修补版的消息。研究者当天复测后认为只挡住一部分，多数公开的攻击已经无效，但提供 WPA2 的网络（只开 WPA2 或 WPA2 与 WPA3 混用）仍能无需密码加入。只开 WPA3 的网络在他的测试中仍能借用其他设备先前的 WPA3 登录记录加入，但条件比之前严苛得多。信号范围内的人也仍能让路由器重新启动或停止响应。</p>
+<p>路由器原厂固件里负责 Wi-Fi 登录的驱动程序出问题时，换一组密码也无法阻止陌生人连进家里的网络。一位研究者 12 月 12 日公开 MediaTek 闭源接入点（AP，路由器发出 Wi-Fi 信号的那一端）驱动 mt_wifi 的一批漏洞。他在自己的路由器上实测，信号范围内不知道密码的设备可以加入 WPA2 网络与只开 WPA3 的网络，路由器也不必开启 WPS（用按钮或 PIN 码快速连接的功能）。攻击者必须在路由器的 Wi-Fi 信号范围内，问题也只在路由器端，手机与笔记本电脑等连上网络的设备不必为此更新。</p>
+<p>受影响的是用 MediaTek 芯片、原厂固件又采用 mt_wifi 的路由器，研究者读过 GL.iNet、ASUS、Xiaomi、TP-Link、Cudy 等品牌的固件，提到这些品牌都有部分机型采用。他的实机测试只用了自己的一台 GL.iNet 路由器。厂商之中只有 GL.iNet 的员工在官方论坛列出受影响机型（各品牌的处理状况见下表）。</p>
+<table>
+<thead>
+<tr>
+<th>机型或品牌</th>
+<th>到 12 月 21 日的状况</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GL.iNet MT6000（Flint 2）</td>
+<td>受影响，12 月 18 日发布修补版 4.11.5，研究者复测后认为只挡住一部分</td>
+</tr>
+<tr>
+<td>GL.iNet MT3000（Beryl AX）</td>
+<td>受影响，修补版的下载页在 MT6000 之后补上</td>
+</tr>
+<tr>
+<td>GL.iNet X3000（Spitz AX）、XE3000（Puli AX）、MT300N-V2（Mango）</td>
+<td>受影响，还没有修补版的消息</td>
+</tr>
+<tr>
+<td>GL.iNet Flint 4、Slate 7 Pro 等较新的机型</td>
+<td>GL.iNet 员工认为应该不受影响</td>
+</tr>
+<tr>
+<td>TP-Link</td>
+<td>12 月 19 日的公告写正在评估哪些产品受影响</td>
+</tr>
+<tr>
+<td>ASUS、Xiaomi、Cudy</td>
+<td>到 12 月 22 日，公告页还没有相关公告</td>
+</tr>
+</tbody>
+</table>
+<p>研究者在 4.11.5 发布当天复测，多数公开的攻击已经无效。提供 WPA2 的网络（只开 WPA2 或 WPA2 与 WPA3 混用）仍能无需密码加入。只开 WPA3 的网络在他的测试中仍能借用其他设备先前的 WPA3 登录记录加入，但条件比之前严苛得多。信号范围内的人也仍能让路由器重新启动或停止响应。</p>
+<p>MT6000 与 MT3000 的用户另有 GL.iNet 提供的 op25 版固件可以选，它以开源路由器系统 OpenWrt 为基础，Wi-Fi 改用开源驱动 mt76。GL.iNet 目前评估 op25 不受影响。</p>
 <p>MediaTek 12 月 18 日更新当月的安全公告，新增九条 wlan 漏洞，类型包含认证绕过与可预测的随机数。类型与研究者公开的项目相近，但公告没有写两者的关系。GL.iNet 员工 12 月 21 日在论坛提到 MediaTek 最近提供了修补，GL.iNet 正在验证。</p>
-<p>TP-Link 的用户可以留意官方公告之后补上的机型与固件。其他品牌的用户可以留意自家机型的固件更新说明，说明未提及也不能当成不受影响。</p>
+<p>TP-Link 的用户可以留意公告之后补上的机型与固件，公告写到取得 MediaTek 的修补之后会发布固件更新。其他品牌的用户可以留意自家机型的固件更新说明，说明未提及也不能当成不受影响。</p>
 <h2 id="perspective">导读观点</h2>
 <p>研究者提到 mt_wifi 跟开源驱动 mt76 不同，Wi-Fi 的认证与四次握手（连接时用密码协商出加密密钥的步骤）都由驱动在系统内核里处理，不交给开源程序 hostapd。他公开的登录漏洞就出在驱动的这段代码，最严重的一项让不知道密码的设备绕过验证完成握手。连上之后，那台设备会取得网络地址，能跟路由器双向传输。研究者的描述里，他公开时的固件上换更强的密码、改成只开 WPA3、关掉 WPS 都无法阻止。</p>
 <p>闭源驱动的修补要由 MediaTek 交给路由器厂商、再由厂商编进各机型的固件，中间任何一环没做，用户的路由器就不会有修正。研究者提到，MediaTek 先前已在源代码修补的一项漏洞，他查看的旧版驱动（7.6.x）固件不论哪一家都没有收进去。他比对后认为，GL.iNet 的 4.11.5 多半取自社区在他公开隔天发布的补丁，补丁错的地方也跟着错。GL.iNet 也提到 4.11.5 整合了社区的补丁。</p>
 <p>换成使用 mt76 的固件，避开的是 mt_wifi 这批问题，研究者与 GL.iNet 都认为 mt76 不受这批认证绕过影响。研究者公开的登录手法在 hostapd 上都无效，他另外从代码与测试环境发现 OpenWrt 的 hostapd 有一处能让已连接的设备断线，这项没有在实机验证。Wi-Fi 芯片上运行的固件仍是 MediaTek 的闭源程序，研究者也在芯片固件里找到问题，oss-security 邮件列表上回信的人则写到没有核对 OpenWrt 内附的版本是否受影响。</p>
 <p>各地对漏洞公开时机的规定不同，中国大陆自 2021 年 9 月 1 日起施行的《网络产品安全漏洞管理规定》适用于第二条所列境内的网络产品提供者、网络运营者，以及从事漏洞发现、发布的组织或个人。第九条规定漏洞信息不得在提供者提供修补措施之前发布，提前发布需与提供者协商、报告工业和信息化部与公安部，并由两部组织评估后发布。第七条规定提供者在发现漏洞后 2 日内报送工信部的漏洞信息共享平台，并通知上游产品或组件的提供者。日本的协调制度以 JPCERT/CC 第一次尝试联系开发者的日期起算 45 天后为公开日的目标，IPA 不强制发现者保密。</p>
 <p>GL.iNet 的更新说明写 4.11.5 修补了 mt_wifi 的漏洞，研究者复测后认为只修了一部分，12 月 18 日在论坛劝人不要安装 4.11.5。另一位论坛用户回应，4.11.5 已经挡住研究者列出的多项攻击，停在 4.11.4 等于让这些漏洞继续开着。GL.iNet 员工 12 月 19 日在论坛只提到正在重新检视测试脚本，脚本看来更新过，已经不是原本的攻击手法。研究者的建议没有变，仍是尽快换成 OpenWrt 这类使用开源驱动的固件，留在原厂固件的人则可以留意 GL.iNet 验证完 MediaTek 的修补之后推出的下一个版本。</p>
-<p>换固件也有代价，GL.iNet 员工 12 月 21 日提到 mt76 的无线性能还有一点不足，性能够用的人可以试用 op25。研究者另外提到 op25 还没修补他在 GL.iNet 固件里找到的另一个漏洞，那个漏洞出在 GL.iNet 处理连接设备名称的程序，跟 Wi-Fi 驱动无关。论坛上也有用户反馈改用之后少了 EasyMesh（多台路由器组成同一个 Wi-Fi 网络的功能）等原厂功能、信号穿过墙壁后变弱。</p>
+<p>换固件也有代价，GL.iNet 员工 12 月 21 日提到 mt76 的无线性能还有一点不足，觉得性能够用的人可以试用 op25。研究者另外提到 op25 还没修补他在 GL.iNet 固件里找到的另一个漏洞，那个漏洞出在 GL.iNet 处理连接设备名称的程序，跟 Wi-Fi 驱动无关。论坛上也有用户反馈改用之后少了 EasyMesh（多台路由器组成同一个 Wi-Fi 网络的功能）等原厂功能、信号穿过墙壁后变弱。</p>
   </div>
 <aside class="source-slip" id="sources" aria-labelledby="source-slip-heading">
   <h2 class="source-slip__heading" id="source-slip-heading">原文（10 篇）</h2>
