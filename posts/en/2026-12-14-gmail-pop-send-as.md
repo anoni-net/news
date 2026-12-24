@@ -1,7 +1,7 @@
 ---
 title: Gmail's third-party mailbox features ending in January 2027
 short_title: Gmailify and Gmail POP shutdown
-description: POP fetching and Gmailify on the web version of Gmail end in January 2027, but a Google help page updated on 16 December says Send mail as will stay. As of 24 December, it had not given an exact date for the shutdown. Forwarding from the original mailbox and adding other accounts in the Gmail app will keep working.
+description: POP fetching and Gmailify on the web version of Gmail end in January 2027, but a Google help page updated on 16 December says Send mail as will stay. As of 24 December, Google had not given an exact date for the shutdown. Forwarding from the original mailbox and adding other accounts in the Gmail app will keep working.
 date: {created: 2026-12-14T00:00:00+08:00, updated: 2026-12-24}
 slug: gmail-pop-send-as
 categories:
@@ -43,7 +43,7 @@ authors:
   - anoni-net
 ---
 
-Many people have pulled their work, school, Yahoo or Outlook mailboxes into Gmail for years, so they can read and reply to all of it in one place. Google originally announced that it would remove the three features behind this setup in January 2027, but a help page updated on 16 December says that Send mail as, the setting for sending from a third-party address (Google calls the feature "Send as"), is staying and existing setups need no changes. The two still being removed sit in the settings of Gmail on the web: Check mail from other accounts, which fetches mail over POP (a protocol for downloading messages from a server), and Gmailify, which applies Gmail's spam filtering to another mailbox. As of 24 December, Google had given only the month, not an exact date.
+Many people have pulled their work, school, Yahoo or Outlook mailboxes into Gmail for years, so they can read and reply to all of it in one place. Google originally announced that it would remove the three features behind this setup in January 2027, but according to a help page updated on 16 December, the setting for sending from a third-party address, Send mail as (also called "Send as"), is staying, and existing setups need no changes. The two still being removed sit in the settings of Gmail on the web: Check mail from other accounts, which fetches mail over POP (a protocol for downloading messages from a server), and Gmailify, which applies Gmail's spam filtering to another mailbox. As of 24 December, Google had given only the month, not an exact date.
 
 Send mail as will keep working both on the web and in the Gmail mobile apps, for work, school and other third-party addresses, including custom domains that send through an external mail server. Gmailify and POP fetching are already closed to new setups, while existing ones keep working until January 2027. Adding other mailboxes over IMAP (a protocol that lets a mail program read messages where they sit on the server) in the Gmail app for Android, iPhone and iPad is not affected, and mail already imported into Gmail stays in the mailbox.
 
