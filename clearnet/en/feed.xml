@@ -6,7 +6,134 @@
 <atom:link href="https://anoni.net/news/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>India&#39;s SIM binding requirement for messaging apps</title>
+<link>https://anoni.net/news/en/2026/12/india-sim-binding/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/india-sim-binding</guid>
+<pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>India&#39;s Department of Telecommunications is requiring major messaging apps that register users by Indian mobile number, such as WhatsApp, Telegram and Signal, to confirm from 1 January 2027 that the SIM for the registered number is in the phone. Apps will check existing accounts themselves, and accounts that cannot complete binding may be restricted in phases and eventually logged out. Judging from that scope, accounts registered with numbers from elsewhere are not affected.</description>
+<content:encoded>&lt;p&gt;Based on 15 sources, including Press Information Bureau, MediaNama, Internet Freedom Foundation&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;Registering for a messaging app with a mobile number usually means entering one SMS verification code when the account is opened, and the account keeps working even if the SIM card is later replaced. India&#39;s Department of Telecommunications (DoT) is requiring apps to keep confirming that the SIM for the registered number is in the phone, with effect from 1 January 2027. The requirement covers major messaging apps that register users by Indian mobile number, such as WhatsApp, Telegram and Signal. Judging from that scope, accounts registered with numbers from Taiwan, Hong Kong or elsewhere are not affected.&lt;/p&gt;
+&lt;p&gt;From 1 January, new accounts can be created only with SIM binding, while accounts that already exist on 31 December will be checked automatically by the app. The requirement comes from directions DoT issued in November 2025, and the deadline has been extended since. Reuters reported on 10 December that India had backed down after industry objections, but what was relaxed is the handling of existing accounts, and the binding requirement itself has not been dropped.&lt;/p&gt;
+&lt;p&gt;Existing accounts will be dealt with step by step, and users may receive in-app notifications if their phone has two SIMs, no SIM or a different SIM. If an account still cannot be bound after assistance, the provider may restrict its use in phases and, &#34;after adequate opportunity&#34;, log it out. Users who have been logged out can log in again once they meet the binding requirements.&lt;/p&gt;
+&lt;p&gt;When changing phones, the SIM for the registered number has to move to the new phone too, judging from what the app checks. Travellers who leave that SIM in the phone and use roaming are not affected, according to DoT&#39;s 2025 press release. Those who switch to a local SIM may receive notifications, because the registered SIM is no longer in the phone. As of 22 December, DoT had not separately explained how such cases will be handled.&lt;/p&gt;
+&lt;p&gt;Web versions used on a computer can continue to be used after being linked to the phone with the SIM, and the computer does not need a SIM of its own. Earlier reports described web versions being logged out every six hours. According to the Internet Freedom Foundation (IFF), an Indian digital rights organisation, the government&#39;s April 2026 answer to Parliament had already replaced this with risk-based decisions.&lt;/p&gt;
+&lt;p&gt;It is still unclear whether several other measures, set out in a letter DoT sent to providers on 10 December, apply. The letter calls for a check at least once every 24 hours, further checks when an account is first registered outside India or logs in from a risky location, and immediate logout of web sessions based on the risk checks. Where checks and notifications bring no result, providers may have communications with such accounts &#34;visibly and prominently identified to other app users&#34; to alert them to the risks.&lt;/p&gt;
+&lt;p&gt;The 12 December press release does not mention these measures, and the account of the letter here is based on a transcription posted by MediaNama, made from a copy shared publicly by a journalist. IFF&#39;s article says that neither users nor the companies have been told whether the press release or the letter governs.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;Once an Android app has permission to read the phone&#39;s state, it can ask the system which active SIM cards are in the device. Android&#39;s developer documentation cautions that the phone number the system provides may not be correct and needs additional verification before being used for security-related purposes. Confirming that the SIM in the phone is the one the account was registered with may therefore also take an SMS or help from the mobile operator. One app already uses SMS: according to IFF, Arattai, from the Indian company Zoho, asks users to send a text message from the number, which needs an active plan.&lt;/p&gt;
+&lt;p&gt;Mobile numbers have to be registered under a real name in many places, prepaid cards in Taiwan and Hong Kong included, so an account registered with a number is already indirectly tied to the person who registered it. Continuous checking confirms one more thing, namely which phone the SIM registered in someone&#39;s name is in right now. IFF is concerned that daily checks will create records, and the published documents do not say what is recorded, how long it is kept or which agencies may obtain it. The purpose given in DoT&#39;s 2025 press release is to tie every active account to &#34;a live, KYC-verified SIM&#34; (one whose holder&#39;s identity has been checked), restoring the traceability of numbers.&lt;/p&gt;
+&lt;p&gt;On fraud prevention, DoT&#39;s reasoning is that accounts keep working after the SIM is removed, deactivated or taken abroad, which lets people run scams with Indian numbers from outside the country. DoT puts cyber-fraud losses in 2024 at more than ₹22,800 crore (228 billion rupees). The Cellular Operators Association of India (COAI), an industry group of telecom operators, supports the requirement. IFF agrees that the fraud problem is real, but argues that a SIM obtained with forged papers stays in the fraudster&#39;s hands even after binding.&lt;/p&gt;
+&lt;p&gt;The industry group Broadband India Forum, whose members include WhatsApp&#39;s parent company Meta, argued that the directions could bring inconvenience and service disruption to ordinary users, and questioned whether they were technically feasible. TechCrunch quoted that statement in December 2025, when the directions still included the six-hour web logout. IFF considers travellers, families who share a phone and people whose number sits in a second handset the most likely to fail the check, and also notes that WhatsApp had proposed binding only accounts showing signs of risk. DoT&#39;s December press release, for its part, asks providers to take a &#34;graded, non-intrusive approach&#34; and to offer online assistance.&lt;/p&gt;
+&lt;p&gt;Messaging apps can also identify users without a phone number. Session requires neither a phone number nor an email address to register, and an account moves to a new device with a recovery password that users have to keep safe themselves. SimpleX assigns no identifiers to its users, and data about contacts and groups is stored only on their devices, with no user records on the servers. Without phone numbers, people cannot find each other through the numbers in their address books, so SimpleX users, for example, have to share an invitation link or scan a QR code.&lt;/p&gt;
+&lt;p&gt;In Singapore, South Korea and Japan, identity checks are likewise made when someone signs up for a mobile number. Singapore&#39;s licence template for operators requires them to register prepaid subscribers&#39; names, addresses and identity document numbers. South Korea&#39;s Telecommunications Business Act requires designated operators to verify customers&#39; identity when they sign a contract, and Japan&#39;s law on mobile voice contracts requires the same, with a 2026 amendment extending the duty to data SIMs. These rules, like those in Taiwan and Hong Kong, govern identity registration for the number itself, whereas India&#39;s requirement adds continued confirmation by the app.&lt;/p&gt;
+&lt;p&gt;Given the scope described above, people who registered with numbers from outside India do not need to change any settings. Those who registered with an Indian number can start by confirming that they still have that SIM and that it is in the phone they use the app on. Anyone who has already switched to a different SIM should watch for in-app notifications after 1 January. Completing the binding only keeps the account usable, and how records of the checks are kept still awaits an explanation from DoT or the providers.&lt;/p&gt;
+&lt;p&gt;Once the requirement takes effect, the things to look at are how each app carries out the checks, which functions it restricts, and whether DoT clarifies what happens when users travel abroad. Questions for assessing it include whether fraud using Indian numbers has fallen, how many ordinary users have been logged out, and how the records of the checks are kept.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (15)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348812&#34;&gt;SIM binding directions to messaging app providers effective from 1.1.2027&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Press Information Bureau&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-12&#34;&gt;12 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197146&#34;&gt;DOT&amp;#39;s directions for SIM binding for prevention of misuse of telecommunication identifiers for ensuring telecom cyber security&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Press Information Bureau&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-01&#34;&gt;1 December 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.medianama.com/wp-content/uploads/2026/12/sim-binding-walk-back-direction.txt&#34;&gt;sim-binding-walk-back-direction.txt&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;MediaNama&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://internetfreedom.in/sim-binding-starts-on-1-january-2027-dot-has-not-published-the-directions-that-require-it/&#34;&gt;SIM binding starts on 1 January 2027. DoT has not published the directions that require it.&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Internet Freedom Foundation&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-16&#34;&gt;16 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.thestar.com.my/tech/tech-news/2026/12/10/india-drops-plan-mandating-whatsapp-other-apps-to-link-sim-card-or-app-will-stop-working&#34;&gt;Exclusive-India backs down from SIM-binding rule for WhatsApp and others after industry pushback&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Reuters (via The Star)&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;10 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://techcrunch.com/2025/12/14/whatsapps-biggest-market-is-becoming-its-toughest-test&#34;&gt;WhatsApp&amp;#39;s biggest market is becoming its toughest test&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;TechCrunch&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-14&#34;&gt;14 December 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.android.com/reference/android/telephony/SubscriptionManager&#34;&gt;SubscriptionManager&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Android Developers&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://getsession.org/faq&#34;&gt;Frequently Asked Questions&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Session&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/simplex-chat/simplex-chat&#34;&gt;simplex-chat/simplex-chat&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060091&#34;&gt;行動寬頻業務管理規則&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.ofca.gov.hk/en/consumer_focus/guide/hot_topics/sim_registration/index.html&#34;&gt;Real-name Registration Programme for Subscriber Identification Module (SIM) Cards&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Office of the Communications Authority&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.imda.gov.sg/-/media/imda/files/regulations-and-licensing/licensing/telecommunication/services-based-operations-licence/sbotemplate.pdf&#34;&gt;Services-Based Operations (Individual) Licence&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;IMDA&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-01&#34;&gt;1 December 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.law.go.kr/법령/전기통신사업법&#34;&gt;전기통신사업법&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;국가법령정보센터&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.japaneselawtranslation.go.jp/en/laws/view/3770&#34;&gt;Act on Identity Confirmation, etc. Performed by Mobile Voice Communications Carriers for their Subscribers, etc. and Prevention of Wrongful Use of Mobile Voice Communications Services&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Japanese Law Translation&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.soumu.go.jp/johotsusintokei/whitepaper/ja/r08/html/nd222640.html&#34;&gt;令和8年版情報通信白書&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;総務省&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Reported WebTransport leak in iCloud Private Relay on iOS 27.3, and the patch in 27.3.1</title>
 <link>https://anoni.net/news/en/2026/12/icloud-private-relay-ios-27-3/</link>
@@ -2052,83 +2179,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;National People&amp;#39;s Congress&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-11-08&#34;&gt;8 November 2024&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Choosing a secure tipline and checking its contact details</title>
-<link>https://anoni.net/news/en/2026/12/secure-tipline/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/secure-tipline</guid>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>A digital security trainer at the Freedom of the Press Foundation (FPF), replying to a newsroom that wants to set up a tipline, lists 12 questions to ask before choosing one. People preparing to leak can check for themselves whether the address of the anonymous submission system SecureDrop matches the directory record, but a matching Signal username does not guarantee the account is still in the organisation&#39;s hands.</description>
-<content:encoded>&lt;p&gt;Based on 8 sources, including Freedom of the Press Foundation, SecureDrop, Hush Line&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;People who want to leak to the press have only the contact details an organisation publishes, and only the newsroom knows where the receiving device is kept and who inside can read the tips. A newsroom planning a secure tipline wrote in to ask how to choose one. In a column on 30 November, a digital security trainer at the Freedom of the Press Foundation (FPF) replied with 12 questions to ask before choosing, and wrote that there are no easy answers. What someone preparing to leak can check for themselves is whether the contact details an organisation publishes match the public record.&lt;/p&gt;
-&lt;p&gt;When a source only needs the content kept confidential, an end-to-end encrypted messaging app keeps even the service provider from reading the messages, and many newsrooms use Signal. When a source needs to hide their identity as well, the trainer considers that a dedicated submission system such as SecureDrop may be a better fit, provided the newsroom has a hardware budget and a certain level of technical skill. The other questions include where the receiving device is kept, how many people can read the tips, the budget, and how likely the newsroom is to receive legal requests.&lt;/p&gt;
-&lt;p&gt;On the leaker&#39;s side, the risk lies in the contact details themselves: the Signal username a news site listed on its tips page fell into someone else&#39;s hands, and that person used it to impersonate the site. According to the Drop Site News report cited by FPF, social media accounts had been soliciting tips under the username since at least February. Throughout the impersonation, the news site&#39;s tips page still listed the same username. When FPF wrote up the incident in July, it was still unclear how the account had been lost.&lt;/p&gt;
-&lt;p&gt;In the SecureDrop directory, each listed organisation has its own page recording its onion address, a 56-character string that can only be reached over Tor (the onion routing network). When the address on an organisation&#39;s own tips page does not match the directory record, the organisation&#39;s directory page carries a warning not to contact that SecureDrop.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;A Signal account that goes unused for 120 days is deactivated automatically, and its username becomes available for anyone to register; this is FPF&#39;s inference from Signal&#39;s code. About a week after an account changes its username, the old one likewise becomes available. Under this mechanism, even a username that matches the tips page character for character does not show that the account is still in the organisation&#39;s hands. An onion address, by contrast, is derived from the service&#39;s public key, and only whoever holds the matching private key can run a service at that address.&lt;/p&gt;
-&lt;p&gt;When an organisation receives tips through SecureDrop and is listed in the directory, someone preparing to leak can open the organisation&#39;s tips page and its directory page in Tor Browser and compare the 56-character addresses. If they do not match, do not submit anything. When an organisation is not in the directory, or receives tips only through Signal, the leaker has no public record like this to check against. Signal&#39;s strength lies in protecting content: messages are end-to-end encrypted, and usernames mean a leaker does not have to hand over a phone number.&lt;/p&gt;
-&lt;p&gt;The open-source tip platform Hush Line takes a different approach. According to its website as of 7 December, the operators verify accounts for organisations and individuals free of charge, so that leakers know their messages are reaching the right recipient.&lt;/p&gt;
-&lt;p&gt;Whatever channel is used, FPF advises against making contact from a work device, account or network, or through any channel an employer might see. When someone connects to SecureDrop over Tor, their internet provider cannot tell what they are doing, but can tell that they are using Tor. On networks where Tor traffic draws attention, using Tor can itself be a problem.&lt;/p&gt;
-&lt;p&gt;As of 7 December, Taiwan&#39;s Public Interest Whistleblower Protection Act covers whistleblowers in the public sector and in state-owned enterprises and government-controlled businesses, organisations and institutions. It protects reports to registered media companies under conditions such as the receiving agency not giving notice of an investigation within 20 days, and on that route the whistleblower reports under their name. The Act&#39;s protection and an anonymous tipline are therefore two separate matters; the duty of confidentiality it imposes applies to the receiving agencies and the people handling the case. In mainland China, checking an onion address first requires reaching the Tor network, for which the Tor Project&#39;s support page recommends Tor Browser&#39;s Connection Assist and then WebTunnel bridges.&lt;/p&gt;
-&lt;p&gt;A newsroom setting up a tipline can first decide whether its sources need the content kept confidential or need their identity hidden as well, then weigh the budget and the team&#39;s technical skills when choosing tools. For newsrooms receiving tips on Signal, FPF recommends keeping the account active, changing the username as rarely as possible, and turning on Registration Lock. Once it is on, someone who obtains the phone number cannot take over the account without the PIN the owner set. If the username has to change, post the new contact details on the tips page and on social media accounts.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (8)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/ask-a-security-trainer-picking-a-secure-tipline/&#34;&gt;Ask a security trainer: Picking a secure tipline&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/lessons-from-the-intercepts-signal-tipline-username-breach/&#34;&gt;Lessons from The Intercept’s Signal tipline username breach&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-08&#34;&gt;8 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/security-confidential-tip-pages/&#34;&gt;Security considerations for confidential tip pages&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2020-09-17&#34;&gt;17 September 2020&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://securedrop.org/directory/&#34;&gt;Directory&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;SecureDrop&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://securedrop.org/directory/propublica/&#34;&gt;ProPublica&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;SecureDrop&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://hushline.app/&#34;&gt;Hush Line&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Hush Line&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0070012&#34;&gt;公益揭弊者保護法&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.torproject.org/tor-browser/circumvention/connecting-from-censored-regions/&#34;&gt;How to bypass censorship and connect to Tor from different countries or regions&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Tor Project&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

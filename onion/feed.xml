@@ -6,7 +6,108 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Thu, 24 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Fri, 25 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>印度通訊 App 的 SIM 卡綁定要求</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/india-sim-binding/</link>
+<guid isPermaLink="false">anoni-news:2026/12/india-sim-binding</guid>
+<pubDate>Fri, 25 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>印度電信部要求 WhatsApp、Telegram、Signal 等使用印度門號註冊的主要通訊 App，從 2027 年 1 月 1 日起確認註冊門號的 SIM 卡在手機裡。既有帳號由 App 檢查，無法完成綁定的可能分階段受到限制，最後被登出。照這個範圍推論，用其他地方門號註冊的帳號不受影響。</description>
+<content:encoded>&lt;p&gt;整理 11 篇原文，來自 Press Information Bureau、MediaNama、Internet Freedom Foundation 等 10 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;用門號註冊通訊 App 時，通常只在開設帳號時收一次簡訊驗證碼，之後換掉 SIM 卡也能繼續使用。印度電信部要求 App 改為持續確認註冊門號的 SIM 卡在手機裡，從 2027 年 1 月 1 日起生效。要求的對象是 WhatsApp、Telegram、Signal 等使用印度門號註冊的主要通訊 App。照這個範圍推論，用台灣、香港等其他地方門號註冊的帳號不受影響。&lt;/p&gt;
+&lt;p&gt;從 1 月 1 日起，新帳號要完成 SIM 卡綁定才能建立，12 月 31 日以前已有的帳號則由 App 自動檢查。要求出自電信部 2025 年 11 月的指令，期限曾經延後。路透 12 月 10 日報導印度在業者反對後退讓，放寬的是既有帳號的處理方式，綁定的要求沒有取消。&lt;/p&gt;
+&lt;p&gt;既有帳號會逐步處理，手機是雙卡、沒有插 SIM 卡或插著別張 SIM 卡時，使用者可能會在 App 裡收到通知。經過協助仍無法綁定的帳號，業者可以分階段限制使用，給過充分機會後再登出。被登出的使用者符合綁定條件後，可以重新登入。&lt;/p&gt;
+&lt;p&gt;換手機時，從檢查的條件來看，註冊門號的 SIM 卡要跟著移到新手機。出國時 SIM 卡留在手機裡漫遊，依 2025 年的新聞稿不受影響。換上當地 SIM 卡的人可能會收到通知，因為手機裡已經不是註冊的那張卡。到 12 月 22 日，電信部沒有另外說明這種情形如何處理。&lt;/p&gt;
+&lt;p&gt;電腦上的網頁版連結到有 SIM 卡的手機後，可以繼續使用，電腦不必有 SIM 卡。先前報導過的網頁版每 6 小時登出一次，依印度的數位權利組織 Internet Freedom Foundation（IFF）轉述，政府 2026 年 4 月答覆國會時已改成依風險判斷。&lt;/p&gt;
+&lt;p&gt;還不確定的是，電信部 12 月 10 日給業者的函裡另外幾項做法是否適用。函裡要求至少每 24 小時檢查一次，在印度境外首次註冊、從有風險的地點登入時另外檢查，檢查出風險時網頁版要立即登出。檢查與通知都沒有結果時，業者可以在其他使用者的畫面上明顯標示與這類帳號的往來，提醒對方留意風險。&lt;/p&gt;
+&lt;p&gt;12 月 12 日的新聞稿沒有寫到這些做法，函的內容則依 MediaNama 張貼的轉錄（來自一名記者公開的副本）。IFF 的文章寫道，沒有人告知使用者與業者，新聞稿與函以哪一份為準。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;Android 的 App 取得讀取手機狀態的權限後，可以向系統查詢手機裡有哪些啟用中的 SIM 卡。Android 的開發文件提醒，系統提供的門號不一定正確，用在安全相關的用途時要另外驗證。因此 App 要確認插著的就是註冊的那一張，可能還要靠簡訊或電信業者協助。已經有 App 採用簡訊，印度公司 Zoho 的 Arattai 要求使用者從資費方案仍有效的門號傳出一則簡訊，這是 IFF 的整理。&lt;/p&gt;
+&lt;p&gt;手機門號在許多地方要實名登記，台灣與香港的預付卡也一樣，帳號用門號註冊時就已經間接連到登記人。持續檢查又多確認一件事，登記在某人名下的 SIM 卡此刻在哪一支手機裡。IFF 擔心每天檢查會留下紀錄，已公布的文件沒有交代記錄什麼、保存多久、哪些機關可以取得。電信部 2025 年的新聞稿寫的目的，是讓每個使用中的帳號對應到經過身分核對的有效 SIM 卡，恢復門號的可追查性。&lt;/p&gt;
+&lt;p&gt;在防詐的效果上，電信部的理由是 SIM 卡移除、停用或帶出國後帳號仍能使用，讓人可以在境外用印度門號行騙。電信部列出的 2024 年網路詐騙損失超過 2,280 億盧比。印度的電信業者團體 COAI 支持這項要求。IFF 認同詐騙的問題確實存在，但認為用偽造證件申辦的 SIM 卡即使完成綁定，仍在詐騙者手上。&lt;/p&gt;
+&lt;p&gt;業者團體 Broadband India Forum（成員包含 WhatsApp 的母公司 Meta）認為，指令可能為一般使用者帶來不便與服務中斷，技術上是否可行也有疑問。TechCrunch 在 2025 年 12 月引述這份聲明時，指令還包含網頁版每 6 小時登出。IFF 認為最可能無法通過檢查的是旅客、共用手機的家庭，以及把門號放在另一支手機的人，也提到 WhatsApp 曾提議只綁定出現風險跡象的帳號。電信部 12 月的新聞稿則要求業者採取漸進、不干擾使用者的做法，並提供線上協助。&lt;/p&gt;
+&lt;p&gt;通訊軟體也可以不用門號識別使用者。Session 註冊時不需要門號或 email，帳號靠一組恢復密碼移到新裝置，這組密碼要由使用者自行保管。SimpleX 不替使用者指派識別碼，聯絡人與群組的資料只存在使用者的裝置上，伺服器沒有使用者的紀錄。少了門號，就無法用通訊錄的號碼找到對方，例如 SimpleX 要另外分享邀請連結或掃描 QR code。&lt;/p&gt;
+&lt;p&gt;照前面的範圍，用其他地方門號註冊的人不需要更改設定。用印度門號註冊的人，可以先確認那張 SIM 卡還在自己手上，而且插在使用 App 的手機裡。已經換用別張卡的人，1 月 1 日之後要留意 App 內的通知。完成綁定只是讓帳號能繼續使用，檢查留下的紀錄如何保存，仍要等電信部或業者說明。&lt;/p&gt;
+&lt;p&gt;生效之後可以看各個 App 如何檢查、限制哪些功能，以及電信部是否說明出國的情形。評估這項要求時，可以問用印度門號的詐騙是否減少、有多少一般使用者被登出，以及檢查的紀錄如何保存。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（11 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348812&#34;&gt;SIM binding directions to messaging app providers effective from 1.1.2027&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Press Information Bureau&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-12&#34;&gt;2026 年 12 月 12 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pib.gov.in/PressReleasePage.aspx?PRID=2197146&#34;&gt;DOT&amp;#39;s directions for SIM binding for prevention of misuse of telecommunication identifiers for ensuring telecom cyber security&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Press Information Bureau&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-01&#34;&gt;2025 年 12 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.medianama.com/wp-content/uploads/2026/12/sim-binding-walk-back-direction.txt&#34;&gt;sim-binding-walk-back-direction.txt&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;MediaNama&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://internetfreedom.in/sim-binding-starts-on-1-january-2027-dot-has-not-published-the-directions-that-require-it/&#34;&gt;SIM binding starts on 1 January 2027. DoT has not published the directions that require it.&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Internet Freedom Foundation&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-16&#34;&gt;2026 年 12 月 16 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.thestar.com.my/tech/tech-news/2026/12/10/india-drops-plan-mandating-whatsapp-other-apps-to-link-sim-card-or-app-will-stop-working&#34;&gt;Exclusive-India backs down from SIM-binding rule for WhatsApp and others after industry pushback&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Reuters（The Star 轉載）&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;2026 年 12 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://techcrunch.com/2025/12/14/whatsapps-biggest-market-is-becoming-its-toughest-test&#34;&gt;WhatsApp&amp;#39;s biggest market is becoming its toughest test&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;TechCrunch&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-12-14&#34;&gt;2025 年 12 月 14 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developer.android.com/reference/android/telephony/SubscriptionManager&#34;&gt;SubscriptionManager&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Android Developers&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://getsession.org/faq&#34;&gt;Frequently Asked Questions&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Session&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/simplex-chat/simplex-chat&#34;&gt;simplex-chat/simplex-chat&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=K0060091&#34;&gt;行動寬頻業務管理規則&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.ofca.gov.hk/en/consumer_focus/guide/hot_topics/sim_registration/index.html&#34;&gt;Real-name Registration Programme for Subscriber Identification Module (SIM) Cards&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;通訊事務管理局辦公室&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>iCloud Private Relay 在 iOS 27.3 的 WebTransport 外洩回報與 27.3.1 的修補</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/icloud-private-relay-ios-27-3/</link>
@@ -1790,70 +1891,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-07-24&#34;&gt;2024 年 7 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>安全爆料管道的挑選與聯絡方式的比對</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/secure-tipline/</link>
-<guid isPermaLink="false">anoni-news:2026/12/secure-tipline</guid>
-<pubDate>Fri, 11 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>新聞自由基金會（FPF）的數位安全講師回覆一間想設爆料管道的編輯台，列出挑選前要自問的 12 個問題。準備爆料的人能自行比對的是匿名投稿系統 SecureDrop 的位址與目錄紀錄是否相符，Signal 使用者名稱相符則不保證帳號仍在機構手上。</description>
-<content:encoded>&lt;p&gt;整理 6 篇原文，來自 Freedom of the Press Foundation、SecureDrop、Hush Line&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;想向媒體爆料的人手上只有機構公布的聯絡方式，收件的裝置放在哪裡、編輯台裡哪些人能讀取爆料，只有編輯台自己清楚。一間想設立安全爆料管道的編輯台寫信問如何挑選。新聞自由基金會（FPF）的數位安全講師在 11 月 30 日的專欄回覆，列出挑選前要先自問的 12 個問題，並寫明目前沒有簡單的答案。準備爆料的人能自行確認的，是機構公布的聯絡方式跟公開紀錄是否一致。&lt;/p&gt;
-&lt;p&gt;消息來源只要求內容保密時，端對端加密的聊天工具能讓服務業者也無法讀取訊息，許多編輯台用 Signal。消息來源連身分都要隱藏時，講師認為 SecureDrop 這類專門的投稿系統可能較適合，前提是有硬體預算與一定的技術能力。其他問題還包括收件的裝置放在哪裡、有多少人能讀到爆料，以及預算與收到法律請求的可能性。&lt;/p&gt;
-&lt;p&gt;爆料者這一側的風險出在聯絡方式本身，一家新聞網站列在爆料頁上的 Signal 使用者名稱落到別人手上，對方用它冒充那家網站。依 FPF 引述的 Drop Site News 報導，至少從 2 月起就有社群帳號以這個名稱徵求爆料。冒充期間，那家網站的爆料頁上仍列著同一個名稱。FPF 在 7 月整理這起事件時，也還不清楚帳號如何失守。&lt;/p&gt;
-&lt;p&gt;SecureDrop 的目錄裡，每個列入的機構各有一頁，記錄它那串 56 個字元、只能透過 Tor 連上的 onion 位址。機構自己爆料頁上的位址跟目錄的紀錄不符時，目錄裡該機構的頁面寫明不要聯絡這個 SecureDrop。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;Signal 帳號 120 天沒有使用會被自動停用，使用者名稱隨之開放給別人註冊，這是 FPF 依 Signal 程式碼的推斷。帳號改名之後約一週，舊名稱同樣開放註冊。照這個機制，爆料者手上的名稱就算跟爆料頁上的一字不差，也不能確定帳號還在機構手上。onion 位址則由服務的公鑰算出，只有持有對應私鑰的人能架設同一個位址。&lt;/p&gt;
-&lt;p&gt;機構用 SecureDrop 收件、也列在目錄上時，準備爆料的人可以用 Tor Browser 打開機構的爆料頁與目錄裡該機構的頁面，比對那串 56 個字元的位址。位址不相符就不要送出。機構沒有列在目錄上，或只用 Signal 收件時，爆料者沒有這樣的公開紀錄可以對照。Signal 的長處在內容的保護，訊息端對端加密，使用者名稱也讓爆料者不必交出電話號碼。&lt;/p&gt;
-&lt;p&gt;開源的爆料平台 Hush Line 用的是另一種做法，官網到 12 月 7 日寫著營運方免費替機構與個人驗證帳號，讓爆料者知道訊息送到了正確的對象。&lt;/p&gt;
-&lt;p&gt;不論用哪種管道，FPF 都建議不要用工作的裝置、帳號、網路或雇主可能看見的管道聯絡。用 Tor 連上 SecureDrop 時，網路業者無法知道使用者在做什麼，但能知道使用者在使用 Tor。在 Tor 流量會引人注意的網路上，使用 Tor 本身就可能是問題。&lt;/p&gt;
-&lt;p&gt;設管道的編輯台可以先判斷消息來源需要的是內容保密，還是連身分都要隱藏，再對照預算與團隊的技術能力挑選工具。用 Signal 收件的，FPF 建議讓帳號保持活躍、盡量不改使用者名稱，並開啟註冊鎖定（Registration Lock）。開啟之後，別人即使取得門號，沒有帳號持有人自行設定的 PIN 也無法接手帳號。必須改名時，在爆料頁與社群帳號寫上新的聯絡方式。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（6 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/ask-a-security-trainer-picking-a-secure-tipline/&#34;&gt;Ask a security trainer: Picking a secure tipline&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/lessons-from-the-intercepts-signal-tipline-username-breach/&#34;&gt;Lessons from The Intercept’s Signal tipline username breach&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-08&#34;&gt;2026 年 7 月 8 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freedom.press/digisec/blog/security-confidential-tip-pages/&#34;&gt;Security considerations for confidential tip pages&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Freedom of the Press Foundation&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2020-09-17&#34;&gt;2020 年 9 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://securedrop.org/directory/&#34;&gt;Directory&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;SecureDrop&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://securedrop.org/directory/propublica/&#34;&gt;ProPublica&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;SecureDrop&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://hushline.app/&#34;&gt;Hush Line&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Hush Line&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
