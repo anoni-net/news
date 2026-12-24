@@ -240,7 +240,7 @@ p {
 .masthead {
     max-width: var(--frame);
     margin: 0 auto;
-    padding: 1.75rem 1rem 1.5rem;
+    padding: 0.5rem 1rem 0.25rem;
 }
 
 .masthead__title {
@@ -249,7 +249,7 @@ p {
     font-weight: 900;
     line-height: 1.1;
     letter-spacing: 0.12em;
-    margin: 0 0 0.75rem;
+    margin: 0 0 0.5rem;
 }
 
 /* 標語只在標點後換行，「國際隱私」這類詞組不會被拆到兩行，每行長度再平均分配。
@@ -259,7 +259,7 @@ p {
 .masthead__tagline {
     color: var(--c-header-link);
     max-width: 32em;
-    margin: 0 0 1rem;
+    margin: 0 0 0.25rem;
     word-break: keep-all;
     overflow-wrap: anywhere;
     text-wrap: balance;
@@ -271,20 +271,12 @@ p {
     text-underline-offset: 0.22em;
 }
 
-/* 刊頭最底下一列：左邊是最後更新，右邊是訂閱。窄螢幕放不下時訂閱換到下一行 */
-.masthead__bar {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: flex-end;
-    justify-content: space-between;
-    gap: 0.25rem 1.5rem;
-}
-
 .masthead__subscribe {
     display: flex;
     flex-wrap: wrap;
     gap: 0 1.25rem;
-    margin: 0;
+    margin: 0 0 0 -0.25rem;
+    font-size: 0.9375rem;
 }
 
 .masthead__subscribe a {
@@ -298,13 +290,47 @@ p {
     text-underline-offset: 0.3em;
 }
 
-.masthead__updated {
-    display: inline-block;
+/* 刊頭最底下的分類，用短名稱。放不下就換行，不左右捲動，每一類都看得到 */
+.topics {
+    margin-top: 0.375rem;
+    padding-top: 0.125rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+.topics__list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 0.875rem;
     margin: 0;
-    padding-top: 0.6rem;
-    border-top: 3px solid var(--c-rule);
-    color: var(--c-header-link);
+    padding: 0;
+    list-style: none;
     font-size: 0.9375rem;
+}
+
+.topics__list a {
+    display: inline-flex;
+    align-items: center;
+    min-width: 2rem;
+    min-height: var(--touch);
+    font-weight: 700;
+    white-space: nowrap;
+    text-underline-offset: 0.3em;
+}
+
+/* 色塊跟時間軸上的分類標籤是同一套，文字維持白色，不跟放大的產品名搶注意力 */
+.topics__list a::before {
+    content: "";
+    width: 0.55em;
+    height: 0.55em;
+    margin-right: 0.35em;
+    border-radius: 2px;
+    background: var(--cat);
+}
+
+/* 英文的分類名稱較長，字級與間距再收一點，手機三列、桌機一列放得下 */
+html:lang(en) .topics__list {
+    gap: 0 0.75rem;
+    font-size: 0.875rem;
 }
 
 /* ---------------------------------------------------------------- 列表：頭條與時間軸 */
@@ -1200,6 +1226,8 @@ p {
 
 .masthead__subscribe a:hover,
 .masthead__subscribe a:focus-visible,
+.topics__list a:hover,
+.topics__list a:focus-visible,
 .site-footer__links a:hover,
 .site-footer__links a:focus-visible,
 .pager a:not(.pager__item):hover,
@@ -1260,8 +1288,27 @@ p {
         font-size: 1.125rem;
     }
 
+    /* 標語在左、訂閱在右，分類在下一列橫跨整個寬度 */
     .masthead {
-        padding: 2.5rem 1rem 2rem;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) auto;
+        align-items: end;
+        gap: 0 2rem;
+        padding: 0.75rem 1rem 0.25rem;
+    }
+
+    .masthead__title,
+    .topics {
+        grid-column: 1 / -1;
+    }
+
+    .topics {
+        margin-top: 0.75rem;
+    }
+
+    .topics__list,
+    html:lang(en) .topics__list {
+        gap: 0 1rem;
     }
 
     .masthead__title {
@@ -1634,6 +1681,19 @@ p {
     font-size: 1rem;
 }
 
+/* 首頁刊頭的分類列在墨色底上，不論系統是不是深色模式都用較亮的那一組，數值跟上面相同，測試會比對 */
+.topics .cat--encryption { --cat: #5eead4; }
+.topics .cat--tracking { --cat: #fcd34d; }
+.topics .cat--surveillance { --cat: #fca5a5; }
+.topics .cat--censorship { --cat: #d8b4fe; }
+.topics .cat--mobile { --cat: #93c5fd; }
+.topics .cat--security { --cat: #f9a8d4; }
+.topics .cat--civil-society { --cat: #86efac; }
+.topics .cat--finance { --cat: #a5b4fc; }
+.topics .cat--press { --cat: #fdba74; }
+.topics .cat--brief { --cat: #cbd5e1; }
+.topics .cat--column { --cat: #f0abfc; }
+
 .cat {
     color: var(--cat);
     font-weight: 700;
@@ -1825,6 +1885,7 @@ p {
     .thread,
     .tools,
     .related,
+    .topics,
     .masthead__bar {
         display: none !important;
     }
