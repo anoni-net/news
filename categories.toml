@@ -2,13 +2,19 @@
 #
 # 鍵是網址的一段（/news/category/<鍵>/），上線之後不改。三個語系的名稱都要有。
 # [<鍵>.description] 是分類頁開頭的說明與 <meta name="description">，關於頁「報導範圍」也列出它，寫給讀者看，三個語系都要有。
+# [<鍵>.short] 是首頁刊頭那一列分類用的短名稱，三個語系都要有，中文四個字以內，手機上才排得成兩列。
 # 顏色寫在 static/css/news.css 的 .cat--<鍵>，淺色與深色模式各一組，新增分類時一起加。
-# 順序是分類頁、說明與關於頁列出的順序。
+# 順序是首頁刊頭、分類頁、說明與關於頁列出的順序。
 
 [encryption]
 zh-TW = "加密與通訊"
 zh-CN = "加密与通信"
 en = "Encryption & Messaging"
+
+[encryption.short]
+zh-TW = "加密"
+zh-CN = "加密"
+en = "Encryption"
 
 [encryption.description]
 zh-TW = "通訊軟體與雲端服務的加密設計，以及各國要求業者調取或掃描通訊內容的政策與法案。"
@@ -20,6 +26,11 @@ zh-TW = "追蹤與個人資料"
 zh-CN = "追踪与个人数据"
 en = "Tracking & Personal Data"
 
+[tracking.short]
+zh-TW = "追蹤"
+zh-CN = "追踪"
+en = "Tracking"
+
 [tracking.description]
 zh-TW = "網站與 App 的追蹤碼、資料仲介建立的個人檔案，以及 App 與 AI 服務讀取的個人資料。"
 zh-CN = "网站与 App 的追踪代码、数据经纪商建立的个人档案，以及 App 与 AI 服务读取的个人数据。"
@@ -29,6 +40,11 @@ en = "Tracking code on websites and apps, the profiles data brokers build, and t
 zh-TW = "監控與間諜軟體"
 zh-CN = "监控与间谍软件"
 en = "Surveillance & Spyware"
+
+[surveillance.short]
+zh-TW = "監控"
+zh-CN = "监控"
+en = "Surveillance"
 
 [surveillance.description]
 zh-TW = "國家與企業的監控技術，包括間諜軟體、人臉辨識與車牌辨識，以及相關的判決與調查。"
@@ -40,6 +56,11 @@ zh-TW = "審查與存取管制"
 zh-CN = "审查与访问管制"
 en = "Censorship & Access Control"
 
+[censorship.short]
+zh-TW = "審查"
+zh-CN = "审查"
+en = "Censorship"
+
 [censorship.description]
 zh-TW = "各國與平台對上網、取得內容與發布 App 設下的限制或要求，包括網站封鎖、年齡驗證、實名制與開發者驗證。"
 zh-CN = "各国与平台对上网、获取内容与发布 App 设下的限制或要求，包括网站封锁、年龄验证、实名制与开发者验证。"
@@ -49,6 +70,11 @@ en = "Restrictions and requirements that governments and platforms set on gettin
 zh-TW = "手機與 App"
 zh-CN = "手机与 App"
 en = "Phones & Apps"
+
+[mobile.short]
+zh-TW = "手機"
+zh-CN = "手机"
+en = "Phones"
 
 [mobile.description]
 zh-TW = "手機作業系統、App 商店與 App 的功能與政策變更，以及對隱私與安全的影響。"
@@ -60,6 +86,11 @@ zh-TW = "資安與詐騙"
 zh-CN = "安全与诈骗"
 en = "Security & Scams"
 
+[security.short]
+zh-TW = "資安"
+zh-CN = "安全"
+en = "Security"
+
 [security.description]
 zh-TW = "釣魚、詐騙、入侵與資料外洩，以及一般使用者可以採取的防範方式。"
 zh-CN = "钓鱼、诈骗、入侵与数据泄露，以及普通用户可以采取的防范方式。"
@@ -69,6 +100,11 @@ en = "Phishing, scams, intrusions and data breaches, and the steps people can ta
 zh-TW = "公民團體的科技實務"
 zh-CN = "公民团体的科技实务"
 en = "Civil Society Tech Practice"
+
+[civil-society.short]
+zh-TW = "公民團體"
+zh-CN = "公民团体"
+en = "Civil society"
 
 [civil-society.description]
 zh-TW = "公民團體使用、評估或因應科技的方法，例如數位安全指南、紀錄與存證、社區網路。"
@@ -80,6 +116,11 @@ zh-TW = "金融隱私與支付"
 zh-CN = "金融隐私与支付"
 en = "Financial Privacy & Payments"
 
+[finance.short]
+zh-TW = "金融"
+zh-CN = "金融"
+en = "Finance"
+
 [finance.description]
 zh-TW = "現金與數位支付、數位貨幣、開戶與交易時的身分驗證，以及調取交易紀錄、凍結帳戶與追查金流的規定與案例。"
 zh-CN = "现金与数字支付、数字货币、开户与交易时的身份验证，以及调取交易记录、冻结账户与追查资金流向的规定与案例。"
@@ -89,6 +130,11 @@ en = "Cash and digital payments, digital currencies, identity checks for opening
 zh-TW = "新聞自由與消息來源"
 zh-CN = "新闻自由与消息来源"
 en = "Press Freedom & Sources"
+
+[press.short]
+zh-TW = "新聞自由"
+zh-CN = "新闻自由"
+en = "Press"
 
 [press.description]
 zh-TW = "記者與吹哨者的裝置遭搜索或扣押、消息來源的保護、因貼文或訊息被起訴，以及針對媒體的法規，例如外國代理人登記。"
@@ -101,6 +147,11 @@ zh-TW = "每週短訊"
 zh-CN = "每周短讯"
 en = "Weekly Brief"
 
+[brief.short]
+zh-TW = "短訊"
+zh-CN = "短讯"
+en = "Briefs"
+
 [brief.description]
 zh-TW = "每週整理幾則沒有單獨成篇的隱私、匿名與審查新聞，每則一段。"
 zh-CN = "每周整理几则没有单独成篇的隐私、匿名与审查新闻，每则一段。"
@@ -111,6 +162,11 @@ en = "A weekly round-up of privacy, anonymity and censorship news that did not g
 zh-TW = "專欄"
 zh-CN = "专栏"
 en = "Column"
+
+[column.short]
+zh-TW = "專欄"
+zh-CN = "专栏"
+en = "Columns"
 
 [column.description]
 zh-TW = "作者署名的評論文章，從一個主題整理多則新聞並寫出作者的看法，觀點屬於作者，不代表 anoni.net 社群的立場。"

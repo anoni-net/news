@@ -184,10 +184,15 @@ def load_categories(path: Path = CATEGORIES_PATH) -> dict[str, dict[str, str]]:
         missing = [lang.code for lang in LANGS if not str(descriptions.get(lang.code, "")).strip()]
         if missing:
             problems.append(f"categories.toml：[{key}.description] 缺少 {missing} 的說明")
+        shorts = names.get("short") or {}
+        missing = [lang.code for lang in LANGS if not str(shorts.get(lang.code, "")).strip()]
+        if missing:
+            problems.append(f"categories.toml：[{key}.short] 缺少 {missing} 的短名稱")
     if problems:
         raise BuildError(problems)
-    # 名稱直接用語系代碼取，說明放在 description 底下，同樣用語系代碼取
+    # 名稱直接用語系代碼取，短名稱與說明放在 short、description 底下，同樣用語系代碼取
     return {key: {**{lang.code: str(names[lang.code]) for lang in LANGS},
+                  "short": {lang.code: str(names["short"][lang.code]) for lang in LANGS},
                   "description": {lang.code: str(names["description"][lang.code]) for lang in LANGS}}
             for key, names in raw.items()}
 
@@ -1894,12 +1899,14 @@ def build_target(target: Target, posts: list[Post], config: dict, env: Environme
         per_page = config["per_page"]
         groups = chunk(lposts, per_page)
         page_snapshots = assign_snapshots(groups, snapshots)
+        # 首頁刊頭的分類，只列有分類頁的，順序照 categories.toml
+        topics = [key for key in categories_table() if any(key in post.categories for post in lposts)]
         for number, group in enumerate(groups, 1):
             suffix = "" if number == 1 else f"page/{number}/"
             write(Page(base + suffix, base + suffix + "index.html", number > 1), "list.html.j2", lang, same_page(suffix),
                   kind="index", heading=s["site_name"], posts=group, number=number, total=len(groups),
                   days=timeline(group, page_snapshots[number - 1]),
-                  latest=lposts[0] if lposts else None,
+                  topics=topics,
                   featured=featured if number == 1 else None, featured_image=featured_image,
                   prev_rel=(base if number == 2 else f"{base}page/{number - 1}/") if number > 1 else None,
                   next_rel=f"{base}page/{number + 1}/" if number < len(groups) else None)
@@ -1919,12 +1926,12 @@ def build_target(target: Target, posts: list[Post], config: dict, env: Environme
             write(Page(base + suffix, base + suffix + "index.html", True), "list.html.j2", lang, same_page(suffix),
                   kind="archive", heading=s["year_heading"].format(year=year), posts=group, number=1, total=1,
                   days=timeline(group, [snap for snap in snapshots if snap.created.year == year]),
-                  latest=None, prev_rel=None, next_rel=None, featured=None, featured_image=None)
+                  prev_rel=None, next_rel=None, featured=None, featured_image=None)
         for (year, month), group in months.items():
             suffix = f"{year}/{month:02d}/"
             write(Page(base + suffix, base + suffix + "index.html", True), "list.html.j2", lang, same_page(suffix),
                   kind="archive", heading=s["month_heading"].format(year=year, month=s["months"][month - 1]),
-                  posts=group, number=1, total=1, latest=None,
+                  posts=group, number=1, total=1,
                   days=timeline(group, [snap for snap in snapshots
                                         if (snap.created.year, snap.created.month) == (year, month)]),
                   prev_rel=None, next_rel=None, featured=None, featured_image=None)
@@ -1941,7 +1948,7 @@ def build_target(target: Target, posts: list[Post], config: dict, env: Environme
             write(Page(base + suffix, base + suffix + "index.html", False), "list.html.j2", lang, same_page(suffix),
                   kind="category", category=key, heading=names[lang.code], posts=group, number=1, total=1,
                   intro=names["description"][lang.code], jsonld=crumbs,
-                  days=timeline(group, []), latest=None, prev_rel=None, next_rel=None, featured=None,
+                  days=timeline(group, []), prev_rel=None, next_rel=None, featured=None,
                   featured_image=None)
             sitemap_urls.append((target.abs_url(base + suffix), None, alternates(same_page(suffix), lang)))
 
@@ -2392,6 +2399,8 @@ ANALYTICS_EVENTS: dict[str, dict[str, list[str]]] = {
     "subscribe-click": {"channel": ["rss", "newsletter", "bluesky"], "where": ["masthead", "article", "footer"]},
     # 首頁第一頁的文章連結來自焦點還是時間軸
     "home-story-click": {"section": ["featured", "timeline"]},
+    # 首頁刊頭的分類，用來看這一列有沒有人用。點了哪一類從下一頁的瀏覽看得出來，不另外記
+    "home-topic-click": {},
     # 文章頁的朗讀按鈕，一次瀏覽只記第一次點擊
     "listen-click": {},
     # 文章頁讀完之後的下一步：相關的文件與工具、同一事件、同分類、前後篇。只記區塊，不記點了哪一頁

@@ -26,11 +26,18 @@
     <h1 class="masthead__title">{{ s.product }}</h1>
     <p class="masthead__tagline">{{ s.tagline|break_after_punct }}</p>
     <div class="masthead__bar">
-{% if latest %}
-      <p class="masthead__updated">{{ s.updated }} <time datetime="{{ latest.created|iso }}">{{ latest.created|ymd }}</time></p>
-{% endif %}
       <p class="masthead__subscribe"><a href="{{ url(home ~ 'subscribe/') }}"{{ track("subscribe-click", channel="rss", where="masthead") }}>{{ icon('rss') }} {{ s.rss }}</a><a href="{{ s.newsletter_url }}"{{ track("subscribe-click", channel="newsletter", where="masthead") }}>{{ icon('email-outline') }} {{ s.newsletter }}</a><a href="{{ s.bluesky_url }}"{{ track("subscribe-click", channel="bluesky", where="masthead") }}>{{ icon('bluesky') }} {{ s.bluesky }}</a></p>
     </div>
+{# 分類的入口，用短名稱才放得下全部，只列有分類頁的。規則見 SPEC.md「版面」 #}
+{% if topics %}
+    <nav class="topics" aria-label="{{ s.topics_label }}">
+      <ul class="topics__list">
+{% for key in topics %}
+        <li><a class="cat--{{ key }}" href="{{ url(home ~ 'category/' ~ key ~ '/') }}"{{ track("home-topic-click") }}>{{ categories[key].short[lang.code] }}</a></li>
+{% endfor %}
+      </ul>
+    </nav>
+{% endif %}
   </div>
 {% endif %}
 {% endblock %}
