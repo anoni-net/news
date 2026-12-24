@@ -129,6 +129,9 @@
 - `12-29`｜法律與判決｜事件日期 2011-12-29｜KR｜憲法法院以 6 比 2 認定，把公職選舉法第 93 條第 1 項的選前文宣禁令（投票日前 180 天起）套用到網站貼文與電子郵件違憲（2007헌마1001 等併案）｜第 93 條第 1 項的選前文宣禁令不能再套用到網站貼文與電子郵件（之後的修法只見搜尋摘要，未核對）｜來源：「27. Prohibition of Internet Use for Political Expression and Election Campaign」https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2015/03/English-Summary-of-Decision.pdf ，發布者：南韓憲法法院的英文判決摘要，Columbia 大學轉載｜日期已對到一手來源（憲法法院的英文判決摘要，韓文主文沒取得，2026-12-22 核對，2026 寫稿時當 12-29 的 `also`）｜場景線索：判決前 20 天，一名公眾人物因推特上的投票認證照被告發（首爾新聞轉載韓聯社，2011-12-09）
 - 已用 2026 `12-30`｜事件｜事件日期 1997-12-30｜CN｜《计算机信息网络国际联网安全保护管理办法》施行，用戶辦理入網要填公安部監製的備案表，業者把用戶情況報當地公安備案，發現禁止的內容要保留紀錄並在 24 小時內報告｜上網登記與業者通報義務寫進全國性的辦法，今天的對照是 2022-08-01 施行的《互联网用户账号信息管理规定》第九條的真實身分認證，以及 2025-07-15 施行的網號與網證（台胞證可以申領）｜來源：「计算机信息网络国际联网安全保护管理办法」https://www.gov.cn/gongbao/content/2011/content_1860856.htm ，發布者：國務院公報（2011 年修訂後的文本），「New PRC Internet Regulation」https://irp.fas.org/world/china/netreg.htm ，發布者：美國駐北京大使館（1998-01，FAS 轉載），「China's New Internet Regulations: Two Steps Forward, One Step Back」http://som.csudh.edu/cis/devnat/nations/china/chinah.html ，發布者：Communications of the ACM（1997-12，描述施行前的做法）｜日期已對到一手來源（2026-12-22 查證。12-30 是施行日，1997-12-11 國務院批准、12-16 公安部發布，網信辦的頁面與大使館譯文把 12-30 寫成發布日。2011-01-08 修訂過，之後是否仍有效沒查到）｜畫面：網咖用電腦前要先填表，北京的業者對大使館說沒有實際可行的方法監看數十萬用戶，官員說查出哪些帳號連過受限的網站相當容易
 - `12-30`｜事件｜事件日期 2008-12-30｜DE（柏林）｜研究者在第 25 屆 Chaos Communication Congress 發表用 MD5 碰撞做出的偽造憑證機構憑證，當時常見的瀏覽器都會信任它簽發的網站憑證（效期刻意設在 2004 年，避免被濫用）｜MD5 簽章的弱點從理論變成可以實際冒充任何 HTTPS 網站的攻擊｜來源：「MD5 considered harmful today」https://marc-stevens.nl/research/hashclash/rogue-ca/ ，發布者：研究團隊的網頁（「This work was presented on December 30, 2008」）｜日期已對到一手來源（2026-12-22 核對，2026 寫稿時當 12-30 的 `also`。跟台灣讀者的關係沒查）｜畫面：用約 200 台 PlayStation 3 組成的叢集運算
+- 已用 2026 `12-31`｜事件｜事件日期 1991-12-31｜DE｜東德電視台 DFF 依兩德統一條約第 36 條解散，最後剩下的頻道 DFF-Länderkette 在午夜收播｜曾由執政黨指揮的國家電視台停播，隔天由 MDR、NDR、ORB、SFB 接手德國東部各邦的節目。停播是統一後的組織解散，不是查禁，兩個頻道之一的頻率在 1990-12-15 已交給 ARD｜來源：「Art 36 EinigVtr」https://www.gesetze-im-internet.de/einigvtr/art_36.html ，發布者：德國聯邦司法部法規網站（期限 1991-12-31）。「Abschied vom DDR-Rundfunk – Ende und Neuanfang vor 30 Jahren」https://www.nordkurier.de/kultur/abschied-vom-ddr-rundfunk-ende-und-neuanfang-vor-30-jahren-1139775 ，發布者：Nordkurier（當天的畫面）。「In der Grauzone – Wie der Staatsrundfunk der DDR aufgelöst wurde: Phasen und Organisation」https://www.bpb.de/themen/deutschlandarchiv/191061/in-der-grauzone-wie-der-staatsrundfunk-der-ddr-aufgeloest-wurde-phasen-und-organisation/?p=all ，發布者：bpb（頻道與接手的機構）。「"Keine NATO-Sender mehr dulden"」https://www.bpb.de/themen/deutschlandarchiv/74942/keine-nato-sender-mehr-dulden/?p=all ，發布者：bpb（1961 年拆天線）｜日期已對到一手來源（2026-12-24 核對）｜畫面：主播在最後一集新聞結束時自己摘下麥克風，燈光熄滅。1961 年青年團拆掉一些人朝西的天線，1966 年很多人改成晚上裝到陽台、收播後再拆
+- `12-31`｜法律與判決｜事件日期 1974-12-31｜US｜總統簽署《隱私法》（S. 3418，Public Law 93-579）｜把聯邦機關蒐集與處理個人紀錄時保護隱私的基本原則寫成法律｜來源：「Statement on Signing the Privacy Act of 1974.」https://www.presidency.ucsb.edu/documents/statement-signing-the-privacy-act-1974 ，發布者：The American Presidency Project（「approved December 31, 1974」）｜日期已對到一手來源（2026-12-24 核對，2026 寫稿時當 12-31 的 `also`。生效日沒查，聲明標的日期是 1975-01-01）
+- `12-31`｜法律與判決｜事件日期 1947-12-31｜JP｜內務省廢止（昭和 22 年法律第 238 號，1947-12-26 公布）｜戰前依出版法檢閱出版物的政府機關從此不存在，當時圖書須在發行日 3 天前送交內務省｜來源：「内務省及び内務省の機構に関する勅令等を廃止する法律」https://ja.wikisource.org/wiki/内務省及び内務省の機構に関する勅令等を廃止する法律 ，發布者：Wikisource（非官方轉錄）。「国立国会図書館所蔵の発禁本」https://ndlsearch.ndl.go.jp/rnavi/humanities/post_100015 ，發布者：日本國立國會圖書館（只支持檢閱的職掌，沒有廢止日期）｜只有二手來源（2026-12-24 查，官方公報沒對到，2026 沒放進 `also`）
 
 ## 主題（只列月日與一句話，指回上面）
 
@@ -157,6 +160,8 @@
 - `12-28` 2000 中國維護互聯網安全決定
 - `12-29` 1896 馬尼拉獄中藏在酒精爐具裡的詩稿
 - `12-29` 2011 南韓憲法法院與選前的網路言論禁令
+- `12-31` 1947 日本內務省廢止
+- `12-31` 1991 東德電視台 DFF 停播
 - `12-14` 2012 WCIT-12 國際電信規則
 - `12-09` 2014 瑞典警方搜索 The Pirate Bay 機房
 
@@ -188,6 +193,7 @@
 - `12-14` 1990 聯合國電腦化個資準則
 - `12-15` 1983 德國人口普查判決（資訊自決）
 - `12-20` 1996 香港個人資料（私隱）條例生效
+- `12-31` 1974 美國《隱私法》簽署
 - `11-28` 2010 外交電報外洩
 - `12-19` 2013 Target 支付卡外洩
 - `12-21` 2011 中國 CSDN 帳號外洩
