@@ -1,7 +1,7 @@
 ---
 title: Four Google and ChatGPT privacy settings to review in the New Year
 short_title: Four Google and ChatGPT privacy settings
-description: Gemini, Google Search services and ChatGPT can each be set so that future content is not used to train or improve AI models, with exceptions such as submitted feedback, and Android phones can turn off automatic phone number verification. The names and locations of the four settings come from the official help pages as checked on 24 December 2026.
+description: Gemini, Google Search services and ChatGPT can each be set so that future content is not used to train or improve AI models, with exceptions such as submitted feedback, and Android phones can turn off automatic phone number verification. The names and locations of the four settings come from the official help pages as checked on 25 December 2026.
 meta_description: How to opt out of AI training for future Gemini, Google Search and ChatGPT content, and turn off phone number verification on Android.
 date: 2027-01-01T00:00:00+08:00
 slug: new-year-privacy-settings
@@ -90,7 +90,7 @@ Anyone who uses Gemini or ChatGPT with a personal account, searches while signed
 
 The table shows where each setting is and what to do there.
 
-| Setting | Where to find it (checked 24 December 2026) |
+| Setting | Where to find it (checked 25 December 2026) |
 |---|---|
 | Training generative AI models on Gemini chats | In the mobile app, open Menu, Settings, then History, uncheck "Chat content", and tap Turn off |
 | Training generative AI models on Google Search history | In My Google Activity, open Search Services History and uncheck the box that allows model training |
