@@ -30,14 +30,15 @@
 
 每篇都有正體中文、簡體中文與英文三個版本，同時發布。三個版本的事實相同，導讀觀點依各自的讀者重寫，英文版多寫同一件事在亞洲各地的情況。
 
-## 跟文件站的分工
+## 跟其他網站的分工
 
 | 內容 | 放在哪裡 |
 |---|---|
 | 新聞導讀（摘要與評註） | 本 repo |
-| 外部文章的全文翻譯 | 文件站的 blog |
-| 軟體更新日誌 | 文件站的 `changelog/` |
-| 社群公告與活動 | 文件站的 blog |
+| 外部長篇報告與指引的全文翻譯 | 社群首頁的[報告與指引中譯](https://anoni.net/library/) |
+| 寫給技術讀者的文章 | 社群首頁的[技術文章](https://anoni.net/articles/) |
+| 軟體更新日誌 | 文件站的[更新日誌](https://anoni.net/docs/changelog/) |
+| 社群公告與活動 | 社群首頁的[動態](https://anoni.net/updates/)與[活動](https://anoni.net/events/) |
 
 導讀只寫摘要與評註，不整篇翻譯。原文的著作權屬於原作者，每一則都附上原文連結。
 
@@ -87,14 +88,15 @@ Briefings give the community's view of a single story. Columns are signed opinio
 
 Every briefing is published in Traditional Chinese, Simplified Chinese and English at the same time. The facts are the same in all three, and the perspective is rewritten for each audience, with the English version adding how the same story plays out across Asia.
 
-## Division of work with the docs site
+## Division of work with the other sites
 
 | Content | Where it goes |
 |---|---|
 | News briefings (summaries and commentary) | This repository |
-| Full translations of outside articles | The docs site's blog |
-| Software changelogs | The docs site's `changelog/` |
-| Community announcements and events | The docs site's blog |
+| Full translations of long outside reports and guidance | [Translated Reports and Guidance](https://anoni.net/en/library/) on the community site |
+| Articles for technical readers | [Articles](https://anoni.net/en/articles/) on the community site |
+| Software changelogs | [Changelogs](https://anoni.net/docs/en/changelog/) on the docs site |
+| Community announcements and events | [Updates](https://anoni.net/en/updates/) and [events](https://anoni.net/en/events/) on the community site |
 
 Briefings contain summaries and commentary only, never full translations. Copyright in the original belongs to its author, and every briefing links to it.
 
