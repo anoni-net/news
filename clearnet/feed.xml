@@ -6,7 +6,96 @@
 <atom:link href="https://anoni.net/news/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Sat, 26 Dec 2026 00:10:00 +0800</lastBuildDate>
+<lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>加拿大 C-22 御准與 Windscribe 的總部外遷計畫</title>
+<link>https://anoni.net/news/2026/12/canada-c22-passed/</link>
+<guid isPermaLink="false">anoni-news:2026/12/canada-c22-passed</guid>
+<pubDate>Sun, 27 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>加拿大的 C-22 合法存取法案 12 月 16 日成為法律，VPN 業者 Windscribe 同一天宣布要把總部遷出加拿大。建立技術能力與保存詮釋資料的義務還沒有施行，之後還要由法規或部長命令指定對象，使用者現在不必因此變更設定。Windscribe 的公告寫到服務應該會維持不變。</description>
+<content:encoded>&lt;p&gt;整理 9 篇原文，來自 Parliament of Canada、Windscribe、Public Safety Canada 等 7 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;加拿大的《合法存取法》（Bill C-22）12 月 16 日御准（成為法律前的最後程序），總部設在加拿大的 VPN 業者 Windscribe 同一天宣布要遷出總部。法律的第二部分讓政府能要求通訊與網路服務業者建立協助執法的技術能力，現在還沒有施行，使用者不必因此變更設定。Windscribe 的公告寫到服務應該會維持不變。加拿大以外的讀者會不會受影響，要看使用的服務是否在加拿大營業或服務當地的人，之後又有沒有被要求配合。&lt;/p&gt;
+&lt;p&gt;本站 11 月整理這項法案時，參議院委員會還在審查。參議院後來加上幾項修正，眾議院只接受其中一部分。參議院在 12 月 14 日決定不再堅持其餘的修正，法案兩天後御准。政府對整部法律的說明是，執法單位與情報機關需要跟上日益複雜的犯罪與國家安全威脅，同時尊重隱私。&lt;/p&gt;
+&lt;p&gt;跟業者與執法單位有關的條文分成兩個部分，到 12 月 22 日為止都還沒有生效。第一部分給執法單位取得用戶資料的新工具，例如經法院核准後向業者調取帳號的姓名、電話與地址，2027 年 6 月 14 日生效。第二部分才是 Windscribe 擔心的內容，規範業者要具備哪些協助執法的技術能力。施行日由內閣另外以命令訂定，還沒有公布。&lt;/p&gt;
+&lt;p&gt;第二部分施行之後，業者也不會立刻全部受到約束。政府要先用法規指定「核心業者」的類別並規定它們的義務，這份清單在通過的條文裡仍是空白。公共安全部長也可以對個別業者下命令，不在清單上的業者同樣可能收到。部長要認定命令必要且相稱，獨立的情報專員也要核准，命令才有效。&lt;/p&gt;
+&lt;p&gt;法規可以要求業者保存詮釋資料（通訊內容以外的紀錄），最長六個月，但不能要求保存通訊內容、瀏覽紀錄與社群媒體上的活動。部長命令能寫入的條款，以這類法規可以訂的為限。收到命令的業者，沒有獲准就不能對外透露，連收到命令這件事也不能說。部長下命令前，要先判斷內容是否適合公開。&lt;/p&gt;
+&lt;p&gt;Windscribe 宣布遷走的是總部，到 12 月 22 日為止還沒有公布新的所在地與搬遷日期。公司擔心的是被迫保存使用者的詮釋資料，又不能告訴使用者。公告裡也寫了，公司要先收到命令或被法規涵蓋，才需要開始蒐集資料。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;業者能交出什麼取決於手上有什麼，Windscribe 自述從 2018 年初以來收到 671 次執法單位的資料請求，每次都回覆沒有保存這些資料。原本不留紀錄的業者一旦有了保存義務，就要開始留下紀錄。&lt;/p&gt;
+&lt;p&gt;加密的內容能不能交出要看金鑰在誰手上，端對端加密的金鑰只在通訊雙方的裝置上，業者沒有金鑰可交。第二部分寫明，這部分的義務不能解讀成要求業者解密使用者加密的資訊，除非加密由業者提供、業者又握有解密所需的資訊。某項要求如果會讓業者引入系統性漏洞（讓無權的人也可能取得受保護資料的弱點），業者可以不遵守。只影響令狀等授權所針對對象的風險，不算系統性漏洞。&lt;/p&gt;
+&lt;p&gt;參議院原本想在系統性漏洞的定義裡，加上一條談規避、移除或削弱電子保護的說明，眾議院沒有接受。政府在參議院的代表主張，這項說明用了沒有定義的新用詞，會讓系統性漏洞的範圍變得不確定，原有的保障仍然有效。加拿大數位權利團體 OpenMedia 則批評政府沒有明文禁止會削弱加密的命令。它也肯定另一項修正，認為業者會比較容易嘗試拒絕危及服務安全的命令。在公共安全部的新聞稿裡，解密的限制寫成明文保護端對端加密，業者可以拒絕造成系統性漏洞的要求也列為保障。&lt;/p&gt;
+&lt;p&gt;遷出總部不一定就能脫離這部法律，Windscribe 的判斷是遷出之後，加拿大政府的命令就管不到公司。條文的適用對象包含向加拿大境內的人提供服務的業者，不看總部設在哪裡。公司遷出後如果繼續服務加拿大的使用者，仍符合這個定義。命令如何對境外的公司執行，條文沒有寫明。&lt;/p&gt;
+&lt;p&gt;換 VPN 等於換一個信任對象，因為業者在技術上能取得使用者的 IP 位址與連線的目的地。Windscribe 開放用戶端的原始碼，也列出桌面版（2021 年）、手機版（2022 年）與伺服器軟體（2024 年）的稽核，但這些都無法證明伺服器此刻有沒有留下紀錄。Tor 把信任分散到多個中繼，正常情況下沒有任何一個中繼能同時取得使用者的身分與連線目的地，代價是速度比較慢。&lt;/p&gt;
+&lt;p&gt;Windscribe 的使用者可以留意公司之後公布的所在地，再對照當地有沒有要求保存紀錄的法律。使用其他服務的讀者，可以查業者保存哪些紀錄、公司設在哪裡，以及加密金鑰由誰保管。&lt;/p&gt;
+&lt;p&gt;比較各地的做法時，可以問保存義務適用於哪些業者、命令由誰核准，以及業者能不能告訴使用者。也可以問境外的業者如何受到約束，以及取得的資料能不能達成原本的調查目的。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（9 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.parl.ca/legisinfo/en/bill/45-1/c-22&#34;&gt;C-22 (45-1) - LEGISinfo - Parliament of Canada&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Parliament of Canada&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.parl.ca/DocumentViewer/en/45-1/bill/C-22/royal-assent&#34;&gt;Government Bill (House of Commons) C-22 (45-1) - Royal Assent&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Parliament of Canada&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-16&#34;&gt;2026 年 12 月 16 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://windscribe.com/blog/windscribe-is-leaving-canada/&#34;&gt;Windscribe is Leaving Canada&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Windscribe&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-16&#34;&gt;2026 年 12 月 16 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.canada.ca/en/public-safety-canada/news/2026/12/lawful-access-legislation-to-keep-canadians-safe-receives-royal-assent.html&#34;&gt;Lawful access legislation to keep Canadians safe receives Royal Assent&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Public Safety Canada&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-16&#34;&gt;2026 年 12 月 16 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.justice.gc.ca/eng/csj-sjc/pl/c22/index.html&#34;&gt;Changes to laws on timely access to information (Bill C-22 - Part 1)&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Department of Justice Canada&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://gazette.gc.ca/rp-pr/p2/2026/index-eng.html&#34;&gt;Canada Gazette, Part II: Volume 160&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Government of Canada&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://sencanada.ca/en/content/sen/chamber/451/debates/114db_2026-12-14-e&#34;&gt;Debates, Issue 114 (December 14, 2026)&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Senate of Canada&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-14&#34;&gt;2026 年 12 月 14 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake&#34;&gt;Bill C-22’s passage is a generational mistake&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;OpenMedia&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-09&#34;&gt;2026 年 12 月 9 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://windscribe.com/support/article/97/has-windscribe-been-audited&#34;&gt;Has Windscribe been audited?&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Windscribe&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-10-17&#34;&gt;2025 年 10 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>每週短訊 2026 第 52 週</title>
 <link>https://anoni.net/news/2026/12/weekly-brief-2026-w52/</link>
@@ -1846,82 +1935,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>印度金融業者門市的臉部辨識與同意</title>
-<link>https://anoni.net/news/2026/12/india-retail-facial-recognition/</link>
-<guid isPermaLink="false">anoni-news:2026/12/india-retail-facial-recognition</guid>
-<pubDate>Sat, 12 Dec 2026 00:05:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>德里高等法院 11 月 27 日依一名請願人的請求發出臨時命令，限制三家非銀行金融公司為核對客戶身分以外的目的蒐集與使用門市臉部辨識攝影機的資料，也禁止分享給其他實體。請願人主張進門的人不論是否為客戶都會被掃描，法官拒絕把命令延伸到所有客戶，印度以外的讀者不受影響。</description>
-<content:encoded>&lt;p&gt;整理 7 篇原文，來自 High Court of Delhi、SFLC.in、LawStreet 等 7 個出處&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;印度一起訴訟的請願人主張，走進三家非銀行金融公司（NBFC，提供貸款等金融服務的非銀行業者）門市的人不論是否為客戶，臉部都會被拍下並建立檔案。德里高等法院 11 月 27 日的臨時命令（案件審結前的暫時限制）禁止三家公司為核對客戶身分（KYC）以外的目的蒐集與使用臉部資料，也不得分享給包括集團內公司在內的其他實體。命令依請願人的請求發出，律師要求延伸到所有客戶時，法官寫道在這個審理範圍內無法發出這樣的命令。印度以外的讀者不受影響。&lt;/p&gt;
-&lt;p&gt;請願人在訴狀裡另外主張，客戶的臉部特徵還會跟取自 Aadhaar（印度的全國身分識別系統）的資料比對。請願人的律師在聽證時表示，資料可能被分享給第三方，影響請願人的隱私與財務安全。法官在命令裡提到銀行詐騙與 AI 詐騙越來越普遍，認為請願人的隱私格外重要。法官也認為用臉部辨識比對 Aadhaar 資料替客戶建立檔案引出嚴重的隱私疑問，資料一旦被濫用或分享給第三方，損失無法用金錢彌補。&lt;/p&gt;
-&lt;p&gt;法官只做了初步的判斷，沒有認定業者違法，並把案件移到合議庭（由多位法官共同審理的法庭）。請願人另外要求宣告被告之一 11 月 2 日發布、授權以 AI 攝影機蒐集臉部特徵的隱私政策違憲。請願人也要求印度儲備銀行（央行）禁止 NBFC 未經明確、知情的同意取得臉部特徵，這兩項請求也排在合議庭處理。命令記錄的出庭方是央行與中央政府的代表，沒有三家公司的說法。&lt;/p&gt;
-&lt;p&gt;印度的數位權利組織 SFLC.in 收到民眾提供的資訊，指其他商店也越來越常裝設臉部辨識攝影機，卻沒有告知處理哪些資料、目的、保存多久與如何撤回同意。SFLC.in 在 12 月 4 日的評論裡認為，這些做法讓知情同意只剩法律上的名義。這類公司只在網站或 app 的隱私政策裡寫明可能以閉路電視監控，這是 SFLC.in 的觀察。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;印度這起案件是業者把臉部辨識用在走進自家門市的人身上，請願人主張對象也不限於客戶。本站寫過的臉部辨識多半是警方的系統，例如香港的&lt;a href=&#34;https://anoni.net/news/2026/10/hong-kong-mall-cctv-police/&#34; target=&#34;_blank&#34;&gt;商場閉路電視&lt;/a&gt;與&lt;a href=&#34;https://anoni.net/news/2026/11/hk-mall-facial-recognition/&#34; target=&#34;_blank&#34;&gt;銳眼計劃&lt;/a&gt;、&lt;a href=&#34;https://anoni.net/news/2026/10/germany-police-facial-recognition/&#34; target=&#34;_blank&#34;&gt;德國警方比對示威影像&lt;/a&gt;，另一篇是&lt;a href=&#34;https://anoni.net/news/2026/11/hk-laguna-city-facial-recognition/&#34; target=&#34;_blank&#34;&gt;私人屋苑的門禁&lt;/a&gt;。&lt;/p&gt;
-&lt;p&gt;臉部辨識要先拍下每一張臉，才能判斷是否為要找的人。隱私政策放在網站或 app 上，進門的人要事先讀過才會知道門口有臉部辨識。SFLC.in 主張通知應該在進門前就能看到，用白話逐項寫出處理哪些資料與目的，並讓不同意的人能拒絕。&lt;/p&gt;
-&lt;p&gt;命令沒有限制 KYC 用途，三家公司仍可用攝影機核對客戶身分，限制只落在其他用途與分享。央行的律師在聽證時表示請願人的陳情正在考慮，法院也請代表中央政府的副總檢察長確保請願人的疑慮在適當層級處理。&lt;/p&gt;
-&lt;p&gt;印度 2023 年制定的《數位個人資料保護法》（DPDP Act）的通知與同意義務，要到 2027 年 5 月 13 日才施行。DPDP Act 要求同意必須自由、具體、知情、無條件、無歧義，並以「明確的肯定動作」表示。SFLC.in 認為在店內監控、只把它寫進隱私政策，不符合這項要求，法律全面施行後不會被當成合法的同意。&lt;/p&gt;
-&lt;p&gt;2011 年的資訊科技規則（SPDI Rules）把生物特徵資訊列為敏感個資（規則對生物辨識的定義包含臉部特徵），蒐集前要取得書面同意。DPDP Act 全面施行時，會刪除這套規則所依據的《資訊科技法》第 43A 條。照條文推論，門市在那之前蒐集臉部資料理論上適用書面同意的要求。&lt;/p&gt;
-&lt;p&gt;澳洲的五金連鎖 Bunnings 在每家店的出入口貼了告示，Clayton Utz 事務所分析的判決裡，行政審查庭仍認定它的通知不足。審查庭接受它在難以取得同意、為防止對人身安全的嚴重威脅時不經同意蒐集，但認為通知仍要寫明臉部資料更具體的用途。&lt;/p&gt;
-&lt;p&gt;在印度走進金融業者的門市時，可以先看門口有沒有臉部辨識的告示，但 SFLC.in 收到的民眾來信指出有店家沒有告知。也可以照 SFLC.in 列出的通知內容，詢問拍下的臉部資料用在什麼目的、保存多久、能否拒絕。業者依 DPDP Act 提供通知的義務要到 2027 年 5 月 13 日才開始，在那之前不一定會回答。SPDI Rules 的書面同意要求可以對照條文，但還沒有實際案例確認適用在門市，11 月 27 日的命令也只限制這三家公司。&lt;/p&gt;
-&lt;p&gt;之後可以留意合議庭如何處理隱私政策與央行的兩項請求，以及 DPDP Act 的同意規定施行後，門市是否改在進門前提供通知與拒絕的方式。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（7 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://images.assettype.com/barandbench/2026-11-27/l0r2ohym/Dhananjay_Bhole_v_Reserve_Bank_of_India_and_Ors.pdf&#34;&gt;W.P.(C) 17468/2026&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;High Court of Delhi&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-27&#34;&gt;2026 年 11 月 27 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://sflc.in/shopping-under-a-hidden-lens-consent-in-the-age-of-facial-recognition-surveillance/&#34;&gt;Shopping under a Hidden Lens? Consent in the age of Facial Recognition Surveillance&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;SFLC.in&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-04&#34;&gt;2026 年 12 月 4 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://lawstreet.co/judiciary/facial-recognition-data-cannot-be-used-beyond-kyc-or-shared-with-third-parties-delhi-hc&#34;&gt;Facial Recognition Data Cannot Be Used Beyond KYC Or Shared With Third Parties: Delhi HC&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;LawStreet&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-28&#34;&gt;2026 年 11 月 28 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://the420.in/delhi-high-court-bars-nbfcs-from-using-ai-facial-recognition-data-beyond-kyc/&#34;&gt;Delhi High Court Bars NBFCs from Using AI Facial Recognition Data Beyond KYC&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The420.in&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.meity.gov.in/static/uploads/2024/06/2bf1f0e9f04e6fb4f8fef35e82c42aa5.pdf&#34;&gt;The Digital Personal Data Protection Act, 2023&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Ministry of Electronics and Information Technology&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://prsindia.org/files/bills_acts/bills_parliament/2011/IT_Rules_2011.pdf&#34;&gt;Information Technology (Reasonable security practices and procedures and sensitive personal data or information) Rules, 2011&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;PRS Legislative Research&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2011-04-11&#34;&gt;2011 年 4 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.claytonutz.com/insights/2026/february/bunnings-wins-appeal-on-facial-recognition-technology-key-takeaways-for-businesses-and-privacy-law&#34;&gt;Bunnings &amp;#34;wins&amp;#34; appeal on Facial Recognition Technology: Key takeaways for businesses and privacy law&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Clayton Utz&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-02-09&#34;&gt;2026 年 2 月 9 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
