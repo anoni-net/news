@@ -6,7 +6,101 @@
 <atom:link href="https://anoni.net/news/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>The fake hiring test and release process gaps behind the 1Password breach</title>
+<link>https://anoni.net/news/en/2026/12/1password-root-cause/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/1password-root-cause</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>Relevant to 1Password users, engineers looking for work, and anyone who maintains code. On 17 December, 1Password published its root cause report on the November breach, which began with a coding test from a fake recruiter. The data downloaded belonged to some accounts in the US region, 1Password.com, and the report does not give the number of people affected. 1Password says it found no evidence that vault data was taken, and outside validation was still unfinished when the report came out.</description>
+<content:encoded>&lt;p&gt;Based on 10 sources, including 1Password, Atlassian, Qubes OS&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;The November breach of 1Password began with a coding test from a fake recruiter, according to the root cause report the company published on 17 December. A developer completed the test on a personal computer, and malicious code hidden in it let the attacker work step by step into a production service and download the account data of some users. All of the data came from accounts in the US region, 1Password.com, and the Canadian (1Password.ca) and European (1Password.eu) regions were not affected. The report does not give the number of people affected.&lt;/p&gt;
+&lt;p&gt;An account&#39;s region is set by the choice made at sign-up, so someone living in Asia may also have a US account. The sign-in address shows which one it is, ending in .com, .ca or .eu. Anyone who has forgotten it can look in the Emergency Kit, the backup document provided at sign-up.&lt;/p&gt;
+&lt;p&gt;1Password finished notifying affected customers on 1 December, and the technical analysis published alongside the report says that every account whose data was downloaded has been sent an email. It would follow that an account that received no email was not included, though the report does not say so directly. Users in the US region can search their mail from around the end of November once more, including the spam folder. They do not need to change anything in their accounts, according to 1Password&#39;s November announcement.&lt;/p&gt;
+&lt;p&gt;The downloaded data includes names, email addresses and account administration data, along with the parameters the server uses to verify a sign-in and the tokens (credentials) attached to links in some invitation and account recovery emails. According to 1Password, a token alone cannot get into an account, and the data taken cannot be used to sign in or read a vault. After reviewing its access logs, 1Password found no evidence that vault data was accessed or downloaded. The security company CrowdStrike had not finished validating the investigation when the report was published, and 1Password says it will update the report if the conclusions change.&lt;/p&gt;
+&lt;p&gt;The malicious code reached a production service from a personal computer because several safeguards along the way failed, starting with the control on remote access to company computers. 1Password&#39;s investigation indicates that the attacker entered a company computer through an SSH connection (an encrypted link for operating another computer remotely) from the developer&#39;s personal one. Company policy prohibited such connections, but no technical control blocked them at the time. The attacker then took the token used by GitHub&#39;s command-line tool, a credential that stands in for a password and works from any network once copied. It was used to download the company&#39;s private source code, and it allowed new code to be pushed as well.&lt;/p&gt;
+&lt;p&gt;The last safeguard was the review before release. 1Password requires code to be approved by another person before it is merged, but the rules protecting release tags (markers showing that a version is ready to ship) were misconfigured. The attacker tagged code that had not been reviewed, and the deployment process put it live automatically. The malicious version was withdrawn after 24 minutes, and according to 1Password, the apps and browser extensions that users install were not altered.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;People who maintain code can check whether there is any other route to a release that skips review. On GitHub, the write permission that lets someone contribute code to a repository also lets them create tags, so protecting the main branch is not enough. 1Password enforced review before merging across the whole organisation but left tag protection to each repository, and the strictness varied as a result. Since the incident, only approved automation can create release tags, and the rule is set for the whole organisation, according to 1Password.&lt;/p&gt;
+&lt;p&gt;The secrets used by automated workflows (credentials such as keys and tokens) are the other thing to check. 1Password had allowed workflows on unreviewed branches to read the secrets stored in a repository, which is how the attacker obtained further keys. Publishing credentials are now issued separately for each job, and only to reviewed code, according to the report. A small open-source project can start by using GitHub&#39;s rulesets to limit who can create release tags, then move its publishing keys out of the secrets shared across the repository and into protected environments.&lt;/p&gt;
+&lt;p&gt;A job applicant asked to download and run a coding test can start with the same step that guards against other scams: find the contact details independently on the company&#39;s official website, and confirm that the position and the test are real. For running the test, Atlassian recommends a dedicated, isolated environment, and not a company computer that holds work credentials. Atlassian was writing about a separate fake recruitment campaign and does not mention 1Password, and 1Password&#39;s report does not identify the attacker.&lt;/p&gt;
+&lt;p&gt;Using a personal computer for the test is not enough either. Judging from this incident, as long as that computer can still connect to the company, malicious code may follow the same path in. Those who want to keep their current system can use virtual machine software to create a separate virtual computer for the test and delete it afterwards. Those willing to switch can use the disposable virtual machines in Qubes OS, an open-source operating system, which are wiped after use. A virtual machine cannot protect what is put inside it, so do not sign in to everyday accounts there, copy in SSH keys or share folders with it.&lt;/p&gt;
+&lt;p&gt;For anyone who has already run a suspicious test, Atlassian&#39;s advice is to take the computer offline and notify the security team at their employer, then preserve the repository address, the messages exchanged and the commands that were run. Next, from another device known to be clean, sign out of all sessions and change passwords, tokens and SSH keys, and finally reinstall the original computer. Deleting the test files or running an antivirus scan alone may not remove malware planted later.&lt;/p&gt;
+&lt;p&gt;1Password offers three regions, the United States, Canada and the European Union, and none in Asia, so readers there can check the sign-in address before reading anything into the lack of an email. In other breaches, what silence means depends partly on the law that applies to the organisation. As of 9 October 2026, South Korea generally required organisations to notify people within 72 hours of learning of a breach. Mainland China&#39;s Personal Information Protection Law also requires notice to individuals but gives no number of days, and an organisation may skip that notice if its measures effectively prevent harm, unless the authorities require it.&lt;/p&gt;
+&lt;p&gt;1Password users should watch for invitations and account recovery requests they did not start, and for emails, text messages and calls that mention 1Password. Affected customers had all been notified by 1 December, so a message that arrives later and claims to be a notice about this incident deserves more suspicion. 1Password will never contact users to ask for their account password or Secret Key, and both should be entered only in the official app you opened yourself or on the official website at an address you typed yourself. Names and email addresses that have already leaked cannot be recalled, so the risk of phishing messages will remain.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (10)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://1password.com/blog/security-incident-root-cause-remediation-nov-2026&#34;&gt;November 2026 security incident: Root cause and remediation&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-17&#34;&gt;17 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://1password.com/blog/security-incident-technical-analysis-nov-2026&#34;&gt;Technical analysis of the November 2026 security incident&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-17&#34;&gt;17 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://1password.com/blog/update-on-nov-2026-security-incident&#34;&gt;Update on a security incident involving 1Password&amp;#39;s backend systems&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-25&#34;&gt;25 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.1password.com/regions&#34;&gt;1Password in your region&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.1password.com/sign-in-troubleshooting/&#34;&gt;If you can&amp;#39;t sign in to your 1Password account&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.atlassian.com/blog/how-we-build/disrupting-contagious-interview&#34;&gt;From fake interviews to malicious repositories: Disrupting Contagious Interview&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Atlassian&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-21&#34;&gt;21 September 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://doc.qubes-os.org/en/latest/user/how-to-guides/how-to-use-disposables.html&#34;&gt;How to use disposables&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Qubes OS&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.law.go.kr/LSW/lsInfoP.do?lsId=011357&#34;&gt;개인정보 보호법&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;국가법령정보센터&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289537&#34;&gt;개인정보 보호법 시행령&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;국가법령정보센터&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cac.gov.cn/2021-08/20/c_1631050028355286.htm&#34;&gt;中华人民共和国个人信息保护法&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;国家互联网信息办公室&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2021-08-20&#34;&gt;20 August 2021&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Royal Assent for Canada&#39;s Bill C-22 and Windscribe&#39;s plan to move its headquarters abroad</title>
 <link>https://anoni.net/news/en/2026/12/canada-c22-passed/</link>
@@ -2072,141 +2166,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://guidelines.india.gov.in/accessibility-guidelines-and-attributes/&#34;&gt;Accessibility: Guidelines and Attributes&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Guidelines for Indian Government Websites and Apps (GIGW), Government of India&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Weekly brief, 2026 week 50</title>
-<link>https://anoni.net/news/en/2026/12/weekly-brief-2026-w50/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/weekly-brief-2026-w50</guid>
-<pubDate>Sat, 12 Dec 2026 00:10:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Six stories from 24 November to 3 December: four personal data incidents in Taiwan, 20 free email aliases in Brave&#39;s desktop browser, Tor Browser 17.0a1 and Arti 2.9.0, the UK NCSC&#39;s statements on lattice cryptography research, the Android TV ad-removal project CleanYourTV, and the European Commission&#39;s proposal for a Digital Fairness Act.</description>
-<content:encoded>&lt;p&gt;Based on 14 sources, including inline, 中華電信（公開資訊觀測站）, 台新新光金控（公開資訊觀測站）&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;This week has six stories, continuing from the previous issue, from announcements and articles dated between 24 November and 3 December.&lt;/p&gt;
-&lt;h2 id=&#34;tw-data-incidents&#34;&gt;Personal data incidents at inline, Chunghwa Telecom, Shin Kong Life and the Japan-Taiwan Exchange Association&lt;/h2&gt;
-&lt;p&gt;Anyone who has booked a restaurant through inline, a booking platform used by restaurants in Taiwan, may have had their booking data affected. According to inline&#39;s security notice, its systems came under a series of outside attacks from 25 November, and during a review on 26 November the company found that some booking data had been accessed without authorisation. The data accessed may include the name, phone number, email address and booking history of the person who made the booking, mostly from records dated February 2026 or earlier. Some records of prepaid deposits include the last four digits of a credit card number, and the notice states that full card numbers and security codes are handled by the payment provider TapPay and never pass through inline&#39;s systems.&lt;/p&gt;
-&lt;p&gt;inline will notify affected customers by email or text message, and anyone who has not received a notice can also make an enquiry directly through the consumer service request form (消費者服務申請) on the notice page, and inline will reply within seven working days. The notice also carries a fraud warning. Even if a caller can give a customer&#39;s name, booking details or the last four digits of their card, customers with any doubts should still check through the official contact details of inline, the restaurant or their bank.&lt;/p&gt;
-&lt;p&gt;Chunghwa Telecom filed a material information announcement on 30 November on the Market Observation Post System, Taiwan&#39;s disclosure site for listed companies, disclosing that around 46,000 prize draw and giveaway records from past years&#39; campaigns may have been accessed without authorisation, possibly including names, national ID numbers and phone numbers. In the announcement, Chunghwa Telecom wrote that outside hackers had used AI to attack a system, that the incident did not involve account passwords, credit card numbers or other payment information, and that affected customers would be notified by text message. On the same day, the parent financial holding company of Shin Kong Life announced on the insurer&#39;s behalf that its electronic policy download system had been accessed without authorisation, and wrote that it would notify affected customers. The holding company&#39;s announcement does not say how many people were affected or what kinds of data were involved.&lt;/p&gt;
-&lt;p&gt;The Japan-Taiwan Exchange Association, Japan&#39;s liaison body with Taiwan, announced on 2 December that it had detected unauthorised access to its website on 17 November, and had immediately taken the website offline and shut down its server. The leaked data belongs to people who used the library and &#34;Contact us&#34; functions on the website and includes email addresses and names, and the association&#39;s notice puts the total at about 50,000 records. According to the items listed in the notice, leaked data for library members may include national ID card numbers, resident certificate numbers and passport numbers, while for people who used &#34;Contact us&#34; it may include the content of their enquiries, their employer and their job title. The association will contact each affected person once it has confirmed who they are, and as of the notice it had not confirmed any misuse or secondary harm arising from the leak.&lt;/p&gt;
-&lt;h2 id=&#34;brave-email-aliases-20&#34;&gt;20 free email aliases in Brave&#39;s desktop browser&lt;/h2&gt;
-&lt;p&gt;People who use Brave on the desktop can create up to 20 free email aliases from 3 December, so they do not have to give out their own address when signing up for online services. According to the 41st post in Brave&#39;s privacy updates series, when someone signs up to every site with the same email address, websites can match up that person&#39;s data on their own servers. That matching happens outside the browser, where Brave&#39;s tracker blocking cannot reach. The free allowance was five when the feature launched in August (we covered &lt;a href=&#34;https://anoni.net/news/en/2026/10/brave-email-aliases/&#34;&gt;that version&lt;/a&gt; in October), and Brave describes the increase to 20 as a step towards &#34;one site, one alias&#34;.&lt;/p&gt;
-&lt;p&gt;Existing aliases keep working as before, and the browser needs to be on version 1.99.41 or newer. The settings page is at &lt;code&gt;brave://settings/email-aliases&lt;/code&gt; and requires signing in to a Brave account or creating one. As of the announcement on 3 December, the Android and iOS versions were still in development.&lt;/p&gt;
-&lt;h2 id=&#34;tor-browser-17-0a1-arti&#34;&gt;Tor Browser 17.0a1 and Arti 2.9.0&lt;/h2&gt;
-&lt;p&gt;Tor Browser 17.0a1, released by the Tor Project on 2 December, is the first alpha of the 17.0 series and is meant only for people comfortable testing and reporting bugs. From this release on, alphas are based on Firefox&#39;s beta versions. The announcement states that Firefox 156.0a1, on which 17.0a1 is based, is not the latest version of Firefox and contains known bugs, including security ones, that have already been fixed upstream. The Tor Project advises anyone who is at risk, needs strong anonymity or just wants a reliably working browser to stay on the stable release.&lt;/p&gt;
-&lt;p&gt;In its Tor Browser 16.0 announcement (covered in &lt;a href=&#34;https://anoni.net/news/en/2026/11/tor-browser-16-tails/&#34;&gt;our November article&lt;/a&gt;), the Tor Project said that a new circuit display, the panel showing which relays a connection passes through, would soon arrive in the alpha, but it is not yet in the 17.0a1 changelog.&lt;/p&gt;
-&lt;p&gt;Version 16.0 also added an option for generic window titles. Browsers usually use the title of the page being viewed as the window name, and other programs on the computer and the operating system itself can read it without special permissions. The option replaces every window title with &#34;Tor Browser&#34;, and was off by default in 16.0. The 17.0a1 desktop changelog lists an entry that reads &#34;Use generic window titles by default&#34;.&lt;/p&gt;
-&lt;p&gt;Arti is the Tor Project&#39;s reimplementation of Tor in Rust. Version 2.9.0, released on 1 December, continues development towards running Arti as a relay and as a directory authority (one of the servers that publish the list of relays in the Tor network). The release fixes a medium-severity security issue (&lt;code&gt;TROVE-2026-078&lt;/code&gt;, affecting builds that set custom build flags) and two low-severity issues, and the Tor Project encourages users of arti and arti-client to upgrade as soon as possible.&lt;/p&gt;
-&lt;h2 id=&#34;uk-ncsc-pqc&#34;&gt;The UK NCSC&#39;s statements on lattice cryptography research and the NSA advisory&lt;/h2&gt;
-&lt;p&gt;Our &lt;a href=&#34;https://anoni.net/news/en/2026/12/nsa-pqc-lattice/&#34;&gt;7 December article&lt;/a&gt; covered Anthropic&#39;s lattice cryptography research and the advisory from the US National Security Agency (NSA), and the UK&#39;s National Cyber Security Centre (NCSC) issued statements of its own on 1 and 2 December. In the 1 December statement, the NCSC&#39;s chief technology officer wrote that the research is significant theoretical work but does not threaten ML-KEM and ML-DSA, which are already standardised and deployed. ML-KEM and ML-DSA are both built on lattices and are post-quantum algorithms, designed to withstand attacks by quantum computers. According to the same statement, the research presents a theoretical quantum attack, and the resources needed to turn it into a practical attack are far beyond the capabilities of any realistic future computer.&lt;/p&gt;
-&lt;p&gt;In a statement on 2 December responding to the NSA advisory, the NCSC&#39;s chief executive wrote that organisations with high-value data, running critical systems or with complex technical dependencies should aim to complete the highest-priority migration work by 1 January 2031.&lt;/p&gt;
-&lt;p&gt;According to The Record, the NCSC confirmed that a new threat to encryption affects algorithms &#34;currently in use&#34; and is unrelated to the theoretical attack in Anthropic&#39;s research. The NCSC&#39;s chief technology officer told reporters on 3 December that the NCSC had learned of the discovery from its US partner through classified channels, and that questions about who made the discovery and why it had not been made public were &#34;for NSA&#34;. He did not say which algorithms are affected or whether quantum computers are involved.&lt;/p&gt;
-&lt;p&gt;The Record also reported that the NCSC&#39;s chief technology officer stressed there is &#34;no immediate threat&#34; from the new discovery, that he did not expect criminals to be able to exploit it, and that members of the public generally &#34;should not worry about their bank account security&#34;. He said about 70% of internet traffic in the UK is already protected by post-quantum encryption.&lt;/p&gt;
-&lt;h2 id=&#34;cleanyourtv&#34;&gt;CleanYourTV, an ad-removal project for Android TV&lt;/h2&gt;
-&lt;p&gt;CleanYourTV is an open-source project that switches off the ads and preinstalled software on Android TV and Google TV, and according to its website the method needs no root, uninstalls no apps and can be undone with a single command. According to the repository&#39;s documentation, the project uses &lt;code&gt;pm disable-user&lt;/code&gt; to disable the manufacturer&#39;s telemetry, ad services and preloaded apps, and then installs a minimal launcher (the home screen the TV shows after it starts up). The repository is maintained by an individual account, was created on 17 October and releases its code under the MIT licence. According to the prompt provided on the website, Samsung Tizen and LG webOS TVs are not supported.&lt;/p&gt;
-&lt;p&gt;Setting up CleanYourTV means turning on Wi-Fi debugging on the TV and then handing the prompt from the website to an AI coding assistant with shell access, such as Claude Code. The assistant runs commands on the user&#39;s computer and also controls the TV through ADB (Android Debug Bridge, Android&#39;s debugging tool). Anyone considering it should first decide whether they are willing to let an AI coding assistant run commands on their own computer and control their TV.&lt;/p&gt;
-&lt;h2 id=&#34;eu-digital-fairness-act&#34;&gt;The European Commission&#39;s proposal for a Digital Fairness Act&lt;/h2&gt;
-&lt;p&gt;On 11 November the European Commission put forward a proposal for a Digital Fairness Act, which amends consumer protection law to deal with problems such as dark patterns (interface designs that steer users into choices they did not intend), addictive design, unfair personalisation that targets people&#39;s vulnerabilities and opaque dynamic pricing. The proposal has to go through the EU legislative process before it becomes law. According to an analysis published on 2 December by the German outlet netzpolitik.org, the draft bans companies from showing personalised ads to users they know to be minors, and bans anyone&#39;s specially protected personal data, such as data on health, worldview or sexual orientation, from being used for personalised ads. The draft also bans harmful personalised pricing for people under 18 and people in need of special protection, and imposes a general ban on interface designs that can deceive or manipulate consumers.&lt;/p&gt;
-&lt;p&gt;The article&#39;s author considers the proposal too weak in at least five places, and one example is that people may still receive personalised prices when a company is not &#34;sufficiently certain&#34; that they are minors or in need of special protection. According to the article, the draft lets users switch off addictive design features &#34;individually or all at once&#34;, and the author worries that companies will therefore offer many separate switches. He compares this approach to cookie banners. The author argues that the truly fair approach would be to ban tracking and profiling for advertising purposes.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (14)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://inline.app/privacy/incident-11-25&#34;&gt;INLINE SECURITY NOTICE&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;inline&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=1&amp;amp;SPOKE_TIME=171552&amp;amp;SPOKE_DATE=20261130&amp;amp;COMPANY_ID=2412&#34;&gt;本公司部分個資疑似遭未授權存取事件說明&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中華電信（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=5&amp;amp;SPOKE_TIME=214439&amp;amp;SPOKE_DATE=20261130&amp;amp;COMPANY_ID=2887&#34;&gt;本公司代子公司新光人壽公告發生資通安全事件&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;台新新光金控（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.koryu.or.jp/news/kojinjyoho-202612.html&#34;&gt;不正アクセスによる個人情報の漏えいについて&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;日本台灣交流協會&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://brave.com/privacy-updates/41-email-aliases-limit-bump/&#34;&gt;Brave now gives you 20 free email aliases&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Brave&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.torproject.org/new-alpha-release-tor-browser-170a1/&#34;&gt;New Alpha Release: Tor Browser 17.0a1&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Tor Project&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.torproject.org/arti_2_9_0_released/&#34;&gt;Arti 2.9.0 released&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Tor Project&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;1 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research&#34;&gt;NCSC statement on recent post-quantum cryptography research&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;National Cyber Security Centre&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;1 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography&#34;&gt;NCSC advises urgent action on migration to post-quantum cryptography&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;National Cyber Security Centre&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/uk-cryptography-cyber-encryption&#34;&gt;UK cyber agency confirms new encryption threat, separate from Anthropic research&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://cleanyour.tv/&#34;&gt;CleanYourTV: remove ads and bloat from Android TV and Google TV&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;CleanYourTV&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/Gathin23/cleanyourtv&#34;&gt;Gathin23/cleanyourtv&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://commission.europa.eu/law/law-topic/consumer-protection-law/digital-fairness-act_en&#34;&gt;Digital Fairness Act Proposal&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;European Commission&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-11&#34;&gt;11 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netzpolitik.org/2026/werben-tricksen-abkassieren-fuenf-gruende-warum-der-digital-fairness-act-ein-schluffi-gesetz-ist/&#34;&gt;Werben, Tricksen, Abkassieren: Fünf Gründe, warum der Digital Fairness Act ein Schluffi-Gesetz ist&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

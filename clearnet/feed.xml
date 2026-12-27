@@ -6,7 +6,81 @@
 <atom:link href="https://anoni.net/news/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Sun, 27 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>1Password 入侵事件裡的假招募測驗與發布流程缺口</title>
+<link>https://anoni.net/news/2026/12/1password-root-cause/</link>
+<guid isPermaLink="false">anoni-news:2026/12/1password-root-cause</guid>
+<pubDate>Mon, 28 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>與 1Password 使用者、正在求職的工程師，以及維護程式碼的人有關。1Password 12 月 17 日公布 11 月入侵事件的根本原因報告，起點是一份假招募的程式測驗。被下載的是美國區 1Password.com 部分帳號的資料，報告沒有公布受影響的人數。1Password 寫沒有找到保管庫資料被取走的證據，外部的驗證到報告發布時還沒完成。</description>
+<content:encoded>&lt;p&gt;整理 7 篇原文，來自 1Password、Atlassian、Qubes OS&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;1Password 12 月 17 日公布 11 月入侵事件的根本原因報告，攻擊從一份假招募的程式測驗開始。一名開發者在個人電腦上完成測驗，裡面夾帶的惡意程式碼讓攻擊者逐步進入公司的正式服務，下載了一部分使用者的帳號資料。被下載的都是美國區 1Password.com 的帳號，加拿大區（1Password.ca）與歐洲區（1Password.eu）不受影響。報告沒有公布受影響的人數。&lt;/p&gt;
+&lt;p&gt;帳號屬於哪一區由註冊時的選擇決定，住在亞洲的人也可能用美國區的帳號。登入網址的結尾是 .com、.ca 或 .eu，可以用來分辨，忘記時可以查 Emergency Kit（註冊時取得的備份文件）。&lt;/p&gt;
+&lt;p&gt;1Password 在 12 月 1 日通知完受影響的客戶，跟報告同一天發布的技術分析也寫資料被下載的帳號都收到了 email。照這個說法推論，沒收到信的帳號應該不在範圍內，但報告沒有直接這樣寫。美國區的使用者可以再找一次 11 月底前後的信件與垃圾郵件匣，帳號設定則不必更改，這是 1Password 11 月公告的說法。&lt;/p&gt;
+&lt;p&gt;被下載的資料包含姓名、email 與帳號的管理資料，還有伺服器用來核對登入的參數，以及部分邀請信與帳號復原信連結附帶的 token（憑證）。1Password 寫單靠 token 無法進入帳號，取走的資料也無法用來登入帳號或讀取保管庫。1Password 檢視存取紀錄之後，沒有找到保管庫資料被存取或下載的證據。資安業者 CrowdStrike 對調查結果的驗證到報告發布時還沒完成，結論有變動時會更新報告。&lt;/p&gt;
+&lt;p&gt;惡意程式碼能從個人電腦進入正式服務，是因為中間有幾道防線沒有發揮作用，第一道是公司電腦的遠端連線。1Password 的調查判斷，攻擊者先經由個人電腦連到公司電腦的 SSH 連線（從遠端操作另一台電腦的加密連線）進入公司電腦。公司的政策禁止這種連線，當時卻沒有技術措施擋下。攻擊者接著取走 GitHub 命令列工具的權杖（代替密碼證明身分的憑證），權杖複製到任何網路都能使用，攻擊者用它下載了公司不公開的原始碼，也能推送新的程式碼。&lt;/p&gt;
+&lt;p&gt;最後一道是上線前的審查，1Password 規定程式碼要經過他人審查才能合併，發布標籤（標記某個版本可以發布的記號）的保護規則卻設定有誤。攻擊者替沒有審查過的程式碼加上標籤，部署流程就自動讓它上線。惡意版本 24 分鐘後被撤下，1Password 寫使用者安裝的 App 與瀏覽器擴充套件都沒有被更動。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;維護程式碼的人可以檢查，有沒有其他途徑能繞過審查直接發布。在 GitHub 上，能替儲存庫貢獻程式碼的寫入權限也能用來建立標籤，所以只保護主要分支並不夠。1Password 的合併審查由整個組織統一強制，標籤保護卻由各個儲存庫分別設定，寬嚴因此不一。1Password 寫事件之後只有核准的自動化程式能建立發布標籤，規則也改在組織層級設定。&lt;/p&gt;
+&lt;p&gt;自動化流程使用的機密（金鑰、權杖這類憑證）是另一個要檢查的地方。1Password 原本讓未審查分支上的流程也能讀取儲存庫裡的機密，攻擊者因此取得其他金鑰。報告寫發布用的憑證已經改成每次工作各自核發，而且只發給審查過的程式碼。規模小的開源專案可以先在 GitHub 的規則集（rulesets）限制誰能建立發布標籤，再把發布用的金鑰從整個儲存庫共用的機密移到受保護的環境（protected environments）。&lt;/p&gt;
+&lt;p&gt;求職時收到要下載執行的程式測驗，跟防範其他詐騙一樣，先從公司官網自行查到聯絡方式，確認真的有這個職缺與測驗。要執行時，Atlassian 的建議是在專用的隔離環境裡執行，不要用存有工作憑證的公司電腦。Atlassian 寫的是另一起假招募行動，沒有提到 1Password，1Password 的報告也沒有指明攻擊者的身分。&lt;/p&gt;
+&lt;p&gt;在個人電腦上做測驗也不夠，從這次的經過來看，只要那台電腦還能連進公司，惡意程式碼就可能跟著進去。不換系統的人，可以在現有電腦上用虛擬機軟體另外建一台虛擬的電腦，測驗做完就刪除。願意換系統的人，可以用開源作業系統 Qubes OS 裡用完就清空的拋棄式虛擬機。虛擬機無法保護放入其中的資料，所以不要在虛擬機裡登入平常使用的帳號、複製 SSH 金鑰或共用資料夾。&lt;/p&gt;
+&lt;p&gt;已經執行過可疑測驗的人，Atlassian 建議先讓電腦離線並通知任職公司的資安團隊，再保留儲存庫網址、對話紀錄與執行過的指令。接著用另一台確定乾淨的裝置登出所有工作階段，更換密碼、權杖與 SSH 金鑰，最後重灌原本的電腦。只刪掉測驗檔案或掃毒，可能無法清除後續植入的惡意程式。&lt;/p&gt;
+&lt;p&gt;1Password 的使用者要留意不是自己發起的邀請與帳號復原請求，以及提到 1Password 的信件、簡訊與電話。受影響的客戶在 12 月 1 日就已經通知完，照這個時間推論，之後才收到、自稱要通知這起事件的信更需要懷疑。1Password 不會主動索取帳號密碼或 Secret Key，兩者只在自行打開的官方 App 或自行輸入網址的官網上輸入。已經外流的姓名與 email 無法收回，收到釣魚信的風險會持續。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（7 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://1password.com/blog/security-incident-root-cause-remediation-nov-2026&#34;&gt;November 2026 security incident: Root cause and remediation&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-17&#34;&gt;2026 年 12 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://1password.com/blog/security-incident-technical-analysis-nov-2026&#34;&gt;Technical analysis of the November 2026 security incident&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-17&#34;&gt;2026 年 12 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://1password.com/blog/update-on-nov-2026-security-incident&#34;&gt;Update on a security incident involving 1Password&amp;#39;s backend systems&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-25&#34;&gt;2026 年 11 月 25 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.1password.com/regions&#34;&gt;1Password in your region&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.1password.com/sign-in-troubleshooting/&#34;&gt;If you can&amp;#39;t sign in to your 1Password account&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;1Password&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.atlassian.com/blog/how-we-build/disrupting-contagious-interview&#34;&gt;From fake interviews to malicious repositories: Disrupting Contagious Interview&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Atlassian&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-21&#34;&gt;2026 年 9 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://doc.qubes-os.org/en/latest/user/how-to-guides/how-to-use-disposables.html&#34;&gt;How to use disposables&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Qubes OS&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>加拿大 C-22 御准與 Windscribe 的總部外遷計畫</title>
 <link>https://anoni.net/news/2026/12/canada-c22-passed/</link>
@@ -1800,141 +1874,6 @@
     &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html&#34;&gt;Understanding Success Criterion 1.1.1: Non-text Content&lt;/a&gt;&lt;/p&gt;
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;W3C&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>每週短訊 2026 第 50 週</title>
-<link>https://anoni.net/news/2026/12/weekly-brief-2026-w50/</link>
-<guid isPermaLink="false">anoni-news:2026/12/weekly-brief-2026-w50</guid>
-<pubDate>Sat, 12 Dec 2026 00:10:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>11 月 24 日到 12 月 3 日的 6 則新聞：台灣的四起個資事件、Brave 桌面版的 20 個免費電子郵件別名、Tor Browser 17.0a1 與 Arti 2.9.0、英國 NCSC 對格密碼研究的聲明、Android TV 的去廣告專案 CleanYourTV，以及歐盟數位公平法的提案。</description>
-<content:encoded>&lt;p&gt;整理 14 篇原文，來自 inline、中華電信（公開資訊觀測站）、台新新光金控（公開資訊觀測站） 等 12 個出處&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;第 50 週收 6 則，接續上一期，公告與文章的日期在 11 月 24 日到 12 月 3 日之間。&lt;/p&gt;
-&lt;h2 id=&#34;tw-data-incidents&#34;&gt;inline、中華電信、新光人壽與日本台灣交流協會的個資事件&lt;/h2&gt;
-&lt;p&gt;用 inline 訂過餐廳的人，訂位資料可能受到影響。依 inline 的資安事件公告，系統從 11 月 25 日起陸續遭受外部攻擊，inline 在 11 月 26 日盤查時發現部分訂位資料遭未經授權存取。遭存取的資料可能包含訂位人的姓名、電話號碼、電子郵件地址與訂位紀錄，多數是 2026 年 2 月以前的紀錄。部分預付訂金的紀錄有信用卡卡號後四碼，公告寫明完整卡號與安全碼由金流服務商 TapPay 處理，不會經過 inline 的系統。&lt;/p&gt;
-&lt;p&gt;inline 會用電子郵件或簡訊通知受影響的顧客，沒有收到通知的人也可以從公告頁的「消費者服務申請」直接查詢，inline 會在七個工作天內回覆。公告的防詐提醒寫到，即使對方能說出姓名、訂位資訊或卡號後四碼，有疑慮時仍要透過 inline、餐廳或銀行的官方聯絡方式查證。&lt;/p&gt;
-&lt;p&gt;中華電信 11 月 30 日在公開資訊觀測站發布重大訊息，約 4.6 萬筆往年活動的抽獎與贈獎資料疑似遭未授權存取，可能包含姓名、身分證字號與聯絡電話。中華電信在重大訊息裡寫系統遭外部駭客「利用AI攻擊」，事件不涉及帳號密碼、信用卡號與其他付款資訊，受影響的客戶會收到簡訊通知。台新新光金控同一天代子公司新光人壽公告，電子保單下載系統遭未經授權存取，公告寫到會主動通知受影響的客戶。台新新光金控的公告沒有寫受影響的人數與資料類型。&lt;/p&gt;
-&lt;p&gt;日本台灣交流協會 12 月 2 日公告，協會在 11 月 17 日偵測到網站遭非法存取，隨即關閉網站並停止伺服器。外洩的是透過網站使用圖書室與「聯繫我們」功能的民眾資料，包括電子郵件與姓名，協會的公告寫約五萬筆。依公告列出的項目，圖書會員外洩的資料可能包括國民身分證號碼、居留證號碼與護照號碼，使用「聯繫我們」功能的人外洩的資料則可能包括詢問內容、任職單位與職稱。協會會確認對象後個別聯絡，到公告發布時還沒有確認因此衍生的非法利用或二次被害。&lt;/p&gt;
-&lt;h2 id=&#34;brave-email-aliases-20&#34;&gt;Brave 桌面版的 20 個免費電子郵件別名&lt;/h2&gt;
-&lt;p&gt;用 Brave 桌面版的人，從 12 月 3 日起可以建立最多 20 個免費的電子郵件別名，註冊網路服務時不必留下自己的信箱。依 Brave 隱私更新系列的第 41 篇文章，每個網站都用同一個信箱註冊時，網站可以在自己的伺服器上把同一個人的資料比對起來。比對發生在瀏覽器之外，Brave 的追蹤器阻擋功能無法處理。8 月推出時的免費額度是 5 個（本站 10 月寫過&lt;a href=&#34;https://anoni.net/news/2026/10/brave-email-aliases/&#34;&gt;當時的版本&lt;/a&gt;），Brave 把提高到 20 個寫成朝「一個網站一個別名」前進的一步。&lt;/p&gt;
-&lt;p&gt;已經建立的別名維持原本的運作，瀏覽器要更新到 1.99.41 或更新的版本。設定頁在 &lt;code&gt;brave://settings/email-aliases&lt;/code&gt;，需要登入或建立 Brave 帳號。到 12 月 3 日的公告為止，Android 與 iOS 版還在開發中。&lt;/p&gt;
-&lt;h2 id=&#34;tor-browser-17-0a1-arti&#34;&gt;Tor Browser 17.0a1 與 Arti 2.9.0&lt;/h2&gt;
-&lt;p&gt;Tor Project 12 月 2 日發布的 Tor Browser 17.0a1 是 17.0 系列的第一個 Alpha 測試版，只給習慣測試並回報錯誤的人使用。從這一版起，Alpha 改以 Firefox 的 beta 版為基礎。公告寫明 17.0a1 依據的 Firefox 156.0a1 不是最新版，含有上游已經修補、包括安全性問題在內的已知錯誤。處境有風險、需要強匿名，或只想要穩定可用的瀏覽器的人，Tor Project 建議留在穩定版。&lt;/p&gt;
-&lt;p&gt;Tor Project 在 Tor Browser 16.0 的公告（本站 11 月寫過的&lt;a href=&#34;https://anoni.net/news/2026/11/tor-browser-16-tails/&#34;&gt;導讀&lt;/a&gt;）裡預告新的線路顯示（顯示連線經過哪幾個中繼站的面板）即將進入 Alpha，17.0a1 的更新日誌裡還沒有這一項。&lt;/p&gt;
-&lt;p&gt;16.0 還新增了通用視窗標題的選項。瀏覽器通常把正在瀏覽的網頁標題當成視窗名稱，電腦上的其他程式與作業系統不需要特別權限就能讀取。啟用後會把所有視窗標題換成「Tor Browser」，在 16.0 預設關閉。17.0a1 的桌面版日誌列了一項「Use generic window titles by default」（預設使用通用視窗標題）。&lt;/p&gt;
-&lt;p&gt;Arti 是 Tor Project 用 Rust 重新實作的 Tor。12 月 1 日發布的 2.9.0 繼續朝讓 Arti 擔任中繼站與目錄管理機構（directory authority，發布 Tor 網路中繼站清單的伺服器）的方向開發。這一版修正一個中等嚴重度的安全問題（&lt;code&gt;TROVE-2026-078&lt;/code&gt;，影響設定了自訂建置旗標的建置版本）與兩個低嚴重度的問題，Tor Project 建議 arti 與 arti-client 的使用者盡快更新。&lt;/p&gt;
-&lt;h2 id=&#34;uk-ncsc-pqc&#34;&gt;英國 NCSC 對格密碼研究與 NSA 公告的聲明&lt;/h2&gt;
-&lt;p&gt;本站 &lt;a href=&#34;https://anoni.net/news/2026/12/nsa-pqc-lattice/&#34;&gt;12 月 7 日的導讀&lt;/a&gt;寫過 Anthropic 發表的格密碼研究與美國國家安全局（NSA）的公告，英國國家網路安全中心（NCSC）在 12 月 1 日與 2 日也發表了聲明。NCSC 技術長在 12 月 1 日的聲明裡寫，這項研究是重要的理論成果，但對已經標準化並部署的 ML-KEM 與 ML-DSA 不構成威脅。ML-KEM 與 ML-DSA 都以格密碼為基礎，屬於設計來抵擋量子電腦攻擊的後量子密碼演算法。依同一份聲明，研究提出的是理論上的量子攻擊，要真正發動攻擊所需的資源遠超出任何實際可行的未來電腦的能力。&lt;/p&gt;
-&lt;p&gt;NCSC 執行長在 12 月 2 日回應 NSA 公告的聲明裡寫到，持有高價值資料、營運關鍵系統或技術相依關係複雜的組織，應以 2031 年 1 月 1 日前完成最優先的移轉工作為目標。&lt;/p&gt;
-&lt;p&gt;依 The Record 的報導，NCSC 確認有一項新的加密威脅影響「目前使用中」的演算法，跟 Anthropic 研究的理論攻擊無關。NCSC 技術長 12 月 3 日對記者表示，NCSC 是從美國夥伴的機密管道得知這項發現，誰發現的與為何沒有公開都要問 NSA。他沒有說明是哪些演算法、是否涉及量子電腦。&lt;/p&gt;
-&lt;p&gt;The Record 也寫到 NCSC 技術長強調這項新發現沒有立即的威脅，預期犯罪者無法利用，一般民眾不必擔心銀行帳戶的安全。依他的說法，英國約 70% 的網路流量已經受到後量子加密的保護。&lt;/p&gt;
-&lt;h2 id=&#34;cleanyourtv&#34;&gt;Android TV 的去廣告專案 CleanYourTV&lt;/h2&gt;
-&lt;p&gt;CleanYourTV 是關閉 Android TV 與 Google TV 廣告與預載軟體的開源專案，網站寫的做法不需要 root、不解除安裝任何 App，用一個指令就能復原。依程式碼儲存庫的說明，專案用 &lt;code&gt;pm disable-user&lt;/code&gt; 停用廠商的遙測、廣告服務與預載的 App，再裝上一個精簡的啟動器（launcher，電視開機後顯示的主畫面）。儲存庫由一個個人帳號維護，10 月 17 日建立，程式碼採 MIT 授權。網站提供的提示詞寫明 Samsung Tizen 與 LG webOS 的電視不支援。&lt;/p&gt;
-&lt;p&gt;使用 CleanYourTV 需要開啟電視的 Wi-Fi 偵錯，再把網站提供的提示詞交給 Claude Code 這類具備 shell 權限的 AI 程式助手。助手會在使用者的電腦上執行指令，也會透過 ADB（Android 的除錯工具）操作電視。考慮使用的人要先判斷，是否願意讓 AI 程式助手在自己的電腦上執行指令，並操作電視。&lt;/p&gt;
-&lt;h2 id=&#34;eu-digital-fairness-act&#34;&gt;歐盟數位公平法的提案&lt;/h2&gt;
-&lt;p&gt;歐盟執委會 11 月 11 日提出數位公平法（Digital Fairness Act）的提案，修改消費者保護法規，處理黑暗模式（誘導使用者做出非本意選擇的介面設計）、成癮設計、針對弱點的不公平個人化與不透明的動態定價等問題。執委會的提案要經過歐盟的立法程序才會成為法律。依德國媒體 netzpolitik.org 12 月 2 日的分析，草案禁止企業在知道使用者未成年時對其投放個人化廣告，也禁止用健康、世界觀、性傾向這類特別受保護的個人資料對任何人投放個人化廣告。草案也禁止對未滿 18 歲與需要特別保護的人做有害的個人化定價，並全面禁止可能欺騙或操縱消費者的介面設計。&lt;/p&gt;
-&lt;p&gt;文章作者認為提案至少有五處太過軟弱，例如企業沒有「足夠確定」對方未成年或需要特別保護時，這些人仍可能收到個人化的價格。依文章的整理，草案讓使用者可以「逐一或一次全部」關閉成癮設計，作者擔心企業會因此提供許多單獨的開關。他把這種做法比作 cookie 橫幅。作者主張，真正公平的做法是禁止以廣告為目的的追蹤與建立個人檔案。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（14 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://inline.app/privacy/incident-11-25&#34;&gt;INLINE SECURITY NOTICE&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;inline&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=1&amp;amp;SPOKE_TIME=171552&amp;amp;SPOKE_DATE=20261130&amp;amp;COMPANY_ID=2412&#34;&gt;本公司部分個資疑似遭未授權存取事件說明&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;中華電信（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mopsov.twse.com.tw/mops/web/ajax_t05sr01_1?firstin=true&amp;amp;stp=1&amp;amp;step=1&amp;amp;SEQ_NO=5&amp;amp;SPOKE_TIME=214439&amp;amp;SPOKE_DATE=20261130&amp;amp;COMPANY_ID=2887&#34;&gt;本公司代子公司新光人壽公告發生資通安全事件&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;台新新光金控（公開資訊觀測站）&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.koryu.or.jp/news/kojinjyoho-202612.html&#34;&gt;不正アクセスによる個人情報の漏えいについて&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;日本台灣交流協會&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://brave.com/privacy-updates/41-email-aliases-limit-bump/&#34;&gt;Brave now gives you 20 free email aliases&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Brave&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.torproject.org/new-alpha-release-tor-browser-170a1/&#34;&gt;New Alpha Release: Tor Browser 17.0a1&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The Tor Project&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.torproject.org/arti_2_9_0_released/&#34;&gt;Arti 2.9.0 released&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The Tor Project&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;2026 年 12 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research&#34;&gt;NCSC statement on recent post-quantum cryptography research&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;National Cyber Security Centre&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-01&#34;&gt;2026 年 12 月 1 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography&#34;&gt;NCSC advises urgent action on migration to post-quantum cryptography&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;National Cyber Security Centre&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/uk-cryptography-cyber-encryption&#34;&gt;UK cyber agency confirms new encryption threat, separate from Anthropic research&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://cleanyour.tv/&#34;&gt;CleanYourTV: remove ads and bloat from Android TV and Google TV&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;CleanYourTV&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/Gathin23/cleanyourtv&#34;&gt;Gathin23/cleanyourtv&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://commission.europa.eu/law/law-topic/consumer-protection-law/digital-fairness-act_en&#34;&gt;Digital Fairness Act Proposal&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;European Commission&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-11&#34;&gt;2026 年 11 月 11 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://netzpolitik.org/2026/werben-tricksen-abkassieren-fuenf-gruende-warum-der-digital-fairness-act-ein-schluffi-gesetz-ist/&#34;&gt;Werben, Tricksen, Abkassieren: Fünf Gründe, warum der Digital Fairness Act ein Schluffi-Gesetz ist&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;netzpolitik.org&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
