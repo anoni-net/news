@@ -1,7 +1,7 @@
 ---
 title: Unrequested verification texts and Cathay United Bank's statements on the online banking attack
 short_title: Cathay United Bank attack and SMS codes
-description: On 20 December, some customers of Taiwan's Cathay United Bank received verification texts they had not requested, or found their online banking user ID or password locked. The bank's notice tells them not to give the code to anyone. Customers can open the CUBE App themselves to check their login records. The bank says no personal data was leaked, and its investigation was still under way on 22 December.
+description: On 20 December, some customers of Taiwan's Cathay United Bank received verification texts they had not requested, or found their online banking user ID or password locked. The bank's notice tells them not to give the code to anyone. Customers can open the CUBE App themselves to check their login records. The bank says no personal data was leaked, and its investigation was still under way on 28 December.
 meta_description: Some Cathay United Bank customers in Taiwan got verification texts they never requested. What the bank has said, what is still unknown, and what to check.
 date: 2026-12-29T00:00:00+08:00
 slug: cathay-bank-verification-sms
@@ -20,6 +20,14 @@ sources:
     url: https://www.cathay-cube.com.tw/cathaybk/personal/about/news/announcement/announcement/system/equipment
     publisher: 國泰世華銀行
     date: 2026-12-20
+  - title: 本行各項數位通路服務開放時間調整說明
+    url: https://www.cathay-cube.com.tw/cathaybk/personal/about/news/announcement/announcement/OOS2
+    publisher: 國泰世華銀行
+    date: 2026-12-24
+  - title: 數位服務安全防護機制升級公告
+    url: https://www.cathay-cube.com.tw/cathaybk/personal/about/news/announcement/12241
+    publisher: 國泰世華銀行
+    date: 2026-12-24
   - title: 國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清
     url: https://www.ithome.com.tw/news/181500
     publisher: iThome
@@ -57,13 +65,15 @@ authors:
   - anoni-net
 ---
 
-Some customers of Cathay United Bank in Taiwan received verification texts from the bank on 20 December without having used online banking, and others found their online banking user ID or password locked by the system. In a notice that day, the bank attributed both to "unusual external attempts" on its online banking and on Alpha (阿發), its AI assistant. The next day its parent company, Cathay Financial Holdings, issued a material information announcement (a listed company's disclosure to investors about significant events), which says the attack was successfully blocked, with no loss of customer assets and no leak of personal data. The bank has commissioned an outside security firm to investigate, and no findings had been published as of 22 December.
+Some customers of Cathay United Bank in Taiwan received verification texts from the bank on 20 December without having used online banking, and others found their online banking user ID or password locked by the system. In a notice that day, the bank attributed both to "unusual external attempts" on its online banking and on Alpha (阿發), its AI assistant. The next day its parent company, Cathay Financial Holdings, issued a material information announcement (a listed company's disclosure to investors about significant events), which says the attack was successfully blocked, with no loss of customer assets and no leak of personal data. The bank has commissioned an outside security firm to investigate, and no findings had been published as of 28 December.
 
-Customers who receive a verification text they did not request should not hand over the code, and the bank's notice says not to enter it, reply with it or provide it to anyone else. Adult customers whose user ID or password has been locked can apply to reset it at a Cathay United Bank ATM, in the CUBE App or at a branch. Customers who are minors must go to a branch with a legal representative or guardian and bring supporting documents. The 21 December announcement says that the web version of online banking and Alpha's personalised services have been suspended, and the bank's website carried no notice of their return as of 22 December.
+Customers who receive a verification text they did not request should not hand over the code, and the bank's notice says not to enter it, reply with it or provide it to anyone else. Adult customers whose user ID or password has been locked can apply to reset it at a Cathay United Bank ATM, in the CUBE App or at a branch. Customers who are minors must go to a branch with a legal representative or guardian and bring supporting documents.
+
+The CUBE App is working normally and Alpha remains suspended, according to a notice the bank dated 24 December. Direct sign-in to CUBE online banking on the web was suspended from 25 to 27 December, with normal service at other times, and by 28 December the sign-in page no longer showed a suspension message. Another 24 December notice says the bank has upgraded its protections, and that a security verification screen may appear when its system detects suspicious activity.
 
 None of the attackers' login attempts succeeded, the bank told the Taiwanese technology outlet iThome. The bank also said the attackers may hold some customer information, and that they tried to exploit the service Alpha offers for resetting an online banking user ID and password. According to the bank, its initial investigation found that the information did not come from Cathay United Bank. What the attackers hold and how they obtained it are still being investigated.
 
-The bank did not answer iThome's question about how many customers were affected, and the attack method had not been made public as of 22 December. On 21 December, Taiwan's Financial Supervisory Commission (FSC) said the attack had been successfully blocked and that customers' accounts and personal data were safe. A roundup by the news site 報新聞 notes that this is what the bank reported to the FSC, and that the extent of the impact will not be known until a full review is done. The FSC has told the bank to report on its follow-up by 30 December.
+The bank did not answer iThome's question about how many customers were affected, and the attack method had not been made public as of 28 December. On 21 December, Taiwan's Financial Supervisory Commission (FSC) said the attack had been successfully blocked and that customers' accounts and personal data were safe. A roundup by the news site 報新聞 notes that this is what the bank reported to the FSC, and that the extent of the impact will not be known until a full review is done. The FSC has told the bank to report on its follow-up by 30 December.
 
 ## Perspective {#perspective}
 
