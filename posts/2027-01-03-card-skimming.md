@@ -29,7 +29,7 @@ sources:
     url: https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/
     publisher: Report URI
     date: 2026-12-17
-  - title: About Renaissance, Since 2010
+  - title: Retail technology. Experienced people.
     url: https://rencomgroup.com/pages/about-renaissance
     publisher: Renaissance
   - title: Important Updates Announced for Merchants Validating to Self-Assessment Questionnaire A
