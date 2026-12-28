@@ -6,7 +6,102 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Mon, 28 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Tue, 29 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>國泰世華網銀攻擊事件的公告內容與非本人驗證簡訊</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/cathay-bank-verification-sms/</link>
+<guid isPermaLink="false">anoni-news:2026/12/cathay-bank-verification-sms</guid>
+<pubDate>Tue, 29 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>國泰世華銀行部分客戶 12 月 20 日沒有操作網銀，卻收到驗證簡訊，或被鎖定代號、密碼。銀行公告提醒不要把驗證碼交給別人。客戶可以自行打開 CUBE App 查看登入紀錄。銀行表示沒有個資外洩，到 12 月 28 日調查仍在進行。</description>
+<content:encoded>&lt;p&gt;整理 10 篇原文，來自 公開資訊觀測站、國泰世華銀行、iThome 等 6 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;國泰世華銀行的部分客戶 12 月 20 日沒有操作網路銀行，手機卻收到銀行的驗證簡訊，也有人的網銀用戶代號或密碼被系統鎖定。銀行當天公告，這些情況是網路銀行與智能助理阿發（銀行的 AI 助理）出現「外部異常嘗試行為」造成的。母公司國泰金控隔天發布重大訊息（上市公司對投資人公開的重要事項），內容是攻擊已成功阻擋，「無客戶資產損失及個資外洩等情事」。到 12 月 28 日，銀行委託外部資安公司進行的調查還沒有公布結果。&lt;/p&gt;
+&lt;p&gt;沒有操作卻收到驗證簡訊的客戶，不要把驗證碼交出去，銀行公告的提醒是「請勿輸入、回覆或提供驗證碼予他人」。代號或密碼被鎖定的成年客戶，可以用國泰世華的 ATM、CUBE App 或到分行申請重新設定。未成年客戶要由法定代理人或監護人陪同，帶證明文件到分行辦理。&lt;/p&gt;
+&lt;p&gt;CUBE App 正常提供服務，阿發仍暫停，這是銀行 12 月 24 日公告的內容。CUBE 網銀 12 月 25 日到 27 日曾暫停直接登入，其餘時段正常，12 月 28 日查證時登入頁已沒有暫停的訊息。銀行 12 月 24 日也公告升級防護，系統偵測到可疑的使用行為時，可能出現安全驗證畫面。&lt;/p&gt;
+&lt;p&gt;攻擊者的登入嘗試都沒有成功，這是銀行對 iThome 的說明。銀行也提到，攻擊者可能掌握部分客戶資訊，還試圖利用阿發提供的網銀代號與密碼重設服務。銀行表示，經初步調查，這些資訊並非由國泰世華流出。攻擊者究竟掌握哪些資訊、如何取得，仍在調查中。&lt;/p&gt;
+&lt;p&gt;受影響的客戶有多少人，銀行沒有回答 iThome，攻擊手法到 12 月 28 日也沒有公布。金管會 12 月 21 日表示攻擊已成功阻擋，客戶帳戶及個資安全無虞。報新聞的整理寫到，這是銀行通報給金管會的說法，受影響的情形要等全面清查。金管會要求銀行在 12 月 30 日前提報後續的處理情形。&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;「登入未成功」與「沒有個資外洩」是兩件不同的事。前者是銀行對 iThome 的回覆，交代有沒有人通過網銀的登入驗證。後者寫在重大訊息裡，交代個人資料有沒有流出去。其中一項成立，不代表另一項也成立，兩項要分開看。&lt;/p&gt;
+&lt;p&gt;攻擊者可能掌握部分客戶資訊，與這些資訊並非由銀行流出，兩個說法可以同時成立。資訊的來源還在調查，銀行目前的說法是初步調查的結果，之後可能補充或更新。&lt;/p&gt;
+&lt;p&gt;收到驗證簡訊，代表有人觸發了驗證程序，iThome 的報導也寫到這不代表攻擊者已通過身分驗證。一般來說，系統受理請求之後才會寄出驗證碼，對方還需要那組數字才能通過這一關。&lt;/p&gt;
+&lt;p&gt;國泰世華的客戶可以自行打開 CUBE App，從「更多」、「帳戶安全健檢狀態」、「查看登入紀錄」確認有沒有不認得的登入。登入失敗的紀錄代表有人嘗試過，不代表對方已經登入。如果有不認得的成功登入，或是已經把驗證碼給了別人，我們建議立刻撥打銀行客服 02-2383-1000。&lt;/p&gt;
+&lt;p&gt;服務是否恢復，可以自行輸入官網網址，從首頁的「銀行公告」查看。攻擊者掌握哪些資訊還不清楚，所以對方即使能說出你的個人資料，也不能證明是銀行來電。我們建議不要點簡訊裡的連結，對方自稱是銀行客服時，同樣不要提供驗證碼。金管會 12 月 7 日也曾請銀行向存戶宣導，不要點擊可疑連結。&lt;/p&gt;
+&lt;p&gt;之後讀到銀行或金管會的說明時，可以看有沒有寫出受影響的人數、攻擊手法，以及攻擊者掌握的資訊與來源。12 月 30 日是銀行向金管會提報的期限，提報的對象是主管機關，內容不一定會對外公布。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（10 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mops.twse.com.tw/mops/#/web/t05st01&#34;&gt;代子公司國泰世華銀行公告網路服務疑似遭受駭客攻擊&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;公開資訊觀測站&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-21&#34;&gt;2026 年 12 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cathay-cube.com.tw/cathaybk/personal/about/news/announcement/announcement/system/equipment&#34;&gt;【網路銀行及智能助理阿發部分服務暫停公告】&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;國泰世華銀行&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-20&#34;&gt;2026 年 12 月 20 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cathay-cube.com.tw/cathaybk/personal/about/news/announcement/announcement/OOS2&#34;&gt;本行各項數位通路服務開放時間調整說明&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;國泰世華銀行&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-24&#34;&gt;2026 年 12 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cathay-cube.com.tw/cathaybk/personal/about/news/announcement/12241&#34;&gt;數位服務安全防護機制升級公告&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;國泰世華銀行&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-24&#34;&gt;2026 年 12 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/181500&#34;&gt;國泰世華網銀及智能助理服務遭駭客攻擊，銀行確認攻擊者未能成功登入，但實際攻擊規模及手法仍待釐清&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-21&#34;&gt;2026 年 12 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://udn.com/news/story/7239/9953586&#34;&gt;沒登入網銀卻收到驗證碼！國泰世華遭網攻 金管會要求全面查&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;聯合新聞網&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-21&#34;&gt;2026 年 12 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cathay-cube.com.tw/cathaybk/personal/digital-service/security/login-security&#34;&gt;登入安全&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;國泰世華銀行&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://n.yam.com/Article/20261222546103&#34;&gt;國泰世華網銀遭境外IP攻擊 金管會要求全面清查受影響情形 12月30日前函報後續處理&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;報新聞&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-22&#34;&gt;2026 年 12 月 22 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cathay-cube.com.tw/cathaybk/personal/contact/help/faq&#34;&gt;常見問題&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;國泰世華銀行&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.fsc.gov.tw/ch/home.jsp?id=96&amp;amp;parentpath=0&amp;amp;mcustomize=news_view.jsp&amp;amp;dataserno=202612070004&amp;amp;dtable=News&#34;&gt;因應近期金融資安事件，金管會督促業者加速檢視防護並加快應變步調&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;金融監督管理委員會&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-07&#34;&gt;2026 年 12 月 7 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>1Password 入侵事件裡的假招募測驗與發布流程缺口</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/1password-root-cause/</link>
@@ -1835,45 +1930,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;個人資料保護委員會籌備處&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-01-22&#34;&gt;2026 年 1 月 22 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>SAFEnet 為視障者編寫的數位安全指南</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/blind-digital-security-guide/</link>
-<guid isPermaLink="false">anoni-news:2026/12/blind-digital-security-guide</guid>
-<pubDate>Sun, 13 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>印尼數位權利團體 SAFEnet 12 月 2 日公布印尼文的視障者數位安全指南。編寫團隊把請人代為操作、共用密碼、點字筆記這些做法，寫成系統限制下的處境與調適，再用按鍵、手勢與朗讀內容寫出操作步驟。編寫數位安全教材的人可以參考這個出發點。</description>
-<content:encoded>&lt;p&gt;整理 2 篇原文，來自 SAFEnet、W3C&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;常見的數位安全建議多半預設讀者能看見螢幕，例如點連結前先檢查網址、看清楚按鈕再按。印尼數位權利團體 SAFEnet 12 月 2 日公布一份數位安全指南，寫給使用螢幕閱讀器（把畫面內容念出來的輔助軟體）的視障者。指南可以自學，也能由陪同的人帶著讀。編寫團隊在前言寫到，現有的數位安全教材很少顧及螢幕閱讀器使用者需要的語言、流程與結構。&lt;/p&gt;
-&lt;p&gt;指南從 2026 年 4 月的焦點小組討論出發，參與者是熟悉裝置、習慣上網的視障社群代表。指南的整理是，障礙多半出在系統的設計，例如按鈕沒有螢幕閱讀器能念出的標籤。圖片驗證碼完全無法使用，語音驗證碼常常聽不清楚、用外語或音質很差。遇到這類關卡可以請旁人代為操作，代價是使用者的隱私與自主。&lt;/p&gt;
-&lt;p&gt;指南也記錄到，有人多個帳號共用一組密碼、把密碼寫在紙本或點字筆記、依賴自動登入。編寫團隊把這些習慣寫成對系統限制的調適，反映現有系統還不完全支援無障礙的安全管理。&lt;/p&gt;
-&lt;p&gt;指南後半的實作章節為電腦與手機的螢幕閱讀器寫出按鍵與觸控手勢，每一步以念出的內容當作停點（例如按 Tab 直到聽到某個選項再按 Enter）。在系統設定查看裝置資訊時，螢幕閱讀器有時只念出「複製」按鈕。指南的做法是複製之後貼到文字編輯器，再用方向鍵逐行讀。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;請人代為輸入密碼或念出驗證碼，等於把登入用的祕密交給另一個人。依指南的整理，兩步驟驗證多出的步驟在設計時不一定顧及無障礙，一次性驗證碼又有時限。部分使用者為了方便而關掉這些功能，帳號的風險也跟著升高。指南的結語寫到，數位安全、操作的便利與無障礙處理不好時會互相削弱。&lt;/p&gt;
-&lt;p&gt;指南記錄的調適，還包括分開帳戶與分開裝置。有人把主要存款放在只有自己或信任的家人知道的帳戶，日常的小額開銷另開一個方便請人協助的帳戶。也有人把通訊與金融分在不同的裝置，降低其中一台遭到攻擊或資料外洩時的影響。把密碼寫在點字筆記是因為數位的密碼管理工具不易操作，指南對這類手動記錄的評語是在安全上不一定理想、卻是現有限制下最可行的做法。&lt;/p&gt;
-&lt;p&gt;W3C 給網頁內容制定的無障礙指引 WCAG 2.2 有一條成功準則談驗證碼，圖片驗證碼必須另外提供不同感官的替代形式。依同一條準則的說明頁，每一種驗證碼都會讓某些障礙者無法通過。&lt;/p&gt;
-&lt;p&gt;依指南的說明，螢幕閱讀器這類無障礙 App 能讀取訊息、郵件與個人資料。其他 App 取得同一組無障礙權限之後也能濫用，例如自稱螢幕閱讀器的假 App。手機開了無障礙權限的人，可以照指南的建議只從官方來源安裝 App，並定期打開無障礙設定查看有沒有不認識的 App。暫時不用的 App，指南建議關閉它的無障礙權限。&lt;/p&gt;
-&lt;p&gt;指南的實作章節寫了密碼管理工具的安裝與操作步驟，並建議重要帳號都改用它。指南可以由陪同的人帶著讀，常被請去代為輸入密碼的人也可以陪著一起照這一章設定。同一節也建議點字筆記只記自己明白的提示、不直接寫下密碼，並提醒不要把密碼告訴別人。&lt;/p&gt;
-&lt;p&gt;編寫數位安全教材的人可以參考指南的編排，用標題階層分章、每章最後放回到目錄的連結，步驟寫成按哪個鍵、聽到什麼再停。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（2 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://safenet.or.id/panduan-keamanan-digital-untuk-disabilitas-netra/&#34;&gt;Panduan Keamanan Digital untuk Disabilitas Netra&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;SAFEnet&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2026 年 12 月 2 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.w3.org/WAI/WCAG22/Understanding/non-text-content.html&#34;&gt;Understanding Success Criterion 1.1.1: Non-text Content&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;W3C&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
