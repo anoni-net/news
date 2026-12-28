@@ -1,6 +1,6 @@
 # 公共 DNS 解析服務在亞洲的可用性與 DNS 層停止解析的制度
 
-範圍是使用者自行設定的公共 DNS 解析服務（Quad9、Google Public DNS 等）在亞洲幾個地方的節點與連線量測，以及以 DNS 修改解析結果來封鎖網站的制度。第一次整理是寫 anoni-net/news 的 Quad9 退出法國那篇導讀的時候，查證日期 2026-10-23，下面每一條都是這天查到的內容。
+範圍是使用者自行設定的公共 DNS 解析服務（Quad9、Google Public DNS 等）在亞洲幾個地方的節點與連線量測，以及以 DNS 修改解析結果來封鎖網站的制度。第一次整理是寫 anoni-net/news 的 Quad9 退出法國那篇導讀的時候，查證日期 2026-10-23，除了條目內另外寫出查詢日的，都是這天查到的內容。
 
 法院或行政機關命令網路業者封鎖網站的一般制度（包含台灣《著作權法》沒有封鎖條文、日本仍在檢討、印度的動態禁制令）寫在 `vpn-and-site-blocking.md`，這裡不重複。
 
@@ -48,6 +48,25 @@
 - 來源：Privacy，Quad9，<https://quad9.net/service/privacy/>
 - 引用節點資料時寫明這只是伺服器的所在地，沒有節點不代表無法使用。隱私頁這一句寫的是 Quad9 退出某個國家的情況，套用到本來就沒有節點的香港、澳門時，寫成「依隱私頁的說明」，不寫成 Quad9 對當地的保證
 
+### CN-6　GreatFire 對 `https://cloudflare-dns.com` 的量測
+
+- 事實：`cloudflare-dns.com` 是 Cloudflare 的 DNS over HTTPS 主機名。GreatFire 到 2026 年 12 月 24 日的最後一次測試，`https://cloudflare-dns.com` 最近 5 次有結論的測試都失敗，判定是被封鎖，從 2018 年 6 月 24 日起就有干擾紀錄。量的是這個網址，同一主機名的 `/dns-query` 網址在同頁列表另標為 Intermittent（時好時壞）
+- 照錄：「As of the last test on 2026-12-24, https://cloudflare-dns.com is 100% blocked in mainland China, based on GreatFire's live Great Firewall measurements.」
+- 照錄：「It's blocked — 100% of the last 5 conclusive tests failed in mainland China.」 <!-- docs-style-lint: disable-line -->
+- 照錄：「GreatFire has recorded interference with https://cloudflare-dns.com from mainland China since 2018-06-24.」
+- 來源：Is https://cloudflare-dns.com blocked in mainland China? — GreatFire，<https://en.greatfire.org/https/cloudflare-dns.com>，查詢日 2026-12-28 <!-- docs-style-lint: disable-line -->
+- 二手（第三方量測）
+- 查不到：1.1.1.1 的一般 DNS 查詢在中國大陸是否受到干擾，GreatFire 量測的是網址
+
+### CN-7　GreatFire 對 `https://one.one.one.one` 的量測
+
+- 事實：`one.one.one.one` 是 Cloudflare 1.1.1.1 說明網站的網址。GreatFire 到 2026 年 11 月 16 日的最後一次測試判定 `https://one.one.one.one` 被封鎖，從 2019 年 1 月 18 日起就有干擾紀錄。有結論的測試只有 1 次
+- 照錄：「As of the last test on 2026-11-16, https://one.one.one.one is 100% blocked in mainland China, based on GreatFire's live Great Firewall measurements.」
+- 照錄：「It's blocked — 100% of the last 1 conclusive tests failed in mainland China.」 <!-- docs-style-lint: disable-line -->
+- 照錄：「GreatFire has recorded interference with https://one.one.one.one from mainland China since 2019-01-18.」
+- 來源：Is https://one.one.one.one blocked in mainland China? — GreatFire，<https://en.greatfire.org/https/one.one.one.one>，查詢日 2026-12-28 <!-- docs-style-lint: disable-line -->
+- 二手（第三方量測）
+
 ## 台灣
 
 ### TW-1　DNS RPZ 自律機制的停止解析程序，不涵蓋公共解析服務
@@ -67,10 +86,11 @@
 
 ### IN-1　Google Public DNS 依命令封鎖的地區包含印度
 
-- 事實：Google Public DNS 的 Blocking Behavior 頁列出它依法院與政府命令封鎖網域解析的司法管轄區，共五個：比利時、法國、印度、義大利、葡萄牙。被封鎖的網域回覆 REFUSED。頁面內嵌的摘要寫法國是唯一一個，與列表不一致，以列表為準
+- 事實：Google Public DNS 的 Blocking Behavior 頁列出它依法院與政府命令封鎖網域解析的司法管轄區，到 2026-12-28 共六個：澳洲、比利時、法國、印度、義大利、葡萄牙。被封鎖的網域回覆 REFUSED。頁面內嵌的摘要寫法國是唯一一個，與列表不一致，以列表為準
 - 照錄：「For these jurisdictions, Google Public DNS will comply with enforceable court and governmental orders to block DNS resolution of all names under specified domains.」
-- 照錄：列表「Belgium (BE)」、「France (FR)」、「India (IN)」、「Italy (IT)」、「Portugal (PT)」
-- 來源：Blocking Behavior，Google for Developers，<https://developers.google.com/speed/public-dns/blocking>，頁面標示最後更新 2025-12-02
+- 照錄：列表「Australia (AU)」、「Belgium (BE)」、「France (FR)」、「India (IN)」、「Italy (IT)」、「Portugal (PT)」
+- 來源：Blocking Behavior，Google for Developers，<https://developers.google.com/speed/public-dns/blocking>，頁面標示最後更新 2026-12-14，查詢日 2026-12-28
+- 先前的紀錄：2026-10-23 查詢時列表是五個地區，沒有澳洲，頁面標示最後更新 2025-12-02。Quad9 退出法國那篇導讀寫的「五個」是當時的狀況
 - 一手（服務商的說明頁）
 - 頁面沒有列出印度的命令是哪些法院或機關發出、依據哪條法律。印度法院命令封鎖盜版網站的判決見 `vpn-and-site-blocking.md` 的 IN-5
 
