@@ -38,6 +38,8 @@ from fontTools.ttLib import TTFont
 from jinja2 import Environment, FileSystemLoader, StrictUndefined, pass_context
 from markupsafe import Markup
 
+import figures
+
 ROOT = Path(__file__).resolve().parent
 TZ = timezone(timedelta(hours=8))
 DOCS_PREFIX = "https://anoni.net/docs/"
@@ -873,6 +875,48 @@ def check_image(path: Path, where: str, problems: list[str]) -> tuple[int, int] 
     return None if len(problems) > before else (width, height)
 
 
+def icon_path(name: str) -> str | None:
+    """templates/icons/ 的圖示路徑，圖解用。沒有這個圖示時回傳 None。"""
+    path = ICON_DIR / f"{name}.svg"
+    found = re.search(r'<path[^>]*\sd="([^"]+)"', path.read_text(encoding="utf-8")) if path.exists() else None
+    return found.group(1) if found else None
+
+
+def process_figure(post: Post, figures_dir: Path, problems: list[str]) -> str:
+    """把內文的 :::figure 換成圖解，回傳要交給 Markdown 的內文。構圖在 figures/<同檔名>.xml。見 SPEC.md「圖解」。"""
+    blocks = list(figures.BLOCK_RE.finditer(post.body))
+    source = figures_dir / f"{post.path.stem}.xml"
+    if re.search(r"^:::", figures.BLOCK_RE.sub("", post.body), re.M):
+        problems.append(f"{post.where}：有 ::: 開頭的行不是完整的圖解，開頭寫 :::figure 加標題，結尾單獨一行 :::")
+    if not blocks:
+        if source.exists():
+            problems.append(f"{post.where}：有構圖檔 figures/{source.name}，內文卻沒有 :::figure")
+        return post.body
+    if len(blocks) > 1:
+        problems.append(f"{post.where}：有 {len(blocks)} 張圖解，一篇最多一張")
+    if post.categories in (["brief"], ["column"]):
+        problems.append(f"{post.where}：每週短訊與專欄不放圖解")
+    if not source.exists():
+        problems.append(f"{post.where}：缺少構圖檔 figures/{source.name}")
+        return post.body
+    title, alt, labels, found = figures.parse_block(blocks[0]["title"], blocks[0]["body"],
+                                                    post.lang.code == "en", post.where)
+    figure = figures.Figure(source, icon_path)
+    # 構圖檔三個語系共用，問題只在 zh-TW 報一次
+    if post.lang == DEFAULT_LANG:
+        found += figure.problems
+    if not figure.problems:
+        if missing := [name for name in figure.labels if name not in labels]:
+            found.append(f"{post.where}：圖解缺少標籤 {missing}")
+        if extra := [name for name in labels if name not in figure.labels]:
+            found.append(f"{post.where}：圖解的標籤 {extra} 不在 figures/{source.name} 裡")
+    problems += found
+    if found or figure.problems:
+        return post.body
+    markup = figures.render(title, alt, figure.svg(labels))
+    return post.body[:blocks[0].start()] + f"\n{markup}\n" + post.body[blocks[0].end():]
+
+
 def process_images(post: Post, store: AssetStore, problems: list[str]) -> None:
     """檢查內文圖片，獨立成段的圖轉成 figure，補上寬高。src 維持 assets 網址，產出時再換成站內副本。"""
     where = post.where
@@ -1003,7 +1047,8 @@ def load_posts(posts_dir: Path, authors: dict[str, dict], store: AssetStore | No
             problems += error.problems
             continue
         if post:
-            post.html = render_markdown(post.body)
+            figures_dir = (posts_dir.parent if lang.dir else posts_dir).parent / "figures"
+            post.html = render_markdown(process_figure(post, figures_dir, problems))
             process_images(post, store or AssetStore(), problems)
             posts.append(post)
 
@@ -1194,6 +1239,9 @@ def load_site(posts_dir: Path, authors: dict[str, dict], store: AssetStore | Non
             problems += error.problems
             by_lang[lang.code] = []
     problems += check_translations(posts_dir)
+    names = {path.stem for path in posts_dir.glob("*.md")}
+    problems += [f"figures/{path.name}：找不到同檔名的文章 posts/{path.stem}.md"
+                 for path in sorted((posts_dir.parent / "figures").glob("*.xml")) if path.stem not in names]
     if favicons is not None:
         resolve_favicons([post for posts in by_lang.values() for post in posts], favicons, store or AssetStore(), problems)
     if problems:
@@ -1976,7 +2024,7 @@ def build_target(target: Target, posts: list[Post], config: dict, env: Environme
                 "link": target.abs_url(post.rel),
                 "pub_date": format_datetime(post.created),
                 "content": target.rewrite_html(localize_assets(env.get_template("_post_body.html.j2").render(
-                    post=post, content=post.html, url=target.url, s=s), target, absolute=True)),
+                    post=post, content=figures.without_art(post.html), url=target.url, s=s), target, absolute=True)),
             } for post in feed_posts],
             build_date=format_datetime(feed_posts[0].created) if feed_posts else None,
         )
@@ -2823,6 +2871,7 @@ CONTRAST_PAIRS = [
     ("--c-headline", "--c-bg"), ("--c-headline", "--c-surface"),
     ("--c-header-text", "--c-header-bg"), ("--c-header-link", "--c-header-bg"),
     ("--c-mark-text", "--c-mark-bg"),
+    ("--c-risk", "--c-bg"), ("--c-risk", "--c-surface"),
 ]
 
 

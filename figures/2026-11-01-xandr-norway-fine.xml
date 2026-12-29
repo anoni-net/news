@@ -1,0 +1,13 @@
+<!-- 時間軸：橫軸照實際時間比例，@年份 會換算成位置。違規是 2018 年 7 月到 2020 年 4 月，決定書是 2026 年 10 月 2 日 -->
+<figure kind="timeline" height="160">
+  <axis x="24" y="128" w="306" from="2018" to="2026.75"/>
+  <line d="M@2019.4 88V120"/>
+  <bar x1="@2018.5" x2="@2020.3" y="128" tone="risk"/>
+  <node icon="card-account-details-outline" x="@2019.4" y="66" r="22" label="violation" at="above"/>
+  <!-- 箭頭畫在端點外 9，兩端剛好對到違規期間的結尾與罰款 -->
+  <line d="M113.4 104H318" dash="yes" arrow="both"/>
+  <label text="gap" x="216" y="94" scale="large"/>
+  <line d="M@2026.75 90V128" tone="key"/>
+  <dot x="@2026.75" y="128"/>
+  <node icon="gavel" x="@2026.75" y="66" r="22" tone="key" label="fine" at="above"/>
+</figure>

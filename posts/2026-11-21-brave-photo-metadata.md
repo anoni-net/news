@@ -37,6 +37,17 @@ authors:
 
 Brave 11 月 12 日公布，桌面版從 1.98 起，儲存或上傳圖片時會自動移除 Meta 加在 Facebook 照片裡的 `FBMD` 識別碼。用 Brave 桌面版的人更新之後就有這項保護，Android 與 iOS 版到 11 月 15 日為止還沒有，公告寫的是計畫推出。照片的位置、裝置型號與拍攝時間不在這次的移除範圍。
 
+:::figure Brave 移除後仍在照片裡的資訊
+Brave 桌面版會移除 Meta 加在照片裡的識別碼。照片的位置、裝置型號與拍攝時間不在移除範圍，仍留在照片裡。
+- `photo` 照片
+- `id` Meta 識別碼
+- `removed` Brave 移除
+- `left` 仍在照片裡
+- `place` 位置
+- `model` 機型
+- `time` 時間
+:::
+
 依 Brave 的公告，Meta 把識別碼存在國際新聞電訊委員會（IPTC）定義的照片 metadata（附在檔案裡、平常看不到的資料）裡。IPTC 為新聞業制定標準，攝影師與出版者用它的格式在圖片裡附上圖說、作者與著作權資訊。
 
 IPTC 過去測試 Facebook 如何處理上傳的照片時，發現 Facebook 刪掉大部分原有的 metadata。Facebook 另外在「Special Instructions」欄位加上一串以 `FBMD` 開頭的長字串。另一個人下載同一張照片再上傳，這串值維持不變。Brave 在 7 月重做同樣的測試，識別碼仍然在。

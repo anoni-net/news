@@ -38,6 +38,12 @@ categories:
 | Example MT6000、MT3000、MT300N-V2 | 已有修補版，研究者重測後認為只修了一部分，另有改用開源驅動的韌體 |
 | averyveryverylongidentifier_without_any_break_opportunity | 還沒有修補版 |
 
+:::figure 兩層中繼與直接連線的差別
+上方的連線經過兩層中繼，網站收到臨時 IP。下方的連線直接到網站。
+- `you` 你
+- `site` 網站的標籤文字
+:::
+
 ## 重現方式 {#reproduce}
 
 ```bash
