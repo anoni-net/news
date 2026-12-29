@@ -81,6 +81,17 @@ Certbot's change is unrelated to Chrome's and concerns the key of the website's 
 
 A post-quantum signature for SSH shipped in OpenSSH 10.6 in October. `ssh-mldsa44-ed25519` is a composite signature combining post-quantum ML-DSA with classical Ed25519, with both signatures used together in one key. In early December, OpenSSH developers changed `ssh-keygen` upstream to generate P-384 keys by default and added another composite signature combining ML-DSA with P-384, and neither had been released as of 12 December. Whether the released signature can be used depends on the services you log in to and the OpenSSH version shipped with your system.
 
+:::figure The order of the post-quantum switch for SSH keys
+Where both the service you log in to and your system's OpenSSH support post-quantum signatures, switch the SSH key to a post-quantum composite key. Where they do not yet, switch to P-384 first and replace the key again once they do.
+- `yes` Supported
+- `no` Not yet
+- `later` Switch later
+- `key` Your SSH key
+- `service` Service
+- `pq` Post-quantum
+- `p384` P-384 key
+:::
+
 ## Perspective {#perspective}
 
 A developer set out how to take stock of keys in a blog post on 4 December. `ssh-add -L` lists the keys in the SSH agent (the program that holds unlocked keys in memory), and keys that are not loaded do not appear, while PGP keys are listed with `gpg -k`. A key type whose name contains `nistp256` or `25519` is a 256-bit curve, and one whose name also contains `mldsa` is a post-quantum composite key and does not count. The post-quantum algorithm ML-KEM added in the GnuPG 2.5 series is used only for encryption.

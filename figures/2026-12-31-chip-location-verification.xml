@@ -1,0 +1,13 @@
+<!-- 流向圖解：兩種做法都先判斷晶片的位置。細線的回報只留下線索，粗線的停用會讓晶片停止運作，虛線代表規則還沒公布 -->
+<figure kind="flow" height="234">
+  <line d="M80 108H119" arrow="end"/>
+  <line d="M179 98C205 98 197 44 223 44H277" arrow="end"/>
+  <line d="M179 118C205 118 197 164 223 164H274" tone="key" dash="yes" arrow="end"/>
+  <node icon="chip" x="53" y="108" label="chip" wrap="12"/>
+  <node icon="map-marker-outline" x="154" y="108" label="locate" wrap="10"/>
+  <label text="report" x="222" y="30"/>
+  <node icon="magnify" x="311" y="44" label="lead" wrap="12"/>
+  <label text="disable" x="214" y="186" tone="key"/>
+  <label text="pending" x="214" y="206" scale="small"/>
+  <node icon="power" x="311" y="164" r="28" tone="key" label="stop" wrap="10"/>
+</figure>

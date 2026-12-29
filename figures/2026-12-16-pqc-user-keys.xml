@@ -1,0 +1,14 @@
+<!-- 判斷圖：登入的服務支援後量子簽章時換成後量子金鑰。不支援時先換成 P-384，等服務支援再換一次（虛線） -->
+<figure kind="decision" height="246">
+  <line d="M65 130H120" arrow="end"/>
+  <line d="M178 122H200C220 122 210 70 232 70H274" tone="key" arrow="end"/>
+  <line d="M178 138H200C220 138 210 190 232 190H274" arrow="end"/>
+  <label text="yes" x="246" y="56" tone="key"/>
+  <label text="no" x="236" y="212"/>
+  <line d="M308 165V104" dash="yes" arrow="end"/>
+  <label text="later" x="260" y="135" scale="small"/>
+  <node icon="key-variant" x="40" y="130" label="key" wrap="9"/>
+  <node icon="server" x="154" y="130" label="service" wrap="10"/>
+  <node icon="lock-outline" x="308" y="70" tone="key" label="pq" at="above"/>
+  <node icon="key-variant" x="308" y="190" label="p384"/>
+</figure>

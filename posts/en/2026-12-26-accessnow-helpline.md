@@ -58,6 +58,16 @@ The only contact method on the official page is email, at `help@accessnow.org`. 
 
 The Helpline aims to reply within two hours, first to set up a secure channel with the person, and begins helping only once they have passed vetting. Vetting confirms who is writing and whether they fall within the mandate, which guards against impersonation and keeps resources for civil society groups, media and human rights defenders. People who have been in touch with one of the Helpline's partners can mention it in their email, or ask the partner to introduce them, and vetting will go faster. Anyone unsure whether they qualify can write in and ask.
 
+:::figure What belongs in the first email and what can wait for encryption
+The first email only needs to say that help is needed, with nothing sensitive in it. The Helpline replies and sets up a secure channel first, and sensitive details can wait until that encrypted channel is in place.
+- `you` You
+- `helpline` Helpline
+- `first` First email
+- `brief` Only ask for help
+- `secure` Encrypted channel
+- `details` Sensitive details later
+:::
+
 ## Perspective {#perspective}
 
 Encrypted email still leaves a record of contact, because PGP encrypts only the message itself and the mail services handling it can see the sender, the recipient and the time it was sent. Whether the subject line is encrypted depends on the email software. The Helpline's public operational documentation, a 2022 version, warns that in some countries seeking digital security assistance may itself be risky. It recommends first making sure that your email provider uses TLS (encryption in transit), which makes it harder for third parties outside the email provider to see the recipient and the content.

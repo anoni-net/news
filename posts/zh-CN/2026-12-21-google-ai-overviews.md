@@ -76,6 +76,16 @@ AI 概览与 AI 模式（AI Mode）是两个功能，前者出现在一般搜索
 
 网页过滤条件也可以直接写在网址里，`udm=14` 是加在 Google 搜索网址后面、让 Google 直接显示“网页”过滤结果的参数。把带这个参数的网址设成浏览器的默认搜索引擎，每次搜索就不必再手动切换，查询仍直接发送到 Google。Just the Links 安装后会读取并变更 Google 与 Bing 搜索页面的内容，改写搜索网址让 AI 概览不出现。它支持主要的桌面浏览器、Android 的 Firefox 与 iOS 的 Safari，界面只有英文，EFF 的说明页写扩展程序不收集、也不分享任何数据。
 
+:::figure 避开 AI 概览之后仍在的部分
+网页过滤条件、udm=14 与 Just the Links 都只去除 AI 概览。查询仍然发送到 Google，AI 模式的标签页也仍然存在。
+- `search` 你的搜索
+- `overview` AI 概览
+- `removed` 已避开
+- `left` 仍然存在
+- `query` Google 收到查询
+- `mode` AI 模式标签页
+:::
+
 中小学的管理员之后可以替校内的账号选择没有 AI 概览、AI 模式与 Lens（用相机或图片搜索的功能）的搜索版本，家长则通过 Family Link（Google 的家长监护工具）替孩子的账号选择。美国联邦贸易委员会（FTC）指控 Google 在没有充分通知家长、也没有取得同意的情况下，替 13 岁以下儿童默认开启 Gemini 聊天机器人与搜索里的聊天功能，Google 以 10 亿美元和解。Google 的博客写这些选项会在接下来几个月推出，和解的命令则要经北加州联邦地方法院批准才生效。
 
 ## 导读观点 {#perspective}

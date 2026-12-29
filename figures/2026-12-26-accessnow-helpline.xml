@@ -1,0 +1,13 @@
+<!-- 流向圖解：上方的粗線是第一封信，只說明需要協助。下方是加密管道建立之後才談的細節 -->
+<figure kind="flow" height="206">
+  <line d="M42 105V72Q42 46 68 46H292Q318 46 318 72V94" tone="key" arrow="end"/>
+  <label text="first" x="180" y="22" tone="key"/>
+  <icon icon="email-outline" x="180" y="46" size="24" tone="key" gap="yes"/>
+  <label text="brief" x="180" y="82"/>
+  <line d="M67 134H284" arrow="end"/>
+  <icon icon="lock-outline" x="175.5" y="134" size="22" gap="yes"/>
+  <label text="secure" x="175.5" y="168"/>
+  <label text="details" x="175.5" y="186" scale="small"/>
+  <node icon="account" x="42" y="134" label="you"/>
+  <node icon="lifebuoy" x="318" y="134" r="27" label="helpline"/>
+</figure>

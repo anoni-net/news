@@ -71,6 +71,15 @@ The rules the UK government laid before Parliament on 8 December cover platforms
 
 At the same time, the Information Commissioner's Office (ICO), the UK's data protection authority, published reviews of 14 age assurance providers, and PPC Land reports that the ICO's announcement says age checks can be done without sacrificing privacy. In the review report as quoted by PPC Land, a platform sends the user to a third-party provider for the check, and the provider then tells the platform the outcome.
 
+:::figure The flow of data in third-party age checks
+In the approach reviewed by the UK's ICO, the platform sends the user to a third-party provider. The provider checks age with data such as an ID document or an image of the face, then tells the platform the outcome.
+- `you` You
+- `provider` Age check provider
+- `platform` Platform
+- `data` ID or face image
+- `result` Outcome
+:::
+
 Australia's amending law has applied since 10 December 2025, and under the original text passed in 2024, platforms must take reasonable steps to stop under-16s from holding accounts. Platforms may accept government ID or a government-accredited digital ID, but they must also offer a reasonable alternative that does not involve either. Personal information collected to check someone's age may be used only for that purpose, except where another law allows it or the person gives explicit consent, and it must be destroyed once used. A breach is treated as an interference with privacy.
 
 Meta reported that in the law's first year it removed more than 1.5 million accounts belonging to Australian under-16s across two of its platforms, while noting that some people have more than one account, so the figure is not a count of people. The Record cites a July report from eSafety, Australia's online safety regulator, which found that in the first three months after the ban took effect, the share of children aged 10 to 15 with social media accounts fell by only 10%. According to the report, the main reason appeared to be platforms failing to implement age checks effectively.

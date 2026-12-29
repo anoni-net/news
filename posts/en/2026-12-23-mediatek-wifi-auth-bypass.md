@@ -57,6 +57,16 @@ authors:
 
 When the driver that handles Wi-Fi logins in a router's stock firmware is flawed, changing the password does not keep strangers off the home network. On 12 December a researcher published a batch of vulnerabilities in mt_wifi, MediaTek's closed-source access point driver, which runs on the side of a router that broadcasts the Wi-Fi signal. Testing on his own router, he found that a device in range that did not know the password could join both a WPA2 network and a WPA3-only network, without WPS (quick setup by button or PIN) being switched on. An attacker has to be within the router's Wi-Fi range, and the problem is confined to the router, so phones, laptops and other devices that connect to the network do not need updating because of it.
 
+:::figure The mt_wifi flaw and unknown devices joining without a password
+Your device connects to the router with the password. In a researcher's tests, on a router with the flawed mt_wifi driver, an unknown device in range can join the home network without knowing the password, and changing the password does not stop it.
+- `yours` Your device
+- `password` Password
+- `stranger` Unknown device
+- `none` No password
+- `router` Router flaw
+- `home` Home network
+:::
+
 The affected routers are those with MediaTek chips whose stock firmware uses mt_wifi, and the researcher, having read firmware from GL.iNet, ASUS, Xiaomi, TP-Link, Cudy and other brands, says some models from each of them use it. His hands-on testing used only one GL.iNet router of his own. Among the vendors, only GL.iNet has had staff list the affected models on its official forum (see the table for where each brand stands).
 
 | Model or brand | Status as of 21 December |

@@ -54,6 +54,17 @@ The one-time code a bank sends by text for an online transfer is stored in the p
 
 The press release opens with abnormal or unauthorised transfers from the accounts of online banking customers at domestic banks, and lists the SMS OTP phase-out among the supporting measures in response. According to an announcement from the Criminal Investigation Bureau (CIB), by 21 November it had received more than 100 reports of such transfers, with losses of over NT$17.42 million. The CIB found a fake short-drama app on the phones of some victims, and its assessment is that the criminals used an Android trojan installed through it, which can read and delete text messages and operate the phone remotely.
 
+:::figure Possible Android trojan access to SMS verification codes
+The bank's SMS code is stored in the phone's message inbox. The Criminal Investigation Bureau's assessment is that the Android trojan that criminals installed through a fake app can read and delete text messages and operate the phone remotely.
+- `phone` Your phone
+- `read` Reads
+- `remote` Remote control
+- `bank` Bank
+- `code` SMS code
+- `trojan` Trojan
+- `criminal` Criminals
+:::
+
 What will replace the text messages is still under study. In the press release, the FSC only says it is studying how to strengthen verification for transfers, with face and fingerprint recognition as its examples. According to TVBS's account of an FSC press conference, a deputy director-general of the FSC's Banking Bureau said any design that meets the current security control rules can be used, for example a bound phone combined with a transfer password. TVBS's summary also says that a phone without biometric features does not necessarily have to be replaced.
 
 The Bankers Association is studying two further options, and neither had been settled as of 12 December. One pairs the OTP with shaking the phone, and TVBS's report notes that this does not mean every bank will adopt it. As TVBS relays the deputy director-general's explanation, only the person who receives the text knows to shake the phone, so when criminals are operating it remotely, the user gets no prompt and does not shake it. The other option is to have banking apps detect abnormal programs or trojans on the phone.

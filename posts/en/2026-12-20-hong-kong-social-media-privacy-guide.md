@@ -49,6 +49,16 @@ Agreeing to a social media platform's updated privacy policy may include letting
 
 The PCPD issued the guidance during a run of personal data breaches in Hong Kong, while the government is planning amendments that would require organisations that leak personal data to report the breach and notify the people affected (see [Hong Kong's planned amendment for mandatory data breach notification](https://anoni.net/news/en/2026/12/hong-kong-breach-notification/)). In a statement, the Privacy Commissioner warned that fraudsters can combine personal data leaked from organisations with information people make public on social media, and use it to profile targets along with their family and friends. The Commissioner called this material for "targeted scams", and said fraudsters may even use AI face-swapping and voice cloning to impersonate friends and relatives. The guidance also advises against taking photos and videos on social media at face value, and recommends verifying them through other channels.
 
+:::figure Scam risk when leaked data is combined with public information
+The Privacy Commissioner warned that fraudsters can combine data leaked from organisations with information made public on social media to profile people and their family and friends, as material for targeted scams. Public posts are the part you can reduce yourself.
+- `scam` Scams
+- `reduce` Can be reduced
+- `leaked` Leaked data
+- `posts` Public posts
+- `fraudster` Fraudsters
+- `you` You, family, friends
+:::
+
 Before accepting a change to a platform's terms, the guidance recommends checking whether the platform will use personal data to train AI models, and weighing the privacy risks before agreeing. It also recommends reviewing privacy settings regularly and thinking carefully about whether to let the platform use personal data for AI training.
 
 Information posted online can be used by fraudsters together with deepfakes, and old posts left in place build up a digital footprint that is hard to erase. The guidance therefore recommends thinking twice before posting, reviewing past posts regularly and deleting anything you no longer want to share. Other people's personal data should not be shared without being sure they have agreed, and children's photos and information call for particular care; parents who open accounts for their children can consider turning on parental controls.
