@@ -1,7 +1,7 @@
 ---
 title: Location reporting and remote shutdown for exported US AI chips
 short_title: US AI chip location and shutdown rules
-description: AI chips designed for data centres and exported outside the United States may all eventually need a way to be checked for smuggling. Graphics cards in personal computers are not affected under the text of the bill. The US commerce secretary also wants controlled chips to stop working as soon as they enter China. As of 24 December there was no record of the president signing the bill Congress passed, and the Commerce Department had not published its rules.
+description: AI chips designed for data centres and exported outside the United States may all eventually need a way to be checked for smuggling. Graphics cards in personal computers are not affected under the text of the bill. The US commerce secretary also wants controlled chips to stop working as soon as they enter China. The US president says he will not sign the bill Congress passed but will let it become law automatically. As of 29 December the Commerce Department had not published its rules.
 date: 2026-12-31T00:00:00+08:00
 slug: chip-location-verification
 categories:
@@ -16,6 +16,10 @@ sources:
     url: https://engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/
     publisher: Engadget
     date: 2026-12-21
+  - title: "Trump says he won't sign AI chip export bill unanimously passed by Congress"
+    url: https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142
+    publisher: NBC News
+    date: 2026-12-27
   - title: Three Charged with Conspiring to Unlawfully Divert Cutting Edge U.S. Artificial Intelligence Technology to China
     url: https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence
     publisher: U.S. Department of Justice
@@ -68,7 +72,9 @@ authors:
   - anoni-net
 ---
 
-The US Congress passed a bill on 21 December requiring that AI chips designed for data centres and exported to places outside the United States come with a way to check whether they have been smuggled to China or other restricted destinations. As of 24 December there was no record of the president signing it. If it becomes law, the Commerce Department will have one year to put the requirement into effect, and chips of this kind exported to Taiwan will be covered. Graphics cards in ordinary personal computers are not affected under the text of the bill.
+The US Congress passed a bill on 21 December requiring that AI chips designed for data centres and exported to places outside the United States come with a way to check whether they have been smuggled to China or other restricted destinations. The US president said on 27 December that he would not sign the bill but would let it become law. NBC reports that this will happen automatically if it has been neither signed nor vetoed by 1 January.
+
+Once it is law, the Commerce Department will have one year to put the requirement into effect, and chips of this kind exported to Taiwan will be covered. Graphics cards in ordinary personal computers are not affected under the text of the bill.
 
 In a smuggling case brought in March, US prosecutors allege that at least about $510 million worth of servers were illegally diverted to China in the spring of 2025. No one has been convicted in the case. In December the United States also added 10 companies and two people in Taiwan to the Entity List, which it uses for export controls. The US government determined that most of them were involved in diverting advanced chips.
 
@@ -80,7 +86,7 @@ Nvidia announced on 30 November that cloud providers outside the United States t
 
 The US commerce secretary told a Senate hearing on 17 December that the department was working on two rules. One would require chip companies to add location verification software, and the other would make controlled chips stop working as soon as they enter China. In the secretary's description, the shutdown software would work like GPS to determine whether a chip has entered China. The secretary's reasoning was that smuggling is happening, that the department does not have the resources to catch all of it, and that chip companies should take on more of the responsibility.
 
-Neither rule had been published as of 24 December. The bill Congress passed does not require a remote shutdown function, and does not prohibit one either.
+Neither rule had been published as of 29 December. The bill Congress passed does not require a remote shutdown function, and does not prohibit one either.
 
 ## Perspective {#perspective}
 
