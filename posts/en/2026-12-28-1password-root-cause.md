@@ -66,6 +66,17 @@ The malicious code reached a production service from a personal computer because
 
 The last safeguard was the review before release. 1Password requires code to be approved by another person before it is merged, but the rules protecting release tags (markers showing that a version is ready to ship) were misconfigured. The attacker tagged code that had not been reviewed, and the deployment process put it live automatically. The malicious version was withdrawn after 24 minutes, and according to 1Password, the apps and browser extensions that users install were not altered.
 
+:::figure Unreviewed code released at 1Password and the data taken
+1Password requires code to be reviewed by another person, but the rules protecting release tags were misconfigured. The attacker tagged code that had not been reviewed, and it went live automatically. The attacker downloaded the account data of some US-region users, which 1Password says cannot be used to sign in.
+- `code` Code
+- `review` Code review
+- `tag` Release tag
+- `service` Production
+- `data` Some account data
+- `unusable` No use for sign-in
+- `attacker` Attacker
+:::
+
 ## Perspective {#perspective}
 
 People who maintain code can check whether there is any other route to a release that skips review. On GitHub, the write permission that lets someone contribute code to a repository also lets them create tags, so protecting the main branch is not enough. 1Password enforced review before merging across the whole organisation but left tag protection to each repository, and the strictness varied as a result. Since the incident, only approved automation can create release tags, and the rule is set for the whole organisation, according to 1Password.
