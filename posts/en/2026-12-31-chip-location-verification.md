@@ -88,6 +88,17 @@ The US commerce secretary told a Senate hearing on 17 December that the departme
 
 Neither rule had been published as of 29 December. The bill Congress passed does not require a remote shutdown function, and does not prohibit one either.
 
+:::figure Different effects of location reporting and remote shutdown on chips
+Both approaches start by working out where a chip is. Location reporting provides leads after a chip has been moved, while remote shutdown would make a controlled chip stop working as soon as it enters China. The shutdown rule had not been published as of 29 December 2026.
+- `chip` Data centre chip
+- `locate` Location check
+- `report` Location reporting
+- `lead` After-the-fact leads
+- `disable` Remote shutdown
+- `pending` No rule yet
+- `stop` Stops working
+:::
+
 ## Perspective {#perspective}
 
 The strongest argument for remote shutdown is that a smuggled chip would be useless once it reached China, whereas location reporting can only provide leads after the fact. We, a community based in Taiwan, also think there are legitimate reasons to go after smuggling, but the two approaches need to be considered separately, because the consequences of an error are different. If location reporting gets it wrong, investigators can still check on site while the machines keep running. If a shutdown is triggered by mistake, the machines stop first, and a law-abiding data centre may have to wait until the cause is found before it can resume work.
