@@ -70,6 +70,17 @@ From 1 January, new accounts can be created only with SIM binding, while account
 
 Existing accounts will be dealt with step by step, and users may receive in-app notifications if their phone has two SIMs, no SIM or a different SIM. If an account still cannot be bound after assistance, the provider may restrict its use in phases and, "after adequate opportunity", log it out. Users who have been logged out can log in again once they meet the binding requirements.
 
+:::figure SIM checks from 2027 for accounts on Indian mobile numbers
+The requirement covers messaging app accounts registered with Indian mobile numbers, and numbers from elsewhere are outside its scope. An account can continue if the registered SIM is in the phone. One that still cannot be bound after assistance may be restricted in phases and finally logged out.
+- `you` You
+- `other` Number from elsewhere
+- `exempt` Not covered
+- `indian` Indian number
+- `check` SIM in the phone
+- `continue` Continue
+- `limited` Limits, logout
+:::
+
 When changing phones, the SIM for the registered number has to move to the new phone too, judging from what the app checks. Travellers who leave that SIM in the phone and use roaming are not affected, according to DoT's 2025 press release. Those who switch to a local SIM may receive notifications, because the registered SIM is no longer in the phone. As of 22 December, DoT had not separately explained how such cases will be handled.
 
 Web versions used on a computer can continue to be used after being linked to the phone with the SIM, and the computer does not need a SIM of its own. Earlier reports described web versions being logged out every six hours. According to the Internet Freedom Foundation (IFF), an Indian digital rights organisation, the government's April 2026 answer to Parliament had already replaced this with risk-based decisions.

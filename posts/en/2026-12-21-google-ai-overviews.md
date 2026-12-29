@@ -76,6 +76,16 @@ AI Overviews and AI Mode are two separate features. The first appears at the top
 
 The Web filter can also be requested through the address with `udm=14`, a parameter added to the end of a Google search URL that makes Google show the Web filter results straight away. Setting a URL with this parameter as the browser's default search engine saves switching by hand on every search, and queries still go directly to Google. Once installed, Just the Links reads and changes the content of Google and Bing search pages, rewriting the search URL so that AI Overviews do not appear. It supports the major desktop browsers, Firefox on Android and Safari on iOS, and its interface is in English only, while EFF says it does not collect or share any data.
 
+:::figure What remains after avoiding AI Overviews
+The Web filter, udm=14 and Just the Links remove only AI Overviews. Queries still go to Google, and the AI Mode tab is still there.
+- `search` Your search
+- `overview` AI Overviews
+- `removed` Avoided
+- `left` Still there
+- `query` Query to Google
+- `mode` AI Mode tab
+:::
+
 Administrators at K-12 schools will be able to choose, for accounts in their schools, a version of Search without AI Overviews, AI Mode and Lens (searching with the camera or an image), and parents will be able to make the same choice for their children's accounts through Family Link, Google's parental control tool. The US Federal Trade Commission (FTC) alleged that Google turned on the Gemini chatbot and the chat feature in Search by default for children under 13 without adequately notifying parents or obtaining their consent, and Google agreed to pay $1 billion to settle. Google's blog says these options will roll out over the coming months, and the settlement order takes effect only once the US District Court for the Northern District of California approves it.
 
 ## Perspective {#perspective}
