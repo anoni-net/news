@@ -44,6 +44,15 @@ A safer channel needs end-to-end encryption, so that even the service provider c
 
 When a source has already made contact by ordinary email or phone, the provider can read those conversations, and they have already left a trail of metadata with the provider. Journalists often stay on the source's channel to put them at ease, whereas the trainer tells sources "This is the easiest way to reach me" without necessarily bringing up security. Asking someone to switch channels works a lot of the time, but not every time. Even after the switch, the earlier trail may still show that the source and the journalist were in contact, and that might affect how the journalist uses the source's information for publication.
 
+:::figure Contact records left behind after switching to a safer channel
+When a source has contacted a journalist by ordinary email or phone, the provider already holds records of that contact. After the switch to a safer channel, those records may still show that the two were in touch.
+- `source` Source
+- `journalist` Journalist
+- `before` Earlier email, calls
+- `records` Records remain
+- `after` Safer channel later
+:::
+
 ## Perspective {#perspective}
 
 End-to-end encryption protects only the content of messages. With ordinary email and phone calls, the record of who contacted whom and when is kept by mail providers and phone companies. Those records exist before anyone switches channels, and moving to Signal afterwards does not change them.

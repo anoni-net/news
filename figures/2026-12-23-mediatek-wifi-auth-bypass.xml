@@ -1,0 +1,14 @@
+<!-- 流向圖解：你的裝置輸入密碼才能連線，訊號範圍內的陌生裝置不需要密碼，經過路由器的漏洞加入同一個網路 -->
+<figure kind="flow" height="236">
+  <line d="M69 46H120C160 46 146 98 168 98" arrow="end"/>
+  <line d="M69 166H120C160 166 146 118 165 118" tone="risk" arrow="end"/>
+  <line d="M230 108H281" tone="risk" arrow="end"/>
+  <node icon="laptop" x="44" y="46" label="yours" wrap="12"/>
+  <label text="password" x="112" y="34"/>
+  <node icon="cellphone" x="44" y="166" tone="risk" label="stranger" wrap="12"/>
+  <label text="none" x="122" y="188" tone="risk"/>
+  <node icon="router-wireless" x="201" y="108" r="29" tone="risk"/>
+  <icon icon="alert" x="222" y="85" size="20" tone="risk" gap="yes"/>
+  <label text="router" x="206" y="154"/>
+  <node icon="home-outline" x="316" y="108" label="home" wrap="10"/>
+</figure>

@@ -1,0 +1,13 @@
+<!-- 流向圖解：上方是先前的郵件與電話，聯絡紀錄留在業者那裡。下方是之後改用的安全管道 -->
+<figure kind="flow" height="196">
+  <line d="M42 99V70Q42 44 68 44H146" tone="risk"/>
+  <line d="M204 44H292Q318 44 318 70V99" tone="risk"/>
+  <label text="before" x="94" y="30" scale="small"/>
+  <node icon="server" x="175" y="44" r="29" tone="risk"/>
+  <label text="records" x="175.5" y="92" tone="risk"/>
+  <line d="M67 128H284" arrow="end"/>
+  <icon icon="lock-outline" x="175.5" y="128" size="22" gap="yes"/>
+  <label text="after" x="175.5" y="162"/>
+  <node icon="account" x="42" y="128" label="source"/>
+  <node icon="pencil-outline" x="318" y="128" label="journalist"/>
+</figure>

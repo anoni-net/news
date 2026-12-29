@@ -73,6 +73,16 @@ AI 摘要與 AI 模式（AI Mode）是兩個功能，前者出現在一般搜尋
 
 網頁篩選也可以直接寫在網址裡，`udm=14` 是加在 Google 搜尋網址後面、讓 Google 直接顯示「網頁」篩選結果的參數。把帶這個參數的網址設成瀏覽器的預設搜尋引擎，每次搜尋就不必再手動切換，查詢仍直接送到 Google。Just the Links 安裝後會讀取並變更 Google 與 Bing 搜尋頁面的內容，改寫搜尋網址讓 AI 摘要不出現。它支援主要的桌面瀏覽器、Android 的 Firefox 與 iOS 的 Safari，介面只有英文，EFF 的說明頁寫擴充功能不蒐集、也不分享任何資料。
 
+:::figure 避開 AI 摘要之後仍在的部分
+網頁篩選、udm=14 與 Just the Links 都只去除 AI 摘要。查詢仍然送到 Google，AI 模式的分頁也仍然存在。
+- `search` 你的搜尋
+- `overview` AI 摘要
+- `removed` 已避開
+- `left` 仍然存在
+- `query` Google 收到查詢
+- `mode` AI 模式分頁
+:::
+
 中小學的管理員之後可以替校內的帳戶選擇沒有 AI 摘要、AI 模式與 Lens（用相機或圖片搜尋的功能）的搜尋版本，家長則透過 Family Link（Google 的家長監護工具）替孩子的帳戶選擇。美國聯邦貿易委員會（FTC）指控 Google 在沒有充分通知家長、也沒有取得同意的情況下，替 13 歲以下兒童預設開啟 Gemini 聊天機器人與搜尋裡的聊天功能，Google 以 10 億美元和解。Google 的部落格寫這些選項會在接下來幾個月推出，和解的命令則要經北加州聯邦地方法院核准才生效。
 
 ## 導讀觀點 {#perspective}
