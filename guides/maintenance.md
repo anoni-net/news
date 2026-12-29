@@ -51,7 +51,7 @@
 
 ## 合併
 
-維護者同意之後，CI 一通過就合併那一個 PR。累積好幾個時用 `tools/merge_prs.sh`，見 `guides/ai-workflow.md`「合併」。腳本只在衝突或 CI 失敗時停下來，下面是手動處理時要注意的地方：
+維護者同意之後，CI 一通過就合併那一個 PR。每日稿件與上線前的重查另有長期授權，見 `guides/ai-workflow.md`「長期授權」。累積好幾個時用 `tools/merge_prs.sh`，見 `guides/ai-workflow.md`「合併」。腳本只在衝突或 CI 失敗時停下來，下面是手動處理時要注意的地方：
 
 - 衝突用把 `origin/main` 合併進分支的方式解，不要 force push。anoni-net/news#281 之後網站圖示與預覽卡片一頁一個登記檔，稿件的 PR 之間很少再衝突
 - 手動合併前先取出 check 的結論確認是成功，不要用 `gh pr view && gh pr merge` 這類串法，2026-09-27 紅燈照樣合併過。版面檢查偶爾因為 Chrome 的偵錯連接埠失敗，看過 log 確認是這個原因再用 `gh run rerun --failed`

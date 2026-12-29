@@ -4,7 +4,7 @@
 #   tools/merge_prs.sh 281 282 283
 #
 # 每個 PR 落後 main 就更新分支，等 CI 通過再 squash 合併，確認狀態是 MERGED 才換下一個。
-# 有衝突、CI 失敗或合併不成功時停下來，印出停在哪一個 PR，後面的不處理。
+# 有衝突、CI 失敗、一直沒有檢查或合併不成功時停下來，印出停在哪一個 PR，後面的不處理。
 # 只印每個 PR 的結果，等 CI 的輸出不印，給 AI 協作工具用時才不會塞滿上下文。
 set -uo pipefail
 
@@ -17,6 +17,18 @@ fi
 
 state() {
   gh pr view "$1" --repo "$REPO" --json state,mergeStateStatus -q '.state + " " + .mergeStateStatus'
+}
+
+# 剛推送或剛更新分支時，GitHub 要過幾秒才建立這次的檢查。gh pr checks 這時會說沒有檢查並失敗，
+# 跟檢查沒通過分不出來，所以先等到檢查出現。2026-12-29 合併 #410 時就因此停下來。
+wait_for_checks() {
+  local out
+  for _ in $(seq 1 12); do
+    out=$(gh pr checks "$1" --repo "$REPO" 2>&1)
+    [[ "$out" != *"no checks reported"* ]] && return 0
+    sleep "${CHECK_WAIT:-10}"
+  done
+  return 1
 }
 
 for n in "$@"; do
@@ -46,6 +58,10 @@ for n in "$@"; do
       fi
       sleep 15 ;;
   esac
+  if ! wait_for_checks "$n"; then
+    echo "停在 #$n：等了兩分鐘還沒有任何檢查，看 GitHub Actions 有沒有啟動"
+    exit 1
+  fi
   if ! gh pr checks "$n" --repo "$REPO" --watch --fail-fast >/dev/null 2>&1; then
     echo "停在 #$n：CI 沒有通過，gh pr checks $n --repo $REPO 看是哪一項"
     exit 1
