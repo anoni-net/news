@@ -691,6 +691,8 @@
 &lt;p&gt;iPhone 的 Safari 开着 iCloud Private Relay（iCloud+ 付费方案的一部分）、系统更新到 iOS 27.3 的人，访问的网站只要用 WebTransport 建立连接，就可能获取设备的真实 IP。Apple 12 月 21 日推出 iOS 27.3.1，安全性内容页列出一项 WebKit 的问题：开着 Private Relay 时，网站可能获取用户的 IP 地址。致谢的正是报告这次问题的研究者，说明里没有写到 WebTransport。依研究者的说法，26.6.1 到 27.2.1 没有这个问题，26.6.1 之前的版本有 8 月披露的泄露。&lt;/p&gt;
 &lt;p&gt;两位研究者 12 月 14 日在 X 上报告这个问题，隐私信息网站 Privacy Guides 隔天转述。Privacy Guides 的文章作者用研究者自家产品 Psylo 的测试网站 &lt;code&gt;leaks.psylo.app&lt;/code&gt; 自行测试，WebTransport 那一项似乎也显示了真实 IP。&lt;/p&gt;
 &lt;p&gt;Private Relay 把 Safari 的连接分成两层中继，真实 IP 只交给 Apple 运营的第一层，第三方运营的第二层再生成一个临时 IP 去连网站。Apple 的设计目标是任何一方都无法同时知道用户是谁、访问了哪些网站。WebTransport 是网页跟服务器另外开一条 HTTP/3 连接的功能。研究者 8 月的文章提到，WebKit（iOS 上的浏览器实际上都使用的网页引擎）建立这条连接时不经过 Private Relay，网站收到的因此是真实 IP。&lt;/p&gt;
+&lt;figure class=&#34;diagram&#34;&gt;&lt;figcaption&gt;iOS 27.3 的 WebTransport 漏洞与真实 IP 泄露&lt;/figcaption&gt;&lt;p class=&#34;diagram__alt&#34;&gt;Private Relay 把连接分成 Apple 与第三方运营的两层中继，网站只收到临时 IP。WebTransport 建立的连接没有经过这两层中继，网站收到的是真实 IP。&lt;/p&gt;&lt;/figure&gt;
+
 &lt;p&gt;WebTransport 在 8 月就出过同样的问题，研究者当时公开 WebKit 有三个功能会绕过代理设置，另外两个是 DNS 预解析与一项 WebAuthn 登录验证的功能。Apple 在 iOS 26.6.1 修复了开着 Private Relay 时泄露 IP 的部分，但 WebKit 建立 WebTransport 连接时仍不依照浏览器的代理设置。Privacy Guides 的说明是，27.3 修好了代理设置的问题，WebTransport 却在同一次修改之后重新绕过 Private Relay。Privacy Guides 也转述研究者的推测，可能是 Apple 代码里各修一个问题的两个分支合并时出错。&lt;/p&gt;
 &lt;h2 id=&#34;perspective&#34;&gt;导读观点&lt;/h2&gt;
 &lt;p&gt;开着 Private Relay 的人，可以更新到 27.3.1，再用前面提到的 Psylo 测试网站确认 WebTransport 那一项不再显示真实 IP。到 12 月 23 日，我们没有找到研究者或 Privacy Guides 确认修好的说明。27.3.1 也修复一个备份功能的漏洞，Apple 表示在 iOS 27.3 之前的版本上，这个漏洞可能已被用于针对特定对象的攻击。&lt;/p&gt;

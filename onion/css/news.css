@@ -37,6 +37,8 @@
     /* 文字片段連結（#:~:text=）標出的段落 */
     --c-mark-bg: var(--brand-cyan-100);
     --c-mark-text: #1d2b31;
+    /* 圖解裡要小心的地方，只用在圖解。見 SPEC.md「圖解」 */
+    --c-risk: #b84300;
 
     /* 明體的第一個是 clearnet 自架的標題字型（css/fonts.css，見 SPEC.md「標題字型」）。
        onion 沒有載入它，直接往下找系統字型 */
@@ -90,6 +92,7 @@ html:lang(en) .site-header__product {
         --c-header-link: var(--brand-cyan-50);
         --c-mark-bg: var(--brand-cyan-800);
         --c-mark-text: #ffffff;
+        --c-risk: #ffa066;
     }
 }
 
@@ -734,6 +737,175 @@ html:lang(en) .topics__list {
     color: var(--c-muted);
     font-size: 0.875rem;
     line-height: 1.6;
+}
+
+/* 圖解，由 figures.py 產生。規則見 SPEC.md「圖解」。SVG 只有 d- 開頭的 class，顏色全部在這裡。
+   粗線是重點，細線是一般的關係，虛線是沒有發生或已經移除的。橘色只給要小心的地方，一定同時有粗線或圖示 */
+.content .diagram {
+    border-top: 3px solid var(--c-rule);
+    padding-top: 0.875rem;
+}
+
+.content .diagram figcaption {
+    margin: 0 0 0.75rem;
+    color: var(--c-headline);
+    font-size: 1rem;
+    font-weight: 700;
+    text-wrap: balance;
+}
+
+/* 最寬 30rem，再寬圖裡的字會比內文大 */
+.diagram__art {
+    display: block;
+    width: 100%;
+    max-width: 30rem;
+    height: auto;
+    margin: 0 auto;
+}
+
+/* 說明只給朗讀、螢幕閱讀器與 RSS */
+.content .diagram__alt {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: 0;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+.d-text {
+    fill: var(--c-text);
+    font-size: 14px;
+    text-anchor: middle;
+}
+
+.d-text.is-small {
+    fill: var(--c-muted);
+    font-size: 12.5px;
+}
+
+.d-text.is-large {
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.d-text.is-start {
+    text-anchor: start;
+}
+
+.d-text:is(.is-key, .is-risk) {
+    font-weight: 700;
+}
+
+.d-text:is(.is-key, .is-large) {
+    fill: var(--c-headline);
+}
+
+.d-node {
+    fill: var(--c-surface);
+    stroke: var(--c-muted);
+    stroke-width: 1.5;
+}
+
+.d-node:is(.is-key, .is-risk) {
+    stroke: var(--c-headline);
+    stroke-width: 3.5;
+}
+
+.d-node.is-off {
+    stroke-dasharray: 4 4;
+}
+
+.d-icon {
+    fill: var(--c-headline);
+}
+
+.d-icon.is-off {
+    fill: var(--c-muted);
+}
+
+.d-gap {
+    fill: var(--c-bg);
+}
+
+.d-badge {
+    fill: var(--c-bg);
+}
+
+.d-badge:is(.is-key, .is-risk) {
+    stroke: var(--c-headline);
+    stroke-width: 2;
+}
+
+.d-line {
+    fill: none;
+    stroke: var(--c-muted);
+    stroke-width: 2;
+}
+
+.d-line:is(.is-key, .is-risk) {
+    stroke: var(--c-headline);
+    stroke-width: 4.5;
+}
+
+.d-line.is-dash,
+.d-box.is-dash {
+    stroke-dasharray: 4 4;
+}
+
+.d-head {
+    fill: var(--c-muted);
+}
+
+.d-head:is(.is-key, .is-risk) {
+    fill: var(--c-headline);
+    stroke: var(--c-headline);
+    stroke-width: 2;
+}
+
+.d-dot {
+    fill: var(--c-headline);
+    stroke: var(--c-bg);
+    stroke-width: 2.5;
+}
+
+.d-dot.is-hollow {
+    fill: var(--c-bg);
+    stroke: var(--c-headline);
+    stroke-width: 2;
+}
+
+.d-box {
+    fill: var(--c-bg);
+    stroke: var(--c-border);
+    stroke-width: 1.5;
+}
+
+.d-box:is(.is-key, .is-risk) {
+    stroke: var(--c-headline);
+    stroke-width: 3;
+}
+
+.d-bar {
+    fill: none;
+    stroke: var(--c-headline);
+    stroke-width: 12;
+}
+
+.d-text.is-risk,
+.d-icon.is-risk,
+.d-dot.is-risk,
+.d-head.is-risk {
+    fill: var(--c-risk);
+}
+
+.d-node.is-risk,
+.d-line.is-risk,
+.d-head.is-risk,
+.d-badge.is-risk,
+.d-box.is-risk,
+.d-bar.is-risk {
+    stroke: var(--c-risk);
 }
 
 .content blockquote {
@@ -1812,6 +1984,17 @@ html:lang(en) .topics__list {
         color: HighlightText;
     }
 
+    /* SVG 的填色與線條不會自動換成系統色，改掉圖解用到的變數 */
+    .diagram__art {
+        --c-bg: Canvas;
+        --c-surface: Canvas;
+        --c-border: CanvasText;
+        --c-text: CanvasText;
+        --c-muted: CanvasText;
+        --c-headline: CanvasText;
+        --c-risk: CanvasText;
+    }
+
     /* 專欄粗體的螢光筆底會被拿掉，改用底線標出 */
     .story--column .story__body strong {
         text-decoration: underline 2px;
@@ -1864,6 +2047,7 @@ html:lang(en) .topics__list {
         --c-headline: #000000;
         --c-link: #000000;
         --c-rule: #000000;
+        --c-risk: #000000;
     }
 
     @page {
