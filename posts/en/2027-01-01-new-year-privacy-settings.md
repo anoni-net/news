@@ -101,6 +101,15 @@ In Gemini, the "Turn off" you tap after unchecking "Chat content" only stops cha
 
 Google's Search Services History covers activity in Maps, Shopping, Translate and other services as well as Search (see [our December 2026 article](https://anoni.net/news/en/2026/12/google-search-history/){target="_blank"}). Once you uncheck "Allow model training with your Search Services History", future history is not used to train generative AI models, unless you submit feedback or it is necessary for safety purposes. History saved while the box was checked can still be used for training, so anyone who does not want that has to delete it separately. Google can also still use the history to improve its services and to train traditional models that do not generate new content, such as those for spell check.
 
+:::figure Search history still open to training after the box is unchecked
+Once the box that allows model training is unchecked, future Search Services History is not used to train generative AI models, unless you submit feedback or it is necessary for safety purposes. History saved while the box was checked can still be used, so anyone who does not want that has to delete it separately.
+- `past` Earlier history
+- `possible` Can still be used
+- `uncheck` Box unchecked
+- `future` Future history
+- `training` AI training
+:::
+
 The Search checkbox is still rolling out, and people who have Search Services History but no checkbox yet can choose to turn off the whole history. The cost is that some features may be less tailored to past activity or unavailable. Turning it off likewise affects only future activity, and "Turn off and delete activity" is the option for removing past history at the same time. On accounts that do not have Search Services History at all, search history is still controlled by Web & App Activity, and you can check whether that is on.
 
 Turning off the ChatGPT setting keeps your chat history, and new conversations are not used to improve the models. If you give a response a thumbs up or thumbs down, however, the entire conversation may still be used for training, and voice mode has a separate control for sharing data for training. In the mobile app, open the sidebar, select your profile icon, and turn off the same option under Data controls. Ads are a separate group of settings, which Free and Go users can adjust in the same Settings menu under Ad Controls (see [our October 2026 article](https://anoni.net/news/en/2026/10/chatgpt-ads-customer-lists/){target="_blank"}).
