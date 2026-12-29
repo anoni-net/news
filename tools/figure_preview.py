@@ -2,7 +2,7 @@
 
     uv run tools/figure_preview.py posts/2026-12-24-icloud-private-relay-ios-27-3.md
 
-只畫圖解這一塊，不建置整個網站。輸出在 .cache/figures/<檔名>/：
+只畫圖解這一塊，不建置整個網站。一篇有好幾張時逐張輸出，在 .cache/figures/<構圖檔名>/：
 - sheet.png：三個語系的手機寬度，加上 zh-TW 的深色模式與列印
 - blind.png：zh-TW，沒有標題，盲測時只給這一張
 文字超出圖框、互相重疊或壓到圖示時列出來，線上小圖示的間距由 figures.py 檢查，並以 1 結束。
@@ -46,16 +46,20 @@ OVERLAPS = """(() => {
 })()"""
 
 
-def markup(path: Path) -> tuple[dict[str, str], list[str]]:
-    """三個語系的圖解 HTML 與問題。缺少的語系略過，先畫 zh-TW 時也能預覽。"""
+def blocks_of(post: Path) -> list:
+    return list(figures.BLOCK_RE.finditer(post.read_text(encoding="utf-8"))) if post.exists() else []
+
+
+def markup(path: Path, index: int) -> tuple[dict[str, str], list[str]]:
+    """第 index 張圖解三個語系的 HTML 與問題。缺少的語系略過，先畫 zh-TW 時也能預覽。"""
     pages, problems = {}, []
-    source = figures.Figure(ROOT / "figures" / f"{path.stem}.xml", build.icon_path)
+    source = figures.Figure(ROOT / "figures" / figures.composition_names(path.stem)[index], build.icon_path)
     problems += source.problems
     for lang in build.LANGS:
         post = build.lang_dir(ROOT / "posts", lang) / path.name
-        block = figures.BLOCK_RE.search(post.read_text(encoding="utf-8")) if post.exists() else None
-        if not block:
+        if len(blocks := blocks_of(post)) <= index:
             continue
+        block = blocks[index]
         where = str(post.relative_to(ROOT))
         title, alt, labels, found = figures.parse_block(block["title"], block["body"], lang.code == "en", where)
         if set(labels) != set(source.labels):
@@ -122,19 +126,16 @@ async def shoot(ws_url: str, pages: dict[str, str], tmp: Path) -> tuple[list[Ima
         return images, blind, problems
 
 
-def main() -> int:
-    if len(sys.argv) != 2:
-        print(__doc__)
-        return 2
-    path = Path(sys.argv[1])
-    pages, problems = markup(path)
-    if problems or not pages:
-        print("\n".join(problems) or f"{path} 沒有 :::figure")
-        return 1
-    chrome = layout_check.find_chrome()
-    if not chrome:
-        print("找不到 Chrome，無法預覽")
-        return 1
+def preview(path: Path, index: int, chrome: str) -> bool:
+    """輸出一張圖解的預覽與盲測圖，回傳有沒有問題。"""
+    name = Path(figures.composition_names(path.stem)[index]).stem
+    if not (ROOT / "figures" / f"{name}.xml").exists():
+        print(f"{name}：缺少構圖檔 figures/{name}.xml")
+        return True
+    pages, problems = markup(path, index)
+    if problems:
+        print("\n".join(problems))
+        return True
     with tempfile.TemporaryDirectory(ignore_cleanup_errors=True) as tmp:
         process, ws_url = layout_check.launch(chrome, Path(tmp) / "profile")
         try:
@@ -142,7 +143,7 @@ def main() -> int:
         finally:
             process.terminate()
             process.wait(timeout=10)
-    out = ROOT / ".cache" / "figures" / path.stem
+    out = ROOT / ".cache" / "figures" / name
     out.mkdir(parents=True, exist_ok=True)
     sheet = Image.new("RGB", (sum(i.width + 24 for i in images) + 24, max(i.height for i in images) + 48), (140, 140, 140))
     left = 24
@@ -152,9 +153,25 @@ def main() -> int:
     sheet.save(out / "sheet.png")
     if blind:
         blind.save(out / "blind.png")
-    print("\n".join(problems) if problems else "文字沒有重疊，也沒有超出圖框，線上的圖示間距正常")
-    print(f"預覽：{out / 'sheet.png'}\n盲測：{out / 'blind.png'}")
-    return 1 if problems else 0
+    print(f"{name}：" + ("、".join(problems) if problems else "文字沒有重疊，也沒有超出圖框，線上的圖示間距正常"))
+    print(f"  預覽：{out / 'sheet.png'}\n  盲測：{out / 'blind.png'}")
+    return bool(problems)
+
+
+def main() -> int:
+    if len(sys.argv) != 2:
+        print(__doc__)
+        return 2
+    path = Path(sys.argv[1])
+    count = len(blocks_of(path))
+    if not 1 <= count <= figures.MAX_FIGURES:
+        print(f"{path} 有 {count} 張圖解，要 1 到 {figures.MAX_FIGURES} 張")
+        return 1
+    chrome = layout_check.find_chrome()
+    if not chrome:
+        print("找不到 Chrome，無法預覽")
+        return 1
+    return 1 if any([preview(path, index, chrome) for index in range(count)]) else 0
 
 
 if __name__ == "__main__":

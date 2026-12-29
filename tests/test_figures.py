@@ -135,6 +135,41 @@ def test_composition_and_post_need_each_other(site):
     assert any("找不到同檔名的文章" in problem for problem in problems)
 
 
+def add_figures(site: Path, count: int, between: str = "\n中間的一段內文。\n") -> None:
+    """在三個語系的內文後面再加 count 張圖解，構圖檔用同一份。"""
+    source = site / "figures" / f"{NAME}.xml"
+    for n in range(2, count + 2):
+        shutil.copy(source, site / "figures" / f"{NAME}-{n}.xml")
+    for path in (site / "posts").rglob(f"{NAME}.md"):
+        block = "\n:::figure Figure\nText.\n- `you` You\n- `site` Site\n:::\n"
+        path.write_text(path.read_text(encoding="utf-8") + (between + block) * count, encoding="utf-8")
+
+
+def test_three_figures_use_their_own_compositions(site):
+    add_figures(site, 2)
+    edit(site / "figures" / f"{NAME}-3.xml", 'height="160"', 'height="200"')
+    posts = build.load_site(site / "posts", AUTHORS, build.AssetStore(site / "assets"))
+    page = next(p for p in posts if p.slug == "layout-stress-test").html
+    assert re.findall(r'class="diagram__art" viewBox="0 0 360 (\d+)"', page) == ["160", "160", "200"]
+    assert "中間的一段內文" in page
+
+
+def test_four_figures_are_too_many(site):
+    add_figures(site, 3)
+    problems = problems_of(site)
+    assert any("有 4 張圖解，一篇最多 3 張" in problem for problem in problems)
+
+
+def test_figures_need_text_between_them(site):
+    add_figures(site, 2, between="")
+    assert any("至少要隔一段內文" in problem for problem in problems_of(site))
+
+
+def test_composition_without_a_block(site):
+    shutil.copy(site / "figures" / f"{NAME}.xml", site / "figures" / f"{NAME}-2.xml")
+    assert any(f"有構圖檔 figures/{NAME}-2.xml，內文的 :::figure 只有 1 個" in problem for problem in problems_of(site))
+
+
 def test_briefs_have_no_figures(site):
     for path in (site / "posts").rglob(f"{NAME}.md"):
         edit(path, "  - mobile", "  - brief")

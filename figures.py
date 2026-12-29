@@ -35,6 +35,8 @@ CHOICES = {"tone": TONES[1:], "at": ("above", "below"), "dash": ("yes",), "hollo
 NAMES = {"icon", "label", "text"}
 # 線上的小圖示跟兩側的圖框、箭頭與線的端點至少留這麼多。那段線上只有一個小圖示時要置中，容許相差這麼多
 MIN_GAP, MAX_SKEW = 8, 4
+# 一篇最多幾張圖解
+MAX_FIGURES = 3
 PATH_RE = re.compile(r"[MLHVCQ\d.,\s-]+")
 TOKEN_RE = re.compile(r"[MLHVCQ]|-?\d+(?:\.\d+)?")
 NAME_RE = re.compile(r"[a-z][a-z0-9-]*")
@@ -44,6 +46,11 @@ LABEL_RE = re.compile(r"^- `([^`]+)` (.+)$")
 MARKUP_RE = re.compile(r"[`\[\]<>*]|→|->|=>")
 # 顯示寬度的上限，中文字算 2、半形字元算 1
 LIMITS = {"zh": {"標題": 48, "標籤": 18, "說明": 240}, "en": {"標題": 70, "標籤": 28, "說明": 360}}
+
+
+def composition_names(stem: str) -> list[str]:
+    """一篇文章的構圖檔名稱，依圖解在內文裡的順序：<檔名>.xml、<檔名>-2.xml、<檔名>-3.xml。"""
+    return [f"{stem}{'' if n == 1 else f'-{n}'}.xml" for n in range(1, MAX_FIGURES + 1)]
 
 
 def text_width(text: str) -> int:
