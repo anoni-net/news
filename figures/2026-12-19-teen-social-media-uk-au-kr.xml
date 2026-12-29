@@ -1,0 +1,14 @@
+<!-- 流向圖解：證件或臉部影像（實心）交給第三方業者，業者把確認的結果（空心）告訴平台 -->
+<figure kind="flow" height="160">
+  <line d="M65 56H142" tone="key" arrow="end"/>
+  <line d="M209 56H284" arrow="end"/>
+  <dot x="103.5" y="56" tone="key"/>
+  <dot x="246.5" y="56" hollow="yes"/>
+  <node icon="account" x="40" y="56" label="you"/>
+  <node icon="card-account-details-outline" x="180" y="56" r="29" tone="key" label="provider" wrap="16"/>
+  <node icon="web" x="318" y="56" label="platform"/>
+  <dot x="50" y="142" tone="key"/>
+  <label text="data" x="63" y="146.5" scale="small" align="start"/>
+  <dot x="222" y="142" hollow="yes"/>
+  <label text="result" x="235" y="146.5" scale="small" align="start"/>
+</figure>
