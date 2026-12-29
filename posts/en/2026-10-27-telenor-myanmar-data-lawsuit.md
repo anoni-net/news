@@ -1,7 +1,7 @@
 ---
 title: Lawsuit and criminal investigations over Telenor's Myanmar user data
 description: Telenor's Myanmar subsidiary handed user data to the military after the 2021 coup, and its Norwegian parent now faces a class action, which a court allowed to proceed on 17 September. Norwegian police have also opened two criminal investigations into the parent company. According to Telenor, local law required it to provide the data, and employees who refused risked imprisonment, torture or the death penalty. The case also raises how user data and surveillance equipment are handled when a telecom operator leaves a country.
-date: 2026-10-27T00:05:00+08:00
+date: {created: 2026-10-27T00:05:00+08:00, updated: 2026-12-30T07:40:00+08:00}
 slug: telenor-myanmar-data-lawsuit
 categories:
   - surveillance
@@ -17,6 +17,10 @@ sources:
     url: https://www.somo.nl/norwegian-court-green-lights-class-action-lawsuit-against-telecoms-giant/
     publisher: SOMO
     date: 2026-09-17
+  - title: Telenor anker i Myanmar-saken. Hyklersk, mener saksøkerne
+    url: https://www.nrk.no/dokumentar/telenor-kjemper-for-a-unnga-soksmalet-fra-kundene-i-myanmar-1.18057745
+    publisher: NRK
+    date: 2026-10-18
   - title: "PST og Kripos: Etterforskninger mot Telenor ASA"
     url: https://www.politiet.no/siste-nytt/kripos/nyhet/2026-09-15/pressemelding
     publisher: Politiet
@@ -94,7 +98,7 @@ authors:
   - anoni-net
 ---
 
-Telenor's Myanmar subsidiary handed user data to the military after the February 2021 coup, and its Norwegian parent, Telenor ASA, now faces a class action over it. On 8 April, the Swedish non-profit Justice and Accountability Initiative (JAI) filed the suit at Asker and Bærum District Court in Norway on behalf of Myanmar customers whose data was handed over, seeking EUR 9,000 for each of them. On 17 September the court rejected Telenor's procedural objection and allowed the case to proceed as a class action, a ruling that does not yet decide whether Telenor is liable. Norwegian police have separately opened two criminal investigations into Telenor ASA, about 54% of which is owned by the Norwegian state.
+Telenor's Myanmar subsidiary handed user data to the military after the February 2021 coup, and its Norwegian parent, Telenor ASA, now faces a class action over it. On 8 April, the Swedish non-profit Justice and Accountability Initiative (JAI) filed the suit at Asker and Bærum District Court in Norway on behalf of Myanmar customers whose data was handed over, seeking EUR 9,000 for each of them. On 17 September the court rejected Telenor's procedural objection and allowed the case to proceed as a class action, a ruling that does not decide whether Telenor is liable and that Telenor has appealed. Norwegian police have separately opened two criminal investigations into Telenor ASA, about 54% of which is owned by the Norwegian state.
 
 According to a press release from the Open Society Justice Initiative (OSJI), another organisation backing the suit, the military frequently demanded data on specific users from Telenor's Myanmar subsidiary after the coup, and the plaintiffs know of at least 1,253 numbers whose data was handed over. The plaintiffs claim that Telenor ASA is liable because it either failed to prevent the disclosures or authorised its subsidiary to make them despite knowing the risks. According to SOMO, a Dutch research centre on multinational corporations that also supports the suit, the class action is opt-out, so every customer whose data was handed over is covered by the claim unless they actively withdraw.
 
@@ -126,8 +130,8 @@ In Taiwan, a carrier that holds spectrum or a quarter of a market needs approval
 
 South Korea's Personal Information Protection Act requires advance notice, including how to object, when personal data moves because a business is transferred or merged, and the recipient may use the data only for the original purposes. Under Japan's Act on the Protection of Personal Information, a successor in a merger or other business succession is not treated as a third party, so the consent rule for passing data to third parties does not apply. The successor may not use the data beyond the original purposes without consent. The two Japanese provisions we checked contain no notice requirement, and we did not review the rest of Japan's act or the guidelines of its Personal Information Protection Commission (PPC).
 
-Myanmar customers whose data was handed over are included in the class action by default and must actively opt out if they want to leave it. Other readers do not need to do anything.
+Under the 17 September ruling, Myanmar customers whose data was handed over are included in the class action by default and must actively opt out if they want to leave it. Other readers do not need to do anything.
 
 The case can be weighed against each side's standards through three questions. First, whether the parent company is responsible for its subsidiary handing over data, where Telenor's position is that the data had to be provided under local law and the plaintiffs claim the parent authorised it knowing the risks. Second, how an operator facing government demands should weigh its responsibility to protect employees against its responsibility to protect users. Third, what leaving and staying each cost, and whether user data and surveillance equipment should go with a sale, where Telenor's position is that local law required the data to be retained and not deleted.
 
-According to SOMO and OSJI, Telenor had one month to appeal the 17 September ruling, until about 17 October. As of 23 October, we had found no report of an appeal. Readers can watch for the court's hearing date and for whether either investigation leads to an indictment.
+NRK reported on 18 October that Telenor had appealed, arguing that the conditions for a class action were not met. Readers can watch for the appeal court's ruling and for whether either investigation leads to an indictment.

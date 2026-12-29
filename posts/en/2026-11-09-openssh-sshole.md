@@ -1,7 +1,7 @@
 ---
 title: OpenSSH login bypass with long passwords on musl systems
-description: OpenSSH released 10.6p2 on 5 November, fixing a flaw that let an overly long password log in to accounts with no password set. Only sshd on Linux built with musl libc and not using PAM to check passwords is in scope, Alpine Linux being one example. According to the OpenSSH maintainer and HKCERT, glibc systems such as Debian, Ubuntu and Red Hat are not in scope, though as of 8 November the Debian and Ubuntu trackers had not marked them unaffected. Anyone running sshd on Alpine should update or turn off password logins.
-date: 2026-11-09T00:00:00+08:00
+description: OpenSSH released 10.6p2 on 5 November, fixing a flaw that let an overly long password log in to accounts with no password set. Only sshd on Linux built with musl libc and not using PAM to check passwords is in scope, Alpine Linux being one example. According to the OpenSSH maintainer and HKCERT, glibc systems such as Debian, Ubuntu and Red Hat are not in scope. CISA added the flaw to its Known Exploited Vulnerabilities catalog on 9 November. Anyone running sshd on Alpine should update or turn off password logins.
+date: {created: 2026-11-09T00:00:00+08:00, updated: 2026-12-30T07:40:00+08:00}
 slug: openssh-sshole
 categories:
   - security
@@ -50,6 +50,12 @@ sources:
     url: https://www.hkcert.org/security-bulletin/openssh-multiple-vulnerabilities_20261106
     publisher: HKCERT
     date: 2026-11-06
+  - title: Known Exploited Vulnerabilities Catalog
+    url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+    publisher: CISA
+  - title: SSHole
+    url: https://sshole.events.greynoise.io/
+    publisher: GreyNoise
   - title: 漏洞警訊公告 (Vulnerability alerts)
     url: https://www.twcert.org.tw/tw/lp-169-1.html
     publisher: TWCERT/CC
@@ -85,11 +91,11 @@ According to Alpine's advisory, OpenSSH's default `PermitRootLogin prohibit-pass
 
 The OpenSSH release notes say the team considers the root cause to lie outside sshd, though it can be avoided in sshd. According to Ars Technica, a musl developer takes the position that the problem is the caller's misuse and that musl itself has no bug. He also said musl plans to change the mechanism in a later release.
 
-The flaw was later assigned CVE-2026-123158 (CVE being the shared numbering for public vulnerabilities), with a severity score (CVSS, out of 10) of 8.1. As of 8 November, none of OpenSSH, Alpine, Ars Technica or iThome had mentioned any case of the flaw being exploited, while HKCERT's bulletin says a public PoC (code demonstrating that the flaw can be exploited) is available. Ars Technica cites security firm Detectify as saying Shodan, a search engine that scans devices across the internet, lists around 22 million systems with SSH open on port 22. Ars assesses that only a fraction meet the conditions, but testing each one is quick and easy, so finding vulnerable devices would take little effort.
+The flaw was later assigned CVE-2026-123158 (CVE being the shared numbering for public vulnerabilities), with a severity score (CVSS, out of 10) of 8.1. HKCERT's 6 November bulletin says a public PoC (code demonstrating that the flaw can be exploited) is available. The security company GreyNoise first observed a successful exploitation of one of its own vulnerable sensors on 7 November, and the US agency CISA added the flaw to its Known Exploited Vulnerabilities (KEV) catalog on 9 November. Ars Technica cites security firm Detectify as saying Shodan, a search engine that scans devices across the internet, lists around 22 million systems with SSH open on port 22. Ars assesses that only a fraction meet the conditions, but testing each one is quick and easy, so finding vulnerable devices would take little effort.
 
 ## Perspective {#perspective}
 
-Red Hat's page says its products are not affected, because the OpenSSH in them links against glibc and uses PAM by default. As of 8 November, Debian's tracker marked OpenSSH in bookworm and trixie as vulnerable with an urgency of unimportant, and Ubuntu's page said "Needs evaluation". Debian's table gives `1:10.6p2-1` in sid as the fixed version and marks every earlier version vulnerable, from which we infer that the labels follow version numbers. The unimportant urgency is also consistent with HKCERT and the OpenSSH maintainer saying glibc systems are unaffected.
+Red Hat's page says its products are not affected, because the OpenSSH in them links against glibc and uses PAM by default. As of 29 December, Ubuntu's tracker marked `openssh` as not affected. Debian's table still marked bookworm and trixie as vulnerable, with an urgency of unimportant, and noted that packages built by Debian are not affected.
 
 Ars reports that Alpine's base image on Docker Hub has been downloaded more than a billion times, but according to Alpine's advisory, container users who do not run sshd inside the container are unaffected. Cloud images configured through cloud-init (the tool that applies settings when a cloud server first boots) to write `PasswordAuthentication no` are also out of scope.
 
@@ -107,4 +113,4 @@ According to Alpine's advisory, anyone managing sshd on Alpine themselves should
 
 If updating is not possible right away, password login can be turned off. According to the oss-security report, doing so avoids the flaw, at the cost of no longer being able to log in with a password. Alpine's advisory recommends confirming that key login works first and keeping the current session open until a new login has been tested.
 
-The advisory also describes how to check afterwards: look in the login logs for `Accepted password` on an account with no password, and treat the machine as compromised if a login cannot be ruled out. People who run only Debian, Ubuntu or Red Hat systems do not need to change settings for this flaw, according to the maintainer and HKCERT. This is an inference from the glibc and PAM conditions; as of 8 November the Debian and Ubuntu trackers had not been updated to match.
+The advisory also describes how to check afterwards: look in the login logs for `Accepted password` on an account with no password, and treat the machine as compromised if a login cannot be ruled out. People who run only Debian, Ubuntu or Red Hat systems do not need to change settings for this flaw, according to the maintainer and HKCERT. The Ubuntu and Debian trackers also state that their own packages are not affected.
