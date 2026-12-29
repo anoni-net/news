@@ -5,7 +5,7 @@
 只畫圖解這一塊，不建置整個網站。輸出在 .cache/figures/<檔名>/：
 - sheet.png：三個語系的手機寬度，加上 zh-TW 的深色模式與列印
 - blind.png：zh-TW，沒有標題，盲測時只給這一張
-文字超出圖框、互相重疊、壓到圖示，或線上的小圖示貼近一端時列出來，並以 1 結束。
+文字超出圖框、互相重疊或壓到圖示時列出來，線上小圖示的間距由 figures.py 檢查，並以 1 結束。
 """
 from __future__ import annotations
 
@@ -41,16 +41,6 @@ OVERLAPS = """(() => {
       if (!twoLines && hit(r, box(o), 3)) found.push("重疊：" + t.textContent + "、" + o.textContent);
     });
     art.querySelectorAll(".d-node").forEach(n => { if (hit(r, box(n), 4)) found.push("壓到圖示：" + t.textContent); });
-  });
-  // 線上的小圖示離兩端的圖框太近，看起來像黏在一邊。刻意疊在圖示角落的不算
-  const unit = frame.width / 360;
-  art.querySelectorAll(".d-badge").forEach(b => {
-    const r = box(b);
-    art.querySelectorAll(".d-node, .d-box").forEach(n => {
-      const q = box(n);
-      const gap = Math.hypot(Math.max(q.left - r.right, r.left - q.right, 0), Math.max(q.top - r.bottom, r.top - q.bottom, 0)) / unit;
-      if (gap > 0 && gap < 8) found.push("線上的圖示離圖框太近，只有 " + gap.toFixed(1) + "，要 8 以上");
-    });
   });
   return found;
 })()"""
@@ -162,7 +152,7 @@ def main() -> int:
     sheet.save(out / "sheet.png")
     if blind:
         blind.save(out / "blind.png")
-    print("\n".join(problems) if problems else "文字沒有重疊或超出圖框，線上的圖示間距正常")
+    print("\n".join(problems) if problems else "文字沒有重疊，也沒有超出圖框，線上的圖示間距正常")
     print(f"預覽：{out / 'sheet.png'}\n盲測：{out / 'blind.png'}")
     return 1 if problems else 0
 

@@ -150,3 +150,33 @@ def test_page_has_art_and_rss_has_only_text(tmp_path):
     text = "".join(item.text for item in feed.iter("{http://purl.org/rss/1.0/modules/content/}encoded"))
     assert "<figcaption>兩層中繼與直接連線的差別</figcaption><p class=\"diagram__alt\">上方的連線" in text
     assert "<svg" not in text
+
+
+# 線從 60 到 160，兩端各有一個半徑 25 的圖示，箭頭畫在 160 之外
+LINE = ('<figure kind="flow" height="120"><line d="M60 50H160" arrow="end"/>'
+        '<node icon="web" x="35" y="50"/><node icon="web" x="194" y="50"/>{}</figure>')
+
+
+@pytest.mark.parametrize("marks, expected", [
+    ('<badge icon="check-bold" x="110" y="50"/>', None),
+    ('<badge icon="check-bold" x="112" y="50"/>', None),
+    ('<badge icon="check-bold" x="72" y="50"/>', "兩側的線剩 3 與 79，至少要 8"),
+    ('<badge icon="check-bold" x="90" y="50"/>', "沒有置中，移到 110"),
+    # 範圍框的邊線擋住一段，置中要看剩下的那一段
+    ('<box x="100" y="20" w="200" h="60"/><dot x="80" y="50"/>', None),
+    ('<box x="100" y="20" w="200" h="60"/><dot x="110" y="50" hollow="yes"/>', "至少要 8"),
+    # 同一段線上有兩個小圖示時不必置中，彼此也要留空間
+    ('<dot x="80" y="50"/><dot x="130" y="50"/>', None),
+    ('<dot x="80" y="50"/><dot x="98" y="50"/>', "至少要 8"),
+    # 不在線上、疊在圖示角落，或剛好在端點的都不算
+    ('<badge icon="check-bold" x="52" y="33"/>', None),
+    ('<dot x="160" y="50"/>', None),
+])
+def test_marks_on_a_line_are_centred(tmp_path, marks, expected):
+    problems = load(tmp_path, LINE.format(marks)).problems
+    assert (problems == []) if expected is None else any(expected in problem for problem in problems), problems
+
+
+def test_marks_on_a_vertical_line(tmp_path):
+    figure = load(tmp_path, '<figure kind="flow" height="200"><line d="M50 20V120"/><badge icon="close-thick" x="50" y="40"/></figure>')
+    assert any("沒有置中，移到 70" in problem for problem in figure.problems), figure.problems
