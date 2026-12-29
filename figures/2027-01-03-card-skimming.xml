@@ -1,0 +1,20 @@
+<!-- 流向圖解：側錄程式跟著開店平台的檔案進到結帳頁，卡片資料在付款前就送到攻擊者。虛線是還沒發生的付款 -->
+<figure kind="flow" height="232">
+  <line d="M150 56V96" arrow="end"/>
+  <icon icon="bug" x="150" y="76" size="17" tone="risk" gap="yes"/>
+  <label text="skimmer" x="168" y="81" tone="risk" align="start"/>
+  <node icon="server" x="150" y="32" r="24"/>
+  <label text="platform" x="184" y="37" align="start"/>
+  <box x="102" y="107" w="96" h="96"/>
+  <icon icon="credit-card-outline" x="150" y="155" size="44"/>
+  <label text="checkout" x="150" y="222"/>
+  <line d="M59 155H91" arrow="end"/>
+  <node icon="account" x="34" y="155" label="you"/>
+  <line d="M198 178H282" dash="yes" arrow="end"/>
+  <label text="unpaid" x="240" y="170" scale="small"/>
+  <node icon="storefront-outline" x="318" y="178" r="24" label="store"/>
+  <line d="M198 134C236 134 240 78 283 78" tone="risk" arrow="end"/>
+  <icon icon="credit-card-outline" x="239" y="106" size="20" tone="risk" gap="yes"/>
+  <badge icon="bug" x="198" y="134" tone="risk"/>
+  <node icon="account" x="318" y="78" r="25" tone="risk" label="attacker" at="above"/>
+</figure>
