@@ -22,9 +22,20 @@
 
 從工作區或其他目錄開的 session 讀不到這裡的 `.claude/agents/`。這時改用通用的 subagent，明確指定表上的模型，並把對應 agent 檔的內文放進指示，不要另外寫一份更長的指示。
 
+### `.claude/skills/`
+
+四個 skill 對應選題到上線的流程，只寫步驟順序、停點與指示的模板。規則仍在 `guides/`、`SPEC.md` 與維護者工作區的選題規則，要改規則時改那幾份，skill 裡不另外抄。
+
+| skill | 時機 | 產出 |
+|---|---|---|
+| `news-plan-week` | 每週一次，需要維護者的工作區 | 候選匯入編輯台並回填，維護者選定的七天題目 |
+| `news-dispatch-day` | 每個發布日一次，在週規劃的對話裡 | 一段新的對話，指示裡只有這一天特有的事 |
+| `news-write-day` | 每個發布日一次，在新的對話裡 | 當天全部稿件的 PR，合併與編輯台的狀態 |
+| `news-recheck` | 上線前一晚，或事件有結果的日期之後 | 有變動的句子與建議改法，或下一次的提醒 |
+
 ### 從本 repo 開 session
 
-寫稿從本 repo 的主 clone 開 session，`.claude/agents/` 的七個 agent 才讀得到，派出的子代理也只帶本 repo 的說明。每一篇、每一則各開一個分支，從主 clone 開 worktree，起點寫 `origin/main`，例如 `git fetch origin main && git worktree add -b <分支> .claude/worktrees/<分支> origin/main`。`.claude/worktrees/` 已經寫進 `.gitignore`。
+寫稿從本 repo 的主 clone 開 session，`.claude/agents/` 的七個 agent 與 `.claude/skills/` 才能載入，派出的子代理也只帶本 repo 的說明。每一篇、每一則各開一個分支，從主 clone 開 worktree，起點寫 `origin/main`，例如 `git fetch origin main && git worktree add -b <分支> .claude/worktrees/<分支> origin/main`。`.claude/worktrees/` 已經寫進 `.gitignore`。
 
 ### 主對話的工作目錄
 
