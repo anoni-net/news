@@ -1,22 +1,23 @@
-"""產生導讀與導讀歷史日期頁的社群預覽卡片，上傳到圖片主機，寫進 og_cards/ 底下這一頁的登記檔。規則見 SPEC.md「預覽卡片」。
+"""產生導讀、導讀歷史與分類頁的社群預覽卡片，上傳到圖片主機，寫進 og_cards/ 底下這一頁的登記檔。規則見 SPEC.md「預覽卡片」。
 
     uv run tools/make_cards.py --dry-run [posts/<檔名>.md | history/MM-DD.md ...]
     NEWS_ASSETS_RSYNC=<rsync 目標> uv run tools/make_cards.py [posts/<檔名>.md | history/MM-DD.md ...]
 
 沒給檔名時處理所有還沒有卡片、或內容改過讓卡片過期的頁面，排程中的也算。三個語系各一張，
 用 tools/card.html 填入標題、分類（導讀歷史是「導讀歷史 · 年份」）與日期，再用 Chrome 截成
-1200×630 的 PNG。導讀歷史的日期頁用那一天最新的一則快照。
+1200×630 的 PNG。導讀歷史的日期頁用那一天最新的一則快照。分類頁與導讀歷史首頁用名稱當標題。
 
 --dry-run 只產圖，放在 .cache/cards/，另外產生一頁 .cache/cards/preview.html 把卡片排在一起看。
 拿掉 --dry-run 之後上傳到 $NEWS_ASSETS_RSYNC/og/，確認 https://assets.anoni.net/news/og/ 底下
-回 200，才寫進 og_cards/<文章的檔名>.toml 或 og_cards/history/<MM-DD>.toml。
+回 200，才寫進 og_cards/<文章的檔名>.toml、og_cards/history/<MM-DD>.toml 或 og_cards/category/<分類>.toml。
 卡片不進 repo，repo 裡只有登記檔。
 
-需要 Chrome 與 Noto Serif CJK、Noto Sans CJK 的 TC 與 SC 字型。
+需要 Chrome 與 Noto Serif CJK、Noto Sans CJK 的 TC 與 SC 字型。中文標題的斷行另用 jieba 斷詞，在 dev 群組裡。
 """
 from __future__ import annotations
 
 import argparse
+import base64
 import io
 import json
 import os
@@ -25,6 +26,7 @@ import subprocess
 import sys
 import tempfile
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 from PIL import Image
@@ -37,6 +39,8 @@ import build  # noqa: E402
 CACHE = ROOT / ".cache" / "cards"
 CHROME = os.environ.get("CHROME", "google-chrome")
 MAX_BYTES = 150_000
+# 同時開幾個 Chrome。改了模板要重做全部九百多張，一張一張截要二十分鐘以上
+WORKERS = min(8, max(1, (os.cpu_count() or 2) // 2))
 
 
 def dark_category_color(key: str) -> str | None:
@@ -46,18 +50,32 @@ def dark_category_color(key: str) -> str | None:
     return match.group(1) if match else None
 
 
+def title_cuts(data: dict) -> list[int] | None:
+    """中文標題裡 jieba 認為是詞界的位置。英文照空白斷，不需要。"""
+    if data["html_lang"] == "en":
+        return None
+    import jieba
+    jieba.setLogLevel(60)
+    cuts, at = [], 0
+    for word in jieba.cut(data["title"]):
+        cuts.append(at)
+        at += len(word)
+    return cuts
+
+
 def render(data: dict, out: Path) -> None:
     """填好模板，用 Chrome 截圖，再轉成調色盤 PNG 縮小檔案，不留 metadata。"""
     html_text = build.CARD_TEMPLATE.read_text(encoding="utf-8")
-    # 模板只寫了 2026-10 的分類顏色。改模板會讓所有卡片的雜湊一起換掉，之後加的分類改從 news.css 補上
-    key = data["label_class"]
-    if f".{key} {{" not in html_text:
+    # 改模板會讓所有卡片的雜湊一起換掉。之後加的分類還沒有自己的圖案時，底色從 news.css 補上，用模板的通用圖案
+    key = data["theme"]
+    if not re.search(rf'^\s*(?:.*, )?"?{re.escape(key)}"?: \["#', html_text, re.M):
         color = dark_category_color(key)
         if color is None:
             raise SystemExit(f"news.css 的深色模式沒有 .cat--{key} 的顏色")
-        html_text = html_text.replace("</style>", f"  .{key} {{ --cat: {color}; }}\n</style>", 1)
-    html_text = html_text.replace("LOGO_URL", (ROOT / "static" / "logo-wordmark-white.svg").as_uri())
-    html_text = html_text.replace("CARD_DATA", json.dumps(data, ensure_ascii=False))
+        data = {**data, "color": color}
+    logo = base64.b64encode((ROOT / "static" / "logo-wordmark-white.svg").read_bytes()).decode("ascii")
+    html_text = html_text.replace("LOGO_URL", f"data:image/svg+xml;base64,{logo}")
+    html_text = html_text.replace("CARD_DATA", json.dumps({**data, "cuts": title_cuts(data)}, ensure_ascii=False))
     with tempfile.TemporaryDirectory() as tmp:
         page = Path(tmp) / "card.html"
         page.write_text(html_text, encoding="utf-8")
@@ -68,6 +86,9 @@ def render(data: dict, out: Path) -> None:
         image = Image.open(shot).convert("RGB")
     if image.size != (1200, 630):
         raise SystemExit(f"{out.name}：卡片尺寸是 {image.size}，應該是 1200×630")
+    # 模板的程式出錯時底色不會填上，留下白底，不要把空白的卡片傳上去
+    if image.getpixel((8, 8)) == (255, 255, 255):
+        raise SystemExit(f"{out.name}：卡片沒有畫出來，用瀏覽器開模板看主控台的錯誤")
     out.parent.mkdir(parents=True, exist_ok=True)
     buffer = io.BytesIO()
     image.quantize(colors=128, method=Image.Quantize.MEDIANCUT).save(buffer, "PNG", optimize=True)
@@ -91,6 +112,8 @@ def pending(paths: list[str]) -> list[tuple[str, str, tuple[str, str, dict]]]:
         for version in day.translations.values() or [day]:
             if version.snapshots:
                 items.append((f"history/{day.mmdd}", version.where, version.lang, build.history_card(version, version.snapshots[-1])))
+    for key in [*build.categories_table(), "history"]:
+        items += [(f"category/{key}", f"category/{key}（{lang.code}）", lang, build.section_card(key, lang)) for lang in build.LANGS]
     if wanted:
         return [(where, lang.code, card) for name, where, lang, card in items if name in wanted]
     return [(where, lang.code, card) for _, where, lang, card in items if build.card_url(card, lang, cards) is None]
@@ -126,12 +149,20 @@ def main() -> int:
     if not todo:
         print("每篇導讀都有最新的卡片")
         return 0
-    made = []
-    for where, _, (_, rel, data) in todo:
+
+    def make(item: tuple[str, str, tuple[str, str, dict]]) -> tuple[str, Path]:
+        where, _, (_, rel, data) = item
         out = CACHE / rel
-        render(data, out)
-        made.append((where, out))
-        print(f"{where} → {rel}（{out.stat().st_size // 1024} KB）")
+        # 檔名帶著內容與模板的雜湊，試跑時產生過的不必重做
+        if not out.exists():
+            render(data, out)
+        return where, out
+
+    made = []
+    with ThreadPoolExecutor(WORKERS) as pool:
+        for where, out in pool.map(make, todo):
+            made.append((where, out))
+            print(f"{where} → {out.relative_to(CACHE)}（{out.stat().st_size // 1024} KB）", flush=True)
     print(f"預覽：{preview(made)}")
     if args.dry_run:
         return 0
@@ -144,12 +175,17 @@ def main() -> int:
     files = [f"{CACHE}/./{rel}" for _, _, (_, rel, _) in todo]
     subprocess.run(["rsync", "-a", "--relative", "--mkpath", *files, target.rstrip("/") + "/"], check=True)
     cards = build.load_cards()
-    for _, code, (key, rel, _) in todo:
-        url = build.ASSETS_PREFIX + rel
-        request = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "anoni-news-cards"})
+
+    def status(rel: str) -> tuple[str, int]:
+        request = urllib.request.Request(build.ASSETS_PREFIX + rel, method="HEAD", headers={"User-Agent": "anoni-news-cards"})
         with urllib.request.urlopen(request, timeout=30) as response:
-            if response.status != 200:
-                raise SystemExit(f"{url} 回 {response.status}，登記表沒有改動")
+            return rel, response.status
+
+    with ThreadPoolExecutor(WORKERS) as pool:
+        for rel, code in pool.map(status, [rel for _, _, (_, rel, _) in todo]):
+            if code != 200:
+                raise SystemExit(f"{build.ASSETS_PREFIX}{rel} 回 {code}，登記表沒有改動")
+    for _, code, (key, rel, _) in todo:
         cards.setdefault(key, {})[code] = rel
     keys = {key for _, _, (key, _, _) in todo}
     write_registry(cards, keys)
