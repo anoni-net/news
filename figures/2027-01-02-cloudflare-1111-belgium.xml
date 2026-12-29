@@ -1,0 +1,22 @@
+<!-- 範圍圖：在比利時用兩家公共解析服務，各有哪些網站無法開啟。虛線與叉是無法開啟，橘色是連無關盜播的網站都受影響 -->
+<figure kind="scope" height="222">
+  <line d="M62 98C80 94 74 54 87 54" arrow="end"/>
+  <line d="M62 114C80 118 74 160 87 160" arrow="end"/>
+  <node icon="account" x="40" y="106" r="22" label="you"/>
+  <line d="M168 54V30H220" dash="yes" arrow="end"/>
+  <line d="M142 54H168V78H220" arrow="end"/>
+  <badge icon="close-thick" x="194" y="30"/>
+  <badge icon="check-bold" x="194" y="78" tone="key"/>
+  <node icon="server" x="120" y="54" r="22" label="google"/>
+  <label text="block" x="120" y="109" scale="small"/>
+  <node icon="web" x="250" y="30" r="19"/>
+  <label text="listed" x="277" y="35" align="start"/>
+  <node icon="web" x="250" y="78" r="19"/>
+  <label text="other" x="277" y="83" align="start"/>
+  <line d="M142 160H215" tone="risk" dash="yes" arrow="end"/>
+  <badge icon="close-thick" x="178.5" y="160" tone="risk"/>
+  <node icon="server" x="120" y="160" r="22" label="cloudflare"/>
+  <label text="stop" x="120" y="215" scale="small"/>
+  <node icon="web" x="250" y="160" r="23" tone="risk"/>
+  <label text="all" x="281" y="165" align="start" tone="risk"/>
+</figure>

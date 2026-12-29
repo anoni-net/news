@@ -81,6 +81,17 @@ The skimmer got into the stores' websites without the stores changing any code, 
 
 The skimmer planted in the RenCommerce file waits until the shopper has filled in the card details, and sends them when the mouse pointer moves over the order button. It takes the card number, expiry date, security code, name, address, phone number and email address. On a phone or tablet, they are sent only when the button is tapped. The data travels over WebRTC, a browser technology for real-time connections, and leaves no trace in monitoring tools that check only ordinary web requests, so the store may not know.
 
+:::figure Card details leaving the checkout page before payment
+The skimmer sits in a file supplied by the e-commerce platform and reaches the checkout page along with that file. Once you have filled in your card details, and before you pay the store, the skimmer may already send them to the attacker.
+- `platform` Platform
+- `checkout` Checkout page
+- `skimmer` Skimmer
+- `unpaid` Not yet paid
+- `you` You
+- `store` Store
+- `attacker` Attacker
+:::
+
 A skimmer can also reach a page through another service the store uses. The one Sansec found in the shopping cart of the certificate authority DigiCert on 22 December 2026 came from a settings file that a translation service hosts for the company. A DigiCert spokesperson told the media that the service had been removed, that the problem was limited to the shopping cart, and that the issuing and validation of certificates were not affected. In comments reported on 24 December, DigiCert also advised people who had entered card details on its website in the past 30 days to watch their statements.
 
 The altered file may also sit on a company's own servers. Report URI, for example, found that a skimmer had been added to a file on servers run by the US retailer Lowe's itself.

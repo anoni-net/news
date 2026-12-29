@@ -69,6 +69,18 @@ The court gave the three companies 3 months from service of the August 2026 orde
 | Cisco OpenDNS | Withdrawn from Belgium since 17 December 2026 |
 | Google Public DNS (8.8.8.8) | Still available, with Belgium listed on Google's help page as a place where it blocks under orders |
 
+:::figure Effects of a blocklist and a nationwide shutdown on other websites
+In Belgium, Google blocks the piracy sites named in the order and other websites still open. Cloudflare stops its service there on 9 January 2027, so devices that use only 1.1.1.1 cannot open other websites either.
+- `you` Belgium
+- `google` Google DNS
+- `block` Blocks piracy only
+- `cloudflare` Cloudflare DNS
+- `stop` Off from 9 Jan
+- `listed` Piracy sites
+- `other` Other sites
+- `all` All sites
+:::
+
 The court's reason for including public resolvers was that blocking there strengthens the blocks imposed on internet providers. It found that public resolvers are technically able to block, and that the companies had not shown the cost or the effect on service quality to be disproportionate. Blocking starts only an hour and a half before each match, which is meant to make it harder for people to plan around it in advance. The court also held that geolocation errors would affect only a small number of people near the border who were trying to reach the listed sites.
 
 DAZN regards the withdrawal as Cloudflare's own choice, and told the Belgian broadcaster RTBF that neither DAZN nor the court had asked for it. Its statement to RTBF adds that the court had ordered targeted blocking of sites engaged in large-scale piracy, and that piracy causes considerable harm to consumers, to sport, and to the clubs and competitions that depend on income from broadcast rights.

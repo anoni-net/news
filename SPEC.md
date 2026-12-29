@@ -67,6 +67,7 @@ tools/
   card.html              # 每篇導讀與導讀歷史日期頁的預覽卡片模板
   make_cards.py          # 維護者產生預覽卡片，上傳到 assets.anoni.net 並登記
   ingest_images.py       # 維護者合併前把稿件裡的圖片搬到 assets.anoni.net
+  figure_blind.sh        # 圖解的盲測，在沒有專案背景的對話裡看圖
   figure_preview.py      # 畫圖解時的預覽、文字重疊檢查與盲測用的圖
   merge_prs.sh           # 依序更新分支、等 CI、合併幾個已同意合併的 PR
 authors.yml              # 署名清單，front matter 的 authors 對應這裡的鍵
