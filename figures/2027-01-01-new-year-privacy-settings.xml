@@ -1,0 +1,13 @@
+<!-- 範圍圖：上方是取消勾選之前存下的記錄，仍可能用於訓練。下方是日後的記錄，不再用於訓練 -->
+<figure kind="scope" height="250">
+  <line d="M96 48H190C236 48 226 117 270 117" tone="risk" arrow="end"/>
+  <line d="M94 184H206" dash="yes"/>
+  <badge icon="close-thick" x="150" y="184"/>
+  <line d="M14 128H58"/>
+  <line d="M162 128H206"/>
+  <label text="uncheck" x="110" y="132" scale="small"/>
+  <node icon="history" x="66" y="48" r="27" tone="risk" label="past"/>
+  <label text="possible" x="166" y="36" tone="risk"/>
+  <node icon="history" x="66" y="184" r="25" label="future"/>
+  <node icon="brain" x="310" y="117" r="29" label="training" wrap="10"/>
+</figure>
