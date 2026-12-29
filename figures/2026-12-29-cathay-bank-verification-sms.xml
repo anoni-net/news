@@ -1,0 +1,15 @@
+<!-- 判斷圖：粗線是收到驗證簡訊時的做法。代號或密碼被鎖定的人走下面，三種方式擇一重新設定 -->
+<figure kind="decision" height="244">
+  <line d="M62 100C92 100 82 50 116 50H281" tone="key" arrow="end"/>
+  <line d="M62 118C92 118 84 170 116 170H179" arrow="end"/>
+  <label text="sms" x="194" y="38" tone="key"/>
+  <label text="locked" x="112" y="193"/>
+  <node icon="account" x="36" y="109" label="you"/>
+  <node icon="message-lock-outline" x="318" y="50" r="27" tone="key" label="keep" wrap="10"/>
+  <label text="reset" x="270" y="124"/>
+  <box x="188" y="132" w="164" h="78"/>
+  <node icon="credit-card-outline" x="218" y="162" r="19" label="atm"/>
+  <node icon="cellphone" x="270" y="162" r="19" label="app"/>
+  <node icon="bank-outline" x="322" y="162" r="19" label="branch"/>
+  <label text="any" x="270" y="228" scale="small"/>
+</figure>

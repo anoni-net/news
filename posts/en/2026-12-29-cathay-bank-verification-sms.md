@@ -69,6 +69,19 @@ Some customers of Cathay United Bank in Taiwan received verification texts from 
 
 Customers who receive a verification text they did not request should not hand over the code, and the bank's notice says not to enter it, reply with it or provide it to anyone else. Adult customers whose user ID or password has been locked can apply to reset it at a Cathay United Bank ATM, in the CUBE App or at a branch. Customers who are minors must go to a branch with a legal representative or guardian and bring supporting documents.
 
+:::figure What to do about an unexpected code or a locked login
+Customers who receive a verification text they did not request should not hand over the code. Adults whose user ID or password is locked can apply to reset it at an ATM, in the CUBE App or at a branch, and minors must go to a branch with a legal representative or guardian.
+- `you` You
+- `sms` Unexpected code
+- `keep` Don't share it
+- `locked` Login locked
+- `reset` Reset
+- `atm` ATM
+- `app` App
+- `branch` Branch
+- `any` Any one, for adults
+:::
+
 The CUBE App is working normally and Alpha remains suspended, according to a notice the bank dated 24 December. Direct sign-in to CUBE online banking on the web was suspended from 25 to 27 December, with normal service at other times, and by 28 December the sign-in page no longer showed a suspension message. Another 24 December notice says the bank has upgraded its protections, and that a security verification screen may appear when its system detects suspicious activity.
 
 None of the attackers' login attempts succeeded, the bank told the Taiwanese technology outlet iThome. The bank also said the attackers may hold some customer information, and that they tried to exploit the service Alpha offers for resetting an online banking user ID and password. According to the bank, its initial investigation found that the information did not come from Cathay United Bank. What the attackers hold and how they obtained it are still being investigated.
