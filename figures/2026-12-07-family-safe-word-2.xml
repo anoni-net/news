@@ -1,0 +1,16 @@
+<!-- 判斷圖：粗線是對方答不出暗號時的做法，先掛斷再向原本的號碼或其他家人查證。下方的細線是答得出的情況，只證明對方知道暗號 -->
+<figure kind="decision" height="258">
+  <line d="M60 100C84 100 70 64 96 64H140" tone="key" arrow="end"/>
+  <line d="M60 124C84 124 70 190 96 190H252" arrow="end"/>
+  <line d="M204 64H213" tone="key" arrow="end"/>
+  <label text="wrong" x="92" y="44" tone="key"/>
+  <label text="right" x="164" y="178"/>
+  <node icon="account" x="34" y="112" label="you"/>
+  <node icon="phone-hangup-outline" x="176" y="64" r="27" tone="key" label="hangup"/>
+  <box x="224" y="8" w="132" h="116" tone="key"/>
+  <node icon="phone-outline" x="248" y="38" r="17"/>
+  <label text="number" x="270" y="43" align="start" wrap="10"/>
+  <node icon="account-group-outline" x="248" y="92" r="17"/>
+  <label text="others" x="270" y="97" align="start" wrap="10"/>
+  <node icon="information-outline" x="288" y="190" label="secret" wrap="18"/>
+</figure>

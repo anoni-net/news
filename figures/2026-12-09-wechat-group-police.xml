@@ -1,0 +1,18 @@
+<!-- 流向圖解：上方是海外帳號之間傳送的文件。橘色粗線是文件在伺服器上被分析、列進審查清單，下方是同一份文件之後傳給 +86 帳號時被擋下 -->
+<figure kind="flow" height="246">
+  <label text="between" x="160" y="20" scale="small"/>
+  <line d="M63 60H124" arrow="end"/>
+  <line d="M189 60H288" arrow="end"/>
+  <icon icon="file-document-outline" x="93.5" y="60" size="18" gap="yes"/>
+  <icon icon="file-document-outline" x="238.5" y="60" size="18" gap="yes"/>
+  <line d="M160 112V152" tone="risk" arrow="end"/>
+  <label text="analysed" x="173" y="136" align="start" tone="risk"/>
+  <node icon="account" x="36" y="60" label="you"/>
+  <node icon="server" x="160" y="60" r="27" label="server"/>
+  <node icon="account" x="324" y="60" label="member"/>
+  <line d="M189 190H282" dash="yes" arrow="end"/>
+  <badge icon="close-thick" x="235.5" y="190"/>
+  <label text="blocked" x="238" y="170"/>
+  <node icon="format-list-bulleted" x="160" y="190" r="27" tone="risk" label="list" wrap="18"/>
+  <node icon="account" x="318" y="190" label="mainland"/>
+</figure>

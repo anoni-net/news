@@ -57,6 +57,18 @@ According to the researchers, MySupport claimed to check cell tower signal, call
 
 Once the spyware received a command from the operator, it began recording, and kept recording while the app was in the background or the phone was locked. Recording stopped when the phone was unlocked, which Gizmodo reported was to keep the user from seeing the orange microphone indicator. The spyware also tracked location continuously and sent all contacts, along with the photos and videos in the photo library, back to the operator. The final version added code to read the WhatsApp chat database using an iOS vulnerability that was already public, and Gizmodo reported that iPhones updated to the latest version were not affected by this exploit.
 
+:::figure Data UltraMob can still take after a system update
+An iPhone on the latest version blocks the exploit that read WhatsApp data. If the user has granted the permissions and the app has been activated, recordings, location, contacts and photos can still be taken, so permissions need checking as well as updates.
+- `chats` WhatsApp chats
+- `blocked` Blocked by updating
+- `granted` Permissions you granted
+- `mic` Mic
+- `place` Location
+- `contacts` Contacts
+- `photos` Photos
+- `spyware` Spyware
+:::
+
 ## Perspective {#perspective}
 
 Without either the redemption code or the shortcut, the spyware does not start, so an app left on a phone after the store removal does nothing unless the operator supplies a code separately. Gizmodo cites a market estimate of fewer than 5,000 downloads, which puts the risk for most readers on the low side. The researchers found no victims, and it is not known whether anyone was actually monitored.
