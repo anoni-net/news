@@ -229,11 +229,8 @@ def _card_rel(stem: str, data: dict) -> str:
 
 def post_card(post: "Post") -> tuple[str, str, dict]:
     """導讀的卡片：登記表的鍵、圖片路徑與填進 tools/card.html 的文字。"""
-    s = strings()[post.lang.code]
     key = post.categories[0] if post.categories else "brief"
-    data = {"html_lang": post.lang.html, "product": s["product"], "site": "anoni.net/news",
-            "label": categories_table()[key][post.lang.code], "label_class": key,
-            "title": post.title, "date": format_date(s, "date", post.created.date())}
+    data = {"html_lang": post.lang.html, "theme": key, "label": categories_table()[key][post.lang.code], "title": post.title}
     lang = post.lang.path.strip("/") or "zh-tw"
     return post.path.stem, _card_rel(f"{post.created:%Y/%m}/{post.slug}-{lang}", data), data
 
@@ -241,11 +238,18 @@ def post_card(post: "Post") -> tuple[str, str, dict]:
 def history_card(day: "HistoryDay", snap: "Snapshot") -> tuple[str, str, dict]:
     """導讀歷史日期頁的卡片，用這一頁最新的一則快照。隔年增補之後內容不同，要重新產生。"""
     s = strings()[day.lang.code]
-    data = {"html_lang": day.lang.html, "product": s["product"], "site": "anoni.net/news",
-            "label": f"{s['history']} · {s['history_event_year'].format(year=snap.event.year)}",
-            "label_class": "history", "title": snap.title, "date": format_date(s, "date_short", day.calendar)}
+    data = {"html_lang": day.lang.html, "theme": "history", "title": snap.title,
+            "label": f"{s['history']} · {s['history_event_year'].format(year=snap.event.year)}"}
     lang = day.lang.path.strip("/") or "zh-tw"
     return f"history/{day.mmdd}", _card_rel(f"history/{day.mmdd}-{lang}", data), data
+
+
+def section_card(key: str, lang: "Lang") -> tuple[str, str, dict]:
+    """分類頁與導讀歷史首頁的卡片，名稱當標題。key 是分類的鍵，或 history。"""
+    s = strings()[lang.code]
+    data = {"html_lang": lang.html, "theme": key, "kind": "category", "label": s["product"],
+            "title": s["history"] if key == "history" else categories_table()[key][lang.code]}
+    return f"category/{key}", _card_rel(f"category/{key}-{lang.path.strip('/') or 'zh-tw'}", data), data
 
 
 def card_file(key: str, root: Path = CARDS_PATH) -> Path:
@@ -1870,7 +1874,8 @@ def build_target(target: Target, posts: list[Post], config: dict, env: Environme
         latest_by_day = {day.mmdd: visible[-1] for day, visible in hdays}
         write(Page(base, base + "index.html", False), "history_index.html.j2", lang, same_page("history/"),
               intro=intro, months=history_calendar(latest_by_day, current_time().month),
-              today=current_time().date())
+              today=current_time().date(),
+              og_image=card_url(section_card("history", lang), lang, cards) if target.clearnet else None, og_card=True)
         urls.append((target.abs_url(base), None, alternates(same_page("history/"), lang)))
         for i, (day, visible) in enumerate(hdays):
             # 前一天與後一天只連有快照的日期，12 月 31 日之後接回 1 月 1 日
@@ -2007,7 +2012,8 @@ def build_target(target: Target, posts: list[Post], config: dict, env: Environme
                   kind="category", category=key, heading=names[lang.code], posts=group, number=1, total=1,
                   intro=names["description"][lang.code], jsonld=crumbs,
                   days=timeline(group, []), prev_rel=None, next_rel=None, featured=None,
-                  featured_image=None)
+                  featured_image=None, og_image=card_url(section_card(key, lang), lang, cards) if target.clearnet else None,
+                  og_card=True)
             sitemap_urls.append((target.abs_url(base + suffix), None, alternates(same_page(suffix), lang)))
 
         if history:

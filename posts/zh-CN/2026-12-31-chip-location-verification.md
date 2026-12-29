@@ -1,6 +1,6 @@
 ---
 title: 美国出口芯片的位置上报与远程停用
-description: 出口到美国境外、为数据中心设计的 AI 芯片，之后可能都要有办法让人核查是否被走私，普通人装在个人电脑里的显卡依条文不受影响。商务部长还想让受管制的芯片一进入中国就停止运作。到 12 月 24 日，国会通过的法案还没有总统签署的记录，商务部的规则也还没公布。
+description: 出口到美国境外、为数据中心设计的 AI 芯片，之后可能都要有办法让人核查是否被走私，普通人装在个人电脑里的显卡依条文不受影响。商务部长还想让受管制的芯片一进入中国就停止运作。美国总统表示不会签署国会通过的法案，但会让它自动成为法律。商务部的规则到 12 月 29 日还没公布。
 date: 2026-12-31T00:00:00+08:00
 slug: chip-location-verification
 categories:
@@ -15,6 +15,10 @@ sources:
     url: https://engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/
     publisher: Engadget
     date: 2026-12-21
+  - title: "Trump says he won't sign AI chip export bill unanimously passed by Congress"
+    url: https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142
+    publisher: NBC News
+    date: 2026-12-27
   - title: Three Charged with Conspiring to Unlawfully Divert Cutting Edge U.S. Artificial Intelligence Technology to China
     url: https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence
     publisher: U.S. Department of Justice
@@ -59,7 +63,9 @@ authors:
   - anoni-net
 ---
 
-美国国会 12 月 21 日通过法案，要求出口到美国境外、为数据中心设计的 AI 芯片，都要有办法让人核查是否被走私到中国等受管制的目的地。到 12 月 24 日还没有总统签署的记录。成为法律之后，商务部要在一年内实施这项要求，出口到台湾的这类芯片也在范围内。普通人装在个人电脑里的显卡，依条文不受影响。
+美国国会 12 月 21 日通过法案，要求出口到美国境外、为数据中心设计的 AI 芯片，都要有办法让人核查是否被走私到中国等受管制的目的地。美国总统 12 月 27 日表示不会签署，但会让法案成为法律。依 NBC 的报道，总统到 1 月 1 日没有签署或否决，法案就自动成为法律。
+
+成为法律之后，商务部要在一年内实施这项要求，出口到台湾的这类芯片也在范围内。普通人装在个人电脑里的显卡，依条文不受影响。
 
 美国检方在 3 月起诉的一起走私案件里，指控至少约 5.1 亿美元的服务器在 2025 年春天被非法转运到中国，案件还没有定罪。美国 12 月也把台湾的 10 家公司与 2 人列入出口管制的实体清单，美方认定其中多数涉及转移先进芯片。
 
@@ -71,7 +77,7 @@ Nvidia 已经在 11 月 30 日宣布，美国以外出租 AI 算力的云服务�
 
 商务部长 12 月 17 日在参议院的听证会上表示，部里正在制定两项规则。一项要求芯片公司加上位置验证软件，另一项要让受管制的芯片一进入中国就停止运作。依部长的说法，远程停用的软件会像 GPS 一样判断芯片是否进入中国。部长的理由是走私正在发生，商务部的资源不足以全部查到，芯片公司应该承担更多责任。
 
-两项规则到 12 月 24 日都还没公布。国会通过的法案没有要求加上远程停用的功能，也没有禁止。
+两项规则到 12 月 29 日都还没公布。国会通过的法案没有要求加上远程停用的功能，也没有禁止。
 
 ## 导读观点 {#perspective}
 
