@@ -22,7 +22,7 @@ description: 寫 anoni.net/news 某一個發布日的全部稿件（導讀、導
 3. `news-writer` 寫初稿與 `map.md`
 4. `news-reviewer` 第一輪，意見用 `SendMessage` 交回同一個寫稿的子代理
 5. `news-reader`，只給成稿路徑
-6. 有圖解時照 `guides/figures.md`「流程」預覽與盲測，盲測派通用的子代理、模型用 Sonnet，只給 `blind.png`。兩輪仍看不懂就拿掉圖解。不適合畫圖的題目不必勉強
+6. 有圖解時照 `guides/figures.md`「流程」預覽與盲測，盲測派通用的子代理、模型用 Sonnet，只給 `blind.png`，照那一節的四題問，「看完之後會怎麼做」的答案要跟文章的結論一致。兩輪仍看不懂就拿掉圖解。不適合畫圖的題目不必勉強
 7. `news-rereviewer` 第二輪，需要時第三輪，輪數與停點照「審稿的輪數」
 8. zh-TW 定稿後才派 `news-zhcn` 與 `news-en`，再派 `news-rereviewer` 審兩個譯本
 9. `news-rereviewer` 做三個語系的寫作風格收尾，當天的稿件一起送。等譯本的審稿改完再送，兩份審稿才不會讀到改到一半的內容
