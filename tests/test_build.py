@@ -1892,6 +1892,32 @@ def test_card_url_only_when_registry_matches(tmp_path):
     assert build.card_url(build.post_card(post), post.lang, {key: {"zh-TW": rel}}) is None
 
 
+def test_section_cards(tmp_path):
+    """分類頁與導讀歷史首頁有自己的卡片，名稱當標題。"""
+    zh, _, en = build.LANGS
+    key, rel, data = build.section_card("finance", en)
+    assert key == "category/finance" and rel.startswith("og/category/finance-en-")
+    assert (data["theme"], data["title"], data["kind"]) == ("finance", build.categories_table()["finance"]["en"], "category")
+    assert build.section_card("history", zh)[2]["title"] == "導讀歷史"
+
+
+def test_category_page_uses_its_card(tmp_path, monkeypatch):
+    card = build.section_card("censorship", build.DEFAULT_LANG)
+    monkeypatch.setattr(build, "load_cards", lambda: {card[0]: {"zh-TW": card[1]}})
+    targets, _, _ = build.build(FIXTURES / "posts", tmp_path, ["clearnet", "onion"])
+    page = lambda name: (targets[name].out / "category/censorship/index.html").read_text(encoding="utf-8")
+    assert f'property="og:image" content="{build.ASSETS_PREFIX}{card[1]}"' in page("clearnet")
+    assert "assets.anoni.net/news/og/" not in page("onion")
+
+
+def test_every_category_has_a_pattern():
+    """模板裡每個分類都有自己的底色與圖案，沒有的會退回通用圖案。"""
+    template = build.CARD_TEMPLATE.read_text(encoding="utf-8")
+    themes = template[template.index("const THEMES"):template.index("const NS")]
+    for key in [*build.categories_table(), "history"]:
+        assert re.search(rf'(?<![\w-])"?{re.escape(key)}"?: \["#', themes), key
+
+
 def test_onion_never_points_og_image_at_the_card_host(fixture_site):
     """卡片只放在圖片主機上，onion 產物的 og:image 維持站內的全站預覽圖。"""
     targets, _, _ = fixture_site

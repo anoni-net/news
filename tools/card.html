@@ -1,91 +1,205 @@
 <!DOCTYPE html>
-<!-- 每篇導讀與導讀歷史日期頁的社群預覽卡片，由 tools/make_cards.py 填入 DATA 之後用 Chrome 截圖，1200×630。
-     配色照 SPEC.md「品牌與配色」，分類的顏色用 news.css 深色模式那一組，在墨色底上才夠亮。導讀歷史用品牌的淺藍。
+<!-- 社群預覽卡片，1200×630，由 tools/make_cards.py 填入 DATA 之後用 Chrome 截圖。設計的理由見 SPEC.md「預覽卡片」。
+     每個分類一種底色與一幅圖案，圖案全部由品牌 logo 的六角形組成。標題加粗白邊、逐行微微傾斜，像剪下來貼上去的字，
+     壓在圖案上仍然清楚。底色是 news.css 深色模式的分類色，mid 是同色相較深的一階。
      這是產圖用的本機檔案，不會進網站，可以用 JavaScript。改了這個檔案，所有卡片的檔名都會換掉。 -->
-<html lang="zh-Hant">
+<html>
 <head>
 <meta charset="utf-8">
 <style>
   html, body { margin: 0; width: 1200px; height: 630px; overflow: hidden; }
-  body {
-    position: relative;
-    background: #003e57;
-    color: #ffffff;
-    font-family: "Noto Sans CJK TC", sans-serif;
-    box-sizing: border-box;
-    padding: 64px 88px 0;
-  }
+  body { position: relative; font-family: "Noto Sans CJK TC", sans-serif; color: #003e57; }
   :lang(zh-Hans) body { font-family: "Noto Sans CJK SC", sans-serif; }
-  .brand { display: flex; align-items: center; gap: 28px; height: 52px; }
-  .brand img { height: 46px; width: auto; display: block; }
-  .brand span {
-    font-family: "Noto Serif CJK TC", serif; font-weight: 700; font-size: 32px; letter-spacing: 0.08em;
-    padding-left: 28px; border-left: 2px solid rgba(255, 255, 255, 0.35); line-height: 46px;
+  #art, #title { position: absolute; inset: 0; }
+  .tag {
+    position: absolute; left: 62px; bottom: 46px; display: flex; align-items: center; gap: 20px;
+    padding: 12px 22px; background: #ffffff; font-size: 30px; font-weight: 700; line-height: 40px;
   }
-  :lang(zh-Hans) .brand span { font-family: "Noto Serif CJK SC", serif; }
-  :lang(en) .brand span { font-family: Georgia, "Noto Serif", serif; letter-spacing: 0; }
-  .cat { margin: 64px 0 0; font-size: 34px; font-weight: 700; color: var(--cat); }
-  .cat::before {
-    content: ""; display: inline-block; width: 0.6em; height: 0.6em; margin-right: 0.4em;
-    border-radius: 4px; background: var(--cat); vertical-align: 0.05em;
-  }
-  h1 {
-    margin: 18px 0 0; max-width: 1024px;
-    font-family: "Noto Serif CJK TC", serif; font-weight: 700; line-height: 1.32; letter-spacing: 0.02em;
-    /* 沒有斷詞時中文逐字都能換行，再用 balance 讓各行長度平均，不會剩一個字落單，也不會讓 AI、Apple 這種開頭的英文自成一行 */
-    line-break: strict; overflow-wrap: anywhere; text-wrap: balance;
-  }
-  /* 中文標題先用 Intl.Segmenter 斷詞，只在詞與詞之間放 <wbr>，keep-all 擋掉詞中間的換行，「支援」不會拆成兩行。
-     單一個詞比一行還長時，仍由 overflow-wrap: anywhere 換行 */
-  h1.by-word { word-break: keep-all; }
-  :lang(zh-Hans) h1 { font-family: "Noto Serif CJK SC", serif; }
-  :lang(en) h1 { font-family: Georgia, "Noto Serif", serif; letter-spacing: 0; line-height: 1.22; word-break: normal; }
-  .foot {
-    position: absolute; left: 88px; right: 88px; bottom: 56px;
-    display: flex; justify-content: space-between; align-items: flex-end;
-    font-size: 30px; color: #e0f4ff;
-  }
-  .foot .date { padding-top: 14px; border-top: 6px solid #00aeff; }
-  .encryption { --cat: #5eead4; } .tracking { --cat: #fcd34d; } .surveillance { --cat: #fca5a5; }
-  .censorship { --cat: #d8b4fe; } .mobile { --cat: #93c5fd; } .security { --cat: #f9a8d4; }
-  .civil-society { --cat: #86efac; } .brief { --cat: #cbd5e1; } .history { --cat: #7dd3fc; }
+  /* logo 是白色的檔案，用遮罩上成墨色。遮罩讀不到 file:// 的檔案，由 make_cards.py 填成 data: 網址 */
+  .tag i { width: 166px; height: 40px; background: #003e57; -webkit-mask: url("LOGO_URL") center / contain no-repeat; mask: url("LOGO_URL") center / contain no-repeat; }
 </style>
 </head>
 <body>
-  <div class="brand"><img src="LOGO_URL" alt=""><span id="product"></span></div>
-  <p class="cat" id="cat"></p>
-  <h1 id="title"></h1>
-  <div class="foot"><span class="date" id="date"></span><span id="site"></span></div>
+<svg id="art" viewBox="0 0 1200 630"></svg>
+<svg id="title" viewBox="0 0 1200 630"></svg>
+<div class="tag"><i></i><span id="label"></span></div>
 <script>
-  var DATA = CARD_DATA;
+  const DATA = CARD_DATA;
+  const INK = "#003e57";
+  // 分類：[底色, 較深的一階, 圖案]。之後加的分類還沒有自己的圖案時，底色由 make_cards.py 從 news.css 帶入，圖案用 plain
+  const THEMES = {
+    encryption: ["#5eead4", "#22c3aa", core], tracking: ["#fcd34d", "#efa92b", trail],
+    surveillance: ["#fca5a5", "#ef6f6f", eyes], censorship: ["#d8b4fe", "#b583f0", wall],
+    mobile: ["#93c5fd", "#5b9df0", signal], security: ["#f9a8d4", "#ec6fae", crack],
+    "civil-society": ["#86efac", "#3fcb70", circle], finance: ["#a5b4fc", "#7487f0", coins],
+    press: ["#fdba74", "#f28a35", halftone], brief: ["#cbd5e1", "#93a3b8", week],
+    column: ["#f0abfc", "#d56ff0", quote], history: ["#7dd3fc", "#35aee8", rings],
+  };
+  const NS = "http://www.w3.org/2000/svg";
+  const add = (parent, name, attrs) => {
+    const node = document.createElementNS(NS, name);
+    for (const key in attrs) node.setAttribute(key, attrs[key]);
+    return parent.appendChild(node);
+  };
+  const [BG, MID, draw] = THEMES[DATA.theme] || [DATA.color, `color-mix(in oklab, ${DATA.color}, #000 22%)`, plain];
   document.documentElement.lang = DATA.html_lang;
-  document.getElementById("product").textContent = DATA.product;
-  var cat = document.getElementById("cat");
-  cat.textContent = DATA.label;
-  cat.className = "cat " + DATA.label_class;
-  var title = document.getElementById("title");
-  if (DATA.html_lang !== "en" && window.Intl && Intl.Segmenter) {
-    // 只在兩個詞相鄰的地方放 <wbr>，標點與空白跟著前後的詞，「，」不會落到下一行的開頭
-    var prev = null;
-    for (const part of new Intl.Segmenter(DATA.html_lang, { granularity: "word" }).segment(DATA.title)) {
-      if (prev && prev.isWordLike && part.isWordLike) title.appendChild(document.createElement("wbr"));
-      title.appendChild(document.createTextNode(part.segment));
-      prev = part;
+  document.body.style.background = BG;
+  document.getElementById("label").textContent = DATA.label;
+  const art = document.getElementById("art");
+
+  // 平頂的圓角六角形，跟 logo 同一個方向
+  function hexPath(x, y, r) {
+    const p = Array.from({ length: 6 }, (_, i) => [x + r * Math.cos(i * Math.PI / 3), y + r * Math.sin(i * Math.PI / 3)]);
+    const toward = (a, b) => [b[0] + (a[0] - b[0]) * 0.12, b[1] + (a[1] - b[1]) * 0.12];
+    return p.map((b, i) => {
+      const from = toward(p[(i + 5) % 6], b), to = toward(p[(i + 1) % 6], b);
+      return `${i ? "L" : "M"}${from} Q${b} ${to}`;
+    }).join("") + "Z";
+  }
+  const hex = (x, y, r, fill, extra) => add(art, "path", { d: hexPath(x, y, r), fill, ...extra });
+  const line = (x, y, r, stroke, width) => hex(x, y, r, "none", { stroke, "stroke-width": width });
+  // 蜂巢格，從 x0 排到右緣
+  function comb(r, x0, each) {
+    for (let c = 0, x = x0; x < 1200 + r; c++, x += r * 1.5)
+      for (let y = c % 2 ? -r : -r + r * 0.866; y < 630 + r; y += r * 1.732) each(x, y, c);
+  }
+
+  // 加密：一層包一層，中間只有一個核心
+  function core() { [470, 370, 272, 178, 86].forEach((r, i) => hex(1010, 315, r, i === 4 ? INK : i % 2 ? BG : MID)); }
+  // 追蹤：左右交錯的腳印，越近越大
+  function trail() {
+    // 每一步是大的腳掌加小的腳跟，沿著往左下的弧線走
+    for (let i = 0; i < 6; i++) {
+      const t = i / 5, x = 1090 - 250 * t, y = 40 + 500 * t + 40 * t * t, r = 34 + 30 * t, side = (i % 2 ? 1 : -1) * r * 1.35, fill = i > 3 ? INK : MID;
+      add(art, "g", { transform: `rotate(24 ${x + side} ${y})` }).append(
+        hex(x + side, y - r * 0.5, r, fill), hex(x + side, y + r * 0.98, r * 0.52, fill));
     }
-    title.className = "by-word";
-  } else {
-    title.textContent = DATA.title;
   }
-  document.getElementById("date").textContent = DATA.date;
-  document.getElementById("site").textContent = DATA.site;
-  // 標題從大字開始縮，放得進三行、又不碰到底下的日期為止
-  var h1 = document.getElementById("title");
-  var foot = document.querySelector(".foot").getBoundingClientRect().top;
-  for (var size = 76; size >= 44; size -= 2) {
-    h1.style.fontSize = size + "px";
-    var lines = Math.round(h1.getBoundingClientRect().height / (size * parseFloat(getComputedStyle(h1).lineHeight) / size));
-    if (lines <= 3 && h1.getBoundingClientRect().bottom < foot - 32) break;
+  // 監控：一整片眼睛盯著標題
+  function eyes() {
+    comb(88, 740, (x, y) => {
+      const a = Math.atan2(300 - y, 300 - x);
+      hex(x, y, 81, MID); hex(x + 30 * Math.cos(a), y + 30 * Math.sin(a), 34, INK);
+    });
   }
+  // 審查：一道空的缺口把兩邊隔開
+  function wall() {
+    comb(74, 760, (x, y) => {
+      const d = (x - 1000) * 0.75 + (y - 315) * 0.55;
+      Math.abs(d) < 90 ? line(x, y, 65, INK, 5) : hex(x, y, 68, d < 0 ? MID : INK);
+    });
+  }
+  // 手機：訊號格
+  function signal() {
+    for (let i = 0; i < 5; i++)
+      for (let j = 0; j <= i; j++) hex(776 + i * 105, 596 - j * 121 - (i % 2) * 60, 66, i < 3 ? INK : MID);
+  }
+  // 資安：裂成兩半的六角形，碎片掉下來
+  function crack() {
+    const zig = [[1016, -40], [956, 130], [1048, 232], [946, 352], [1040, 470], [970, 680]];
+    const half = (id, side) => {
+      const clip = add(add(art, "defs", {}), "clipPath", { id });
+      add(clip, "path", { d: `M${zig.map(String).join("L")}L${side} 680L${side} -40Z` });
+      return id;
+    };
+    const left = half("l", 500), right = half("r", 1500);
+    const g1 = add(art, "g", { transform: "translate(-4 6) rotate(-3 990 300)" }), g2 = add(art, "g", { transform: "translate(26 -6) rotate(3 990 300)" });
+    add(g1, "path", { d: hexPath(996, 300, 268), fill: INK, "clip-path": `url(#${left})` });
+    add(g2, "path", { d: hexPath(996, 300, 268), fill: MID, "clip-path": `url(#${right})` });
+    hex(1032, 588, 26, INK); hex(944, 604, 17, MID);
+  }
+  // 公民團體：圍成一圈的人
+  function circle() {
+    for (let i = 0; i < 6; i++) {
+      const a = i * Math.PI / 3 + Math.PI / 6;
+      hex(1000 + 196 * Math.cos(a), 306 + 196 * Math.sin(a), 105, i % 2 ? MID : INK);
+    }
+    line(1000, 306, 92, INK, 7);
+  }
+  // 金融：疊起來的錢幣
+  function coins() { for (let i = 0; i < 9; i++) hex(985 + (i % 2 ? 26 : -18), 690 - i * 62, 215, i % 2 ? MID : INK, { stroke: BG, "stroke-width": 12 }); }
+  // 新聞自由：印刷的網點，由密到疏
+  function halftone() { comb(33, 640, (x, y) => { const t = Math.min(1, Math.max(0, (x - 660 + (y - 315) * 0.35) / 500)); if (t > 0.04) hex(x, y, 34 * Math.sqrt(t), t > 0.7 ? INK : MID); }); }
+  // 每週短訊：七天，最後一天是週六的這一期
+  function week() {
+    [[840, 92], [996, 182], [1152, 92], [840, 272], [1152, 272], [996, 362], [996, 542]].forEach(([x, y], i) => hex(x, y, 96, i === 6 ? INK : i % 3 === 1 ? BG : MID, i % 3 === 1 ? { stroke: INK, "stroke-width": 6 } : {}));
+  }
+  // 專欄：一個人說的話，引號
+  function quote() {
+    for (const [x, fill] of [[850, INK], [1052, MID]]) {
+      hex(x, 226, 96, fill);
+      add(art, "path", { d: `M${x + 93} 232C${x + 97} 336 ${x + 41} 412 ${x - 54} 446L${x - 78} 396C${x - 22} 370 ${x + 6} 336 ${x + 8} 295Z`, fill });
+    }
+  }
+  // 導讀歷史：年輪，圓心偏一邊
+  function rings() { for (let i = 0; i < 13; i++) line(1040 - i * 7, 300 + i * 5, 34 + i * 40, i % 3 === 0 ? INK : MID, i % 3 === 0 ? 15 : 9); hex(1040, 300, 14, INK); }
+  function plain() { comb(74, 800, (x, y, c) => hex(x, y, 68, c % 2 ? MID : INK)); }
+  draw();
+
+  // 標題：先斷詞，再找最平均的斷行，字級從大往小試到放得下為止
+  const font = { en: 'Georgia, "Noto Serif", serif', "zh-Hans": '"Noto Serif CJK SC", serif' }[DATA.html_lang] || '"Noto Serif CJK TC", serif';
+  // DATA.cuts 是 make_cards.py 用 jieba 算出來可以斷的位置。瀏覽器的斷詞常把「參議院」、「人臉辨識」拆開，
+  // 兩邊都認為可以斷才換行。仍然拆錯的詞加在 KEEP
+  const KEEP = ["後量子", "后量子", "互聯網", "互联网", "尋釁滋事", "寻衅滋事", "離場者", "离场者", "外洩", "外泄", "SIM 卡", "SD 卡",
+    "iCloud Private Relay", "隨身碟", "服務商", "基地台", "維基解密", "维基解密", "應用程式", "应用程序", "曼徹斯特", "曼彻斯特", "馬京達瑙省", "马京达瑙省",
+    "華爾道夫", "华尔道夫", "巴登－符騰堡", "巴登-符腾堡"];
+  // 「的」不放在行首，數字跟著單位（1947 年、3 萬個），代號與網域不拆（C-22、twitter.com）
+  const glued = (before, next) => /^[的裡里者]/.test(next) || (/\d\s*$/.test(before) && /^[年月日條条款張张萬万個个篇週周夏]/.test(next)) || (/[A-Za-z0-9][-.－]$/.test(before) && /^[A-Za-z0-9]/.test(next));
+  const cuts = DATA.cuts && new Set(DATA.cuts);
+  const inside = (at) => (cuts && !cuts.has(at)) || KEEP.some((term) => {
+    for (let k = DATA.title.indexOf(term); k >= 0; k = DATA.title.indexOf(term, k + 1)) if (at > k && at < k + term.length) return true;
+    return false;
+  });
+  const words = [];
+  for (const part of new Intl.Segmenter(DATA.html_lang, { granularity: "word" }).segment(DATA.title)) {
+    // 標點跟著前一個詞，左括號與左引號跟著後一個詞
+    const last = words[words.length - 1] || "";
+    if (words.length && (inside(part.index) || glued(last, part.segment) || /[（《〈「『“(]$/.test(last) || (!part.isWordLike && !/^[（《〈「『“(]/.test(part.segment)))) words[words.length - 1] += part.segment;
+    else words.push(part.segment);
+  }
+  const pen = document.createElement("canvas").getContext("2d");
+  const measure = (text, size) => { pen.font = `700 ${size}px ${font}`; return pen.measureText(text.trimEnd()).width; };
+  function split(count, size) {
+    const widths = new Map(), width = (i, j) => {
+      const key = i * 1000 + j;
+      if (!widths.has(key)) widths.set(key, measure(words.slice(i, j).join(""), size));
+      return widths.get(key);
+    };
+    // 斷在「的、與」或標點後面最自然，斷在別的地方算寬一點，兩種差不多寬時就選前者
+    const rough = (j) => DATA.html_lang === "en" || /[的與与和及、，,：:；！？]\s*$/.test(words[j - 1]) ? 1 : 1.14;
+    let best = null, limit = Infinity;
+    (function go(i, left, cuts, widest) {
+      if (widest >= limit) return;
+      if (left === 1) { const w = Math.max(widest, width(i, words.length)); if (w < limit) { limit = w; best = [...cuts, words.length]; } return; }
+      for (let j = i + 1; j <= words.length - left + 1; j++) go(j, left - 1, [...cuts, j], Math.max(widest, width(i, j) * rough(j)));
+    })(0, count, [], 0);
+    if (!best) return [null, Infinity];
+    const rows = best.map((end, k) => words.slice(k ? best[k - 1] : 0, end).join("").trimEnd());
+    return [rows, Math.max(...rows.map((row) => measure(row, size)))];
+  }
+  const LEAD = 1.34, HEIGHT = 452;
+  let lines, size;
+  // 標題長時讓字多佔一點寬度，壓在圖案上靠白邊分開
+  for (size = DATA.kind === "category" ? 150 : 114; size >= 44 && !lines; size -= 2) {
+    const room = size >= 76 ? 830 : 1010;
+    for (let n = 1; n <= Math.min(5, words.length) && n * size * LEAD <= HEIGHT; n++) {
+      const [found, widest] = split(n, size);
+      if (found && widest <= room) { lines = found; break; }
+    }
+    if (lines) break;
+  }
+  const board = document.getElementById("title");
+  // 分類頁的標題短，靠下排在標籤上方，上半部留給圖案
+  const start = DATA.kind === "category" ? 478 - lines.length * size * LEAD : 56;
+  lines.forEach((text, i) => {
+    const x = 62 + [0, 34, 10, 46, 20][i], y = start + size * 0.92 + i * size * LEAD;
+    add(board, "text", {
+      x, y, transform: `rotate(${[-1, 0.7, -0.5, 0.8, -0.6][i]} ${x} ${y})`, "font-size": size, "font-weight": 700, "font-family": font,
+      fill: INK, stroke: "#ffffff", "stroke-width": Math.max(26, size * 0.35), "stroke-linejoin": "round", "paint-order": "stroke",
+    }).textContent = text;
+  });
+  // 給檢查斷行的工具讀
+  document.title = JSON.stringify([size, lines]);
 </script>
 </body>
 </html>

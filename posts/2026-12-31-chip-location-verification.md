@@ -1,6 +1,6 @@
 ---
 title: 美國出口晶片的位置回報與遠端停用
-description: 出口到美國境外、為資料中心設計的 AI 晶片，之後可能都要有辦法讓人查核是否被走私，一般人裝在個人電腦裡的顯示卡依條文不受影響。商務部長還想讓受管制的晶片一進入中國就停止運作。到 12 月 24 日，國會通過的法案還沒有總統簽署的紀錄，商務部的規則也還沒公布。
+description: 出口到美國境外、為資料中心設計的 AI 晶片，之後可能都要有辦法讓人查核是否被走私，一般人裝在個人電腦裡的顯示卡依條文不受影響。商務部長還想讓受管制的晶片一進入中國就停止運作。美國總統表示不會簽署國會通過的法案，但會讓它自動成為法律。商務部的規則到 12 月 29 日還沒公布。
 date: 2026-12-31T00:00:00+08:00
 slug: chip-location-verification
 categories:
@@ -9,7 +9,7 @@ regions:
   - US
 watch:
   - date: 2027-01-05
-    note: S.6088（Export Controls Modernization Act of 2026）有沒有簽署或否決，簽署的話記下施行日，第 4 節的一年期限從那天起算
+    note: S.6088（Export Controls Modernization Act of 2026）是否在 1 月 1 日前後未經簽署自動成為法律（總統 12 月 27 日表示不簽署），記下成為法律的日期，第 4 節的一年期限從那天起算
   - date: 2027-01-18
     note: 美國商務部有沒有公布晶片位置驗證或進到中國就停用的規則，核對適用的晶片範圍、由誰下停用指令、誤判之後如何處理
 sources:
@@ -20,6 +20,10 @@ sources:
     url: https://engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/
     publisher: Engadget
     date: 2026-12-21
+  - title: "Trump says he won't sign AI chip export bill unanimously passed by Congress"
+    url: https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142
+    publisher: NBC News
+    date: 2026-12-27
   - title: Three Charged with Conspiring to Unlawfully Divert Cutting Edge U.S. Artificial Intelligence Technology to China
     url: https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence
     publisher: U.S. Department of Justice
@@ -60,7 +64,9 @@ authors:
   - anoni-net
 ---
 
-美國國會 12 月 21 日通過法案，要求出口到美國境外、為資料中心設計的 AI 晶片，都要有辦法讓人查核是否被走私到中國等受管制的目的地。到 12 月 24 日還沒有總統簽署的紀錄。成為法律之後，商務部要在一年內實施這項要求，出口到台灣的這類晶片也在範圍內。一般人裝在個人電腦裡的顯示卡，依條文不受影響。
+美國國會 12 月 21 日通過法案，要求出口到美國境外、為資料中心設計的 AI 晶片，都要有辦法讓人查核是否被走私到中國等受管制的目的地。美國總統 12 月 27 日表示不會簽署，但會讓法案成為法律。依 NBC 的報導，總統到 1 月 1 日沒有簽署或否決，法案就自動成為法律。
+
+成為法律之後，商務部要在一年內實施這項要求，出口到台灣的這類晶片也在範圍內。一般人裝在個人電腦裡的顯示卡，依條文不受影響。
 
 美國檢方在 3 月起訴的一起走私案件裡，指控至少約 5.1 億美元的伺服器在 2025 年春天被違法轉送中國，案件還沒有定罪。美國 12 月也把台灣的 10 家公司與 2 人列入出口管制的實體清單，美方認定其中多數涉及轉移先進晶片。
 
@@ -72,7 +78,7 @@ Nvidia 已經在 11 月 30 日宣布，美國以外出租 AI 算力的雲端業�
 
 商務部長 12 月 17 日在參議院的聽證會上表示，部裡正在制定兩項規則。一項要求晶片公司加上位置驗證軟體，另一項要讓受管制的晶片一進入中國就停止運作。依部長的說法，遠端停用的軟體會像 GPS 一樣判斷晶片是否進入中國。部長的理由是走私正在發生，商務部的資源不足以全部查到，晶片公司應該承擔更多責任。
 
-兩項規則到 12 月 24 日都還沒公布。國會通過的法案沒有要求加上遠端停用的功能，也沒有禁止。
+兩項規則到 12 月 29 日都還沒公布。國會通過的法案沒有要求加上遠端停用的功能，也沒有禁止。
 
 ## 導讀觀點 {#perspective}
 
