@@ -33,6 +33,10 @@ ELEMENTS = {
 CHOICES = {"tone": TONES[1:], "at": ("above", "below"), "dash": ("yes",), "hollow": ("yes",), "gap": ("yes",),
            "arrow": ("end", "both"), "scale": ("small", "large"), "align": ("start", "middle")}
 NAMES = {"icon", "label", "text"}
+# 線上的小圖示跟兩側的圖框、箭頭與線的端點至少留這麼多。那段線上只有一個小圖示時要置中，容許相差這麼多
+MIN_GAP, MAX_SKEW = 8, 4
+# 一篇最多幾張圖解
+MAX_FIGURES = 3
 PATH_RE = re.compile(r"[MLHVCQ\d.,\s-]+")
 TOKEN_RE = re.compile(r"[MLHVCQ]|-?\d+(?:\.\d+)?")
 NAME_RE = re.compile(r"[a-z][a-z0-9-]*")
@@ -42,6 +46,11 @@ LABEL_RE = re.compile(r"^- `([^`]+)` (.+)$")
 MARKUP_RE = re.compile(r"[`\[\]<>*]|→|->|=>")
 # 顯示寬度的上限，中文字算 2、半形字元算 1
 LIMITS = {"zh": {"標題": 48, "標籤": 18, "說明": 240}, "en": {"標題": 70, "標籤": 28, "說明": 360}}
+
+
+def composition_names(stem: str) -> list[str]:
+    """一篇文章的構圖檔名稱，依圖解在內文裡的順序：<檔名>.xml、<檔名>-2.xml、<檔名>-3.xml。"""
+    return [f"{stem}{'' if n == 1 else f'-{n}'}.xml" for n in range(1, MAX_FIGURES + 1)]
 
 
 def text_width(text: str) -> int:
@@ -61,10 +70,10 @@ def wrap_label(text: str, width: int | None) -> list[str]:
     return [text[:cut], text[cut + 1:]]
 
 
-def path_ends(d: str) -> list[tuple[tuple[float, float], tuple[float, float]]]:
-    """路徑起點與終點的位置，各附一個決定方向的鄰近點。只用絕對座標的 M、L、H、V、C、Q。"""
+def path_points(d: str) -> list[tuple[tuple[float, float], bool]]:
+    """路徑上的點，附上從前一點到這裡是不是直線。曲線的控制點也算一點。只用絕對座標的 M、L、H、V、C、Q。"""
     tokens = TOKEN_RE.findall(d)
-    points: list[tuple[float, float]] = []
+    points: list[tuple[tuple[float, float], bool]] = []
     command, i = "", 0
     while i < len(tokens):
         if tokens[i].isalpha():
@@ -75,13 +84,19 @@ def path_ends(d: str) -> list[tuple[tuple[float, float], tuple[float, float]]]:
             raise ValueError(d)
         i += size
         if command == "H":
-            points.append((values[0], points[-1][1]))
+            points.append(((values[0], points[-1][0][1]), True))
         elif command == "V":
-            points.append((points[-1][0], values[0]))
+            points.append(((points[-1][0][0], values[0]), True))
         else:
-            points += list(zip(values[::2], values[1::2]))
+            points += [(point, command == "L") for point in zip(values[::2], values[1::2])]
     if len(points) < 2:
         raise ValueError(d)
+    return points
+
+
+def path_ends(d: str) -> list[tuple[tuple[float, float], tuple[float, float]]]:
+    """路徑起點與終點的位置，各附一個決定方向的鄰近點。"""
+    points = [point for point, _ in path_points(d)]
     return [(points[0], points[1]), (points[-1], points[-2])]
 
 
@@ -120,6 +135,8 @@ class Figure:
         # 畫的順序照檔案，後面的蓋在前面上
         order = {id(child): i for i, child in enumerate(root)}
         self.items.sort(key=lambda item: order[item[2]])
+        if not self.problems:
+            self.check_spacing()
 
     def add(self, element: ET.Element) -> None:
         tag, attrs = element.tag, dict(element.attrib)
@@ -171,6 +188,58 @@ class Figure:
     def at_year(self, year: float) -> float:
         x, w, start, end = self.axis
         return x + (year - start) * w / (end - start)
+
+    # ---- 線上的小圖示
+
+    @staticmethod
+    def marker(tag: str, a: dict[str, str]) -> tuple[float, float, float] | None:
+        """壓在線上的小圖示：圓心與半徑。"""
+        if tag == "badge":
+            return float(a["x"]), float(a["y"]), 9
+        if tag == "dot":
+            return float(a["x"]), float(a["y"]), 6 if "hollow" in a else 7
+        if tag == "icon" and "gap" in a:
+            return float(a["x"]), float(a["y"]), float(a["size"]) * 0.68
+        return None
+
+    def check_spacing(self) -> None:
+        """小圖示要在看得見的那段線中間。只看水平與垂直的線段，曲線上的不檢查。見 guides/figures.md「畫法」。"""
+        markers = [(tag, *found) for tag, a, _ in self.items if (found := self.marker(tag, a))]
+        for tag, a, _ in self.items:
+            if tag != "line":
+                continue
+            points = path_points(a["d"])
+            for (start, _), (end, straight) in zip(points, points[1:]):
+                if straight and (start[0] == end[0]) != (start[1] == end[1]):
+                    self.check_segment(start, end, markers)
+
+    def check_segment(self, start, end, markers) -> None:
+        along = 0 if start[1] == end[1] else 1
+        level, low, high = start[1 - along], *sorted((start[along], end[along]))
+        # 端點上的圓點是終點的標記，不是壓在線上的圖示
+        on_line = [(name, m[along], m[2]) for name, *m in markers
+                   if abs(m[1 - along] - level) < m[2] and low + 1 < m[along] < high - 1]
+        # 擋住這條線的範圍：圓框圖示、範圍框的邊線
+        blocks: list[tuple[float, float]] = []
+        for tag, a, _ in self.items:
+            if tag == "node":
+                center, r = (float(a["x"]), float(a["y"])), float(a.get("r", 25))
+                if (offset := abs(center[1 - along] - level)) < r:
+                    half = math.sqrt(r * r - offset * offset)
+                    blocks.append((center[along] - half, center[along] + half))
+            elif tag == "box":
+                corner, size = (float(a["x"]), float(a["y"])), (float(a["w"]), float(a["h"]))
+                if corner[1 - along] < level < corner[1 - along] + size[1 - along]:
+                    blocks += [(corner[along],) * 2, (corner[along] + size[along],) * 2]
+        for i, (name, at, r) in enumerate(on_line):
+            others = [(at2 - r2, at2 + r2) for j, (_, at2, r2) in enumerate(on_line) if j != i]
+            before = at - r - max([low] + [b for _, b in blocks + others if b <= at])
+            after = min([high] + [b for b, _ in blocks + others if b >= at]) - at - r
+            where = f"{self.where}：<{name}> 在 {num(at)}，兩側的線剩 {num(before)} 與 {num(after)}"
+            if min(before, after) < MIN_GAP:
+                self.problems.append(f"{where}，至少要 {MIN_GAP}，移動兩端的圖示留出空間")
+            elif len(on_line) == 1 and abs(before - after) > MAX_SKEW:
+                self.problems.append(f"{where}，沒有置中，移到 {num(at + (after - before) / 2)}")
 
     # ---- 產生 SVG
 

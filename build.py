@@ -882,39 +882,49 @@ def icon_path(name: str) -> str | None:
     return found.group(1) if found else None
 
 
-def process_figure(post: Post, figures_dir: Path, problems: list[str]) -> str:
-    """把內文的 :::figure 換成圖解，回傳要交給 Markdown 的內文。構圖在 figures/<同檔名>.xml。見 SPEC.md「圖解」。"""
+def process_figures(post: Post, figures_dir: Path, problems: list[str]) -> str:
+    """把內文的 :::figure 換成圖解，回傳要交給 Markdown 的內文。構圖檔的名稱見 figures.composition_names，見 SPEC.md「圖解」。"""
     blocks = list(figures.BLOCK_RE.finditer(post.body))
-    source = figures_dir / f"{post.path.stem}.xml"
     if re.search(r"^:::", figures.BLOCK_RE.sub("", post.body), re.M):
         problems.append(f"{post.where}：有 ::: 開頭的行不是完整的圖解，開頭寫 :::figure 加標題，結尾單獨一行 :::")
+    names = figures.composition_names(post.path.stem)
+    for name in names[len(blocks):]:
+        if (figures_dir / name).exists():
+            problems.append(f"{post.where}：有構圖檔 figures/{name}，內文的 :::figure 只有 {len(blocks)} 個")
     if not blocks:
-        if source.exists():
-            problems.append(f"{post.where}：有構圖檔 figures/{source.name}，內文卻沒有 :::figure")
         return post.body
-    if len(blocks) > 1:
-        problems.append(f"{post.where}：有 {len(blocks)} 張圖解，一篇最多一張")
+    if len(blocks) > figures.MAX_FIGURES:
+        problems.append(f"{post.where}：有 {len(blocks)} 張圖解，一篇最多 {figures.MAX_FIGURES} 張")
     if post.categories in (["brief"], ["column"]):
         problems.append(f"{post.where}：每週短訊與專欄不放圖解")
+    if any(not post.body[a.end():b.start()].strip() for a, b in zip(blocks, blocks[1:])):
+        problems.append(f"{post.where}：兩張圖解之間至少要隔一段內文")
+    body, end = [], 0
+    for block, name in zip(blocks, names):
+        body += [post.body[end:block.start()], figure_markup(post, block, figures_dir / name, problems)]
+        end = block.end()
+    return "".join(body) + post.body[end:]
+
+
+def figure_markup(post: Post, block: re.Match, source: Path, problems: list[str]) -> str:
+    """一張圖解的 HTML，有問題時留著原本的內文。"""
     if not source.exists():
         problems.append(f"{post.where}：缺少構圖檔 figures/{source.name}")
-        return post.body
-    title, alt, labels, found = figures.parse_block(blocks[0]["title"], blocks[0]["body"],
-                                                    post.lang.code == "en", post.where)
+        return block.group(0)
+    title, alt, labels, found = figures.parse_block(block["title"], block["body"], post.lang.code == "en", post.where)
     figure = figures.Figure(source, icon_path)
     # 構圖檔三個語系共用，問題只在 zh-TW 報一次
     if post.lang == DEFAULT_LANG:
         found += figure.problems
     if not figure.problems:
         if missing := [name for name in figure.labels if name not in labels]:
-            found.append(f"{post.where}：圖解缺少標籤 {missing}")
+            found.append(f"{post.where}：圖解缺少標籤 {missing}，見 figures/{source.name}")
         if extra := [name for name in labels if name not in figure.labels]:
             found.append(f"{post.where}：圖解的標籤 {extra} 不在 figures/{source.name} 裡")
     problems += found
     if found or figure.problems:
-        return post.body
-    markup = figures.render(title, alt, figure.svg(labels))
-    return post.body[:blocks[0].start()] + f"\n{markup}\n" + post.body[blocks[0].end():]
+        return block.group(0)
+    return f"\n{figures.render(title, alt, figure.svg(labels))}\n"
 
 
 def process_images(post: Post, store: AssetStore, problems: list[str]) -> None:
@@ -1048,7 +1058,7 @@ def load_posts(posts_dir: Path, authors: dict[str, dict], store: AssetStore | No
             continue
         if post:
             figures_dir = (posts_dir.parent if lang.dir else posts_dir).parent / "figures"
-            post.html = render_markdown(process_figure(post, figures_dir, problems))
+            post.html = render_markdown(process_figures(post, figures_dir, problems))
             process_images(post, store or AssetStore(), problems)
             posts.append(post)
 
@@ -1239,9 +1249,9 @@ def load_site(posts_dir: Path, authors: dict[str, dict], store: AssetStore | Non
             problems += error.problems
             by_lang[lang.code] = []
     problems += check_translations(posts_dir)
-    names = {path.stem for path in posts_dir.glob("*.md")}
-    problems += [f"figures/{path.name}：找不到同檔名的文章 posts/{path.stem}.md"
-                 for path in sorted((posts_dir.parent / "figures").glob("*.xml")) if path.stem not in names]
+    names = {name for path in posts_dir.glob("*.md") for name in figures.composition_names(path.stem)}
+    problems += [f"figures/{path.name}：找不到同檔名的文章"
+                 for path in sorted((posts_dir.parent / "figures").glob("*.xml")) if path.name not in names]
     if favicons is not None:
         resolve_favicons([post for posts in by_lang.values() for post in posts], favicons, store or AssetStore(), problems)
     if problems:
