@@ -49,6 +49,17 @@ Send mail as will keep working both on the web and in the Gmail mobile apps, for
 
 To fetch mail over POP, Gmail has to sign in to the other mailbox's account. Sending as a work or school address is similar, because Gmail has to connect to that mailbox's outgoing mail server. According to the setup instructions for Send mail as, users enter that SMTP server (the host that sends the mail) in Gmail, along with the account's username and password.
 
+:::figure Two ways to receive mail after Gmail ends POP fetching
+Gmail on the web stops fetching mail over POP in January 2027. After that, the original mailbox can forward mail to Gmail, or a mail client on your own device can connect to the original mailbox directly, with the login details stored on the device.
+- `pop` POP fetching ends
+- `forward` Automatic forwarding
+- `client` Mail client
+- `login` Login on device
+- `origin` Original mailbox
+- `gmail` Gmail
+- `device` Your device
+:::
+
 ## Perspective {#perspective}
 
 Reading and sending from several mailboxes in one place means deciding who signs in to those mailboxes, and that is where the two options after the POP shutdown differ. The simplest is to have the original mailbox forward automatically to Gmail, where you can still reply from the original address with Send mail as. The original provider carries out the forwarding, so Gmail no longer needs your login details to receive the mail, though sending from the original address may still require them, as it does for work and school accounts. iThome quoted TechRepublic's reminder to check whether an employer allows work mail to be forwarded before setting it up.
