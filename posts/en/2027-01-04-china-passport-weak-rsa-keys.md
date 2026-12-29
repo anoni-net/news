@@ -52,6 +52,16 @@ One of the conditions this depends on is that nobody outside can work out the pr
 
 An RSA public key contains a number made by multiplying two large primes, and its security rests on how hard it is for anyone else to split that number back into the original two. In 20 of the certificates the two primes are too close together, and Fermat's factorization method separates them quickly. Another 38 share a prime with another key, and computing the greatest common divisor of the two numbers reveals it.
 
+:::figure Two RSA keys that share a prime
+Each RSA public key contains the product of two primes. When two keys use the same prime, the greatest common divisor of the two numbers reveals it, and the private keys of both can then be worked out.
+- `a` Key A
+- `b` Key B
+- `left` Prime
+- `right` Prime
+- `shared` Shared prime
+- `broken` Both private keys exposed
+:::
+
 The researcher reported the weaknesses to ICAO and to China's national cybersecurity response team (CNCERT) on 24 and 26 October 2026. By his account, ICAO replied on 18 December that the affected certificates had been added to a certificate revocation list (a list published by the issuing country of certificates that should no longer be trusted). ICAO also asked him to consider not disclosing the matter publicly, and he declined. This is only the researcher's account, which does not give ICAO's reasons, and as of 29 December 2026 we had found no public statement from ICAO or CNCERT.
 
 A revocation list only has an effect if inspection systems check it, and once they do, passports whose signatures rely on these certificates will not pass electronic verification. That does not in itself make the passports invalid. Under ICAO's passport specifications, the inspecting side can turn to non-electronic security features to judge whether a passport is genuine.

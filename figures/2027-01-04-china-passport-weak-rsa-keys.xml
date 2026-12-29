@@ -1,0 +1,19 @@
+<!-- 流向圖解：兩把金鑰各由兩個質數組成，中間的質數相同，找出它就能算出兩把私鑰 -->
+<figure kind="flow" height="236">
+  <line d="M80 58L56 96"/>
+  <line d="M102 56L160 96" tone="risk"/>
+  <line d="M280 58L304 96"/>
+  <line d="M258 56L200 96" tone="risk"/>
+  <node icon="key-variant" x="90" y="32" r="22"/>
+  <label text="a" x="38" y="37"/>
+  <node icon="key-variant" x="270" y="32" r="22"/>
+  <label text="b" x="322" y="37"/>
+  <box x="10" y="98" w="90" h="52"/>
+  <label text="left" x="55" y="129"/>
+  <box x="122" y="98" w="116" h="52" tone="risk"/>
+  <label text="shared" x="180" y="129" tone="risk"/>
+  <box x="260" y="98" w="90" h="52"/>
+  <label text="right" x="305" y="129"/>
+  <line d="M180 150V182" tone="risk" arrow="end"/>
+  <label text="broken" x="180" y="214" tone="risk"/>
+</figure>
