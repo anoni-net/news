@@ -61,6 +61,16 @@ SUCI (Subscription Concealed Identifier) is a way of encrypting the SIM card's i
 
 Taiwan Mobile is explicit about what happens without a new card: existing 5G service keeps working normally and does not slow down. Chunghwa Telecom and FET list the new card only as a condition for using 5G SA, and as of 22 December neither had asked existing customers to replace their cards or set a deadline. Going by that condition, their existing 4G and 5G service should be unaffected as well.
 
+:::figure Four checks before replacing a SIM card for 5G SA
+Consider a new card only if you want 5G SA, your phone supports it, your plan qualifies and the places you usually go are covered. If any of the four does not apply, you can keep your current card.
+- `want` Want 5G SA
+- `phone` Phone support
+- `plan` Eligible plan
+- `area` Local coverage
+- `new` Consider new SIM
+- `keep` Keep SIM
+:::
+
 More people can use 5G SA than in early December. Chunghwa Telecom's service, called 5G A+, officially launched on 21 December, while Taiwan Mobile's is called 5G+ and FET's is 超5G ("super 5G"). All three now support iPhone 14 and later models, and Chunghwa Telecom and FET require iOS 27.3 or later, a version released on 14 December.
 
 The fee for replacing the card is separate from the fee for using 5G SA. The terms the three carriers had published as of 22 December are:

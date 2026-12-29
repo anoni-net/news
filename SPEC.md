@@ -42,6 +42,7 @@ pages/                   # 文章以外的固定頁面：關於頁、訂閱頁�
   reading.md
   zh-CN/about.md、zh-CN/subscribe.md、zh-CN/reading.md
   en/about.md、en/subscribe.md、en/reading.md
+figures/                 # 圖解的構圖檔，檔名同文章，三個語系共用，見「圖解」
 strings.toml             # 介面文字，三個語系各一組
 templates/               # Jinja2 模板
   _layout.html.j2
@@ -66,10 +67,12 @@ tools/
   card.html              # 每篇導讀與導讀歷史日期頁的預覽卡片模板
   make_cards.py          # 維護者產生預覽卡片，上傳到 assets.anoni.net 並登記
   ingest_images.py       # 維護者合併前把稿件裡的圖片搬到 assets.anoni.net
+  figure_preview.py      # 畫圖解時的預覽、文字重疊檢查與盲測用的圖
   merge_prs.sh           # 依序更新分支、等 CI、合併幾個已同意合併的 PR
 authors.yml              # 署名清單，front matter 的 authors 對應這裡的鍵
 site.toml                # 兩個輸出目標的差異
 build.py
+figures.py               # 把構圖檔與稿件裡的文字組成圖解
 layout_check.py          # 驗證第 8 項，用 headless Chrome 量版面
 tests/
   test_build.py
@@ -445,6 +448,7 @@ zh-CN 與 en 照同樣的結構放在 `/news/zh-cn/history/` 與 `/news/en/histo
 - `sources` 要包含 zh-TW 的每一筆網址，可以再加。導讀觀點為了比較各地狀況而查證的資料，來源加在該版本的 `sources`。原文標題照錄，三個版本都不翻譯
 - 內文的錨點集合三個版本相同，`{#perspective}` 這類分享出去的段落連結換了語系照樣有效
 - 圖片共用同一個網址，替代文字與圖說各版本用自己的語言寫
+- 圖解共用同一份構圖檔，標題、標籤與說明各版本用自己的語言寫（見「圖解」）
 
 ### 介面
 
@@ -489,7 +493,58 @@ zh-CN 與 en 照同樣的結構放在 `/news/zh-cn/history/` 與 `/news/en/histo
 - 圖片要獨立成一段，替代文字與圖說都必填。圖說轉成 `<figure>` 與 `<figcaption>`
 - 自動補上 `width`、`height`、`loading="lazy"` 與 `decoding="async"`，載入時版面不會跳動
 - RSS 裡的圖片用完整網址，指向產物裡的副本
-- 不收 SVG，SVG 裡可以夾帶程式碼與對外請求
+- 不收 SVG 檔，SVG 裡可以夾帶程式碼與對外請求，嵌進頁面時會在 `anoni.net` 底下執行。建置程式產生的圖示與圖解不在此限，見「圖解」
+
+### 圖解 {#figures}
+
+導讀可以放一張圖解，用圖示與線條說明一件事如何運作，分成流向圖解、判斷圖、範圍圖與時間軸四種。什麼時候畫、怎麼畫與盲測的流程見 `guides/figures.md`，這一節寫格式與產生的方式。
+
+文字與構圖分開放，文字寫在三個語系各自的稿件裡，構圖放在 `figures/<文章檔名>.xml`，三個語系共用。`figures.py` 把兩者組成內嵌的 SVG：
+
+```markdown
+:::figure 標題，名詞片語
+說明，一到三句，給朗讀、螢幕閱讀器與 RSS。
+- `you` 你
+- `site` 網站
+:::
+```
+
+- 不寫成 fenced code，因為 `docs_style_lint.py` 會略過程式碼區塊，圖裡的文字就沒有人檢查
+- 只用在導讀，一篇最多一張。每週短訊、專欄與導讀歷史不用
+- 三個語系的標籤名稱要跟構圖檔完全相同，少一個或多一個都建置失敗。構圖檔沒有對應的文章時也失敗
+- 標題與標籤不能有冒號、句號與句尾的標點，三種文字都只收純文字
+- 長度上限：標題中文約 24 個字、英文 70 個字元，標籤 9 個字、28 個字元，說明 120 個字、360 個字元
+
+構圖檔的最外層是 `<figure kind="flow" height="222">`，`kind` 是 `flow`、`decision`、`scope` 或 `timeline`。寬度固定 360，跟手機的內文欄相近，畫的時候就是手機上看到的大小。後面的元素蓋在前面的上面：
+
+| 元素 | 用途 | 屬性 |
+|---|---|---|
+| `node` | 圓框圖示加標籤 | `icon`、`x`、`y`，選填 `r`（預設 25）、`label`、`at="above"`、`wrap` |
+| `icon`、`badge` | 單獨的圖示、線上的小圖示 | `icon`、`x`、`y`，`icon` 另需 `size`，壓在線上時加 `gap="yes"` |
+| `line` | 連線 | `d`（絕對座標的 M、L、H、V、C、Q），選填 `dash="yes"`、`arrow="end"` 或 `"both"`。箭頭畫在端點外 9 |
+| `dot` | 被傳送的資料 | `x`、`y`，選填 `hollow="yes"` |
+| `box` | 範圍 | `x`、`y`、`w`、`h`，選填 `dash="yes"` |
+| `label` | 文字 | `text`、`x`、`y`，選填 `scale="small"` 或 `"large"`、`align="start"`、`wrap` |
+| `axis`、`bar` | 時間軸與期間 | `axis` 的 `x`、`y`、`w`、`from`、`to`，`bar` 的 `x1`、`x2`、`y` |
+
+- 除了 `axis`，都可以加 `tone`：`key`（重點）、`risk`（要小心的地方）、`off`（次要，或已經移除）
+- 時間軸的位置寫 `@2020.3`，建置時依 `axis` 的起迄換算，間隔不會畫錯比例
+- `label` 與 `text` 寫標籤的名稱，不寫文字。`wrap` 是一行的寬度，超過時在空白處折成兩行，給英文用
+- 圖示取自 `templates/icons/`，新增時照 `templates/icons/README.md` 登記來源
+- 不在表上的元素與屬性一律建置失敗，寫不進程式碼、外部網址、顏色與字級
+
+產生的 HTML 是 `<figure class="diagram">`，依序是 `<figcaption>`、`aria-hidden` 的 SVG，以及畫面上隱藏的說明。朗讀與螢幕閱讀器讀標題與說明，不讀 SVG 裡零散的標籤。RSS 拿掉 SVG，留標題與說明，閱讀器多半會濾掉 SVG 而留下沒有順序的標籤文字。
+
+顏色與線條全部由 `news.css` 決定：
+
+- 底色、框線與文字沿用現有的變數。另加一個 `--c-risk`（淺色 `#b84300`、深色 `#ffa066`），只給 `tone="risk"`。橘色在文件站是行動與活動的顏色，也接近 news 的追蹤與新聞自由兩個分類色，圖解裡的橘色一定跟粗線、警示圖示或文字一起出現，不用來標示分類，所以列為例外
+- `--c-risk` 在底色與節點底色上的對比度都要 4.5:1，由驗證第 9 項檢查
+- 圖最寬 30rem，再寬圖裡的字會比內文大
+- 列印時全部改成黑色，高對比模式改用系統色，靠粗細、虛實與圖示分辨
+
+`tools/figure_preview.py` 產生三個語系、深色模式與列印的預覽，檢查文字有沒有重疊或超出圖框，並輸出盲測用的無標題版本。
+
+已發布的文章補上圖解、內文沒有改變時，跟補上 `related` 一樣不算更正，`date.updated` 不動。
 
 ### 原文的網站圖示
 

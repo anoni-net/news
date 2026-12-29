@@ -64,6 +64,18 @@ iPhone 的 Safari 開著 iCloud Private Relay（iCloud+ 付費方案的一部分
 
 Private Relay 把 Safari 的連線分成兩層中繼，真實 IP 只交給 Apple 營運的第一層，第三方營運的第二層再產生一個臨時 IP 去連網站。Apple 的設計目標是任何一方都無法同時知道使用者是誰、造訪了哪些網站。WebTransport 是網頁跟伺服器另外開一條 HTTP/3 連線的功能。研究者 8 月的文章提到，WebKit（iOS 上的瀏覽器實際上都使用的網頁引擎）建立這條連線時不經過 Private Relay，網站收到的因此是真實 IP。
 
+:::figure iOS 27.3 的 WebTransport 漏洞與真實 IP 外洩
+Private Relay 把連線分成 Apple 與第三方營運的兩層中繼，網站只收到臨時 IP。WebTransport 建立的連線沒有經過這兩層中繼，網站收到的是真實 IP。
+- `you` 你
+- `relay` Private Relay
+- `first` Apple
+- `second` 第三方
+- `site` 網站
+- `flaw` WebTransport 漏洞
+- `real` 真實 IP
+- `temp` 臨時 IP
+:::
+
 WebTransport 在 8 月就出過同樣的問題，研究者當時公開 WebKit 有三個功能會繞過代理設定，另外兩個是 DNS 預先解析與一項 WebAuthn 登入驗證的功能。Apple 在 iOS 26.6.1 修補了開著 Private Relay 時外洩 IP 的部分，但 WebKit 建立 WebTransport 連線時仍不依照瀏覽器的代理設定。Privacy Guides 的說明是，27.3 修好了代理設定的問題，WebTransport 卻在同一次修改之後重新繞過 Private Relay。Privacy Guides 也轉述研究者的推測，可能是 Apple 程式碼裡各修一個問題的兩個分支合併時出錯。
 
 ## 導讀觀點 {#perspective}

@@ -96,6 +96,13 @@ In its decision, the authority held that using Grindr is itself information that
 
 The case grew out of complaints the Norwegian Consumer Council and noyb, a European privacy advocacy group, filed in 2020 against Grindr and several adtech companies. Grindr itself was fined NOK 65 million in December 2021, a fine upheld in turn by the Privacy Appeals Board, the Oslo District Court and the Court of Appeal. According to the authority's annual report for 2025, the Court of Appeal's judgment of October 2025 was not appealed further and is final.
 
+:::figure The six-year gap between Xandr's violations and Norway's fine
+The Norwegian Data Protection Authority found violations from July 2018 to April 2020. Its decision came on 2 October 2026, more than six years later.
+- `violation` Unlawful processing
+- `gap` 6+ years
+- `fine` Fine
+:::
+
 ## Perspective {#perspective}
 
 A Microsoft spokesperson told netzpolitik.org, a German digital policy outlet, that the investigation and decision concern conduct before Microsoft acquired Xandr, and that the interpretation of legal standards and practice has developed since. The spokesperson added that the company is reviewing the decision and evaluating its options.

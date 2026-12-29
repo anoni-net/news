@@ -38,6 +38,12 @@ categories:
 | Example MT6000、MT3000、MT300N-V2 | 已有修補版，研究者重測後認為只修了一部分，另有改用開源驅動的韌體 |
 | averyveryverylongidentifier_without_any_break_opportunity | 還沒有修補版 |
 
+:::figure A relayed connection compared with a direct one
+The upper connection passes through a relay, so the website receives a temporary IP address. The lower one goes straight to the website.
+- `you` You
+- `site` A website label
+:::
+
 ## 重現方式 {#reproduce}
 
 ```bash

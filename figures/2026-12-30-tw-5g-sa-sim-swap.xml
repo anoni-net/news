@@ -1,0 +1,26 @@
+<!-- 判斷圖：條件都符合才往右走到新卡，任一項不符合就往下，沿用舊卡 -->
+<figure kind="decision" height="216">
+  <line d="M40 81V158"/>
+  <badge icon="close-thick" x="40" y="116"/>
+  <line d="M59 62H81" tone="key" arrow="end"/>
+  <badge icon="check-bold" x="70" y="62" tone="key"/>
+  <node icon="access-point" x="40" y="62" r="19" label="want" at="above" wrap="10"/>
+  <line d="M110 81V158"/>
+  <badge icon="close-thick" x="110" y="116"/>
+  <line d="M129 62H151" tone="key" arrow="end"/>
+  <badge icon="check-bold" x="140" y="62" tone="key"/>
+  <node icon="cellphone" x="110" y="62" r="19" label="phone" at="above" wrap="10"/>
+  <line d="M180 81V158"/>
+  <badge icon="close-thick" x="180" y="116"/>
+  <line d="M199 62H221" tone="key" arrow="end"/>
+  <badge icon="check-bold" x="210" y="62" tone="key"/>
+  <node icon="receipt-text-outline" x="180" y="62" r="19" label="plan" at="above" wrap="10"/>
+  <line d="M250 81V158"/>
+  <badge icon="close-thick" x="250" y="116"/>
+  <line d="M269 62H291" tone="key" arrow="end"/>
+  <badge icon="check-bold" x="280" y="62" tone="key"/>
+  <node icon="map-marker-outline" x="250" y="62" r="19" label="area" at="above" wrap="10"/>
+  <line d="M40 158H271" arrow="end"/>
+  <node icon="sim" x="320" y="62" r="19" tone="key" label="new" at="above" wrap="10"/>
+  <node icon="sim-outline" x="304" y="158" r="22" label="keep"/>
+</figure>

@@ -145,3 +145,12 @@ def test_gap_sentences_in_history_and_front_matter(tmp_path):
     post = write(tmp_path, "posts/a.md", text + "\n", f"---\ndescription: {text}\n---\n\n")
     found = [item for item in prose_check.check(post) if "資料缺口" in item]
     assert len(found) == 1 and "front matter" in found[0]
+
+
+def test_figure_title_should_be_a_noun_phrase(tmp_path):
+    for title in ("WebTransport 會繞過兩層中繼", "四項都符合，才需要考慮換卡", "位置還在照片裡", "卡號就被送走"):
+        path = write(tmp_path, "posts/a.md", f":::figure {title}\n說明。\n- `you` 你\n:::\n")
+        assert any("像句子" in item for item in prose_check.check(path)), title
+    for title in ("5G SA 換卡前的四項確認", "社會福利資料的流向", "被害人通報的四個管道", "Brave 移除後仍在照片裡的資訊"):
+        path = write(tmp_path, "posts/a.md", f":::figure {title}\n說明。\n- `you` 你\n:::\n")
+        assert not any("像句子" in item for item in prose_check.check(path)), title

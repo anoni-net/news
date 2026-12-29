@@ -68,6 +68,18 @@ Two researchers reported the problem on X on 14 December, and the privacy inform
 
 Private Relay routes Safari's connections through two relays: the real IP address goes only to the first, operated by Apple, and the second, operated by a third party, generates a temporary IP address to connect to the website. Private Relay is designed so that no single party can know both who the user is and which sites they visit. WebTransport is a feature that lets a web page open a separate HTTP/3 connection to a server. According to the researchers' August article, the connection that WebKit (the web engine that every browser on iOS in practice uses) builds for this does not go through Private Relay, so the website receives the real IP address.
 
+:::figure The WebTransport flaw in iOS 27.3 and the exposed IP address
+Private Relay sends connections through two relays, one run by Apple and one by a third party, so the website receives only a temporary IP address. A connection made with WebTransport skips both relays, and the website receives the real IP address.
+- `you` You
+- `relay` Private Relay
+- `first` Apple
+- `second` 3rd party
+- `site` Website
+- `flaw` WebTransport flaw
+- `real` Real IP
+- `temp` Temporary IP
+:::
+
 WebTransport had the same problem in August, when the researchers made public three WebKit features that bypass proxy settings, the other two being DNS prefetching and a WebAuthn feature used in sign-in verification. In iOS 26.6.1 Apple fixed the part that leaked the IP address with Private Relay turned on, but WebKit still ignored the browser's proxy settings when building WebTransport connections. Privacy Guides' explanation is that 27.3 fixed the proxy settings issue, yet after that same change WebTransport once again bypasses Private Relay. Privacy Guides also relays the researchers' theory that the error may have come from merging two branches of Apple's code, each of which fixed one of the problems.
 
 ## Perspective {#perspective}

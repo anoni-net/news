@@ -46,6 +46,17 @@ authors:
 
 Brave announced on 12 November that, from version 1.98, its desktop browser automatically removes the `FBMD` identifier that Meta adds to Facebook photos whenever an image is saved or uploaded. People using Brave on desktop get the protection once they update. As of 15 November the Android and iOS versions do not have it, and the announcement describes them only as planned. A photo's location, device model and capture time are outside the scope of this change.
 
+:::figure Data left in a photo after Brave removes the Meta identifier
+Brave on desktop removes the identifier that Meta adds to photos. The location, device model and capture time are outside the scope of the change and stay in the photo.
+- `photo` Photo
+- `id` Meta identifier
+- `removed` Removed by Brave
+- `left` Still in the photo
+- `place` Location
+- `model` Device model
+- `time` Time
+:::
+
 According to Brave's announcement, Meta stores the identifier in photo metadata (data attached to the file that is not normally visible) defined by the International Press Telecommunications Council (IPTC). The IPTC sets standards for the news industry, and photographers and publishers use its formats to embed captions, author names and copyright information in images.
 
 When the IPTC tested how Facebook handles uploaded photos, it found that Facebook deleted most of the existing metadata and added a long string beginning with `FBMD` to the "Special Instructions" field. When someone else downloaded the same photo and uploaded it again, the value stayed the same. Brave repeated the test in July and found the identifier still there.

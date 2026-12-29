@@ -47,7 +47,7 @@ EN_ABBREVIATIONS = ("U.S.", "U.K.", "D.C.", "e.g.", "i.e.", "No.", "Mr.", "Ms.",
 )
 # 句號後面可能先接引號或括號，下一句也可能是小寫開頭的產品名（iOS、npm）
 EN_END = re.compile(r"(?:(?<=[.!?])|(?<=[.!?][\"”’)])|(?<=[.!?][\"”’)]{2}))\s+(?=[A-Za-z0-9\"“(`\x00])")
-SKIP_PREFIXES = ("#", "- ", "* ", "+ ", "|", ">", "!!!", "???")
+SKIP_PREFIXES = ("#", "- ", "* ", "+ ", "|", ">", "!!!", "???", ":::")
 FENCES = ("```", "~~~")
 MAX_SELF_REFERENCES = 2
 MAX_GAP_SENTENCES = {"history": 0}
@@ -64,6 +64,9 @@ HAN = re.compile(r"[\u4e00-\u9fff]")
 MAX_SENTENCE_HAN = 80
 PAREN = re.compile(r"（[^（）]*）")
 SOURCE_IN_PAREN = re.compile(r"依|根據|引述|轉述|報導|保存的|收錄")
+# 圖解的標題要寫成名詞片語（guides/figures.md「文字」）。出現這些字時多半寫成了句子，名詞裡的不算
+FIGURE_TITLE = re.compile(r"^:::figure\s+(.+)$", re.M)
+SENTENCE_LIKE = re.compile(r"(?<![社機机協协])[會会](?![議议員员計计])|才(?!能)|就(?![業业學学])|被(?!害)|[讓让]|[還还](?!原)|不再|了$")
 
 
 def site_parts(path: Path) -> tuple[str, ...]:
@@ -224,12 +227,19 @@ def transcription(path: Path, blocks: list[tuple[int, str]]) -> list[str]:
     return found
 
 
+def figure_titles(path: Path) -> list[str]:
+    text = path.read_text(encoding="utf-8").replace("\r\n", "\n")
+    return [f"{path}:{text.count(chr(10), 0, match.start()) + 1}：圖解的標題讀起來像句子，改成名詞片語：{match.group(1)}"
+            for match in FIGURE_TITLE.finditer(text) if SENTENCE_LIKE.search(match.group(1))]
+
+
 def check(path: Path) -> list[str]:
     english = is_english(path)
     limit = max_sentences(path)
     blocks, meta_texts = paragraphs(path)
     found = []
     if not english:
+        found += figure_titles(path)
         for text in meta_texts:
             found += long_sentences(text, f"{path}:front matter")
             found += gap_in_front_matter(text, f"{path}:front matter")
