@@ -1,0 +1,12 @@
+<!-- 流向圖解：機構外洩的資料與你的公開貼文被騙徒合併，用來詐騙你與親友。粗線的公開貼文是自己能減少的部分 -->
+<figure kind="flow" height="226">
+  <line d="M75 50H104C134 50 128 102 157 102" arrow="end"/>
+  <line d="M75 170H104C134 170 128 118 157 118" tone="key" arrow="end"/>
+  <line d="M215 110H284" tone="risk" arrow="end"/>
+  <label text="scam" x="251" y="96" tone="risk"/>
+  <label text="reduce" x="162" y="192" tone="key"/>
+  <node icon="database-outline" x="50" y="50" label="leaked" wrap="12"/>
+  <node icon="message-text-outline" x="50" y="170" tone="key" label="posts" wrap="12"/>
+  <node icon="account-alert-outline" x="190" y="110" tone="risk" label="fraudster"/>
+  <node icon="account" x="318" y="110" label="you" wrap="10"/>
+</figure>

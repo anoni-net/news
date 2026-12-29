@@ -70,6 +70,18 @@ Even once Part 2 is in force, it will not bind every provider straight away. The
 
 Regulations can require providers to retain metadata (records about communications other than their content) for up to six months, but cannot require them to retain the content of communications, web browsing history or social media activity. A ministerial order can contain only the kinds of provisions that such regulations could. A provider that receives an order may not disclose it without permission, and that includes the fact that it received one. Before issuing an order, the minister must decide whether any of it would be appropriate to make public.
 
+:::figure C-22 and users before and after Part 2 takes effect
+As of 22 December 2026, Part 2 of C-22 is not in force and users do not need to change their settings. Providers may have to retain metadata only once Part 2 is in force and they are covered by regulations or receive an order.
+- `you` You
+- `now` Now
+- `keep` No changes needed
+- `later` After Part 2 starts
+- `rule` Regulation
+- `order` Order
+- `either` If either applies
+- `retain` Retain metadata
+:::
+
 Windscribe has said it is moving its headquarters, but as of 22 December it had not published the new location or a date for the move. Its concern is being forced to retain metadata about its users while being barred from telling them. The announcement also says the company would first have to receive an order, or be covered by regulations, before it had to start collecting data.
 
 ## Perspective {#perspective}

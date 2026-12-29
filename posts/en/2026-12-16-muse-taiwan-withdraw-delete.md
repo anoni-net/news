@@ -67,6 +67,16 @@ Deleting the app from a phone is not among the deletion methods listed on Meta's
 
 Connectors are the permissions that let Muse link up with other services such as Gmail and calendars. In SmartScope's summary, disconnecting a connector stops Muse from exchanging data with that service, but information Muse retrieved before the disconnection may remain in its memory or chat history. Mail that has already been sent cannot be recalled.
 
+:::figure Data Muse may still hold after a mailbox is disconnected
+According to SmartScope's summary, disconnecting the mailbox stops Muse from exchanging data with it. Information it retrieved earlier may remain in its memory or chat history and has to be deleted separately.
+- `unlink` Disconnected
+- `left` May remain in Muse
+- `memory` Memory
+- `chat` Chat history
+- `mailbox` Mailbox
+- `delete` Delete separately
+:::
+
 According to Meta's published settings guide, as carried by Taiwanese media, once "Help improve our AI models" (the AI training setting) is switched off, past and future interactions will not be used for future model training. According to SmartScope's summary of the Japanese help page, the setting is on by default when Muse is first used.
 
 Users can view, edit or delete what is in Muse's memory, and according to the settings guide they can also ask Muse in a chat to forget information about a particular topic or person. SmartScope's summary of the help pages also says that information learned from deleted content may remain in Muse's memory, and describes a request to forget only as clearing information as far as possible.

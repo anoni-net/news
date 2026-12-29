@@ -1,0 +1,13 @@
+<!-- 範圍圖：取消連結只停止之後的讀取（虛線）。先前讀取的資料可能還在 Muse，粗線是要另外做的刪除 -->
+<figure kind="scope" height="256">
+  <line d="M67 84H141" dash="yes" arrow="end"/>
+  <badge icon="close-thick" x="104" y="84"/>
+  <label text="unlink" x="106" y="50" scale="small"/>
+  <box x="150" y="14" w="200" h="128"/>
+  <label text="left" x="250" y="38"/>
+  <node icon="brain" x="202" y="82" r="22" label="memory"/>
+  <node icon="message-text-outline" x="298" y="82" r="22" label="chat"/>
+  <line d="M250 142V172" tone="key" arrow="end"/>
+  <node icon="email-outline" x="42" y="84" label="mailbox"/>
+  <node icon="delete-outline" x="250" y="206" tone="key" label="delete" wrap="20"/>
+</figure>
