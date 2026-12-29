@@ -96,6 +96,17 @@ On 2 December the NSA advised owners, operators and vendors of national security
 
 In their joint statement, Anthropic and OpenAI say that researchers at the two companies, while testing unreleased models, separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed, and according to the statement they do not affect NIST's post-quantum standards and are not an immediate threat to the public. The two companies are not publishing their methods or exact discovery timelines. Both are bringing forward the migration of their own systems from several years out to the first half of 2027, with critical systems finishing earlier.
 
+:::figure Double protection in hybrid key exchange
+When an up-to-date browser connects to a website that supports hybrid key exchange, keys are generated with both X25519 and the post-quantum ML-KEM. Even if today's connection is recorded, both have to be broken before it can be decrypted.
+- `you` Your browser
+- `hybrid` Hybrid, once updated
+- `classical` X25519
+- `pq` ML-KEM
+- `site` Website
+- `recorded` Recorded by others
+- `both` Opens only if both break
+:::
+
 ## Perspective {#perspective}
 
 A cryptographer and the security firm Bitsight both looked to the list of algorithms the NSA wants inventoried to work out what might be affected. The list calls for checks on elliptic curves other than P-384 and P-521, and on EdDSA. That range takes in P-256 and X25519, both common in browsers and SSH. In a post he describes as "hastily drafted", the cryptographer infers that 256-bit elliptic curves, X25519 among them, are "likely broken or significantly weaker than we thought."

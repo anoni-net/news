@@ -1,0 +1,13 @@
+<!-- 流向圖解：連線受到兩種演算法並用的保護（粗線），有人從線上錄下的內容要兩半都被破解才會解開 -->
+<figure kind="flow" height="238">
+  <line d="M63 76H288" tone="key" arrow="end"/>
+  <line d="M270 76V149" arrow="end"/>
+  <box x="80" y="8" w="172" h="118" tone="key"/>
+  <label text="hybrid" x="166" y="30" tone="key"/>
+  <node icon="lock-outline" x="126" y="72" r="22" tone="key" label="classical"/>
+  <node icon="lock-outline" x="206" y="72" r="22" tone="key" label="pq"/>
+  <node icon="laptop" x="36" y="76" label="you" wrap="9"/>
+  <node icon="web" x="324" y="76" label="site"/>
+  <node icon="database-outline" x="270" y="184" label="recorded" wrap="18"/>
+  <label text="both" x="166" y="189" wrap="18"/>
+</figure>

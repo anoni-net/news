@@ -66,6 +66,17 @@ The new setting is on the Search Services History page in My Google Activity, an
 
 Both checkboxes apply only to the seven services above, and activity in Gemini and YouTube is managed by their own settings (for Gemini, see our [Scope and opt-out of model training on Gemini personal account chats](https://anoni.net/news/en/2026/11/gemini-chat-training/){target="_blank"}). The new setting covers future activity only, so history saved while the box was checked can still be used for training unless the user deletes it from Search Services History. Anything already selected for a training dataset stays there even if the history is deleted, because, according to the help page, it is no longer connected to the account.
 
+:::figure Keeping Google search history out of AI training, December 2026
+People who already see the checkbox can uncheck it and keep their history, and future history is not used to train generative AI models. Those who do not see it yet have to turn the history off for now. Feedback you submit and use necessary for safety purposes are exceptions.
+- `you` You
+- `goal` Opting out of AI training
+- `shown` Checkbox available
+- `uncheck` Uncheck it
+- `kept` History stays
+- `missing` No checkbox yet
+- `off` History off
+:::
+
 ## Perspective {#perspective}
 
 People who already see the checkbox can confirm that the history is still on and then uncheck it, and for those who do not see it yet, turning the history off is the only option until it appears. According to the help page, accounts still on the older Web & App Activity setting are governed by that setting. Deleting an item that the timeline marks "This activity is eligible for model training" keeps it from being selected for training later, though anything already in a training dataset is retained for up to 4 years. Search Services History on Google Accounts obtained through a school is not used to train generative AI models in the first place, and work account users should first check whether an administrator has already disabled training.

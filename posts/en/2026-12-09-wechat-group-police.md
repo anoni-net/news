@@ -56,6 +56,18 @@ Messages sent or received by +86 accounts are checked against a keyword list on 
 
 Files and images sent in a group made up entirely of overseas accounts are still analysed. In an experiment for another report, Citizen Lab first sent sensitive documents that had never circulated before to a group containing only overseas accounts. When the same documents were later sent to a +86 account they were blocked on the spot, while documents that had not first passed between overseas accounts were not blocked in real time. The report's conclusion was that the documents had been analysed during the earlier transmission and added to the censorship list used to filter +86 accounts, while the transmission between overseas accounts was not itself blocked.
 
+:::figure Files from overseas accounts and WeChat's censorship list
+Citizen Lab concluded from an experiment that sensitive documents sent between overseas accounts were not blocked, but were analysed on the way and added to a censorship list. When the same documents were later sent to a +86 account, they were blocked on the spot.
+- `between` Between overseas accounts
+- `you` You
+- `server` WeChat
+- `member` Recipient
+- `analysed` File analysed
+- `list` Censorship list
+- `blocked` Blocked later
+- `mainland` +86 account
+:::
+
 ## Perspective {#perspective}
 
 Judging from the scope of the two reports, the parts of the researcher's hypothesis backed by experiments are that messages sent or received by +86 accounts are checked against keywords on the server, and that files passed between overseas accounts are analysed. The experiment in the second report tested only files, not text messages between overseas accounts. Neither report shows that data was handed to law enforcement, and the step from the group being reported to public security organs contacting its members lies outside what the reports covered.
