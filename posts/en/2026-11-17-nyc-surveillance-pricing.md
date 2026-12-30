@@ -56,6 +56,18 @@ The New York City Council voted 44 to 5 on 12 November to pass a bill that, with
 
 The bill calls the practice it bans surveillance pricing, while a draft from the US Federal Trade Commission (FTC) and documents from industry groups call it personalized pricing. The text defines it as pricing set completely or in part by an algorithm that uses personal data to offer different prices to different customers for the same goods or services. Personal data under the bill means any data that identifies or could reasonably be linked, directly or indirectly, with a specific consumer or device. Location data that consumers provide themselves and that is used to calculate trip and delivery fees or to assess local supply and demand does not count.
 
+:::figure Surveillance pricing barred by New York City's unsigned bill (2026)
+Surveillance pricing means using an algorithm and personal data to set different prices for the same item for different customers. The bill passed by the New York City Council bars this with some exceptions, and was still awaiting the mayor's signature on 14 November.
+- `you` You
+- `other` Another customer
+- `data` Data
+- `ban` Bill would ban
+- `algo` Algorithm
+- `same` Same item
+- `high` Higher price
+- `low` Lower price
+:::
+
 The bill also permits several kinds of what it calls bona fide custom discounts. Loyalty or rewards programs that consumers opt into can tier members by past purchase history, provided that history is not combined or cross-referenced with other personal data. Status such as veteran, senior or teacher, or a birthday, must be offered by the consumer rather than inferred by the business, and both kinds of discount must be clearly disclosed. Insurance, pricing that assesses creditworthiness based on credit reports, and pricing required or expressly authorized by federal or state law fall outside the ban.
 
 Enforcement falls to the city's Department of Consumer and Worker Protection (DCWP), with civil penalties of up to $1,000 per violation. Under the text, a business with fewer than 15 locations nationwide that operates mainly in physical locations in New York City can, after a first violation, correct it and issue full refunds within 30 days of being notified. Businesses that offer custom discounts or use surveillance pricing must also set up a procedure that lets consumers who shop in the city request what personal data was considered in setting a price and how it was considered.

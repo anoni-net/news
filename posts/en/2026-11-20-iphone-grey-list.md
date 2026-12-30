@@ -51,6 +51,18 @@ The researcher told Reuters that the entries are overwhelmingly vulgar, offensiv
 
 According to Swipeblocked's explanation, predictive text never offers a phrase on the list, "even when it's the obvious next word". Swipe typing won't produce most of them either: the keyboard picks another word, sometimes an implausible one, and can change a word already entered. In the site's demonstration, swiping "conspiracy" after "left wing" turns "wing" into "wrong". The rules match exact word sequences, so a slightly different wording can get through.
 
+:::figure Effects of the iPhone keyboard list on three ways of typing
+Phrases on the list can be typed letter by letter as usual. With swipe typing, most of them come out as different words. Predictive text never suggests them.
+- `you` Your iPhone
+- `phrase` Listed phrases
+- `type` Letter by letter
+- `swipe` Swipe typing
+- `predict` Predictive text
+- `ok` Typed as usual
+- `wrong` Mostly other words
+- `hidden` Never suggested
+:::
+
 Reuters tested a small subset of the researcher's phrases on an iPhone and found they were all difficult to swipe-type or were not suggested via autocomplete. Swipe-typing "United Ireland" often yielded "United Iceland", and "Sleepy Joe" yielded "Sleepy hope". "Dictator Trump" could be swipe-typed but was not suggested, and Swipeblocked likewise lists it among the phrases kept out of suggestions that can still be swiped.
 
 According to Swipeblocked's changes page, the English list grew from about 1,700 phrases in iOS 14.0 in 2020 to 4,513 in iOS 27.0. Apple updates it with new versions of iOS and, in between, through language data the iPhone downloads in the background. "Dictator Trump" was added in iOS 16.1, while "President Trump" and "President Bush", blocked since a 2022 update, were removed in iOS 26.3. The only addition in iOS 27.0 was "Zionist propaganda".

@@ -1,0 +1,16 @@
+<!-- 流向圖解：兩位顧客買同一件商品，演算法依各自的個人資料開出不同的價格。粗線是法案原則上禁止的做法 -->
+<figure kind="flow" height="236">
+  <box x="130" y="6" w="226" h="224" dash="yes"/>
+  <line d="M65 62C100 62 104 100 135 108" tone="risk" arrow="end"/>
+  <line d="M65 172C100 172 104 134 135 126" arrow="end"/>
+  <line d="M203 108C234 100 242 72 271 72" tone="risk" arrow="end"/>
+  <line d="M203 126C234 134 242 172 273 172" arrow="end"/>
+  <label text="data" x="82" y="122"/>
+  <label text="ban" x="196" y="32" tone="risk"/>
+  <label text="same" x="308" y="128" scale="small"/>
+  <node icon="account" x="38" y="62" label="you"/>
+  <node icon="account" x="38" y="172" label="other"/>
+  <node icon="chip" x="172" y="117" r="27" label="algo" wrap="12"/>
+  <node icon="tag-outline" x="308" y="72" r="27" tone="risk" label="high" at="above"/>
+  <node icon="tag-outline" x="308" y="172" label="low"/>
+</figure>

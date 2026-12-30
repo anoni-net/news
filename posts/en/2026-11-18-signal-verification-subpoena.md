@@ -69,6 +69,19 @@ The history of the subpoena is published on Signal's "Government Requests" page.
 
 The American Civil Liberties Union (ACLU) replied on Signal's behalf on 6 October. Three of the four numbers had no Signal account, and for the remaining one Signal provided the date and time the account was created and the date it last connected to Signal's servers. Signal keeps only the date of the last connection, not the time, so it could not provide a time.
 
+:::figure Data handed over by Signal in response to a subpoena
+The prosecutors' subpoena named four phone numbers, one of which had a Signal account. Signal provided the account creation time and the last connection date. Messages, contacts and groups are end-to-end encrypted, so Signal had nothing to hand over.
+- `subpoena` Subpoena
+- `signal` Signal
+- `given` Handed over
+- `created` Sign-up
+- `last` Last online
+- `absent` Not held by Signal
+- `messages` Messages
+- `contacts` Contacts
+- `groups` Groups
+:::
+
 This subpoena came without a nondisclosure order (a court order forbidding Signal from revealing that it had received the subpoena), so Signal published the documents after redacting the phone numbers, the time period and the identities of government personnel. The previous subpoena from the same court, issued in 2025 and published by Signal in March, asked about 37 accounts. Seven did not exist, 24 had no relevant data for the period, and data was provided for the remaining six. According to Signal's page, law enforcement requests are increasingly focused on the small amount of data Signal actually collects.
 
 ## Perspective {#perspective}

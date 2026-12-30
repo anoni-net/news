@@ -49,6 +49,15 @@ According to Penlink's response, Webloc contains only location data tied to devi
 
 Analysts can draw an area on a map (a geofence) and list the devices that have been inside it, or find devices that appeared in two or more places. According to the El Salvador document, heat maps can show where a device usually is during the day and at night, from which a home and workplace can be inferred. The document also suggests sending "ground forces" to a suspect's location, and names identifying the people behind the devices as the purpose of Webloc.
 
+:::figure The path of phone locations to government agencies
+A surveillance vendor buys location data from phone apps and ads, puts it into a tracking system and sells access to police and intelligence agencies. The system can show where a device usually is by day and at night, from which a home and workplace can be inferred.
+- `you` Your phone
+- `apps` Apps and ads
+- `system` Location tracking system
+- `agency` Agencies
+- `home` Home and work inferred
+:::
+
 The server analysis relies on hostnames and login pages. Where a server shows a Tangles login page, the researchers have high confidence that it belongs to a Tangles deployment, while linking hostnames to Webloc and other products from the letters in them carries only medium confidence. Even for countries where they are confident related servers exist, the researchers write that it is still unknown whether the products are actually in operation. The researchers also do not know whether the country where a server sits is the country where the customer is.
 
 Penlink replied to the summary of findings Citizen Lab sent on 3 April, and its response is published in full in the report. According to the response, the findings "appear to rely on either inaccurate information or a misunderstanding about how we operate, including practices that Penlink does not engage in following our acquisition of Cobwebs Technologies in 2023." The response also says the report names companies and products that no longer exist and countries Penlink does not do business in, without specifying which.
