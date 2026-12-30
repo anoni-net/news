@@ -6,7 +6,120 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Wed, 30 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0800</lastBuildDate>
+<item>
+<title>美國出口晶片的位置回報與遠端停用</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/chip-location-verification/</link>
+<guid isPermaLink="false">anoni-news:2026/12/chip-location-verification</guid>
+<pubDate>Thu, 31 Dec 2026 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>出口到美國境外、為資料中心設計的 AI 晶片，之後可能都要有辦法讓人查核是否被走私，一般人裝在個人電腦裡的顯示卡依條文不受影響。商務部長還想讓受管制的晶片一進入中國就停止運作。美國總統表示不會簽署國會通過的法案，但會讓它自動成為法律。商務部的規則到 12 月 29 日還沒公布。</description>
+<content:encoded>&lt;p&gt;整理 12 篇原文，來自 U.S. Government Publishing Office、Engadget、NBC News 等 11 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;美國國會 12 月 21 日通過法案，要求出口到美國境外、為資料中心設計的 AI 晶片，都要有辦法讓人查核是否被走私到中國等受管制的目的地。美國總統 12 月 27 日表示不會簽署，但會讓法案成為法律。依 NBC 的報導，總統到 1 月 1 日沒有簽署或否決，法案就自動成為法律。&lt;/p&gt;
+&lt;p&gt;成為法律之後，商務部要在一年內實施這項要求，出口到台灣的這類晶片也在範圍內。一般人裝在個人電腦裡的顯示卡，依條文不受影響。&lt;/p&gt;
+&lt;p&gt;美國檢方在 3 月起訴的一起走私案件裡，指控至少約 5.1 億美元的伺服器在 2025 年春天被違法轉送中國，案件還沒有定罪。美國 12 月也把台灣的 10 家公司與 2 人列入出口管制的實體清單，美方認定其中多數涉及轉移先進晶片。&lt;/p&gt;
+&lt;p&gt;法案列出的查核方法包括派人到現場盤點，也包括讓晶片回報位置。做法是由晶片跟位置已知的伺服器交換訊號，再從訊號往返的時間推估距離。美國喬治城大學的研究中心 CSET 評估，各地主要的資料中心聚集地都設有這種伺服器時，可能足以分辨絕大多數晶片在哪個國家。不過即使在最好的情況下，準確度也很可能不會優於約 32 公里。&lt;/p&gt;
+&lt;p&gt;位置回報只能在晶片被運走之後提供線索，CSET 認為能發揮多少作用，要看商務部有多少人力追查。法案另外授權商務部，記錄這類出口晶片的所在位置與目前的最終使用者。&lt;/p&gt;
+&lt;p&gt;Nvidia 已經在 11 月 30 日宣布，美國以外出租 AI 算力的雲端業者之後必須使用 Fleet Intelligence，在商務部稽核時證明晶片的身分與位置。這套管理工具 2025 年推出時，業者可以自行決定是否使用。&lt;/p&gt;
+&lt;p&gt;商務部長 12 月 17 日在參議院的聽證會上表示，部裡正在制定兩項規則。一項要求晶片公司加上位置驗證軟體，另一項要讓受管制的晶片一進入中國就停止運作。依部長的說法，遠端停用的軟體會像 GPS 一樣判斷晶片是否進入中國。部長的理由是走私正在發生，商務部的資源不足以全部查到，晶片公司應該承擔更多責任。&lt;/p&gt;
+&lt;p&gt;兩項規則到 12 月 29 日都還沒公布。國會通過的法案沒有要求加上遠端停用的功能，也沒有禁止。&lt;/p&gt;
+&lt;figure class=&#34;diagram&#34;&gt;&lt;figcaption&gt;晶片位置回報與遠端停用的不同作用&lt;/figcaption&gt;&lt;p class=&#34;diagram__alt&#34;&gt;兩種做法都要先判斷晶片的位置，位置回報在晶片被運走之後提供追查的線索，遠端停用的規則則是要讓受管制的晶片一進入中國就停止運作。到 2026 年 12 月 29 日，遠端停用的規則還沒公布。&lt;/p&gt;&lt;/figure&gt;
+
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;支持遠端停用最有力的理由，是走私的晶片運到中國也無法使用，位置回報則只能事後提供線索。我們也認為追查走私有正當的理由，但兩種做法要分開看，因為出錯的後果不同。位置回報出錯時，調查人員還可以到現場查核，機器照常運作。停用出錯時，機器會先停止運作，守法的資料中心可能要等到查明原因才能恢復。&lt;/p&gt;
+&lt;p&gt;遠端停用的軟體同樣要先判斷晶片的位置，判斷錯誤就可能讓守法業者的機器停止運作。CSET 評估位置回報時提到，準確度的限制在靠近中國的邊界地區可能特別棘手。CSET 也認為，資源充足的對手可能讓走私的晶片看起來仍在許可的地點。有能力造假的走私者可能避開停用，守法的業者卻沒有辦法避開誤判。&lt;/p&gt;
+&lt;p&gt;遠端停用的功能還可能被未經授權的人控制，一名智庫研究員在 GovInfoSecurity 的報導裡提到這項風險，認為遠端停用的機制需要獨立的安全測試。Nvidia 2025 年 8 月也反對在晶片硬體裡內建遠端停用的功能，認為會讓駭客與敵對勢力得利。Nvidia 本身銷售受管制的晶片，遠端停用的規定可能影響它的生意。&lt;/p&gt;
+&lt;p&gt;我們反對把遠端停用變成出口晶片的強制要求，因為守法的資料中心買下晶片之後，還要承擔誤判與功能被濫用的風險。Nvidia 已宣布，原本可以自行選用的 Fleet Intelligence，之後部分業者必須使用。遠端停用的功能一旦加進晶片，適用的對象與條件也可能在賣出之後改變。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（12 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.govinfo.gov/content/pkg/BILLS-119s6088enr/html/BILLS-119s6088enr.htm&#34;&gt;S. 6088 Enrolled Bill (ENR)&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;U.S. Government Publishing Office&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://engadget.com/2352041/senate-unanimously-passes-bill-to-curb-ai-chip-exports-amid-china-concerns/&#34;&gt;Senate and House pass bill to curb AI chip exports amid China concerns&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Engadget&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-21&#34;&gt;2026 年 12 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.nbcnews.com/politics/white-house/trump-wont-sign-ai-chip-export-bill-unanimously-passed-cong-rcna616142&#34;&gt;Trump says he won&amp;#39;t sign AI chip export bill unanimously passed by Congress&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;NBC News&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-27&#34;&gt;2026 年 12 月 27 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence&#34;&gt;Three Charged with Conspiring to Unlawfully Divert Cutting Edge U.S. Artificial Intelligence Technology to China&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;U.S. Department of Justice&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-03-19&#34;&gt;2026 年 3 月 19 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.taipeitimes.com/News/front/archives/2026/12/20/2003869774&#34;&gt;Taiwan vows to fight illegal chip transshipments&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Taipei Times&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-20&#34;&gt;2026 年 12 月 20 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.federalregister.gov/documents/2026/12/22/2026-26009/additions-and-revisions-to-the-entity-list&#34;&gt;Additions and Revisions to the Entity List&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Federal Register&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-22&#34;&gt;2026 年 12 月 22 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://cset.georgetown.edu/publication/tracking-ai-chips/&#34;&gt;Tracking AI Chips&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;CSET&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-29&#34;&gt;2026 年 9 月 29 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-China&#34;&gt;Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;TechCrunch&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-17&#34;&gt;2026 年 12 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://rollcall.com/2026/12/17/senators-drill-in-on-lutnick-over-nvidia-chip-smuggling&#34;&gt;Senators drill in on Lutnick over Nvidia chip smuggling&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Roll Call&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-17&#34;&gt;2026 年 12 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs&#34;&gt;NVIDIA Announces Expanded National Security and Export Controls Compliance Programs&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;NVIDIA&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blogs.nvidia.com/blog/no-backdoors-no-kill-switches-no-spyware/&#34;&gt;No Backdoors. No Kill Switches. No Spyware.&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;NVIDIA&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-08-05&#34;&gt;2025 年 8 月 5 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.govinfosecurity.com/us-congress-holds-back-as-commerce-pushes-chip-kill-switches-a-33782&#34;&gt;US Congress Holds Back as Commerce Pushes Chip Kill Switches&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GovInfoSecurity&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-21&#34;&gt;2026 年 12 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>台灣 5G SA 的 SUCI SIM 卡更換條件、費用與差別</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/tw-5g-sa-sim-swap/</link>
@@ -1888,73 +2001,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;NIST&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-07-31&#34;&gt;2025 年 7 月 31 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>2027 年 1 月起停用的 Gmail 第三方信箱功能</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/gmail-pop-send-as/</link>
-<guid isPermaLink="false">anoni-news:2026/12/gmail-pop-send-as</guid>
-<pubDate>Mon, 14 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>網頁版 Gmail 的 POP 抓信與 Gmailify 會在 2027 年 1 月停用，原本也要停用的代寄功能「寄件地址」會保留（依 12 月 16 日更新的說明頁）。到 12 月 24 日，Google 還沒公布確切的停用日期。原信箱的轉寄設定，以及在 Gmail App 加入其他信箱，都仍可使用。</description>
-<content:encoded>&lt;p&gt;整理 7 篇原文，來自 Gmail Help、iThome、Thunderbird 等 4 個出處&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;把公司、學校或 Yahoo、Outlook 的信箱都收進 Gmail，在同一個介面收信、回信，是不少人用了多年的做法。Google 原本公告 2027 年 1 月起移除支援這種做法的三項功能。依 12 月 16 日更新的說明頁，用第三方地址代寄的「寄件地址」（Send as）會保留，已經設好的人不必更動。仍會移除的兩項在網頁版 Gmail 的設定裡，一是用 POP（從伺服器下載信件的通訊協定）抓信的「查看其他帳戶的郵件」，二是替其他信箱套用 Gmail 垃圾郵件過濾的 Gmailify。&lt;/p&gt;
-&lt;p&gt;「寄件地址」在網頁版與 Gmail 行動 App 都可以繼續使用，寄件的地址可以是公司、學校或其他服務的信箱，也包括透過外部寄信伺服器代寄的自有網域。POP 抓信與 Gmailify 已經不開放新設定，原本設好的可以用到 2027 年 1 月（到 12 月 24 日，Google 還沒公布確切日期）。Android、iPhone 與 iPad 的 Gmail App 用 IMAP（郵件程式直接讀取伺服器上信件的通訊協定）加入其他信箱不受影響，已經匯入 Gmail 的舊信也會保留。&lt;/p&gt;
-&lt;p&gt;用 POP 抓信時，Gmail 要用那個信箱的帳號登入，才能把信取回來。公司、學校這類信箱設定代寄時也一樣，Gmail 要連上那個信箱的寄信伺服器才能寄出。依「寄件地址」的設定說明，使用者要在 Gmail 填入那台 SMTP 伺服器（負責寄信的主機）、使用者名稱與密碼。&lt;/p&gt;
-&lt;figure class=&#34;diagram&#34;&gt;&lt;figcaption&gt;Gmail 停用 POP 抓信之後的兩種收信方式&lt;/figcaption&gt;&lt;p class=&#34;diagram__alt&#34;&gt;網頁版 Gmail 的 POP 抓信在 2027 年 1 月停用。之後可以由原信箱自動轉寄到 Gmail，或在自己的裝置上用郵件用戶端直接連到原信箱，登入資料存在裝置上。&lt;/p&gt;&lt;/figure&gt;
-
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;要在同一個地方收發多個信箱，就要決定由誰登入那些信箱，POP 抓信停用之後的兩種做法就差在登入的一方。最簡便的是在原信箱設定自動轉寄到 Gmail，回信時仍可用「寄件地址」選擇原本的地址。轉寄由原信箱的服務商執行，收信不必再把登入資料交給 Gmail，用原地址代寄時則仍可能要填寫登入資料（公司、學校的信箱就需要）。iThome 的報導引述 TechRepublic 的建議，工作信箱轉寄前先確認公司是否允許。&lt;/p&gt;
-&lt;p&gt;第二種是在電腦上用郵件用戶端以 IMAP 與 SMTP 分別連到每個信箱，或在手機的 Gmail App 用 IMAP 加入其他信箱。用 Thunderbird 這類直接連線的用戶端時，登入資料存在自己的裝置上，寄信由用戶端連到原信箱的伺服器送出。代價是每台裝置都要逐一設定每個信箱，原本靠 Gmailify 的信箱也會少掉 Gmail 的垃圾郵件過濾、收件匣分類與進階搜尋。桌面版的 Thunderbird（Windows、macOS 與 Linux）、Thunderbird for Android（前身是 K-9 Mail）與 FairEmail 都是開源專案，也都有正體中文介面。&lt;/p&gt;
-&lt;p&gt;在 Gmail 網頁版設定過「查看其他帳戶的郵件」或連結過 Gmailify 的人，要在 2027 年 1 月前換做法。要繼續在 Gmail 集中收信的，可以在原信箱設定轉寄，再用「寄件地址」以原地址回信。不過在 Gmail 讀取或刪除信件，不會同步回原信箱。不想把登入資料交給 Gmail 的，可以用 Thunderbird 這類郵件用戶端逐一加入信箱。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（7 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/mail/answer/17101213?hl=en&#34;&gt;Learn about changes to third-party email account support in Gmail&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Gmail Help&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/mail/answer/16604719?hl=en&#34;&gt;Learn about upcoming changes to Gmailify &amp;amp; POP in Gmail&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Gmail Help&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.google.com/mail/answer/22370?hl=en&#34;&gt;Send emails from a different address or alias&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Gmail Help&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/181011&#34;&gt;Gmail將於2027年1月停用第三方帳戶代寄功能，Google示警替代工具資安風險&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-04&#34;&gt;2026 年 12 月 4 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.thunderbird.net/en-US/thunderbird/all/&#34;&gt;Download&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Thunderbird&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/thunderbird/thunderbird-android&#34;&gt;thunderbird/thunderbird-android&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/M66B/FairEmail&#34;&gt;M66B/FairEmail&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
