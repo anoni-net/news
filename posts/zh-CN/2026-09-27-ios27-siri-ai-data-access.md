@@ -38,6 +38,16 @@ Siri AI 默认可以读取备忘录、信息与邮件等 Apple 自家 App 的内
 
 要限制 Siri AI 读取某个 App，EFF 建议在「设置」的 App 列表点进该 App，在 Search 关闭 Show Content in Search。要改回旧版 Siri，可以在「屏幕使用时间」开启「内容与隐私访问限制」，再把 Siri 的 Allowed Siri Version 设为 Siri Classic。Siri AI 默认不会用交互记录训练模型，设置过程中如果点了同意，可以到「隐私与安全性」的 Analytics & Improvements 关闭 Improve Siri & Dictation 撤回。以上选项名称照原文的英文界面，中文界面的名称可能不同。
 
+:::figure iOS 27 中 Siri AI 的读取限制与屏幕感知
+在「设置」关闭某个 App 的 Show Content in Search 之后，Siri AI 回答一般问题时不会调用它的数据。屏幕上正在显示的内容仍可以通过屏幕感知读取，并可能发到 Apple 的 Private Cloud Compute 服务器。
+- `phone` 你的 iPhone
+- `app` 已关闭读取的 App
+- `screen` 屏幕上的对话
+- `siri` Siri AI
+- `maybe` 可能发出
+- `pcc` Apple 服务器
+:::
+
 Mac 的做法写在 Apple 的说明页。macOS 27 在「系统设置」关闭 Siri 之后可以改用 Siri Classic，信息、邮件与通知的摘要功能也各有开关。
 
 ## 导读观点 {#perspective}
