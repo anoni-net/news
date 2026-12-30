@@ -22,10 +22,6 @@ sources:
   - title: Latest information
     url: https://www.ikea.com/de/en/customer-service/latest-information-pubbe033aa0/
     publisher: IKEA 德国
-  - title: Yotpo data security incident and IKEA Australia
-    url: https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/
-    publisher: IKEA 澳洲
-    date: 2026-12-21
   - title: 外部事業者クラウドサービスへの不正アクセスに伴う個人情報流出の可能性に関するお詫びとお知らせ
     url: https://japan.kfc.co.jp/news_release/8208
     publisher: 日本 KFC
@@ -69,7 +65,7 @@ authors:
 
 在网店买过东西、收过一封商品评价邀请邮件，姓名与电子邮箱就可能存放在另一家公司。IKEA 与 Casio 在 2026 年 12 月公告部分国家的客户数据泄露或可能泄露，出事的都是替它们提供商品评价工具的服务商。IKEA 德国公告的项目有名字或昵称、电子邮箱与所评价商品的购买信息。Casio 公告可能泄露的是姓名、电子邮箱与电话，不含信用卡数据。
 
-台湾的 IKEA 跟德国的 IKEA 分属不同的加盟体系，到 2026 年 12 月 23 日的报道为止还没有公布是否受影响。其他台湾品牌的顾客也可能遇到类似的情况。2026 年 10 月到 11 月就有服务商发生客户数据泄露，包括替品牌处理网购订单的 91APP，以及替商家开具电子发票的 PayNow。
+台湾的 IKEA 跟证实这起事件的 Ingka 集团（运营多数 IKEA 门店）分属不同的加盟体系，到 2026 年 12 月 23 日的报道为止还没有公布是否受影响。其他台湾品牌的顾客也可能遇到类似的情况。2026 年 10 月到 11 月就有服务商发生客户数据泄露，包括替品牌处理网购订单的 91APP，以及替商家开具电子发票的 PayNow。
 
 想知道品牌把数据交给哪些服务商，可以先看隐私政策，但里面不一定有名称。日本 KFC 在 2026 年 12 月公告，它使用的云端数据分析服务遭未经授权访问，App 会员的数据可能外泄。到 2026 年 12 月 30 日，这起事件仍在调查，外泄人数还没有确定。日本 KFC 的政策只写可能委托外部企业处理个人信息，公告也没有写出这家企业的名称。
 

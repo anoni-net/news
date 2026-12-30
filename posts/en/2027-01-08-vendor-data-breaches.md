@@ -24,10 +24,6 @@ sources:
   - title: Latest information
     url: https://www.ikea.com/de/en/customer-service/latest-information-pubbe033aa0/
     publisher: IKEA Germany
-  - title: Yotpo data security incident and IKEA Australia
-    url: https://www.ikea.com/au/en/newsroom/corporate-news/yotpo-data-security-incident-and-ikea-australia-pub7c4d0a10/
-    publisher: IKEA Australia
-    date: 2026-12-21
   - title: 外部事業者クラウドサービスへの不正アクセスに伴う個人情報流出の可能性に関するお詫びとお知らせ
     url: https://japan.kfc.co.jp/news_release/8208
     publisher: KFC Japan
@@ -80,7 +76,7 @@ authors:
 
 If you have bought something from an online store and received an email inviting you to review it, your name and email address may be stored at another company. In December 2026, IKEA and Casio announced that data on customers in some countries had leaked or may have leaked, and in both cases the breach was at the service provider that supplies their product review tool. The items IKEA Germany lists are first names or nicknames, email addresses and purchase information for the products reviewed. Casio's announcement lists names, email addresses and phone numbers as the data that may have leaked, and says credit card data is not included.
 
-IKEA in Taiwan and IKEA in Germany belong to different franchise operations, and as of a report on 23 December 2026, IKEA in Taiwan had not announced whether it was affected. Customers of other Taiwanese brands may find themselves in a similar position. In October and November 2026, customer data leaked from service providers including 91APP, which processes online orders for brands, and PayNow, which issues e-invoices for merchants.
+IKEA in Taiwan belongs to a different franchise operation from Ingka Group, which runs most IKEA stores and has confirmed the breach. As of a report on 23 December 2026, IKEA in Taiwan had not announced whether it was affected. Customers of other Taiwanese brands may find themselves in a similar position. In October and November 2026, customer data leaked from service providers including 91APP, which processes online orders for brands, and PayNow, which issues e-invoices for merchants.
 
 To find out which service providers a brand passes data to, you can start with its privacy policy, though the policy may not name them. KFC Japan announced in December 2026 that a cloud data analysis service it uses had been accessed without authorisation, and that data on members of its app may have leaked. As of 30 December 2026 the incident was still under investigation and the number of people affected had not been confirmed. KFC Japan's policy says only that it may entrust the handling of personal data to outside contractors, and its announcement does not name the company either.
 
