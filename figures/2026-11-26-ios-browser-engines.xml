@@ -1,0 +1,13 @@
+<!-- 流向圖解：粗線是 iPhone 的瀏覽器都使用 WebKit。虛線是兩地開放之後，還沒有瀏覽器使用其他引擎 -->
+<figure kind="flow" height="300">
+  <line d="M73 110C100 110 90 50 118 50H272" tone="key" arrow="end"/>
+  <line d="M73 110C100 110 90 174 118 174H276" dash="yes" arrow="end"/>
+  <line d="M80 266H290Q312 266 312 244V212" arrow="end"/>
+  <label text="all" x="194" y="36" tone="key"/>
+  <label text="opened" x="194" y="156" scale="small" wrap="24"/>
+  <label text="none" x="194" y="203" wrap="24"/>
+  <node icon="cellphone" x="46" y="110" label="iphone" at="above"/>
+  <node icon="file-code-outline" x="312" y="50" r="27" tone="key" label="webkit"/>
+  <node icon="file-code-outline" x="312" y="174" label="other" at="above" wrap="12"/>
+  <node icon="laptop" x="52" y="266" label="desktop" at="above" wrap="14"/>
+</figure>

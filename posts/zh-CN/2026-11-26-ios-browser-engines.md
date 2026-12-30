@@ -69,6 +69,17 @@ iPhone 与 iPad 上的浏览器，不论是 Safari、Chrome、Firefox 还是标�
 
 OWA 在 5 月的文章写到没有浏览器业者在欧盟推出自家引擎，并请欧盟执委会调查 Apple 是否确实遵守 DMA。到 11 月 22 日，我们没有查到执委会针对 Apple 浏览器引擎条件的决定，也没有查到 Apple 对 Mozilla 这篇文章的公开回应。
 
+:::figure iPhone 浏览器引擎的开放与现状（2026/11）
+欧盟与日本要求 Apple 开放其他引擎。依 Mozilla 的文章，到 2026 年 11 月 20 日还没有使用其他引擎的浏览器推出，iPhone 上的浏览器仍使用 WebKit。电脑与 Android 可以使用其他引擎的浏览器。
+- `iphone` iPhone
+- `all` 所有浏览器
+- `webkit` WebKit 引擎
+- `opened` 欧盟与日本要求开放
+- `none` 还没有浏览器推出
+- `other` 其他引擎
+- `desktop` 电脑与 Android
+:::
+
 英国竞争与市场管理局（CMA）2025 年 10 月把 Apple 的移动平台认定为具有策略市场地位（strategic market status），范围包括移动浏览器与浏览器引擎。认定之后，CMA 可以对 Apple 采取针对性的措施。到 11 月 22 日，CMA 的工作计划页把移除 Apple 要求浏览器使用 WebKit 的限制列为接下来预期推进的工作，页面没有写时程。
 
 ## 导读观点 {#perspective}

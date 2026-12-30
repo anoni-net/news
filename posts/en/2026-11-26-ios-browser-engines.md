@@ -57,6 +57,17 @@ Browser engines constantly handle untrusted and potentially malicious content an
 
 In a May post, OWA wrote that no browser vendor had brought its own engine to iOS in the EU, and asked the European Commission to investigate whether Apple is complying with the DMA in practice. As of 22 November we had found no Commission decision on Apple's browser engine conditions, and no public response from Apple to Mozilla's post.
 
+:::figure iPhone browser engines, rules and availability (Nov 2026)
+The EU and Japan require Apple to allow other engines, but according to Mozilla no browser using another engine had launched by 20 November 2026, and iPhone browsers still use WebKit. Browsers with other engines are available on computers and Android.
+- `iphone` iPhone
+- `all` Every browser
+- `webkit` WebKit engine
+- `opened` EU, Japan rules allow it
+- `none` No browser launched yet
+- `other` Other engine
+- `desktop` Computer, Android
+:::
+
 The UK's Competition and Markets Authority (CMA) designated Apple's mobile platform as having strategic market status in October 2025, with the designation covering mobile browsers and browser engines. Following the designation, the CMA can impose targeted measures on Apple. On the CMA's programme of work page as of 22 November, work on Apple "concerning browsers (removal of the WebKit restriction)" is among the things the CMA expects to progress next, with no timetable given.
 
 ## Perspective {#perspective}

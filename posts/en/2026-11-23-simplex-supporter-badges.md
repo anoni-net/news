@@ -51,6 +51,16 @@ According to SimpleX's technical white paper, a badge is a BBS signature (a digi
 
 SimpleX's announcement says credentials are issued one month at a time, and all badges expire on the same day of the week. A holder is therefore hidden among every supporter whose badge expires that week. According to the white paper, at each monthly renewal the app requests the new credential from the badge service and shows the new badge to contacts on different days, so that others find it harder to pick out a holder by timing.
 
+:::figure Payment records and badge contents in SimpleX
+By design, contacts and servers receive only the badge type and expiry date. The badge service still keeps a payment record for each purchase, and a card payment is linked to that purchase.
+- `you` You
+- `pay` Card payment
+- `service` Payment record kept
+- `show` Badge shown
+- `only` Type and expiry only
+- `others` Contacts, servers
+:::
+
 ## Perspective {#perspective}
 
 Privacy Pass, developed by the Internet Engineering Task Force (IETF), takes a different approach: a user passes a check once in exchange for tokens, and can present them without revealing who they are. According to the white paper, these tokens are spent once presented and carry no expiry date or type. A badge has to be presented again and again, in every conversation and on every connection, so SimpleX chose BBS signatures, from which the app can keep generating new proofs.
