@@ -1,0 +1,11 @@
+<!-- 流向圖解：粗線是政府要求商店下架，命令與理由沒有公開。只有當地受影響 -->
+<figure kind="flow" height="244">
+  <line d="M71 116H137" tone="key" arrow="end"/>
+  <line d="M199 104C240 96 234 52 278 52" arrow="end"/>
+  <line d="M199 128C240 136 234 176 278 176" arrow="end"/>
+  <label text="secret" x="104" y="62" tone="key" wrap="16"/>
+  <node icon="bank-outline" x="42" y="116" label="ministry" wrap="12"/>
+  <node icon="storefront-outline" x="172" y="116" label="store" wrap="12"/>
+  <node icon="map-marker-outline" x="312" y="52" label="local" wrap="14"/>
+  <node icon="map-marker-outline" x="312" y="176" label="elsewhere" wrap="14"/>
+</figure>

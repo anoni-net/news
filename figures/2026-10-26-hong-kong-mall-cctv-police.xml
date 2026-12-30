@@ -1,0 +1,12 @@
+<!-- 流向圖解：粗虛線是商場鏡頭的畫面單向傳到警方系統，10 月還在商討、尚未接入。經過的人未必會另外收到告知 -->
+<figure kind="flow" height="204">
+  <line d="M65 112H97" arrow="end"/>
+  <line d="M160 112H195" tone="key" dash="yes" arrow="end"/>
+  <line d="M258 112H288" arrow="end"/>
+  <label text="notice" x="181" y="194"/>
+  <label text="talks" x="181" y="56" tone="key" wrap="14"/>
+  <node icon="account" x="40" y="112" label="you" wrap="8"/>
+  <node icon="camera-outline" x="132" y="112" label="mall" wrap="10"/>
+  <node icon="database-outline" x="230" y="112" tone="key" label="police" wrap="12"/>
+  <node icon="magnify" x="320" y="112" r="22" label="view" wrap="12"/>
+</figure>

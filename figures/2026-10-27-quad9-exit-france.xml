@@ -1,0 +1,11 @@
+<!-- 流向圖解：Quad9 沒有使用者所在國家的資料，沒有採用虛線的全球封鎖，粗線是退出法國 -->
+<figure kind="flow" height="244">
+  <line d="M71 116H133" arrow="end"/>
+  <line d="M195 104C236 96 230 52 274 52" dash="yes"/>
+  <line d="M195 128C236 136 230 176 274 176" tone="key" arrow="end"/>
+  <label text="unknown" x="140" y="58" wrap="12"/>
+  <node icon="gavel" x="42" y="116" label="court" wrap="12"/>
+  <node icon="server" x="168" y="116" label="quad9"/>
+  <node icon="web" x="308" y="52" tone="off" label="global" wrap="14"/>
+  <node icon="power" x="308" y="176" tone="key" label="exit" wrap="14"/>
+</figure>
