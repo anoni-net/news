@@ -74,6 +74,16 @@ According to Google, the attackers compromised these three third-party-operated 
 
 Google first blocked the certificates for its own domains through CRLSets, Chrome's emergency certificate blocklist, and asked the issuing CAs to revoke them. Certificate Transparency (CT) logs, public logs that record every issued certificate, then revealed other organizations believed to be affected by the same attacks, including leading global brands and widely used online services, and Chrome blocked those certificates as well. A Let's Encrypt staff member confirmed on its forum that it had issued certificates for Google and YouTube and that they have been revoked. iTnews compared CT logs against Chrome's blocklist and found 32 certificates issued to the attackers between 22 and 27 September, a count CircleID notes has not been independently reproduced.
 
+:::figure Discovery of the unauthorized certificates and Chrome's blocking
+Google found the unauthorized certificates in public certificate logs and blocked them in Chrome. The blocking does not reliably protect users of other browsers, and Google cannot guarantee it found every affected domain.
+- `cert` Unauthorized certificates
+- `log` Public logs
+- `block` Certificates found
+- `chrome` Blocked in Chrome
+- `unsure` Blocking not guaranteed
+- `others` Other browsers
+:::
+
 ## Perspective {#perspective}
 
 An HTTPS certificate vouches that a site is the one it claims to be. Before issuing one, a certificate authority checks that the applicant controls the domain, and one way is to ask the applicant to publish a specific DNS record. DNS is delegated downward from the top-level domain, so we infer that when the layer above is hijacked, an attacker can pass validation even though the owner of the domain below did nothing wrong. Google's announcement notes that CAs may reuse earlier validation results, and lists shorter certificate lifetimes and shorter validation reuse periods among its long-term improvements.
