@@ -1,0 +1,16 @@
+<!-- 流向圖解：服務商通知品牌、品牌通知你，下方是服務商經品牌授權寄出的通知。最粗的線是你向品牌詢問 -->
+<figure kind="flow" height="254">
+  <line d="M42 87V62Q42 40 64 40H158Q180 40 180 62V74" tone="key" arrow="end"/>
+  <label text="ask" x="111" y="26" tone="key" scale="large"/>
+  <line d="M148 118H77" arrow="end"/>
+  <icon icon="email-outline" x="112.5" y="118" size="20" gap="yes"/>
+  <label text="notice" x="113" y="98" scale="small"/>
+  <line d="M287 118H221" arrow="end"/>
+  <icon icon="email-outline" x="254" y="118" size="20" gap="yes"/>
+  <line d="M318 180V192Q318 214 296 214H64Q42 214 42 192V180" arrow="end"/>
+  <icon icon="email-outline" x="180" y="214" size="20" gap="yes"/>
+  <label text="direct" x="180" y="194" scale="small" wrap="26"/>
+  <node icon="account" x="42" y="118" label="you"/>
+  <node icon="storefront-outline" x="180" y="118" r="29" tone="key" label="brand"/>
+  <node icon="server" x="318" y="118" tone="risk" label="vendor" wrap="12"/>
+</figure>
