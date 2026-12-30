@@ -91,6 +91,16 @@ According to the statement, these glasses look much like ordinary glasses, so co
 
 Users who record only for a purely personal or household activity, such as sharing only with family or friends, are not subject to the GDPR. The statement says this exemption must be narrowly construed, and other laws, such as criminal law, may still apply. Users who share to a public social media account or use the glasses at work become controllers (the party that decides the purpose and means of processing). Manufacturers and providers of AI features are also controllers where they decide the purposes and means, and the statement says they should not rely on users to meet their duty to inform people nearby.
 
+:::figure GDPR coverage of recordings made with smart glasses
+According to the EDPB statement, recording only for personal or household activity falls outside the GDPR, though the exemption is read narrowly and other laws may apply. Wearers who share to a public account or record for work become controllers.
+- `you` You, recording
+- `family` Family or friends
+- `public` Public or work
+- `exempt` GDPR exempt
+- `other` Other laws may apply
+- `duty` GDPR applies
+:::
+
 For manufacturers, the statement recommends combining several signals. A light should be visible in many lighting conditions, recording should not be possible while the light is covered, and a shutter sound can be added. Phone notifications that detect nearby glasses can help but should not be the only signal, and should not allow the wearer to be tracked. The EDPB's press release presents the statement as preliminary guidance; the statement itself sets no new rules, names no manufacturer and closes by saying the EDPB will continue to analyse the privacy concerns smart glasses raise.
 
 ## Perspective {#perspective}

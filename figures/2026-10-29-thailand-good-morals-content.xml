@@ -1,0 +1,12 @@
+<!-- 流向圖解：粗框是訴訟請求撤銷的定義，符合定義時官員可以緊急向法院聲請停止散布 -->
+<figure kind="flow" height="200">
+  <line d="M64 108H99" arrow="end"/>
+  <line d="M160 108H195" arrow="end"/>
+  <line d="M252 108H287" arrow="end"/>
+  <label text="suit" x="126" y="48" tone="key" wrap="12"/>
+  <label text="petition" x="230" y="48" wrap="12"/>
+  <node icon="message-text-outline" x="38" y="108" r="23" label="content" wrap="10"/>
+  <node icon="book-open-outline" x="130" y="108" r="25" tone="key" label="urgent" wrap="12"/>
+  <node icon="gavel" x="226" y="108" r="23" label="court" wrap="10"/>
+  <node icon="delete-outline" x="318" y="108" r="23" label="stop" wrap="12"/>
+</figure>

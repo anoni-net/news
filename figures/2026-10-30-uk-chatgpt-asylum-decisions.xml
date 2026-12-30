@@ -1,0 +1,13 @@
+<!-- 流向圖解：粗線是面談紀錄經生成式 AI 摘要後給審查人員，申請人沒有被特別告知。審查人員另外仍要讀完整的紀錄 -->
+<figure kind="flow" height="236">
+  <line d="M65 140H99" arrow="end"/>
+  <line d="M140 114C146 70 160 62 185 62" tone="key" arrow="end"/>
+  <line d="M249 62C284 62 302 76 306 103" tone="key" arrow="end"/>
+  <line d="M160 140H274" arrow="end"/>
+  <label text="untold" x="68" y="70" tone="key" wrap="16"/>
+  <label text="full" x="211" y="162" wrap="16"/>
+  <node icon="account" x="38" y="140" label="you" wrap="10"/>
+  <node icon="file-document-outline" x="132" y="140" label="record" wrap="12"/>
+  <node icon="creation-outline" x="218" y="62" tone="key" label="summary" at="above"/>
+  <node icon="account-search-outline" x="308" y="140" label="officer" wrap="12"/>
+</figure>
