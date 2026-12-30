@@ -53,12 +53,12 @@ The finder, a user connecting to SSH over Tor, saw a changed-host-key warning on
 According to the finder's write-up, once a user went on to log in, the interception server took the password and relayed the session to the real server, so every command typed passed through it. It then logged in to the server the user had meant to reach with the same password and tried to install Ebury, a backdoor that lets attackers log in again later; the finder did not see the installation complete. Ebury sits inside OpenSSH, the server's SSH software, and records the credentials typed at login. ESET's 2024 report counts about 400,000 servers compromised since 2009.
 
 :::figure SSH password theft via altered Tor exit relays (1–5 October 2026)
-When someone logged in over SSH with a password through an altered exit relay and accepted the fake host key, the interception server took the password and passed the session on to the real server. Encrypted web traffic was relayed as usual.
+When someone logged in over SSH with a password through an altered exit relay and accepted the fake host key, the interception server took the password and passed the session on to the real server. By the finder's account, encrypted web traffic was relayed as usual.
 - `you` You
 - `exit` Altered exit relay
 - `https` HTTPS sites as usual
 - `ssh` SSH login
-- `fake` Fake host key
+- `fake` Accepts fake key
 - `trap` Interceptor gets password
 - `yours` Your server
 :::

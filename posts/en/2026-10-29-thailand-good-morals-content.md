@@ -74,7 +74,7 @@ The notification defines "urgent necessity", under which officials petition a co
 - `court` Court
 - `stop` Suspended or removed
 - `suit` Groups sue to revoke
-- `petition` Official petitions
+- `petition` Officials petition
 :::
 
 According to a Daily News report of 21 July, the ministry's permanent secretary said the notification removed time constraints in the previous screening process. Illegal URLs had grown from tens of thousands to millions, and handling time could fall from several days to a few hours. The scope covers all kinds of online threats, such as mule accounts, deepfake investment scams, e-cigarette advertising and SMS scams. Ministry figures show 883,012 URLs blocked from October 2025 to 13 July 2026, before the notification took effect.

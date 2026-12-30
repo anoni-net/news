@@ -85,7 +85,7 @@ authors:
 Iran's government fears that its filtering is becoming ineffective against satellite internet, according to a report published on 14 October by Filterwatch, a group that monitors Iran's internet (launched in 2012 by Small Media, a London-based digital rights organisation, and now part of the Miaan Group). In the report's analysis, ordinary filtering is applied on domestic operators' networks and at international gateways. Starlink terminals connect directly to satellites, so their traffic passes through neither. The government's response has therefore shifted to jamming signals, confiscating equipment, punishing users and applying diplomatic pressure, and the penalties and jamming both apply inside Iran.
 
 :::figure Satellite links beyond state filtering and the penalties for users
-In a monitoring group's analysis, ordinary connections are filtered on domestic networks and at international gateways, while satellite links pass through neither. The government has therefore shifted to jamming signals, confiscating equipment and punishing users.
+In a monitoring group's analysis, ordinary connections are filtered on domestic networks and at international gateways, while satellite links pass through neither. On this analysis, the government has therefore shifted to jamming signals, confiscating equipment and punishing users.
 - `user` User
 - `filter` Domestic filtering
 - `satellite` Satellite internet

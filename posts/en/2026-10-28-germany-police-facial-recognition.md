@@ -135,11 +135,11 @@ An officer of the State Criminal Police Office (LKA) of Baden-Württemberg in Ge
 The officer said that, to check whether two of the accused had already come to police attention, he had analysed footage of a registered demonstration in Ulm. Besides the two accused, the matching identified four other participants who, to date, have no connection to the case. The report's headline and subheading refer to facial recognition, but the officer's testimony did not say which system was used. He said he had followed a "principle of completeness" and checked whom else the computer could recognise, and the report gives no source for this principle.
 
 :::figure People identified from protest footage by a German police officer
-According to press coverage of the hearing, an officer checking on two accused people matched footage of a registered demonstration by computer. Four other participants with no connection to the case to date were also identified. The officer did not say which system was used.
+According to press coverage of the hearing, an officer checking whether two accused people had come to police attention matched footage of a registered demonstration by computer. Four other participants with no connection to the case to date were also identified. The officer did not say which system was used.
 - `footage` Protest footage
 - `match` Matched afterwards
 - `accused` Two accused
-- `others` Four uninvolved
+- `others` Four not linked so far
 :::
 
 According to the report, the witness did not answer in court who ordered the matching or on what legal basis. In its reply to netzpolitik.org, the LKA stated that it could not comment on ongoing proceedings and that personal data is collected in line with the relevant legal provisions, and it did not respond to the question about the "principle of completeness". A lawyer at the German civil rights group Gesellschaft für Freiheitsrechte (GFF, Society for Civil Rights) argued that no such principle allows the police to identify everyone who has ever demonstrated alongside a suspect. Without concrete indications that these people were accomplices, the lawyer considers such investigative measures unlawful.

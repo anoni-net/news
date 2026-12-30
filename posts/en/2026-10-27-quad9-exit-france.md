@@ -101,10 +101,10 @@ According to Quad9, the list of domains in the May ruling later grew to 58, and 
 Quad9's announcement says its service is free, requires no registration, and holds no data mapping users to countries. Quad9 therefore cannot tell whom the ruling applies to, and adding the domains to its global blocklist would apply a French ruling to users worldwide.
 
 :::figure Reasons for Quad9's exit from France on 24 November
-A French court ordered Quad9 to block a list of domains for users in France. Quad9 holds no data on which country its users are in, and a global block would affect users worldwide, so it will stop serving users in France from 24 November.
+A French court ordered Quad9 to block a list of domains for users in France. Quad9 says it holds no data on which country its users are in and that a global block would affect users worldwide, so it will stop serving users in France from 24 November.
 - `court` French court order
 - `quad9` Quad9
-- `unknown` User country unknown
+- `unknown` No user country data
 - `global` Global block, not used
 - `exit` Exit from France
 :::

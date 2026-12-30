@@ -84,8 +84,8 @@ As of 31 October, we, a community based in Taiwan, had found no public explanati
 
 The government reasons we did find come from a different notice in July. On 23 July, the Indian Cyber Crime Coordination Centre of the Ministry of Home Affairs, relying on a different provision, asked GitHub to remove Bitchat's code repositories, on the grounds that apps of this kind need no registration or phone number verification and that their architecture impedes lawful interception and law enforcement investigations. According to the same notice, such tools could be used to coordinate unlawful activity during internet shutdowns or public order incidents. According to IFF and the Indian tech policy outlet MediaNama, the July notices were reportedly withdrawn or not enforced after they became public.
 
-:::figure Undisclosed order and reasons behind a government app removal
-A government ministry required the app store to remove a messaging app locally. As of 31 October neither the order nor the reasons had been made public, and the notice sent to the developer did not say which content was illegal. Other places are not affected.
+:::figure Undisclosed order and reasons behind one messaging app's removal
+According to a notice the developer published, a government ministry asked the app store to remove a messaging app locally. As of 31 October neither the order nor the reasons had been made public, and the notice did not say which content was illegal. This removal applies only locally.
 - `ministry` Ministry
 - `store` App store
 - `secret` Order, reasons not public

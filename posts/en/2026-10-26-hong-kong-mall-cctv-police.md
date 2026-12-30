@@ -103,7 +103,7 @@ The same paper lists AI functions including crowd size estimation and number pla
 
 According to Hong Kong Free Press, the Secretary said that whether police can see live footage or only download it afterwards would depend on the location's crime risk. He told the Legislative Council in February that third-party connections are one-way, so third parties cannot obtain data from the system. He also said footage on the government system is generally kept for 31 days and then deleted automatically, unless a designated officer of a higher rank decides on other use. On the arrangements for malls, Dim Sum Daily reported the Secretary as saying in October that they would follow each mall's existing policies.
 
-:::figure Footage from Hong Kong malls joining SmartView (October 2026)
+:::figure Planned SmartView link for some Hong Kong mall cameras (Oct 2026)
 Some mall cameras are to be connected to the police system, with talks in their final stage in October. The Secretary for Security said the public may not need to be told, and that whether police see live footage or download it later depends on a location's crime risk.
 - `you` You
 - `mall` Mall cameras

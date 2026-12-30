@@ -103,7 +103,7 @@ Telenor's Myanmar subsidiary handed user data to the military after the February
 According to a press release from the Open Society Justice Initiative (OSJI), another organisation backing the suit, the military frequently demanded data on specific users from Telenor's Myanmar subsidiary after the coup, and the plaintiffs know of at least 1,253 numbers whose data was handed over. The plaintiffs claim that Telenor ASA is liable because it either failed to prevent the disclosures or authorised its subsidiary to make them despite knowing the risks. According to SOMO, a Dutch research centre on multinational corporations that also supports the suit, the class action is opt-out, so every customer whose data was handed over is covered by the claim unless they actively withdraw.
 
 :::figure Telenor user data and the class action against the parent (Oct 2026)
-After the 2021 coup, the subsidiary handed user data to the military, which Telenor says local law required. A class action on behalf of customers against the parent company has been allowed to proceed, and the court has not decided whether the parent is liable.
+After the 2021 coup, the subsidiary handed user data to the military, which Telenor says local law required. A district court allowed a class action for customers against the parent to proceed. The parent has appealed, and liability is undecided.
 - `users` User data
 - `unit` Subsidiary
 - `army` Military

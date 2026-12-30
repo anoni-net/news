@@ -108,7 +108,7 @@ If the Council's version becomes law, companies developing AI could rely on legi
 - `if` If it becomes law
 - `you` Your data
 - `company` Company
-- `ai` Building AI
+- `ai` Developing AI
 - `consent` No prior consent
 - `object` Object, with reasons
 :::

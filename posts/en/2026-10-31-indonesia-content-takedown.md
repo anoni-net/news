@@ -91,7 +91,7 @@ Komdigi's own figures show about 4.2 million pieces of illegal content removed b
 In mid-October, public figures said their posts about forest fires were reaching fewer people. Komdigi's deputy minister and then the minister denied that the ministry had asked platforms to remove or restrict information about the fires. In a video statement on 21 October, the minister also said the ministry is pushing for accountability and transparency in platform algorithms, and asked users to appeal to the platform first and then report to the ministry.
 
 :::figure Prior notice and appeals in Indonesian content takedowns (Oct 2026)
-The Constitutional Court ruled in September that the government must give notice with reasons before cutting access or ordering a platform to do so. The minister asks affected users to appeal to the platform first, then report to the ministry. Whether practice has changed is unknown.
+The Constitutional Court ruled in September that the government must give notice with reasons before cutting access or ordering a platform to do so. The minister asks affected users to appeal to the platform first, then report to the ministry. We found no sign yet of changed practice.
 - `ministry` Ministry
 - `platform` Platform
 - `post` Post taken down

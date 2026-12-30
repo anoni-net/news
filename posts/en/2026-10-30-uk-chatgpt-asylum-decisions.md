@@ -97,9 +97,9 @@ The UK Home Office uses generative AI to summarise interview transcripts for dec
 - `you` Applicant
 - `record` Interview record
 - `summary` AI summary
-- `officer` Case reviewer
+- `officer` Decision-maker
 - `untold` Not specifically told
-- `full` Must still read it
+- `full` Must still read all
 :::
 
 ## Perspective {#perspective}
