@@ -1,0 +1,13 @@
+<!-- 判斷圖：粗線是自行登入帳號確認有橫幅，再開啟封閉模式並求助。橘色是索取密碼或要人點連結的訊息 -->
+<figure kind="decision" height="246">
+  <line d="M67 104C104 96 98 52 139 52" arrow="end"/>
+  <line d="M67 128C104 136 98 176 139 176" tone="key" arrow="end"/>
+  <line d="M205 52H272" arrow="end"/>
+  <line d="M205 176H272" tone="key" arrow="end"/>
+  <label text="banner" x="238" y="164" scale="small"/>
+  <node icon="message-alert-outline" label="you" wrap="10" x="40" y="116"/>
+  <node icon="key-variant" tone="risk" label="ask" wrap="14" x="174" y="52"/>
+  <node icon="close-thick" label="ignore" wrap="14" x="306" y="52"/>
+  <node icon="web" label="login" wrap="14" x="174" y="176"/>
+  <node icon="lifebuoy" tone="key" label="lockdown" wrap="14" x="306" y="176"/>
+</figure>
