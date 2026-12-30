@@ -68,6 +68,19 @@ Brave 10 月 15 日宣布，AI 助手 Leo 跟 GLM 5.3 Flash 模型的对话改�
 
 依 Brave 的博客，浏览器用互联网标准组织 IETF 制定的 Oblivious HTTP（OHTTP）加密每一条提问与分享给 Leo 的网页，解密用的密钥只存在 TEE 里。加密后的消息先送到 Brave 自己运营的 AI Gateway，再转给 NEAR AI。Brave 看得到用户的 IP 地址、读不到内容，NEAR AI 运营的 TEE 在计算区里解密、看不到 IP 地址，博客也提到 NEAR AI 与云主机的运营者都读不到计算区的内容。每一轮对话都用新的一次性密钥重新加密整段记录，记录只存在用户的设备上，Brave 与 NEAR AI 都不保存。
 
+:::figure Brave Leo 加密对话的可见范围（2026/10）
+依 Brave 的博客，在 Leo 手动选 GLM 5.3 Flash 时，对话在浏览器端加密。Brave 能看到 IP 地址、读不到内容，NEAR AI 运营的隔离计算区解密内容、看不到 IP 地址。Leo 的其他模型不在范围内。
+- `model` 只限 GLM 5.3 Flash
+- `you` 你的浏览器
+- `brave` Brave
+- `tee` 隔离计算区
+- `ip` 能看到 IP
+- `nocontent` 读不到内容
+- `content` 解密内容
+- `noip` 看不到 IP
+- `legend` 同一份加密的对话
+:::
+
 博客接着说明部署前的检查，NEAR AI 的每一次部署都要先通过 Brave 检查程序的检查才会被批准。检查的项目包括 Intel 与 Nvidia 签署的证明（attestation，由硬件签署、证明计算区是真品并记录里面运行哪一份程序的凭据），以及从源代码重新构建、确认跟线上的程序一致。AI Gateway 转发每一条消息前会再核对一次，采用的验证结果不超过一小时，不通过就不转发。检查程序 `near-tee-verifier` 以开源许可证公开，有 NEAR AI 的 API 密钥就能自行对线上服务运行验证。
 
 Brave 2025 年 11 月在 Nightly 试行过第一版，博客提到当时的保护建立在政策上，检查也要信任 Brave。新版的检查程序公开，有 API 密钥就能自行运行。到 10 月 20 日为止，浏览器端的检查仍由 Brave 的服务器代为处理。

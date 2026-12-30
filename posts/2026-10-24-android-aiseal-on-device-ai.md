@@ -52,6 +52,19 @@ Google 10 月 7 日在官方部落格說明 Android 17 的 AISeal（Android on-d
 
 根據公告，AISeal 建立在 Android 虛擬化框架（AVF）與 pKVM 這個虛擬機器管理程式（hypervisor，負責切分與隔離虛擬機器的底層軟體）上。這個受保護的空間在設計上可以同時放三類服務，包括加密的個人資料庫、在裝置上執行的模型推論，以及結合兩者的 AI 代理程式。公告舉的例子是助理在隔離空間裡查詢個人資料庫、摘要行事曆，對外的管控設計成只讓最後的答案回到作業系統，這要等推論移進 AISeal 之後才做得到。Android 開放原始碼專案（AOSP）的說明文件寫到，即使主系統（host，也就是平常執行 App 的 Android）被入侵，主系統也讀不到受保護虛擬機器的記憶體。
 
+:::figure AISeal 第一階段的隔離範圍（2026/10）
+依 Google 的公告，AISeal 設計成把手機裡 AI 會用到的個人資料跟作業系統隔離。第一階段只有資料的儲存，模型推論與 AI 代理程式要等之後。到 10 月 20 日為止，Google 沒有公布哪些機型已經啟用。
+- `phone` Android 17 手機內
+- `cannot` 設計上 讀不到
+- `os` 作業系統
+- `first` 第一階段的隔離空間
+- `storage` 你的個人資料
+- `later` 之後才會加入
+- `inference` 模型推論
+- `agent` AI 代理程式
+- `unknown` 啟用機型尚未公布
+:::
+
 晶片端，公告提到 MediaTek 的 Dimensity 9600 Pro 已宣布支援，Qualcomm 的 Snapdragon 也會透過 AVF 支援。pKVM 本身 2025 年取得 SESIP（一套資安評估制度）第 5 級的認證，公告稱這是 ISO 15408 底下最高的弱點測試等級（公告沒有寫 AISeal 本身通過認證）。依 Android 17 標籤的原始碼，AOSP 已經包含 AISeal 的框架。依同一份原始碼，服務預設關閉，要把裝置屬性 `service.aiseal.enable` 設為 1 才會啟用（依本文的推論由手機廠商設定）。
 
 ## 導讀觀點 {#perspective}

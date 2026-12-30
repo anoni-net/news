@@ -77,6 +77,19 @@ According to the blog, the feature is available to all Brave users in the releas
 
 According to Brave's blog, the browser encrypts each prompt, and any web page shared with Leo, with Oblivious HTTP (OHTTP), a standard from the Internet Engineering Task Force (IETF), and the decryption keys exist only inside the TEE. Encrypted messages go first to Brave's own AI Gateway and are then relayed to NEAR AI. Brave can see the user's IP address but not the content, NEAR AI's TEE decrypts the content without seeing the IP address, and according to the blog neither NEAR AI nor the cloud host operators can read inside the enclave. Each turn re-encrypts the whole conversation with a new one-time key, and the history stays only on the user's device, stored by neither Brave nor NEAR AI.
 
+:::figure Visibility of encrypted chats in Brave Leo (October 2026)
+According to Brave's blog, chats are encrypted in the browser when you pick GLM 5.3 Flash in Leo. Brave sees the IP address but not the content, and the isolated compute area run by NEAR AI decrypts the content without seeing the IP address. Leo's other models are not covered.
+- `model` GLM 5.3 Flash only
+- `you` Your browser
+- `brave` Brave
+- `tee` Isolated compute
+- `ip` Sees IP
+- `nocontent` No content
+- `content` Decrypts content
+- `noip` No IP
+- `legend` The same encrypted chat
+:::
+
 The blog then describes the checks before deployment, under which every NEAR AI deployment has to pass Brave's verifier before it is approved. The checks cover attestations signed by Intel and Nvidia (credentials signed by the hardware that prove the enclave is genuine and record which program runs inside it), and a rebuild from source to confirm it matches the program in production. The AI Gateway checks again before relaying each message, accepts verification results no more than an hour old, and does not relay anything that fails. The verifier, `near-tee-verifier`, is released under an open-source licence, and anyone with a NEAR AI API key can run it against the live service.
 
 Brave trialled a first version in Nightly in November 2025, and according to the blog that protection rested on policy, with the checks also requiring trust in Brave. The new verifier is public and anyone with an API key can run it. As of 20 October, the browser-side check is still handled by Brave's servers.
