@@ -84,6 +84,18 @@ Apple said in a developer news post on 2 October that it will add controls to ma
 
 Apple's post says Full Disk Access largely sidesteps the controls that protect user data so that backup apps can work on the Mac. It also says some developers use it in ways that could expose files, mail, messages and even browsing history without users' full knowledge, and that the risk will grow substantially as AI agents (AI programs that can operate a computer and read files and apps on a user's behalf) become more capable and autonomous. TechCrunch later corrected its report, which had described the change as Apple "limiting" permissions, to say it is about informed consent and is not a new limit.
 
+:::figure Data within reach of an app with Full Disk Access on a Mac
+Once you grant Full Disk Access, an app can read the files, mail, messages and browsing history on your computer. Apple says granting it will later require very explicit user action.
+- `you` You
+- `grant` Grant
+- `app` App on a Mac
+- `scope` Readable once granted
+- `files` Files
+- `mail` Mail
+- `messages` Messages
+- `history` Browsing history
+:::
+
 A few days earlier, according to TechCrunch and Decrypt, a columnist said Meta's AI agent Muse for Mac had read his private messages while Full Disk Access was off (our 9 October post covered this). According to Decrypt, he had declined Messages access during setup and later found Muse had synced the Mac's local Messages database. Meta's VP of Communications said on X on 30 September that Muse can only read Messages if both Full Disk Access and Muse's own Messages connector are enabled. Apple's post names no app or developer, and it was Ars Technica and iThome that framed the two as contradicting each other.
 
 ## Perspective {#perspective}

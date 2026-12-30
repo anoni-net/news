@@ -37,6 +37,16 @@ Firefox 157, released on 29 September, shows a warning in the site information p
 
 According to the support page, the trigger is the `SSLKEYLOGFILE` environment variable (a setting the operating system passes to programs), which makes Firefox save the keys for its HTTPS connections to a file. Software that can read that file may be able to decrypt and inspect HTTPS traffic, and depending on how it uses the keys, intercept connections, impersonate servers and modify data. Some network error pages also gain a "Your connection may not be private" banner linking to the same page. A Mozilla bug report filed in April 2026 says a number of antivirus products seem to use the variable to decrypt HTTPS traffic, sometimes breaking connections, and cites Mozilla usage data showing it on about 10% of Windows users' computers.
 
+:::figure TLS key logging and the software that may decrypt your traffic
+When the computer is set up to record keys, Firefox saves the keys for its encrypted HTTPS connections to a file, and software that can read the file may be able to decrypt the traffic. Antivirus or security software is the most likely source of this setting.
+- `you` Your Firefox
+- `https` Encrypted HTTPS connection
+- `site` Website
+- `file` Key file
+- `maybe` May decrypt to inspect
+- `tool` Antivirus or security tool
+:::
+
 ## Perspective {#perspective}
 
 Each HTTPS connection negotiates its own keys, which normally stay only with the browser and the website's server. `SSLKEYLOGFILE` was meant for developers debugging their own traffic. Once the keys are written to a file, a program that can read the file and has captured the encrypted traffic may be able to decrypt those connections. RFC 9850, published by the IETF (the body that sets internet technical standards) in July 2026, documents the file format as an informational document and states that it is only for systems where TLS protects test data, never for production.
