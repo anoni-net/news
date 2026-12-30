@@ -78,6 +78,15 @@ According to GrapheneOS's features page, Android only lets the focused app and t
 
 Secure Paste does not block reads by default: GrapheneOS described it as an opt-in feature in a reply on Mastodon, and the default in the settings code allows reads. According to the settings code, the toggle is at "Settings > Security & privacy > Privacy controls > Clipboard access", a path the official usage guide does not give. The global default can be "Allow" or "Blocked", and each app can be set to "Allow", "Paste only" or "Follow system clipboard access setting" to follow the global default, with a note in the settings code that Paste only may break some apps. Release 2026091900 then cut the interval between notices about blocked reads from 1 minute to 6 seconds (the notice can be turned off per app), release 2026092500 improved the settings screen, and the release notes list no further clipboard changes up to release 2026102100 on 21 October.
 
+:::figure Clipboard access for Paste only apps in GrapheneOS (October 2026)
+Once an app is set to Paste only in GrapheneOS, it cannot read content copied in other apps, while users can still paste into it themselves. The current keyboard, and some apps and system features, can always read the clipboard. The feature is off by default.
+- `read` App reads on its own
+- `paste` You paste it
+- `copied` Copied text
+- `app` App set to Paste only
+- `keyboard` Keyboard can still read
+:::
+
 Per the descriptions in the settings code, the global toggle does not apply to system apps, and the current keyboard plus some apps and system features can always read the clipboard. Apps can still see whether the clipboard has content, its type and when it was copied, and accessibility services that can view and act on screen content can trigger a paste and may obtain what is pasted. According to the features page, with Paste only set, pasting into apps that draw their own selection toolbar (such as apps written with Flutter, a cross-platform development framework) means using the keyboard's paste button instead. GrapheneOS added that button to its default keyboard and Gboard already has one, according to replies on the official forum, so people using other keyboards should check that theirs can paste.
 
 ## Perspective {#perspective}

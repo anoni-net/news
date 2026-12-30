@@ -1,0 +1,11 @@
+<!-- 判斷圖：粗框是要更新的伺服器 PHP。橘色是未登入的攻擊者，上方的 WordPress 沒有這次的更新 -->
+<figure kind="decision" height="258">
+  <box x="118" y="6" w="124" h="244"/>
+  <label text="site" x="180" y="28"/>
+  <line d="M71 176H142" tone="risk" arrow="end"/>
+  <node icon="application-outline" x="180" y="74" label="wp" wrap="14"/>
+  <node icon="server" x="180" y="176" r="27" tone="key" label="php" wrap="14"/>
+  <node icon="account-alert-outline" x="44" y="176" tone="risk" label="attacker" wrap="12"/>
+  <label text="update" x="252" y="172" align="start" tone="key" wrap="12"/>
+  <label text="none" x="252" y="70" align="start" wrap="12"/>
+</figure>
