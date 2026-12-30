@@ -1,0 +1,12 @@
+<!-- 判斷圖：粗線是 App 已經自動封鎖，不必設定。橘色是內建命令列工具還沒有保護到的部分 -->
+<figure kind="decision" height="236">
+  <line d="M69 98C100 90 92 50 126 50H281" tone="key" arrow="end"/>
+  <line d="M69 120C100 128 92 164 126 164H282" tone="risk" arrow="end"/>
+  <icon icon="web" x="203.5" y="50" size="22" gap="yes" tone="key"/>
+  <icon icon="console" x="204" y="164" size="22" gap="yes" tone="risk"/>
+  <label text="apps" x="203.5" y="84" tone="key"/>
+  <label text="cli" x="204" y="200" tone="risk" wrap="16"/>
+  <node icon="laptop" x="42" y="109" label="you" wrap="10"/>
+  <node icon="check-bold" x="318" y="50" r="27" tone="key" label="blocked" wrap="12"/>
+  <node icon="alert" x="318" y="164" tone="risk" label="accept" wrap="12"/>
+</figure>

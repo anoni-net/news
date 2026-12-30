@@ -1,0 +1,16 @@
+<!-- 判斷圖：粗線是沒有連結的人，信件與相片不用於個人化廣告。連到搜尋的人走下面，可能用於個人化廣告 -->
+<figure kind="decision" height="236">
+  <line d="M78 88C104 82 96 48 126 48H266" tone="key" arrow="end"/>
+  <line d="M78 116C104 122 96 164 126 164H146" arrow="end"/>
+  <line d="M214 164H268" arrow="end"/>
+  <label text="unlinked" x="193" y="36" tone="key"/>
+  <box x="10" y="70" w="68" h="64"/>
+  <icon icon="email-outline" x="29" y="102" size="26"/>
+  <icon icon="image-outline" x="59" y="102" size="26"/>
+  <label text="yours" x="44" y="154" wrap="12"/>
+  <node icon="check-bold" x="304" y="48" r="27" tone="key" label="unused" wrap="16"/>
+  <label text="ads" x="304" y="108"/>
+  <node icon="magnify" x="182" y="164" label="linked" wrap="14"/>
+  <node icon="bullhorn-outline" x="304" y="164" label="maybe" wrap="16"/>
+  <label text="ads" x="304" y="222"/>
+</figure>

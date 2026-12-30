@@ -1,0 +1,13 @@
+<!-- 判斷圖：粗線是沒有列出的地方不必確認年齡。列出的六個地方走下面，自拍只在其中四地提供 -->
+<figure kind="decision" height="252">
+  <line d="M62 96C96 94 84 48 120 48H280" tone="key" arrow="end"/>
+  <line d="M62 118C86 118 72 178 101 178" arrow="end"/>
+  <label text="unlisted" x="194" y="36" tone="key"/>
+  <node icon="account" x="36" y="107" label="you"/>
+  <node icon="check-bold" x="318" y="48" r="27" tone="key" label="none" wrap="12"/>
+  <box x="112" y="124" w="240" h="122"/>
+  <label text="listed" x="232" y="144"/>
+  <node icon="credit-card-outline" x="150" y="178" r="20" label="card" wrap="9"/>
+  <node icon="card-account-details-outline" x="232" y="178" r="20" label="id" wrap="9"/>
+  <node icon="camera-outline" x="314" y="178" r="20" label="selfie" wrap="9"/>
+</figure>
