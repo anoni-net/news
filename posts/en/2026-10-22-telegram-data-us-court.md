@@ -76,6 +76,17 @@ authors:
 
 According to CyberInsider, the attachment contains only account and connection information and no message content, though that does not mean investigators obtained nothing else through other channels. The same report says Telegram usually needs a phone number to look up an account's non-public data. A username or numeric ID sometimes works when the account was previously actioned for content moderation, or when Telegram enabled additional logging after receiving a formal request. The letter does not say whether additional logging was enabled for this account.
 
+:::figure Account data Telegram provided under a US court order (October 2026)
+According to press reports, Telegram provided a user's phone number, user ID and IP address under a court order. The attachment contains no message content, though that does not mean investigators obtained nothing else through other channels.
+- `order` Court order
+- `telegram` Telegram
+- `given` Account data provided
+- `phone` Phone
+- `uid` User ID
+- `ip` IP
+- `absent` No messages in attachment
+:::
+
 Section 8.3 of Telegram's privacy policy, which we checked on 20 October, says that when Telegram receives a valid court order it first carries out a legal analysis and may disclose IP addresses and phone numbers to the relevant authorities. The order must confirm that the user is a suspect in a criminal case involving violations of Telegram's Terms of Service, and such disclosures are included in quarterly transparency reports. An archived copy of the page shows that before the change on 23 September 2024 the section covered only terror suspects and stated "So far, this has never happened".
 
 Telegram's transparency reports are available only by querying an official bot from a Telegram account, and according to Meduza's explainer from October 2024, the bot returns data only for the country where the querying account is registered. 404 Media quoted the bot's reply in January 2025: from January to September 2024, Telegram fulfilled 14 US requests for IP addresses or phone numbers affecting 108 users, and 900 requests affecting 2,253 users over the full year. A crowdsourced dataset on GitHub, compiled from bot replies that users pasted in, lists 1,706 requests affecting 4,807 users for the United States in 2025. Telegram does not publish these figures on the web.

@@ -64,6 +64,15 @@ authors:
 
 已经在运营 onion 服务的人要更新到最新版。网站的访客要通过 Tor 连接，例如用 Tor Browser。
 
+:::figure onion 服务网站的搭建条件与连接方式
+依 Tor Project 的说明，onion 服务不需要固定 IP、域名，也不需要开放端口。访客要通过 Tor 连接，例如用 Tor Browser，普通浏览器无法直接连到。
+- `site` 你的网站
+- `tor` Tor 网络
+- `visitor` 用 Tor Browser
+- `other` 普通浏览器
+- `free` 搭建不需固定 IP
+:::
+
 依原文与官方的设置指南，做法是在 tor 的配置文件 `torrc` 指定一个存放密钥的目录与要转发的本机端口。重新启动 tor 之后，目录里的 `hostname` 文件就是网站的 .onion 地址。网页服务器只在本机监听，原文提到 Tor 本身就会加密连接，不需要另外配置 TLS（HTTPS 用的加密）。
 
 同时经营一般网站的人要留意，静态网站生成器会把网址写进站内链接。原文因此另外生成一份以 .onion 地址为基准的版本，避免访客从 onion 服务点链接又回到一般网址。

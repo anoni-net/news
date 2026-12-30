@@ -1,0 +1,12 @@
+<!-- 流向圖解：粗的虛線是設成 Paste only 之後，App 無法自行讀取。細線是自行貼上，以及一律可以讀取的鍵盤 -->
+<figure kind="flow" height="262">
+  <line d="M71 92C102 84 92 48 122 48H208C244 48 240 78 270 87" tone="key" dash="yes" arrow="end"/>
+  <line d="M73 104H273" arrow="end"/>
+  <line d="M44 162V206H139" arrow="end"/>
+  <badge icon="close-thick" x="165" y="48" tone="key"/>
+  <label text="read" x="165" y="26" tone="key"/>
+  <label text="paste" x="172" y="128"/>
+  <node icon="clipboard-text-outline" x="44" y="104" label="copied" wrap="14"/>
+  <node icon="application-outline" x="312" y="104" r="27" tone="key" label="app" wrap="12"/>
+  <node icon="keyboard-outline" x="176" y="206" label="keyboard" wrap="26"/>
+</figure>

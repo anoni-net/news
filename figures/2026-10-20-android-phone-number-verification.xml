@@ -1,0 +1,12 @@
+<!-- 流向圖解：號碼經自動驗證加進每一個帳號。橘色粗線是帳號之間用同一個號碼連在一起 -->
+<figure kind="flow" height="244">
+  <line d="M71 118H119" arrow="end"/>
+  <line d="M181 106C214 100 206 52 240 52H255" arrow="end"/>
+  <line d="M181 130C214 136 206 182 240 182H255" arrow="end"/>
+  <line d="M290 77V157" tone="risk"/>
+  <label text="same" x="302" y="131" align="start" tone="risk" wrap="8"/>
+  <node icon="sim-outline" x="44" y="118" label="number" wrap="10"/>
+  <node icon="cellphone" x="152" y="118" label="phone" wrap="12"/>
+  <node icon="account" x="290" y="52" label="work" at="above" wrap="14"/>
+  <node icon="account" x="290" y="182" label="second" wrap="18"/>
+</figure>
