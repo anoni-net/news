@@ -85,3 +85,12 @@
     - 照錄：「issue a written order to require a person in whose possession or power the data is believed to be」
     - 來源（二手，第三方轉載）：Criminal Procedure Code 2010 s 20，LawPlayer，<https://lawplayer.com/sg/act/CPC2010/20>，查證日期 2026-11-08。官方版本 Singapore Statutes Online 的頁面需要 JavaScript，沒有取得，引用時要寫明未對官方文本
     - 查不到：電信業者的位置資料是否另有專法規範
+
+## 香港
+
+2026-12-30 寫 anoni-net/news Character.AI 出售核准那篇的時候補上。這一節是一般的個人資料法律，不是電信業專用的規定。
+
+- 事實：《個人資料（私隱）條例》（第 486 章）第 63B 條為商業交易的盡職審查設豁免，符合條件時，為盡職審查而轉移或披露個人資料不受保障資料第 3 原則限制。條件包括不超過必要、交易完成後由交易一方向當事人提供相同或類似服務、取得訂明同意並非切實可行。交易的主要目的是為獲益而轉移、披露或提供這些個人資料時不適用。審查完成後接收方要返還並銷毀資料
+    - 照錄：「Subsection (1) does not apply if the primary purpose of the proposed business transaction is the transfer, disclosure or provision for gain of the personal data.」
+    - 來源：Personal Data (Privacy) Ordinance（Cap. 486），香港駐柏林經濟貿易辦事處網站所載 2022-10-01 綜合版（條文頁標 8.10.2021），<https://www.hketoberlin.gov.hk/download/Cap_486_Consolidated_version_for_the_Whole_Chapter_(01-10-2022)_(English).pdf>，查證日期 2026-12-30
+    - 查不到：是否適用於境外公司破產時的資產出售，這次沒有查證
