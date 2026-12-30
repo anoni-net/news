@@ -66,7 +66,7 @@ Even where the tunnel was never set up, the attacker's key and the persistence s
 On a computer that got the tampered copy from Cursor's marketplace, details such as the computer name and public IP address have already gone to the attacker. Even if the attacker cannot log in, their key and the persistence settings remain on the machine.
 - `market` Tampered extension
 - `you` Your computer
-- `sent` Data already sent
+- `sent` Data sent
 - `attacker` Attacker
 - `left` Key left by the attacker
 :::

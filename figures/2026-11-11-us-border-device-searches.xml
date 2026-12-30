@@ -1,14 +1,14 @@
 <!-- 判斷圖：拒絕解鎖時裝置都可能被扣留，粗線是外國旅客另外可能被拒絕入境 -->
-<figure kind="decision" height="284">
+<figure kind="decision" height="292">
   <line d="M74 104C100 100 88 40 111 40" arrow="end"/>
   <line d="M77 118H111" arrow="end"/>
   <line d="M74 132C100 136 88 206 111 206" tone="risk" arrow="end"/>
-  <line d="M48 162V189" arrow="end"/>
+  <line d="M48 173V197" arrow="end"/>
   <line d="M173 40H217" arrow="end"/>
   <line d="M173 118H217" arrow="end"/>
   <line d="M175 206H217" tone="risk" arrow="end"/>
   <node icon="lock-outline" x="48" y="118" label="refuse" wrap="12"/>
-  <node icon="cellphone" x="48" y="220" r="22" label="held" wrap="10"/>
+  <node icon="cellphone" x="48" y="228" r="22" label="held" wrap="10"/>
   <node icon="account" x="144" y="40" label="citizen" wrap="12"/>
   <node icon="card-account-details-outline" x="144" y="118" label="resident" wrap="12"/>
   <node icon="passport" x="144" y="206" tone="risk" label="visitor" wrap="12"/>

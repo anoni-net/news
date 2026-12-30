@@ -1,0 +1,19 @@
+<!-- 流向圖解：上方細線是識別碼的設定，下方是造訪廣告主網站，橘色粗線是像素送回的資料。實心圓點是識別碼，空心是頁面資料 -->
+<figure kind="flow" height="244">
+  <line d="M286 54H54Q42 54 42 66V92" arrow="end"/>
+  <dot x="170" y="54"/>
+  <label text="set" x="170" y="36"/>
+  <line d="M69 130H138" arrow="end"/>
+  <label text="visit" x="101" y="118" scale="small"/>
+  <line d="M203 130H306Q318 130 318 118V92" tone="risk" arrow="end"/>
+  <dot x="238" y="130"/>
+  <dot x="270" y="130" hollow="yes"/>
+  <label text="send" x="288" y="158" tone="risk" wrap="12"/>
+  <node icon="cellphone" x="42" y="130" r="27" label="you" wrap="8"/>
+  <node icon="storefront-outline" x="176" y="130" r="27" label="site" wrap="12"/>
+  <node icon="server" x="318" y="54" r="27" label="openai" at="above"/>
+  <dot x="92" y="226"/>
+  <label text="id" x="105" y="230.5" scale="small" align="start"/>
+  <dot x="206" y="226" hollow="yes"/>
+  <label text="page" x="219" y="230.5" scale="small" align="start"/>
+</figure>

@@ -66,6 +66,7 @@ authors:
 - `indian` 印度門號
 - `check` SIM 卡在手機裡
 - `continue` 繼續使用
+- `unbound` 仍無法綁定
 - `limited` 限制、登出
 :::
 

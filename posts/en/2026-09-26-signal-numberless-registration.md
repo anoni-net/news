@@ -65,6 +65,19 @@ Registering this way takes a one-time payment of US$2.99 through Google Play, an
 
 Registration gives you an Account ID and a Recovery Key, which work like a username and password. There is no PIN and no other recovery mechanism, so losing either one loses the account. A username is optional. Without one, nobody can find the account, and it can only join chats it starts. TOTP two-factor authentication can be added after registration, and Signal plans to add passkeys and hardware keys later.
 
+:::figure Privacy and recovery limits of Signal's numberless beta accounts
+A numberless account is not tied to a phone number, and Signal's announcement says there is no link between the payment and the account either. The Account ID and Recovery Key work like a username and password, and the account cannot be recovered if either is lost.
+- `nolink` Not linked
+- `number` Phone number
+- `account` Your numberless account
+- `payment` Payment record
+- `keep` Keep both yourself
+- `aid` Account ID
+- `rkey` Recovery Key
+- `lose` Lose either
+- `gone` Account lost for good
+:::
+
 ## Perspective {#perspective}
 
 Signal's end-to-end encryption has always protected message content, but every account started from a phone number. In much of Asia a phone number is itself an identity record. Mainland China has required real-name registration for every phone line since 2013, when the Ministry of Industry and Information Technology obliged carriers to check a valid ID before connecting a user. Hong Kong extended registration to every SIM card, prepaid ones included, and unregistered prepaid cards stopped working after 23 February 2023. In Taiwan, carriers must record a name, an address and the numbers of two identity documents before activating any mobile number, prepaid or not. In all three places, a Signal account registered with a number leads back, through the carrier, to a named person.

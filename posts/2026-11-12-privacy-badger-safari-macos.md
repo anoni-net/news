@@ -48,7 +48,7 @@ authors:
 
 :::figure Privacy Badger 在 Mac 版 Safari 的阻擋範圍
 Privacy Badger 從一開始就不讓辨識出的第三方追蹤器載入。直接造訪的網站自行收集的資料不在阻擋範圍內。
-- `collect` 仍會自行收集資料
+- `collect` 不阻擋網站自行收集
 - `you` Mac 版 Safari
 - `site` 造訪的網站
 - `badger` Privacy Badger

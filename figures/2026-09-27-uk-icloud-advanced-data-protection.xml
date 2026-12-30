@@ -1,0 +1,13 @@
+<!-- 判斷圖：上方兩條線的人開著進階資料保護，金鑰只在自己的裝置，下方橘色粗線是在英國沒有開啟的人 -->
+<figure kind="decision" height="270">
+  <line d="M57 111C76 92 84 72 112 72H270" tone="key" arrow="end"/>
+  <line d="M65 130H296Q308 130 308 118V110" arrow="end"/>
+  <line d="M57 149C76 170 84 200 112 200H270" tone="risk" arrow="end"/>
+  <label text="abroad" x="180" y="59" tone="key"/>
+  <label text="kept" x="180" y="118"/>
+  <label text="without" x="180" y="187" tone="risk"/>
+  <node icon="cellphone" x="38" y="130" label="you" wrap="8"/>
+  <node icon="key-variant" x="308" y="72" r="27" tone="key" label="mine" wrap="12" at="above"/>
+  <node icon="key-variant" x="308" y="200" r="27" tone="risk" label="apple" wrap="12"/>
+  <label text="lawful" x="178" y="222" tone="risk" scale="small"/>
+</figure>
