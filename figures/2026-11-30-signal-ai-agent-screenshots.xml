@@ -1,0 +1,11 @@
+<!-- 流向圖解：訊息傳送途中有加密（細線），顯示在對方螢幕上之後，可能被作業系統的 AI 讀取（粗線） -->
+<figure kind="flow" height="170">
+  <line d="M71 86H141" arrow="end"/>
+  <line d="M210 86H277" tone="risk" arrow="end"/>
+  <icon icon="lock-outline" x="106" y="86" size="20" gap="yes"/>
+  <label text="encrypted" x="106" y="46" scale="small" wrap="10"/>
+  <label text="unprotected" x="246" y="46" tone="risk" wrap="11"/>
+  <node icon="cellphone" x="42" y="86" r="28" label="you" wrap="10"/>
+  <node icon="cellphone" x="180" y="86" r="28" label="other" wrap="12"/>
+  <node icon="creation-outline" x="315" y="86" r="28" tone="risk" label="ai" wrap="12"/>
+</figure>

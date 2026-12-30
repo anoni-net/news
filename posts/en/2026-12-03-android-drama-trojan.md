@@ -41,6 +41,18 @@ According to the CIB's announcement of 26 November, the installation files for t
 
 Once that permission is on, the trojan covers the screen with an overlay and grants itself a number of other permissions, including SMS and device admin (system management rights that can lock or wipe the phone). Through the trojan, the criminals can then watch and operate the phone remotely, record passwords as they are typed, read one-time codes sent by text, delete text messages, and stop the user from uninstalling the program. Some of the people reporting said the transfers from their accounts happened between late at night and the early morning, and that they received no OTP (one-time password) texts during that time. The announcement does not say whether this is connected to the trojan's ability to delete text messages.
 
+:::figure A fake app's Accessibility request and how to get help
+After the fake app installs a trojan, screens keep asking for the Accessibility permission. Once it is on, the criminals can record passwords and read codes sent by text. If you find such an app, do not delete it, leave the phone as it is, and call your bank and the 165 hotline from another phone.
+- `permission` Asks for Accessibility
+- `data` Passwords, texts
+- `found` If found
+- `fake` Fake app
+- `you` Your phone
+- `thief` Criminals
+- `call` Use another phone
+- `keep` Do not delete the app
+:::
+
 ## Perspective {#perspective}
 
 Accessibility services were designed to help people with disabilities, or people who temporarily cannot fully operate a device, through tools such as screen readers and voice control. According to the Android developer documentation, these services run in the background, can inspect what is on the screen and can interact with apps on the user's behalf. These are the permissions the criminals get users to grant through the trojan, and the CIB's assessment is that the criminals use the trojan to control the victim's own phone remotely and then operate the mobile banking app on it. [Our 29 November article](https://anoni.net/news/en/2026/11/android-sim-relay/) covered scam rings using phones they held themselves as equipment to relay calls; this time the phone under someone else's control is the victim's own, so prevention comes down to what gets installed and which permissions it is given.

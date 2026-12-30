@@ -1,0 +1,13 @@
+<!-- 流向圖解：三款不同的瀏覽器都把網頁交給同一個 WebKit 引擎（粗框） -->
+<figure kind="flow" height="258">
+  <line d="M71 40C116 40 96 122 134 122"/>
+  <line d="M71 122H147" arrow="end"/>
+  <line d="M71 204C116 204 96 122 134 122"/>
+  <line d="M218 122H279" tone="key" arrow="end"/>
+  <label text="differ" x="112" y="36" align="start" scale="small" wrap="24"/>
+  <node icon="application-outline" x="48" y="40" r="22" label="safari"/>
+  <node icon="application-outline" x="48" y="122" r="22" label="firefox"/>
+  <node icon="application-outline" x="48" y="204" r="22" label="others" wrap="14"/>
+  <node icon="file-code-outline" x="188" y="122" r="31" tone="key" label="webkit" wrap="12"/>
+  <node icon="web" x="316" y="122" r="27" label="page" wrap="10"/>
+</figure>

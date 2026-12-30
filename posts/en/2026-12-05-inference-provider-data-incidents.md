@@ -67,6 +67,17 @@ Dragos also writes that some providers appeared not to honour customers' privacy
 
 MiniMax published a notice on 24 November in response to OpenRouter's report, explaining that its security monitoring system had extracted URLs from some forwarded requests, stored them in security logs, and automatically accessed some of them. The requests involved included ones identified in OpenRouter's report as ZDR. MiniMax has since disabled the mechanism on the forwarding paths it has confirmed. It has also deleted the recorded URLs from its security logs, and says that apart from the URLs being accessed, it found no sign in the requests it checked that prompts or responses had been disclosed to third parties.
 
+:::figure The companies a prompt passes through, and running models locally
+According to the security company Dragos, prompts sent through an aggregator often pass through several companies, each able to see the full text, and some providers have been breached. When a model runs on your own computer, prompts do not pass through anyone else's server.
+- `readable` Every layer can read it
+- `local` On your own computer
+- `you` You
+- `aggregator` Aggregator
+- `reseller` Reseller
+- `provider` Inference provider
+- `breach` Some breached
+:::
+
 ## Perspective {#perspective}
 
 A privacy setting such as ZDR binds only the company that receives the request, yet requests sent through an aggregator often pass through more than one hop before they reach the server running the model, and Dragos's write-up says every hop can see the entire prompt and response. When a provider was breached, Dragos observed that some requests flagged ZDR were taken all the same. In MiniMax's case the provider's own security system extracted URLs from ZDR requests regardless, and its notice says that only URLs and IP addresses were recorded and that, apart from the URLs, no content was found to have leaked.

@@ -62,6 +62,15 @@ A token is a credential attached to the link in an invitation or account recover
 
 The attacker also copied source code from private repositories and got into 1Password's CI/CD system (the pipeline that builds, tests and deploys software automatically). CI/CD holds internal credentials the products need to run, and all that may have been exposed have been rotated; the announcement says services and product security were not affected. The Register argues that the attacker's access to CI/CD may be the more troubling part. Its report notes that 1Password has not explained how an employee's GitHub account let the attacker deploy code to its backend services, nor how far the attacker's access to its software build and distribution infrastructure extended.
 
+:::figure Checking an email that mentions 1Password
+When an email mentions 1Password, do not enter your account password or Secret Key through a link in it. Open the official app yourself, or type in the address of the official website, and check there.
+- `link` Link in the email
+- `open` Open it yourself
+- `mail` Email you get
+- `page` Asks for password
+- `app` Official app
+:::
+
 ## Perspective {#perspective}
 
 The keys that encrypt a vault are derived from the account password the user remembers together with the Secret Key, and 1Password's announcement and support page both say the company holds neither. The Secret Key is 34 letters and numbers, kept only on devices the user has signed in on and in the Emergency Kit (a backup document that contains the Secret Key), and the support page says that without it, a brute-force attack on 1Password's servers cannot decrypt the data. The SRP parameters taken in the breach are also derived from these two, and SecurityWeek cites a 1Password representative on the company's community forum explaining that the account password cannot be brute-forced from them without the Secret Key. All of these security explanations come from 1Password's own documents and staff, and the full investigation is not yet complete.

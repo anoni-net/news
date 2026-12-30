@@ -53,6 +53,17 @@ The report does not say which features are involved, and Adobe had not answered 
 
 The Verge quotes a 2025 explanation in which the Times says it does not "retouch or digitally manipulate" photos but may "make minimal adjustments to color to ensure we are accurately reproducing the image." In The Verge's reading, the requirement is meant to keep AI labels from inadvertently appearing on the Times' photos, because a single AI label is a blunt way of describing what happened in post-production. The Verge also argues that for a newsroom like the Times, where photo editing is kept to a minimum, labels like these risk losing readers' trust.
 
+:::figure Automatic AI labels from generative tools in Photoshop
+According to Adobe, after a qualifying generative tool is used on a photo, an AI label that cannot be turned off is written into the file, where platforms can read it. Content Credentials is a separate setting, and turning it off does not affect this label.
+- `auto` Automatic
+- `same` Label stays
+- `photo` Photo
+- `tool` Generative tool
+- `tagged` AI label
+- `platform` Platforms can read
+- `setting` Content Credentials off
+:::
+
 ## Perspective {#perspective}
 
 The C2PA labels Adobe writes into files come from an open standard for recording where content came from and how it was edited, and the label is embedded in the file without changing the image. C2PA is meant to let anyone who receives a file see where the content came from and what edits it went through, and third-party sites such as social media platforms can also read this data and decide for themselves whether to display a label. According to Adobe's labeling FAQ, the automatic labels stem from the California AI Transparency Act and the EU AI Act, which require providers of generative AI tools to attach machine-readable metadata to the content concerned. When qualifying generative AI tools are used in Adobe's apps, the label is written into the file automatically in the background, and according to Adobe it cannot be turned off.

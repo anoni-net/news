@@ -1,0 +1,16 @@
+<!-- 流向圖解：上排是提示詞經過的每一層，橘色是有業者遭入侵。下方的粗線是在自己的電腦執行 -->
+<figure kind="flow" height="262">
+  <line d="M64 76H97" arrow="end"/>
+  <line d="M156 76H189" arrow="end"/>
+  <line d="M248 76H281" arrow="end"/>
+  <label text="readable" x="222" y="36"/>
+  <line d="M46 100C52 160 74 200 114 200H141" tone="key" arrow="end"/>
+  <label text="local" x="216" y="205" align="start" tone="key" wrap="16"/>
+  <node icon="account" x="40" y="76" r="24" label="you" at="above"/>
+  <node icon="web" x="130" y="76" r="24" label="aggregator" wrap="10"/>
+  <node icon="storefront-outline" x="222" y="76" r="24" label="reseller" wrap="10"/>
+  <node icon="server" x="316" y="76" r="26" tone="risk" label="provider" wrap="10"/>
+  <icon icon="alert" x="316" y="150" size="20" tone="risk"/>
+  <label text="breach" x="312" y="177" tone="risk" scale="small"/>
+  <node icon="laptop" x="180" y="200" r="29" tone="key"/>
+</figure>

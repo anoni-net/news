@@ -1,0 +1,15 @@
+<!-- 流向圖解：訂單資料從你到品牌、再到服務商，外洩後變成假訂單通知寄回來（橘色）。粗的藍線是改到官方 App 查訂單 -->
+<figure kind="flow" height="270">
+  <line d="M69 70H143" arrow="end"/>
+  <line d="M204 70H279" arrow="end"/>
+  <line d="M314 124V163" tone="risk" arrow="end"/>
+  <line d="M286 196H84C70 196 66 180 62 104" tone="risk" arrow="end"/>
+  <icon icon="email-outline" x="184" y="196" size="22" tone="risk" gap="yes"/>
+  <label text="leak" x="324" y="148" align="start" tone="risk"/>
+  <label text="fake" x="184" y="226" tone="risk"/>
+  <label text="order" x="106" y="58" scale="small"/>
+  <node icon="account" x="42" y="70" label="you" at="above"/>
+  <node icon="storefront-outline" x="178" y="70" label="brand" at="above"/>
+  <node icon="server" x="314" y="70" label="vendor" wrap="12"/>
+  <node icon="account-alert-outline" x="314" y="196" tone="risk" label="scammer"/>
+</figure>
