@@ -92,6 +92,16 @@ ORG compares these two figures with the 9% in the Home Office's 2025 pilot evalu
 
 Using monthly averages from the data protection impact assessment (the assessment required before processing high-risk personal data), ORG estimates that about 70,000 cases were processed between April and July, of which only 0.3% were checked by experts. The people affected are those applying for asylum in the UK, and in August the minister responsible for asylum wrote to an MP that applicants are not specifically told AI has been used in the consideration of their claims. The Home Office's privacy notice states that parts of the processing may involve automation and that complex or adverse decisions are always taken by trained staff, with no mention of the two tools. In a legal opinion commissioned by ORG and signed in February (an opinion obtained by the commissioning party and not tested in court), three lawyers concluded that not telling applicants is "likely to be unlawful", and we found no public Home Office response to the opinion.
 
+:::figure AI summaries of asylum interviews and the lack of specific notice
+The UK Home Office uses generative AI to summarise interview transcripts for decision-makers, and applicants are not specifically told. The Home Office says decision-makers must still read all documents and that people make the decisions.
+- `you` Applicant
+- `record` Interview record
+- `summary` AI summary
+- `officer` Case reviewer
+- `untold` Not specifically told
+- `full` Must still read it
+:::
+
 ## Perspective {#perspective}
 
 In the Home Office response quoted by WIRED, asylum decisions are made by trained caseworkers, and the tools cannot be used in isolation and do not make decisions on claims. The previous minister's June letter adds that the summary is only one of the documents decision-makers read before deciding, and that they must still read all documents in the case. The Home Office has also committed to publishing updated evaluations.

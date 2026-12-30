@@ -1,0 +1,10 @@
+<!-- 流向圖解：橘色粗線是比對示威影像時，另外識別出四名與案件無關的參與者 -->
+<figure kind="flow" height="244">
+  <line d="M75 116H133" arrow="end"/>
+  <line d="M195 104C236 96 230 52 274 52" arrow="end"/>
+  <line d="M195 128C236 136 230 176 274 176" tone="risk" arrow="end"/>
+  <node icon="image-outline" x="46" y="116" label="footage" wrap="13"/>
+  <node icon="magnify" x="168" y="116" label="match" wrap="14"/>
+  <node icon="account-group-outline" x="308" y="52" label="accused" wrap="14"/>
+  <node icon="account-group-outline" x="308" y="176" tone="risk" label="others" wrap="14"/>
+</figure>

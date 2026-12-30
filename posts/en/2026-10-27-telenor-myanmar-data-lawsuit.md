@@ -102,6 +102,16 @@ Telenor's Myanmar subsidiary handed user data to the military after the February
 
 According to a press release from the Open Society Justice Initiative (OSJI), another organisation backing the suit, the military frequently demanded data on specific users from Telenor's Myanmar subsidiary after the coup, and the plaintiffs know of at least 1,253 numbers whose data was handed over. The plaintiffs claim that Telenor ASA is liable because it either failed to prevent the disclosures or authorised its subsidiary to make them despite knowing the risks. According to SOMO, a Dutch research centre on multinational corporations that also supports the suit, the class action is opt-out, so every customer whose data was handed over is covered by the claim unless they actively withdraw.
 
+:::figure Telenor user data and the class action against the parent (Oct 2026)
+After the 2021 coup, the subsidiary handed user data to the military, which Telenor says local law required. A class action on behalf of customers against the parent company has been allowed to proceed, and the court has not decided whether the parent is liable.
+- `users` User data
+- `unit` Subsidiary
+- `army` Military
+- `parent` Parent company
+- `suit` Class action
+- `pending` Liability undecided
+:::
+
 Norwegian police announced the two investigations on 15 September, naming Telenor ASA as a suspect in both. The National Criminal Investigation Service (Kripos) is investigating suspected complicity in crimes against humanity for the period from the coup to the completion of the sale on 25 March 2022, during which the subsidiary repeatedly handed customers' historical traffic data to the military. The Norwegian Police Security Service (PST) is investigating whether sanctioned surveillance equipment was transferred with the sale without a permit from the Ministry of Foreign Affairs. According to Telenor's press release, no individuals have been named as suspects.
 
 As of 23 October, we had found no report that either investigation had led to an indictment.

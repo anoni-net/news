@@ -1,0 +1,13 @@
+<!-- 判斷圖：粗線是把影像公開分享或用在工作上，配戴的人就是資料控管者 -->
+<figure kind="decision" height="244">
+  <line d="M67 104C104 96 98 52 139 52" arrow="end"/>
+  <line d="M67 128C104 136 98 176 139 176" tone="key" arrow="end"/>
+  <line d="M205 52H272" arrow="end"/>
+  <line d="M205 176H272" tone="key" arrow="end"/>
+  <node icon="glasses" x="40" y="116" label="you" wrap="10"/>
+  <node icon="home-outline" x="174" y="52" label="family" wrap="14"/>
+  <node icon="web" x="174" y="176" label="public" wrap="14"/>
+  <node icon="book-open-outline" x="306" y="52" tone="off" label="exempt" wrap="18"/>
+  <label text="other" x="292" y="112" scale="small" wrap="24"/>
+  <node icon="book-open-outline" x="306" y="176" tone="key" label="duty" wrap="14"/>
+</figure>
