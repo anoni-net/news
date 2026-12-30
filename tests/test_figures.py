@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import asyncio
 import re
 import shutil
 import sys
@@ -15,6 +16,8 @@ sys.path.insert(0, str(ROOT))
 
 import build  # noqa: E402
 import figures  # noqa: E402
+import layout_check  # noqa: E402
+from tools import figure_preview  # noqa: E402
 
 FIXTURES = ROOT / "tests" / "fixtures"
 AUTHORS = build.load_authors(FIXTURES / "authors.yml")
@@ -215,3 +218,48 @@ def test_marks_on_a_line_are_centred(tmp_path, marks, expected):
 def test_marks_on_a_vertical_line(tmp_path):
     figure = load(tmp_path, '<figure kind="flow" height="200"><line d="M50 20V120"/><badge icon="close-thick" x="50" y="40"/></figure>')
     assert any("沒有置中，移到 70" in problem for problem in figure.problems), figure.problems
+
+
+# 每個標籤單獨佔一塊。字型在各台機器上不同，位置都留得夠寬或夠近
+CROWDED = """<figure kind="flow" height="340">
+  <label text="left" x="30" y="20" align="start"/><label text="right" x="44" y="20" align="start"/>
+  <label text="upper" x="250" y="20"/><label text="lower" x="250" y="30"/>
+  <label text="first" x="250" y="60"/><label text="second" x="250" y="82"/>
+  <box x="20" y="100" w="120" h="60"/>
+  <label text="edge" x="140" y="135"/><label text="within" x="80" y="125"/>
+  <line d="M200 130H320" arrow="end"/>
+  <label text="struck" x="250" y="134"/><label text="above" x="220" y="112"/><label text="tip" x="326" y="148"/>
+  <line d="M50 190V280"/>
+  <box x="20" y="210" w="60" h="60"/>
+  <label text="hidden" x="50" y="245"/>
+  <node icon="web" x="200" y="220"/><label text="covered" x="200" y="222"/><label text="corner" x="224" y="192" align="start"/>
+  <label text="cut" x="358" y="320"/>
+</figure>"""
+
+
+def test_preview_finds_crowded_labels_in_every_language(tmp_path):
+    chrome = layout_check.find_chrome()
+    if not chrome:
+        pytest.skip("找不到 Chrome")
+    figure = load(tmp_path, CROWDED)
+    assert figure.problems == []
+    css = (ROOT / "static" / "css" / "news.css").as_uri()
+    svg = figure.svg({name: {"left": "aaa", "right": "bbb"}.get(name, name) for name in figure.labels})
+    pages = {code: f'<!doctype html><link rel="stylesheet" href="{css}"><div class="content" style="padding:1rem">'
+                   + figures.render("Title", "Alt.", svg) for code in ("zh-TW", "zh-CN", "en")}
+    process, ws_url = layout_check.launch(chrome, tmp_path / "profile")
+    try:
+        _, _, problems, _ = asyncio.run(asyncio.wait_for(figure_preview.shoot(ws_url, pages, tmp_path), 50))
+    finally:
+        process.terminate()
+        process.wait(timeout=10)
+    expected = {"標籤太近：aaa、bbb", "標籤太近：upper、lower", "貼到框線：edge", "貼到連線：struck", "貼到箭頭：tip",
+                "壓到圖示：covered", "超出圖框：cut"}
+    for code in pages:
+        assert {p.removeprefix(f"{code}：") for p in problems if p.startswith(f"{code}：")} == expected
+
+
+def test_title_breaks_inside_a_word_are_listed():
+    title = "相片用於個人化廣告的條件"
+    assert figure_preview.split_words(title, [title.index("廣告")]) == []
+    assert "「廣告」斷成兩行" in figure_preview.split_words(title, [title.index("告")])[0]
