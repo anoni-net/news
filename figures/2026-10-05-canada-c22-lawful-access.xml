@@ -1,0 +1,13 @@
+<!-- 流向圖解：法案規劃的部長命令。命令經情報專員核准就到業者，粗虛線是業者不得透露，所以使用者不會從業者得知 -->
+<figure kind="flow" height="190">
+  <line d="M61 80H86" arrow="end"/>
+  <line d="M147 80H172" arrow="end"/>
+  <line d="M235 80H290" tone="key" dash="yes" arrow="end"/>
+  <label text="secret" x="264" y="38" tone="key" wrap="12"/>
+  <node icon="bank-outline" x="36" y="80" r="22" label="minister" wrap="10"/>
+  <node icon="account" x="121" y="80" r="22" label="approve" wrap="12"/>
+  <node icon="server" x="208" y="80" r="24" label="provider" wrap="12"/>
+  <node icon="cellphone" x="324" y="80" r="22" label="you" wrap="10"/>
+  <label text="nocourt" x="121" y="172" scale="small"/>
+  <badge icon="close-thick" x="263" y="80" tone="key"/>
+</figure>

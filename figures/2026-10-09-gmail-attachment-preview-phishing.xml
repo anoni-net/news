@@ -1,0 +1,11 @@
+<!-- 流向圖解：點下信裡仿冒附件的圖片之後，看得到的是一份 PDF 文件，橘色粗線是同時在背景安裝的後門 -->
+<figure kind="flow" height="252">
+  <line d="M66 111H109" arrow="end"/>
+  <line d="M173 102C214 98 230 50 282 50" arrow="end"/>
+  <line d="M173 120C214 124 230 178 280 178" tone="risk" arrow="end"/>
+  <label text="click" x="146" y="66"/>
+  <node icon="email-outline" x="36" y="111" label="mail" wrap="10"/>
+  <node icon="image-outline" x="146" y="111" label="fake" wrap="12"/>
+  <node icon="file-document-outline" x="316" y="50" label="decoy" wrap="12"/>
+  <node icon="bug" x="316" y="178" r="27" tone="risk" label="backdoor" wrap="12"/>
+</figure>

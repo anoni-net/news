@@ -94,6 +94,17 @@ TechSpot's report of 2 October says the claim has not been independently verifie
 
 According to Privacy Guides, which relays 404 Media's report, the video gives no technical details of how this works. As of 7 October, Magnet's own Graykey product page says it can "protect your extractions from automatic reboot timers".
 
+:::figure iPhone data before and after Automatic Restart
+According to TechCrunch, until the passcode is first entered after start-up, data is fully encrypted. After that, some data is unencrypted even while the phone is locked. A phone left locked restarts on its own and returns to full encryption, after 72 hours in a researcher's test.
+- `before` Before first unlock
+- `full` Fully encrypted
+- `passcode` Enter passcode
+- `after` After first unlock
+- `partial` Partly unencrypted
+- `restart` Automatic Restart
+- `hours` 72 hours in a test
+:::
+
 ## Perspective {#perspective}
 
 The protection rests on two states described in a TechCrunch report from November 2024. Before First Unlock (BFU) is a phone that has been switched on but not yet unlocked with its passcode, and according to that report its data is fully encrypted and near-impossible to access without the passcode. After First Unlock (AFU) is a phone that has been unlocked at least once since starting up, and some of its data is unencrypted, which some forensic tools may extract more easily even while the phone is locked.
