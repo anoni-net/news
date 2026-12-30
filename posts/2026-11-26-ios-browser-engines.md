@@ -61,11 +61,11 @@ iPhone 與 iPad 上的瀏覽器，不論是 Safari、Chrome、Firefox 還是標�
 OWA 在 5 月的文章寫到沒有瀏覽器業者在歐盟推出自家引擎，並請歐盟執委會調查 Apple 是否確實遵守 DMA。到 11 月 22 日，我們沒有查到執委會針對 Apple 瀏覽器引擎條件的決定，也沒有查到 Apple 對 Mozilla 這篇文章的公開回應。
 
 :::figure iPhone 瀏覽器引擎的開放與現況（2026/11）
-歐盟與日本要求 Apple 開放其他引擎，依 Mozilla 的文章，到 2026 年 11 月 20 日還沒有瀏覽器推出，iPhone 上的瀏覽器仍使用 WebKit。電腦與 Android 可以使用其他引擎的瀏覽器。
+歐盟與日本要求 Apple 開放其他引擎。依 Mozilla 的文章，到 2026 年 11 月 20 日還沒有使用其他引擎的瀏覽器推出，iPhone 上的瀏覽器仍使用 WebKit。電腦與 Android 可以使用其他引擎的瀏覽器。
 - `iphone` iPhone
 - `all` 所有瀏覽器
 - `webkit` WebKit 引擎
-- `opened` 歐盟與日本已開放
+- `opened` 歐盟與日本要求開放
 - `none` 還沒有瀏覽器推出
 - `other` 其他引擎
 - `desktop` 電腦與 Android

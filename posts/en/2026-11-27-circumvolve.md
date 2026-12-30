@@ -39,9 +39,9 @@ The researchers used CircumVolve to find 47 distinct strategies across the five 
 
 :::figure The path of circumvention strategies from research to users
 Researchers have a language model rewrite circumvention programs and test them repeatedly, keeping the strategies that work. Tool developers must then integrate them, and users get them only after a tool update. No settings need changing for now.
-- `model` AI model rewrites
-- `test` Real-world tests
-- `strategy` Evasion strategies
+- `model` LLM rewrites
+- `test` Repeated testing
+- `strategy` Circumvention strategies
 - `developer` Added by tool developers
 - `after` After a tool update
 - `you` You, no action for now

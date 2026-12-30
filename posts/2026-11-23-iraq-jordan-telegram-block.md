@@ -56,7 +56,7 @@ authors:
 
 OONI Probe 由使用者在自己的網路上執行，量測結果公開，日期以世界協調時間（UTC）計。伊拉克在封鎖前每天有 67 到 80 筆 Telegram 測試，幾乎沒有異常。16 日的 72 筆有 33 筆異常，17 日起全部異常。討論網路審查的公開論壇 net4people 上，一則 11 月 19 日整理兩國量測的貼文提到，同一週伊拉克的 WhatsApp 與 Signal 測試維持平常的水準。
 
-:::figure OONI 的 Telegram 測試與公開紀錄的查詢
+:::figure OONI 的 Telegram 測試與公開量測結果的查詢
 當地的使用者在自己的網路上執行測試，結果公開在 OONI Explorer。其他地方的人不必安裝，也能查到 Telegram 測試從哪一天轉為異常。
 - `tester` 當地的使用者
 - `app` Telegram

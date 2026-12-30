@@ -70,10 +70,10 @@ Under the biodata bill, the Minister of Science and ICT, who heads the Ministry 
 Article 21 sets up a research review committee to carry out a single consolidated review. It has up to 20 members appointed or commissioned by the Minister of Science and ICT, including people recommended by the Minister of Health and Welfare and by the Chair of South Korea's Personal Information Protection Commission (개인정보보호위원회, PIPC, the country's data protection authority). Matters this committee has reviewed are deemed to have undergone the review required by the Bioethics and Safety Act (생명윤리 및 안전에 관한 법률), that is, the research ethics review carried out by each institution's institutional review board (IRB). Articles 21 and 23 appear only in the bill introduced in December 2025, and according to the statement, the other bill removes these provisions.
 
 :::figure Data flows under South Korea's biodata bill (pending, Nov 2026)
-If the bill passes, data from public bodies would be pseudonymized and gathered in a national integrated system. Researchers could use some genetic and clinical data for AI-bio research without the consent of the people concerned.
+If the bill passes, data from public bodies could be pseudonymized and gathered in a national integrated system. Researchers could use some genetic and clinical data for AI-bio research without the consent of the people concerned.
 - `if` If the bill passes
 - `agency` Public bodies
-- `pseudonym` Pseudonyms applied
+- `pseudonym` Names replaced
 - `system` Integrated system
 - `research` AI-bio research
 - `consent` No consent required

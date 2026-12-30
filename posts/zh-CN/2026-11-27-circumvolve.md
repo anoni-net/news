@@ -47,7 +47,7 @@ authors:
 - `test` 实际测试
 - `strategy` 规避审查的策略
 - `developer` 工具开发者整合
-- `after` 工具更新后才用得上
+- `after` 工具更新后才能使用
 - `you` 你目前不必设置
 :::
 
