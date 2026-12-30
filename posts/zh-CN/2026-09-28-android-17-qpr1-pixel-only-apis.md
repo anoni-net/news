@@ -50,6 +50,15 @@ authors:
 
 Google 在 9 月 15 日推送给 Pixel 6 以后机型的 Android 17 QPR1，新增了给 App 开发者的 API，版本号是 API level 37.1，例如新的 `android.hardware.hid` 包。这些 API 的源代码没有发布到 Android 开源项目（AOSP）。GrapheneOS 的公告写到，Android 3.x 以来还没有过新 API 不经过 AOSP 就推出的情况。非 Pixel 的手机与基于 AOSP 的系统，要等到 12 月的 Android 17 QPR2 才能取得。
 
+:::figure Android 17 QPR1 新 API 的取得时间（2026/9）
+Pixel 6 以后的机型用原厂系统，9 月就能取得 Android 17 QPR1 的新 API。其他品牌的手机与 GrapheneOS 这类基于 AOSP 的系统，要等 12 月的 QPR2。
+- `you` 你的手机
+- `pixel` Pixel 原厂系统
+- `sept` 9 月取得新 API
+- `others` 其他手机或系统
+- `dec` 等 12 月 QPR2
+:::
+
 这跟 Google 的发布方式有关。Google 在 2025 年 3 月向 Android Authority 证实，Android 的开发会全部改在内部进行，内部分支只开放给签了 Google 移动服务（GMS）授权的公司。AOSP 网站也写明，从 2026 年起只在第二季度与第四季度发布源代码。Android 16 的 QPR1 晚了几周才进 AOSP，到 9 月 27 日为止，AOSP 上 Android 17 只有正式版的分支，没有 QPR1。
 
 GrapheneOS 的公告写到，他们在 QPR1 推出前就把自家的代码移植好了，但到 9 月 27 日为止还没有取得发布的许可，因此改成把 Pixel 的固件、内核驱动与硬件抽象层从 QPR1 移回 Android 17。9 月 17 日的版本先移植了 QPR1 的移动网络调制解调器固件，19 日再补上对应的运营商设置。

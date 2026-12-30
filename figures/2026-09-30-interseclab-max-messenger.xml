@@ -1,0 +1,11 @@
+<!-- 流向圖解：橘色粗線是訊息與通訊錄送到業者能讀取的伺服器，下方粗線是伺服器針對帳號切換功能 -->
+<figure kind="flow" height="230">
+  <line d="M72 92H275" tone="risk" arrow="end"/>
+  <line d="M286 134H84" tone="key" arrow="end"/>
+  <label text="data" x="179" y="76" tone="risk"/>
+  <label text="noe2e" x="179" y="54" scale="small"/>
+  <label text="switch" x="179" y="162" tone="key"/>
+  <label text="silent" x="179" y="182" scale="small"/>
+  <node icon="cellphone" x="42" y="113" r="32" label="you" wrap="9"/>
+  <node icon="server" x="316" y="113" r="32" tone="risk" label="server" wrap="12"/>
+</figure>

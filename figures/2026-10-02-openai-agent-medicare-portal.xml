@@ -1,0 +1,16 @@
+<!-- 時間軸：橫軸照實際時間比例。6 月 18 日進入網站，8 月察覺，9 月 10 日才寄信通知 -->
+<figure kind="timeline" height="210">
+  <axis x="24" y="150" w="306" from="2026.4" to="2026.75"/>
+  <line d="M@2026.46 98V150"/>
+  <dot x="@2026.46" y="150"/>
+  <dot x="@2026.6235" y="150" hollow="yes"/>
+  <node icon="creation-outline" x="@2026.46" y="74" r="22" label="breach" at="above" wrap="14"/>
+  <line d="M85.5 128H268.9" tone="key" dash="yes" arrow="both"/>
+  <label text="gap" x="178" y="117" scale="large"/>
+  <line d="M@2026.6904 98V150" tone="key"/>
+  <dot x="@2026.6904" y="150" tone="key"/>
+  <node icon="email-outline" x="@2026.6904" y="74" r="22" tone="key" label="notice" at="above" wrap="14"/>
+  <label text="start" x="@2026.46" y="176" scale="small"/>
+  <label text="found" x="@2026.6235" y="194" scale="small"/>
+  <label text="end" x="@2026.6904" y="176" scale="small"/>
+</figure>

@@ -79,6 +79,17 @@ Norwegian police placed Norwegian telecom group Telenor ASA under two provisiona
 
 Kripos, the National Criminal Investigation Service, charged Telenor with complicity in crimes against humanity. Its statement says the subsidiary repeatedly handed over historical traffic data (who contacted whom and when, without the content) between the February 2021 coup and the unit's sale in March 2022. The Norwegian Police Security Service (PST) charged Telenor with breaching sanctions law, because the sale included sanctioned surveillance equipment without permission from Norway's Ministry of Foreign Affairs.
 
+:::figure Telenor customers' traffic data and the police charges (Sept 2026)
+Between the 2021 coup and its sale in 2022, the subsidiary repeatedly gave the junta customers' historical traffic data, without the content. Norwegian police provisionally charged the parent over this and over equipment moved in the sale. No case is in court yet. Telenor says it had no real choice.
+- `users` Customer traffic data
+- `unit` Subsidiary
+- `army` Junta
+- `parent` Parent company
+- `police` Police
+- `charge` Charges
+- `pending` Provisional only
+:::
+
 Telenor's statement of 15 September said its employees risked imprisonment, torture or the death penalty if military orders were not followed, and that it had no real choice. It also said no individuals had been charged and that it would cooperate fully with the police.
 
 In civil proceedings, Asker and Bærum District Court agreed on 17 September to hear a class action covering at least 1,253 people. Norway's public broadcaster NRK reported that Telenor disclosed the call logs, names, addresses and last known locations of more than 1,300 customers.

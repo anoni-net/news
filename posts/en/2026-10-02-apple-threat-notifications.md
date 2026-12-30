@@ -60,6 +60,16 @@ Apple lists three channels: an alert on the iPhone Lock Screen and in Settings, 
 
 Apple advises recipients to turn on Lockdown Mode, a built-in setting that restricts some features to reduce risk, and to seek expert help such as Access Now's round-the-clock Digital Security Helpline. FPF also suggested that Android users look into Google's comparable Advanced Protection.
 
+:::figure Apple threat notification checks and next steps
+A genuine notification never asks for a password or tells you to click a link, so do not act on messages that do. Sign in to the Apple Account site yourself, and if a banner appears at the top, turn on Lockdown Mode and seek expert help.
+- `you` Alert received
+- `ask` Asks for password or click
+- `ignore` Do not act on it
+- `login` Sign in yourself
+- `banner` Site banner
+- `lockdown` Lockdown Mode and help
+:::
+
 ## Perspective {#perspective}
 
 A genuine notification recommends protective steps such as Lockdown Mode, but never asks you to click links, open files, install apps or profiles, or give a password or verification code. If a message claiming to be from Apple does, sign in to `account.apple.com` yourself and check for the banner.
