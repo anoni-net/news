@@ -1,0 +1,13 @@
+<!-- 流向圖解：每次刷卡，店家的資料都送到發卡業者。虛線是業者無法得知的商品內容 -->
+<figure kind="flow" height="186">
+  <line d="M65 96H102" arrow="end"/>
+  <label text="pay" x="84" y="82" scale="small"/>
+  <line d="M168 80H282" tone="risk" arrow="end"/>
+  <label text="shop-data" x="225" y="64" tone="risk" wrap="14"/>
+  <line d="M168 112H282" dash="yes" arrow="end"/>
+  <badge icon="close-thick" x="225" y="112"/>
+  <label text="items" x="225" y="144" wrap="14"/>
+  <node icon="account" x="38" y="96" label="holder"/>
+  <node icon="storefront-outline" x="142" y="96" r="29" label="shop"/>
+  <node icon="database-outline" x="319" y="96" r="29" tone="risk" label="issuer"/>
+</figure>

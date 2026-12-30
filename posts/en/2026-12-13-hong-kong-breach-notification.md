@@ -67,6 +67,14 @@ authors:
 
 As of 8 December, no law in Hong Kong required an organisation that leaks personal data to tell the people affected, and the decision was left to the organisation. Among the cybersecurity measures the Hong Kong government announced on 30 November is an amendment to the Personal Data (Privacy) Ordinance to set up mandatory personal data breach notification. The Constitutional and Mainland Affairs Bureau and the Office of the Privacy Commissioner for Personal Data (PCPD) will not consult the Legislative Council (LegCo) Panel on Constitutional Affairs on the amendments until 21 December. There is no bill yet, and no deadline, threshold or fine amount for reporting has been published.
 
+:::figure Voluntary breach notices from Hong Kong organisations (December 2026)
+As of 8 December 2026, a Hong Kong organisation that leaked personal data you had left with it could still decide whether to tell you. Not receiving a notice does not mean your data has not leaked.
+- `you` You
+- `org` Holds your data
+- `leak` Data leaked
+- `notice` Possibly no notice
+:::
+
 The PCPD received 339 data breach notifications in 2026 up to 29 November, 51% more than in the same period of 2025. Among the cases reported by Hong Kong Free Press (HKFP), the organisations breached on 27 November included the electronic payment operator Octopus and SmartPLAY, the venue booking system of the Leisure and Cultural Services Department, where about 90,000 users were affected. The Secretary for Innovation, Technology and Industry said that in the month to the end of November, the personal data of more than one million people had been put at risk of leaking.
 
 After the amendment, data users (organisations that decide to collect and use personal data) and data processors (service providers that handle data on an organisation's behalf) will have to report breaches within a specified timeframe, according to the government's press release. Organisations will also have to notify affected members of the public, which the press release says is to help them stay alert to fraud and scams. A separate amendment will introduce administrative fines for non-compliant data users and data processors, on top of existing penalties. On 1 December the Privacy Commissioner said on Commercial Radio that the authorities were considering requiring all organisations to report breaches to the PCPD and to affected members of the public, and that organisations failing to report would be penalised.
