@@ -1,0 +1,16 @@
+<!-- 判斷圖：粗框是換卡之後還要符合的兩項條件，都符合才會隱藏識別碼。缺任何一項走上面的細線，可能以明文送出。業者採用的方案還沒公開，不用橘色 -->
+<figure kind="decision" height="248">
+  <line d="M62 100C96 100 84 50 120 50H282" arrow="end"/>
+  <line d="M62 118C82 118 66 172 77 172" arrow="end"/>
+  <label text="missing" x="190" y="36"/>
+  <box x="88" y="116" w="166" h="122" tone="key"/>
+  <label text="both" x="171" y="136" tone="key"/>
+  <node icon="signal" x="126.5" y="172" r="21" label="sa" wrap="10"/>
+  <node icon="lock-outline" x="207.5" y="172" r="21" label="scheme" wrap="8"/>
+  <line d="M254 172H290" arrow="end"/>
+  <badge icon="check-bold" x="272" y="172"/>
+  <node icon="sim" x="36" y="109" label="you" wrap="10"/>
+  <node icon="barcode" x="318" y="50" label="exposed" wrap="10"/>
+  <node icon="barcode" x="324" y="172" r="23" label="hidden" wrap="10"/>
+  <badge icon="lock-outline" x="342" y="154" tone="key"/>
+</figure>
