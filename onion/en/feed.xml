@@ -6,7 +6,150 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 00:05:00 +0800</lastBuildDate>
+<item>
+<title>Bypassed identity checks on Taiwan&#39;s MyData platform and the possible leak of 458,986 households&#39; records</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/mydata-household-records/</link>
+<guid isPermaLink="false">anoni-news:en/2026/12/mydata-household-records</guid>
+<pubDate>Thu, 31 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>Identity checks on MyData, the Taiwanese government&#39;s platform for downloading personal data, were bypassed, and the household registration records of 458,986 households may have been improperly downloaded or read. People can check whether they are affected by typing check.moda.gov.tw into a browser themselves. Tests by news outlets found that the lookup asks for a national ID number, name and date of birth. The Ministry of Digital Affairs says it will not notify people by text message, email, messaging app or any other means, so do not click links in messages that claim to be such a notice.</description>
+<content:encoded>&lt;p&gt;Based on 17 sources, including 數位發展部, MyData, 內政部戶政司&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;Taiwan&#39;s Ministry of Digital Affairs (MODA) announced on 29 December that the identity verification program on MyData had been bypassed, and that the household registration records of 458,986 households may have been improperly downloaded or read. That is about 4.6% of household registration records nationwide, counted by household. MyData is a government platform where people who verify their identity and give consent can download the personal data that agencies hold on them, or pass it to an agency for an application. Since 10:00 on 30 December, people have been able to check whether they are affected by typing &lt;code&gt;check.moda.gov.tw&lt;/code&gt; into a browser themselves, or by following the notice on the MyData website to the lookup page.&lt;/p&gt;
+&lt;p&gt;The lookup asks for a national ID number, a name and a date of birth, with the year in Taiwan&#39;s Minguo calendar (2026 is year 115), according to tests by news outlets. Check the entries before submitting them, because if any of the three is wrong the system will say it found no record of a leak. MODA&#39;s press release says it will not notify those affected &#34;by text message, email, messaging app or any other means&#34;. If a message or a paper letter claims to come from MODA, do not provide the information it asks for, and go to the lookup site yourself to check.&lt;/p&gt;
+&lt;p&gt;People whose lookup shows that their data was leaked can apply to change their national ID number at the household registration office where they are registered. The Ministry of the Interior&#39;s Department of Household Registration announced on 30 December that there is no charge. Applicants need to bring their national ID card and household certificate, and can either supply a photo or reuse the image the office has on file. Once the office confirms that nothing bars the change, it issues a new ID card and household certificate at the same time.&lt;/p&gt;
+&lt;p&gt;If the lookup shows a leak of &#34;戶政國民身分證資料&#34; (national ID card data held by household registration offices), people can also keep their number and take their ID card to any household registration office for a free replacement.&lt;/p&gt;
+&lt;p&gt;People who have never used MyData, and other members of a household, can each use the lookup too, since it only needs the three items above. As of 30 December, officials had not said whether people who never used MyData are also affected, or whether one person&#39;s result applies to the whole household. The Ministry of the Interior says the incident involves the records of entire households. MODA says the data suspected of leaking consists of the fields on a household registration transcript, such as the national ID number, and does not include credit cards, bank accounts, mobile numbers or email addresses.&lt;/p&gt;
+&lt;p&gt;The bypassed program went into use in July 2026, and MODA believes the attackers began reading data in early November. On 16 December MODA found an abnormal rise in activity on the system, reported it within an hour to the Administration for Cyber Security and the Executive Yuan (Taiwan&#39;s cabinet), and took steps to block the attack. The bypassed program has since been taken out of service, and MODA says the verification programs now available are working normally. MODA told the public only at a press conference on 29 December, with the lookup opening a day later.&lt;/p&gt;
+&lt;p&gt;On the evening of 30 December, MODA responded to questions about the 13-day gap. It said MyData does not store people&#39;s personal data, so it first had to assess whether there had been a leak and how far it reached. Once it found that household registration data might have leaked, it also had to compare records with the agency that holds the data to establish who was affected and how they could be notified.&lt;/p&gt;
+&lt;figure class=&#34;diagram&#34;&gt;&lt;figcaption&gt;The 13 days between discovery and disclosure in the MyData incident&lt;/figcaption&gt;&lt;p class=&#34;diagram__alt&#34;&gt;The Ministry of Digital Affairs found the anomaly on 16 December and reported it within an hour to the Administration for Cyber Security and the Executive Yuan. It told the public 13 days later, on 29 December, and opened a lookup on 30 December for people to check whether they are affected.&lt;/p&gt;&lt;/figure&gt;
+
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;MyData is convenient because it is connected to other agencies, and can fetch data from them through an application programming interface (API, a channel for systems to exchange data). MODA believes that neither MyData nor the Ministry of the Interior&#39;s household registration system was directly broken into, and that the attackers, once past the verification program, obtained household registration and national ID card data through the API. If that is right, data can still leak from the other end of a connection even when the system that keeps it has not been breached. The failure was in a verification program the government had commissioned, and what concerns us is that people who did nothing wrong now have to find out for themselves whether they were harmed.&lt;/p&gt;
+&lt;p&gt;MODA gives two reasons for not notifying people individually: the data suspected of leaking contains no contact details such as mobile numbers or email addresses, and it wants to prevent scams. We think the second has merit, because if officials also sent texts with links, people would find it harder to tell which ones were fake. But with only a notice and a lookup site, people who miss the news will not know there is anything to check. In the &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/11/boca-passport-leak/&#34;&gt;passport photo leak at Taiwan&#39;s Bureau of Consular Affairs&lt;/a&gt;, too, the only public channels as of 15 November were an announcement and a hotline.&lt;/p&gt;
+&lt;p&gt;We, a community based in Taiwan, hope the government will reconsider its decision not to notify people individually. Household registration offices already have registered addresses, so those affected could be told by letter. We also know that letters have limits: writing to more than 400,000 households takes money and time, the letters could be imitated, and some may never arrive because a registered address is not always where someone lives. If the government first announced that letters were coming and that they would contain no links, recipients would have a way to tell real ones from fake ones.&lt;/p&gt;
+&lt;p&gt;Establishing who was affected takes time, and we understand that reason. But MODA already suspected a leak on 16 December and reported it to the cabinet that day. We think it could have told the public what it knew then and warned people about impersonation scams, and opened the lookup once it had confirmed who was affected.&lt;/p&gt;
+&lt;p&gt;Under Taiwan&#39;s current Personal Data Protection Act, the duty to notify applies only when an agency has violated the Act, and only after the facts have been established. The Act&#39;s enforcement rules require prompt notification in writing or by similar means but set no number of days, and allow a notice online or in the news media instead when the cost would be too high.&lt;/p&gt;
+&lt;p&gt;South Korea&#39;s Personal Information Protection Act comes with a fixed deadline: its enforcement decree, as amended with effect from 11 September 2026, requires personal information controllers to notify the people concerned, in writing or by similar means, within 72 hours of learning of a leak. The notice may wait if urgent action is needed to stop the leak spreading, or if a natural disaster or other unavoidable circumstance makes it impossible, but it must follow immediately afterwards. Controllers with good reason, such as having no contact details, can instead post a notice on their website for at least 30 days. Singapore&#39;s Personal Data Protection Act generally does not apply to public agencies&#39; collection, use or disclosure of personal data, so by our reading its breach notification duties would generally not cover a leak at a government ministry.&lt;/p&gt;
+&lt;p&gt;In Taiwan, amendments promulgated in November 2025 would require agencies to notify people once they learn of a leak, but as of 30 December they had not taken effect. A draft of the notification rules, published in January 2026 by the Preparatory Office of the Personal Data Protection Commission, would require agencies to notify each person within 72 hours of learning of a leak, but would allow a public notice instead when they have no contact details or the cost would be too high. The sooner people know, the sooner they can guard against impersonation scams. We hope the amendments take effect soon, and that the final rules keep the 72-hour limit.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (17)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://moda.gov.tw/press/press-releases/21940&#34;&gt;因應AI新型態資安風險 數發部籲強化API驗證及系統安全管理&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;數位發展部&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-29&#34;&gt;29 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mydata.nat.gov.tw/article/news/detail/3666d529-5c25-4abf-b018-653dc25061b2&#34;&gt;因應AI新型態資安風險 數發部籲強化API驗證及系統安全管理&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;MyData&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-30&#34;&gt;30 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ris.gov.tw/app/portal/2121?sn=26364299&#34;&gt;數位發展部公告MyData平臺資安事件之受影響當事人可至戶所申請變更國民身分證字號&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;內政部戶政司&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-30&#34;&gt;30 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.nownews.com/news/6904736&#34;&gt;今10點查個資外洩有你嗎？數發部MyData遭駭45.8萬戶 查詢網址曝&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;NOWnews&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-30&#34;&gt;30 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.nownews.com/news/6904938&#34;&gt;MyData查詢個資打錯也顯示沒外流！數發部解釋「故意設計」&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;NOWnews&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-30&#34;&gt;30 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cna.com.tw/news/aipl/202612300198.aspx&#34;&gt;MyData資安事件 內政部：個資外洩民眾可變更身分證字號&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中央社&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-30&#34;&gt;30 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.taisounds.com/news/content/76/318195&#34;&gt;【MyData遭駭】延遲13天公布挨轟、在野喊國賠　數發部回應了&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;太報&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-30&#34;&gt;30 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://news.pts.org.tw/article/842169&#34;&gt;數發部MyData平台遭入侵 全台逾45萬戶個資疑似外洩&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;公視新聞網&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-29&#34;&gt;29 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mydata.nat.gov.tw/sp/privacypolicy&#34;&gt;隱私權保護政策&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;MyData&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=I0050021&#34;&gt;個人資料保護法（修正前條文）&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021&#34;&gt;個人資料保護法&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050022&#34;&gt;個人資料保護法施行細則&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.pdpc.gov.tw/News_Content/20/1099&#34;&gt;預告訂定「個人資料事故通知通報及應變辦法」草案&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;個人資料保護委員會籌備處&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-01-22&#34;&gt;22 January 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.law.go.kr/LSW/lsInfoP.do?lsId=011357&#34;&gt;개인정보 보호법&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;국가법령정보센터&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289537&#34;&gt;개인정보 보호법 시행령&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;국가법령정보센터&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.pdpc.gov.sg/overview-of-pdpa/the-legislation/personal-data-protection-act&#34;&gt;Personal Data Protection Act&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;PDPC&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P16A-&#34;&gt;Personal Data Protection Act 2012, Part 6A&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Singapore Statutes Online&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Location reporting and remote shutdown for exported US AI chips</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/chip-location-verification/</link>
@@ -2205,97 +2348,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Hong Kong Monetary Authority&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-07-27&#34;&gt;27 July 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Taiwan&#39;s planned phase-out of SMS OTPs for online banking transfers to non-designated accounts</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/taiwan-sms-otp-phaseout/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/taiwan-sms-otp-phaseout</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>In a press release on 7 December, Taiwan&#39;s Financial Supervisory Commission said it expects SMS one-time passwords for transfers to non-designated accounts in online and mobile banking to be phased out by the end of the first quarter of 2027. As of 12 December, the verification methods that will replace them were still under study. The methods mentioned so far, biometrics and a bound phone, both complete verification on the phone itself.</description>
-<content:encoded>&lt;p&gt;Based on 9 sources, including 金融監督管理委員會, iThome, 中央社&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;The one-time code a bank sends by text for an online transfer is stored in the phone&#39;s message inbox, where an app on an Android phone that has been given the SMS permission may be able to read it. In a press release on 7 December, Taiwan&#39;s Financial Supervisory Commission (FSC) said it expects SMS OTPs (one-time passwords) for &#34;non-designated transfers&#34; in online and mobile banking to be phased out gradually by the end of the first quarter of 2027, without saying whether that is when the phase-out starts or when it is complete. A non-designated transfer is one to an account the customer has not registered with the bank in advance, and it is the only item the press release lists for the phase-out; a summary by the broadcaster TVBS also notes that SMS OTPs for online credit card payments are not included. Readers who bank outside Taiwan are not affected.&lt;/p&gt;
-&lt;p&gt;The press release opens with abnormal or unauthorised transfers from the accounts of online banking customers at domestic banks, and lists the SMS OTP phase-out among the supporting measures in response. According to an announcement from the Criminal Investigation Bureau (CIB), by 21 November it had received more than 100 reports of such transfers, with losses of over NT$17.42 million. The CIB found a fake short-drama app on the phones of some victims, and its assessment is that the criminals used an Android trojan installed through it, which can read and delete text messages and operate the phone remotely.&lt;/p&gt;
-&lt;figure class=&#34;diagram&#34;&gt;&lt;figcaption&gt;Possible Android trojan access to SMS verification codes&lt;/figcaption&gt;&lt;p class=&#34;diagram__alt&#34;&gt;The bank&amp;#x27;s SMS code is stored in the phone&amp;#x27;s message inbox. The Criminal Investigation Bureau&amp;#x27;s assessment is that the Android trojan that criminals installed through a fake app can read and delete text messages and operate the phone remotely.&lt;/p&gt;&lt;/figure&gt;
-
-&lt;p&gt;What will replace the text messages is still under study. In the press release, the FSC only says it is studying how to strengthen verification for transfers, with face and fingerprint recognition as its examples. According to TVBS&#39;s account of an FSC press conference, a deputy director-general of the FSC&#39;s Banking Bureau said any design that meets the current security control rules can be used, for example a bound phone combined with a transfer password. TVBS&#39;s summary also says that a phone without biometric features does not necessarily have to be replaced.&lt;/p&gt;
-&lt;p&gt;The Bankers Association is studying two further options, and neither had been settled as of 12 December. One pairs the OTP with shaking the phone, and TVBS&#39;s report notes that this does not mean every bank will adopt it. As TVBS relays the deputy director-general&#39;s explanation, only the person who receives the text knows to shake the phone, so when criminals are operating it remotely, the user gets no prompt and does not shake it. The other option is to have banking apps detect abnormal programs or trojans on the phone.&lt;/p&gt;
-&lt;p&gt;Whether OTPs are dropped entirely or retired step by step depends on a report the Bankers Association expects to submit in February 2027. According to the Central News Agency, the director-general of the Banking Bureau said the association had discussed two considerations: OTPs are more convenient for some low-risk services, and not everyone&#39;s phone may support face or fingerprint recognition.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;In SP 800-63B-4, the digital identity guidelines of the US National Institute of Standards and Technology (NIST), codes sent by text or voice call over the telephone network were the only &#34;restricted&#34; authenticator at the time the guidelines were published. An organisation that uses this method has to assess and accept its risks, offer at least one alternative that is not restricted while informing users of the risks, and plan in advance how to migrate if the method can no longer be used.&lt;/p&gt;
-&lt;p&gt;The biometrics named in the press release and the bound phone mentioned by the deputy director-general both complete verification on the reader&#39;s own phone, just as SMS OTPs do. The trojan described in &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/en/2026/12/android-drama-trojan/&#34; target=&#34;_blank&#34;&gt;our 3 December article&lt;/a&gt; also operated the victims&#39; own phones. Judging by the two designs the Bankers Association is studying, whether a new method can stop remote control depends on whether the one finally adopted requires the account holder to be physically operating the phone. The other condition is whether a banking app can detect that the phone is being controlled remotely.&lt;/p&gt;
-&lt;p&gt;SMS OTPs remain in use until they are phased out, and the CIB&#39;s advice against this kind of trojan focuses on where apps are installed from and on the Accessibility permission. The CIB says not to install apps from websites, links or groups outside the official app stores, and not to follow someone else&#39;s instructions to turn on the Accessibility permission for an app of unknown origin. The CIB also recommends checking Accessibility in the phone&#39;s settings (some manufacturers use a different name for this menu) to see whether any app you do not recognise has been turned on there.&lt;/p&gt;
-&lt;p&gt;In an annex issued in April 2025, the Hong Kong Monetary Authority (HKMA) expected banks, by the fourth quarter of 2025, to let customers who have a mobile banking app confirm internet banking logins and high-risk transactions through a bound device by default instead of SMS OTPs. SMS OTPs can still be used where customers have a legitimate need, for example because they have no mobile banking app, or where they explicitly choose them. In every case where SMS OTPs are still allowed, banks are expected to apply risk-management measures to high-risk transactions, including a &#34;cooling-off&#34; period so that customers have time to review and report unauthorised activity. The FSC&#39;s press release does not mention any exception or alternative for customers in Taiwan who do not use a mobile banking app.&lt;/p&gt;
-&lt;p&gt;Elsewhere in Asia, earlier moves away from SMS codes covered logins in Singapore and transfers and payments in Malaysia. In July 2024, the Monetary Authority of Singapore (MAS) and the Association of Banks in Singapore announced that major retail banks would progressively phase out OTPs for account login by customers using digital tokens within three months. In Malaysia, the governor of Bank Negara Malaysia announced in September 2022 that financial institutions must migrate from SMS OTPs to more secure authentication for online activities or transactions relating to account opening, fund transfers and payments, and changes to personal information and account settings, and said that the major banks had already begun migrating at that time.&lt;/p&gt;
-&lt;p&gt;The replacement methods are still under study, and readers do not need to change phones or settings in advance of the phase-out. In February 2027, watch for the Bankers Association&#39;s report and for the replacement verification methods announced by your own bank.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (9)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.fsc.gov.tw/ch/home.jsp?id=96&amp;amp;parentpath=0&amp;amp;mcustomize=news_view.jsp&amp;amp;dataserno=202612070004&amp;amp;dtable=News&#34;&gt;因應近期金融資安事件，金管會督促業者加速檢視防護並加快應變步調&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;金融監督管理委員會&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-07&#34;&gt;7 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/181094&#34;&gt;金管會督促金融業加快資安防護及應變步調，明年第1季底逐步汰除網銀非約定轉帳簡訊OTP&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-08&#34;&gt;8 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://cna.com.tw/news/afe/202611300069.aspx&#34;&gt;網銀盜轉案　金管會：檢討OTP驗證、公會明年首季提報告&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中央社&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;30 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://news.tvbs.com.tw/life/4062917&#34;&gt;網銀簡訊OTP明年退場！非約定轉帳替代方式、免換機條件與防盜整理&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;TVBS 新聞&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-09&#34;&gt;9 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.moi.gov.tw/News_Content.aspx?n=4&amp;amp;s=343530&#34;&gt;假追劇App藏木馬 遙控手機盜轉存款！刑事局拆解手法 籲民眾牢記「防盜三二一」&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;內政部警政署&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;26 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://pages.nist.gov/800-63-4/sp800-63b/authenticators/&#34;&gt;Authenticators&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;NIST&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-07-31&#34;&gt;31 July 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://brdr.hkma.gov.hk/eng/doc-ldg/docId/getPdf/20250411-3-EN/20250411-3-EN.pdf&#34;&gt;New Anti-Digital Fraud Measures: “E-Banking Security ABC”&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Hong Kong Monetary Authority&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.mas.gov.sg/news/media-releases/2024/banks-in-singapore-to-strengthen-resilience-against-phishing-scams&#34;&gt;Banks in Singapore to Strengthen Resilience Against Phishing Scams&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Monetary Authority of Singapore&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-07-09&#34;&gt;9 July 2024&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.bnm.gov.my/-/financial-crime-exhibition-speech-en&#34;&gt;Governor&amp;#39;s Speech at the Launching of Financial Crime Exhibition&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Bank Negara Malaysia&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2022-09-26&#34;&gt;26 September 2022&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;

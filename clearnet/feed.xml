@@ -6,7 +6,125 @@
 <atom:link href="https://anoni.net/news/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Thu, 31 Dec 2026 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Thu, 31 Dec 2026 00:05:00 +0800</lastBuildDate>
+<item>
+<title>遭繞過的 MyData 身分驗證與 458,986 戶可能外流的戶籍資料</title>
+<link>https://anoni.net/news/2026/12/mydata-household-records/</link>
+<guid isPermaLink="false">anoni-news:2026/12/mydata-household-records</guid>
+<pubDate>Thu, 31 Dec 2026 00:05:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>數位發展部的 MyData 平台身分驗證遭繞過，458,986 戶的戶籍資料可能遭不當下載或讀取，民眾可以自行輸入 check.moda.gov.tw 查詢。依媒體實測，查詢要填身分證字號、姓名與出生年月日。數發部表示不會以簡訊、email、通訊軟體等任何其他形式通知當事人，收到這類通知時不要點連結。</description>
+<content:encoded>&lt;p&gt;整理 13 篇原文，來自 數位發展部、MyData、內政部戶政司 等 9 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;數位發展部（數發部）12 月 29 日公布 MyData 平台的身分驗證程式遭繞過，458,986 戶的戶籍資料可能遭不當下載或讀取，約占全國戶籍資料的 4.6%。民眾在 MyData 驗證身分並同意之後，可以下載政府機關保存的個人資料，或提供給機關辦理申請。12 月 30 日上午 10 時起可以查詢自己是否受影響，方法是自行在瀏覽器輸入 &lt;code&gt;check.moda.gov.tw&lt;/code&gt;，或從 MyData 官網的公告進入查詢頁。&lt;/p&gt;
+&lt;p&gt;查詢時要填身分證字號、姓名與民國年的出生年月日，這是媒體實測的結果。送出前要核對一次，任何一項填錯都會顯示查不到外流紀錄。數發部在新聞稿寫明，不會以「手機簡訊、email、通訊軟體等任何其他形式通知當事人」。收到自稱數發部的訊息或紙本信件時，不要照著提供資料，自行到查詢網站確認。&lt;/p&gt;
+&lt;p&gt;查到自己是外流對象的人，可以向戶籍地的戶政事務所申請變更身分證字號（國民身分證統一編號）。內政部戶政司 12 月 30 日公告，這項申請免收規費。辦理時要帶國民身分證與戶口名簿，相片可以另外準備，也可以沿用戶政機關留存的影像。戶政事務所確認沒有不得變更的情形之後，會同時換發身分證與戶口名簿。&lt;/p&gt;
+&lt;p&gt;查詢結果如果顯示外流的是「戶政國民身分證資料」，也可以保留原本的字號，帶身分證到任一戶政事務所免費換領。&lt;/p&gt;
+&lt;p&gt;沒用過 MyData 的人與同一戶的家人也可以各自查，查詢只需要填上面三項資料。到 12 月 30 日，官方沒有說明沒用過 MyData 的人是否也受影響，也沒有說明一個人的查詢結果能不能代表全戶。內政部表示，這次涉及全戶戶籍資料。數發部表示，疑似外流的是身分證字號這類戶籍謄本上的欄位，不包含信用卡、銀行帳戶、手機號碼與 email。&lt;/p&gt;
+&lt;p&gt;遭繞過的驗證程式在 2026 年 7 月啟用，數發部研判駭客從 11 月初開始讀取資料。數發部 12 月 16 日發現系統服務量異常升高，一小時內通報資安署與行政院，並採取措施阻斷攻擊。遭繞過的驗證程式已經停用，數發部表示目前開放的驗證程式都可以正常使用。數發部 12 月 29 日才在記者會對外公布，當事人隔天才能查詢。&lt;/p&gt;
+&lt;p&gt;數發部在 12 月 30 日晚間回應為什麼隔了 13 天，表示 MyData 沒有保存民眾的個資，需要先研判是否外洩與影響範圍。確認戶政資料可能外流之後，還要跟保有資料的機關比對，才能確定外洩對象與可行的通知方式。&lt;/p&gt;
+&lt;figure class=&#34;diagram&#34;&gt;&lt;figcaption&gt;MyData 事件從發現到公布的 13 天&lt;/figcaption&gt;&lt;p class=&#34;diagram__alt&#34;&gt;數發部 12 月 16 日發現異常，一小時內通報資安署與行政院。13 天後的 12 月 29 日才對外公布，12 月 30 日開放民眾查詢自己是否受影響。&lt;/p&gt;&lt;/figure&gt;
+
+&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
+&lt;p&gt;MyData 的方便來自串接，平台能透過程式介面（API，系統之間交換資料的管道）向其他機關取得資料。數發部研判 MyData 與內政部的戶政系統都沒有遭直接駭入，駭客繞過驗證程式之後，經由 API 取得戶籍與國民身分證資料。照這個研判，保管資料的系統即使沒有遭入侵，資料仍然可能從串接的另一端外流。出錯的是政府委外開發的驗證程式，我們在意的是當事人沒有做錯任何事，卻要自行查詢有沒有受害。&lt;/p&gt;
+&lt;p&gt;數發部不個別通知的理由有兩個，一是疑似外流的資料裡沒有手機號碼與 email 這類聯絡方式，二是避免詐騙。我們認為避免詐騙有道理，官方如果也發附連結的簡訊，民眾會更難分辨哪一則是冒名的。可是只靠公告與查詢網站，沒看到新聞的人就不會知道要查。&lt;a href=&#34;https://anoni.net/news/2026/11/boca-passport-leak/&#34;&gt;外交部領務局的護照照片外洩&lt;/a&gt;，到 11 月 15 日為止，公開的管道也只有公告與撥打專線查詢。&lt;/p&gt;
+&lt;p&gt;我們希望政府重新考慮不主動通知的做法，戶政機關本來就有戶籍地址，可以改用書面通知受影響的人。我們也知道書面通知有限制，寄信給四十多萬戶需要經費與時間，也可能有人仿冒。戶籍地址不一定是實際居住的地址，信可能無法送到本人手上。政府如果先公布會寄信、信裡不會有連結，收件人才有依據分辨真假。&lt;/p&gt;
+&lt;p&gt;確認名單需要時間，這個理由可以理解。不過數發部在 12 月 16 日已經研判疑似外洩並向上通報，我們認為當時就可以先公布已知的情況。民眾能早一點提防冒名的詐騙，外洩對象確認之後，再開放查詢。&lt;/p&gt;
+&lt;p&gt;現行《個人資料保護法》的通知義務以機關違反該法為前提，而且查明之後才通知。施行細則要求即時以書面等方式通知，但沒有定出天數，費用過高時也可以改用網路或新聞媒體公開。&lt;/p&gt;
+&lt;p&gt;2025 年 11 月公布的修正條文改成機關知悉外洩就應該通知，到 12 月 30 日還沒有施行。個人資料保護委員會籌備處在 2026 年 1 月預告通知辦法的草案，要求機關知悉後 72 小時內個別通知當事人，沒有聯絡方式或費用過高時可以改成公開通知。當事人越早知道，就能越早提防冒名的詐騙。我們希望修正條文早日施行，辦法定案時保留 72 小時的期限。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（13 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://moda.gov.tw/press/press-releases/21940&#34;&gt;因應AI新型態資安風險 數發部籲強化API驗證及系統安全管理&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;數位發展部&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-29&#34;&gt;2026 年 12 月 29 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mydata.nat.gov.tw/article/news/detail/3666d529-5c25-4abf-b018-653dc25061b2&#34;&gt;因應AI新型態資安風險 數發部籲強化API驗證及系統安全管理&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;MyData&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-30&#34;&gt;2026 年 12 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ris.gov.tw/app/portal/2121?sn=26364299&#34;&gt;數位發展部公告MyData平臺資安事件之受影響當事人可至戶所申請變更國民身分證字號&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;內政部戶政司&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-30&#34;&gt;2026 年 12 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.nownews.com/news/6904736&#34;&gt;今10點查個資外洩有你嗎？數發部MyData遭駭45.8萬戶 查詢網址曝&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;NOWnews&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-30&#34;&gt;2026 年 12 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.nownews.com/news/6904938&#34;&gt;MyData查詢個資打錯也顯示沒外流！數發部解釋「故意設計」&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;NOWnews&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-30&#34;&gt;2026 年 12 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cna.com.tw/news/aipl/202612300198.aspx&#34;&gt;MyData資安事件 內政部：個資外洩民眾可變更身分證字號&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;中央社&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-30&#34;&gt;2026 年 12 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.taisounds.com/news/content/76/318195&#34;&gt;【MyData遭駭】延遲13天公布挨轟、在野喊國賠　數發部回應了&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;太報&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-30&#34;&gt;2026 年 12 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://news.pts.org.tw/article/842169&#34;&gt;數發部MyData平台遭入侵 全台逾45萬戶個資疑似外洩&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;公視新聞網&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-29&#34;&gt;2026 年 12 月 29 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://mydata.nat.gov.tw/sp/privacypolicy&#34;&gt;隱私權保護政策&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;MyData&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=I0050021&#34;&gt;個人資料保護法（修正前條文）&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021&#34;&gt;個人資料保護法&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050022&#34;&gt;個人資料保護法施行細則&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.pdpc.gov.tw/News_Content/20/1099&#34;&gt;預告訂定「個人資料事故通知通報及應變辦法」草案&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;個人資料保護委員會籌備處&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-01-22&#34;&gt;2026 年 1 月 22 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>美國出口晶片的位置回報與遠端停用</title>
 <link>https://anoni.net/news/2026/12/chip-location-verification/</link>
@@ -1932,75 +2050,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;sethmlarson.dev&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-04&#34;&gt;2026 年 12 月 4 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>網銀非約定轉帳簡訊 OTP 的預計退場時程</title>
-<link>https://anoni.net/news/2026/12/taiwan-sms-otp-phaseout/</link>
-<guid isPermaLink="false">anoni-news:2026/12/taiwan-sms-otp-phaseout</guid>
-<pubDate>Tue, 15 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>金管會 12 月 7 日在新聞稿寫，預計 2027 年第 1 季底讓網路銀行與行動銀行非約定轉帳的簡訊 OTP 逐步退場。取代的驗證方式到 12 月 12 日還在研議。目前提到的生物辨識與綁定手機，驗證都在手機上完成。</description>
-<content:encoded>&lt;p&gt;整理 6 篇原文，來自 金融監督管理委員會、iThome、中央社 等 6 個出處&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;網路銀行轉帳時收到的簡訊驗證碼，會存在手機的簡訊收件匣，Android 手機上的程式取得簡訊權限就可能讀取。金管會 12 月 7 日在新聞稿寫，預計在 2027 年第 1 季底讓網路銀行及行動銀行「非約定轉帳」的簡訊 OTP（一次性驗證碼）逐步退場，沒有寫明那時是開始還是完成。非約定轉帳指轉入的帳戶沒有事先向銀行約定，新聞稿列出的退場範圍只有這一項，TVBS 的整理也寫到信用卡網路刷卡的簡訊 OTP 不在其中。用台灣以外銀行的讀者不受影響。&lt;/p&gt;
-&lt;p&gt;新聞稿開頭提到國內銀行的網路銀行客戶帳戶遭異常轉帳或盜轉，簡訊 OTP 退場列在因應的配套措施裡。刑事局公告，到 11 月 21 日已受理這類盜轉逾 100 件，損失逾新臺幣 1,742 萬元。刑事局在部分被害人的手機裡找到偽冒短劇 App，研判歹徒藉它裝上的 Android 木馬能讀取與刪除簡訊、遠端操作手機。&lt;/p&gt;
-&lt;figure class=&#34;diagram&#34;&gt;&lt;figcaption&gt;Android 木馬可能讀取簡訊驗證碼的路徑&lt;/figcaption&gt;&lt;p class=&#34;diagram__alt&#34;&gt;銀行的簡訊驗證碼存在手機的簡訊收件匣，刑事局研判歹徒藉偽冒 App 裝上的 Android 木馬能讀取與刪除簡訊，也能遠端操作手機。&lt;/p&gt;&lt;/figure&gt;
-
-&lt;p&gt;取代簡訊的方式還在研議，新聞稿裡提升轉帳驗證強度的例子是人臉、指紋等生物辨識。依 TVBS 轉述金管會的記者會，銀行局副局長提到符合現行安全控管規範的設計都可以採用，例如綁定手機再輸入轉帳密碼。TVBS 的整理是，手機沒有生物辨識功能不一定要換機。&lt;/p&gt;
-&lt;p&gt;銀行公會另外研議兩項方案，到 12 月 12 日都還沒有定案。一項是 OTP 搭配搖手機，TVBS 的報導也寫到不代表每家銀行都會採用。TVBS 轉述副局長的解釋是只有收到簡訊的人才知道要搖，歹徒遠端操控時使用者沒收到提示，也就不會去搖。另一項是讓銀行 App 偵測手機裡的異常程式或木馬。&lt;/p&gt;
-&lt;p&gt;全面取消 OTP 還是循序退場，要看銀行公會預計 2027 年 2 月提出的報告。據中央社報導，銀行局局長提到銀行公會討論過兩項考量：部分低風險業務用 OTP 較便利，以及民眾的手機能否支援臉部或指紋辨識。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;美國國家標準與技術研究院（NIST）的數位身分指引 SP 800-63B-4，把經電話網路傳送簡訊或語音驗證碼的方式，列為指引發布時唯一一種「受限制」的驗證方式。採用這種方式的機構要評估並接受它的風險，另外提供至少一種不受限制的替代方式並告知使用者風險，也要預先規劃日後不能再用時如何轉換。&lt;/p&gt;
-&lt;p&gt;新聞稿裡的生物辨識，以及副局長提到的綁定手機，驗證跟簡訊 OTP 一樣在讀者自己的手機上完成。&lt;a href=&#34;https://anoni.net/news/2026/12/android-drama-trojan/&#34; target=&#34;_blank&#34;&gt;12 月 3 日導讀&lt;/a&gt;介紹的木馬，操作的也是被害人自己的手機。照銀行公會研議的兩項設計來看，新做法能否擋下遠端操控，取決於最後採用的方式是否需要本人在手機前操作。另一個條件是銀行 App 能否偵測到手機被遠端操控。&lt;/p&gt;
-&lt;p&gt;簡訊 OTP 在逐步退場之前仍在使用，刑事局對同一類木馬的建議從安裝來源與無障礙權限著手。具體做法是不從官方商店以外的網站、連結或群組安裝 App，也不照別人的教學替來源不明的 App 開啟無障礙權限。刑事局也建議檢查手機設定裡的「無障礙」（部分廠牌稱「協助工具」），看有沒有不認識的 App 已被開啟。&lt;/p&gt;
-&lt;p&gt;取代的方式還在研議，讀者現在不必為了退場先換手機或更改設定。2027 年 2 月可以留意銀行公會的報告，以及往來銀行公告的替代驗證方式。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（6 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.fsc.gov.tw/ch/home.jsp?id=96&amp;amp;parentpath=0&amp;amp;mcustomize=news_view.jsp&amp;amp;dataserno=202612070004&amp;amp;dtable=News&#34;&gt;因應近期金融資安事件，金管會督促業者加速檢視防護並加快應變步調&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;金融監督管理委員會&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-07&#34;&gt;2026 年 12 月 7 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/181094&#34;&gt;金管會督促金融業加快資安防護及應變步調，明年第1季底逐步汰除網銀非約定轉帳簡訊OTP&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-08&#34;&gt;2026 年 12 月 8 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://cna.com.tw/news/afe/202611300069.aspx&#34;&gt;網銀盜轉案　金管會：檢討OTP驗證、公會明年首季提報告&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;中央社&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-30&#34;&gt;2026 年 11 月 30 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://news.tvbs.com.tw/life/4062917&#34;&gt;網銀簡訊OTP明年退場！非約定轉帳替代方式、免換機條件與防盜整理&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;TVBS 新聞&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-09&#34;&gt;2026 年 12 月 9 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.moi.gov.tw/News_Content.aspx?n=4&amp;amp;s=343530&#34;&gt;假追劇App藏木馬 遙控手機盜轉存款！刑事局拆解手法 籲民眾牢記「防盜三二一」&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;內政部警政署&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-26&#34;&gt;2026 年 11 月 26 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://pages.nist.gov/800-63-4/sp800-63b/authenticators/&#34;&gt;Authenticators&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;NIST&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-07-31&#34;&gt;2025 年 7 月 31 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
