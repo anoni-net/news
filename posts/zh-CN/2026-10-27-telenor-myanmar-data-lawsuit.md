@@ -1,7 +1,7 @@
 ---
 title: Telenor 缅甸用户数据案的诉讼与侦查
 description: Telenor 的缅甸子公司在 2021 年政变后把用户数据交给军方，挪威母公司因此面对集体诉讼，法院 9 月 17 日允许诉讼继续进行。挪威警方另对母公司展开两项刑事侦查。Telenor 表示依当地法律必须提供数据，员工拒绝可能面临监禁、酷刑或死刑。案件也牵涉电信运营商撤出一国时，用户数据与监控设备如何处理。
-date: 2026-10-27T00:05:00+08:00
+date: {created: 2026-10-27T00:05:00+08:00, updated: 2026-12-30T07:40:00+08:00}
 slug: telenor-myanmar-data-lawsuit
 categories:
   - surveillance
@@ -17,6 +17,10 @@ sources:
     url: https://www.somo.nl/norwegian-court-green-lights-class-action-lawsuit-against-telecoms-giant/
     publisher: SOMO
     date: 2026-09-17
+  - title: Telenor anker i Myanmar-saken. Hyklersk, mener saksøkerne
+    url: https://www.nrk.no/dokumentar/telenor-kjemper-for-a-unnga-soksmalet-fra-kundene-i-myanmar-1.18057745
+    publisher: NRK
+    date: 2026-10-18
   - title: "PST og Kripos: Etterforskninger mot Telenor ASA"
     url: https://www.politiet.no/siste-nytt/kripos/nyhet/2026-09-15/pressemelding
     publisher: Politiet
@@ -99,7 +103,7 @@ authors:
   - anoni-net
 ---
 
-Telenor 的缅甸子公司在 2021 年 2 月政变后把用户数据交给军方，挪威母公司 Telenor ASA 因此面对集体诉讼。瑞典非营利组织 Justice and Accountability Initiative（JAI）4 月 8 日在挪威的 Asker and Bærum 地方法院提起诉讼，代表数据被交出的缅甸客户，每人索赔 9,000 欧元。法院 9 月 17 日驳回 Telenor 的程序异议，允许案件以集体诉讼的方式进行，这项裁定还没有判断 Telenor 有没有责任。挪威警方另外对 Telenor ASA 展开两项刑事侦查，挪威政府持有 Telenor 约 54% 的股份。
+Telenor 的缅甸子公司在 2021 年 2 月政变后把用户数据交给军方，挪威母公司 Telenor ASA 因此面对集体诉讼。瑞典非营利组织 Justice and Accountability Initiative（JAI）4 月 8 日在挪威的 Asker and Bærum 地方法院提起诉讼，代表数据被交出的缅甸客户，每人索赔 9,000 欧元。法院 9 月 17 日驳回 Telenor 的程序异议，允许案件以集体诉讼的方式进行，这项裁定还没有判断 Telenor 有没有责任，Telenor 已经上诉。挪威警方另外对 Telenor ASA 展开两项刑事侦查，挪威政府持有 Telenor 约 54% 的股份。
 
 依另一个支持诉讼的组织开放社会正义倡议（OSJI）的新闻稿，政变后军方经常要求 Telenor 的缅甸子公司提供特定用户的数据，原告已知至少 1,253 个号码的数据被交出。原告主张 Telenor ASA 没有阻止，或明知风险仍授权子公司交出数据，要为此负责。依同样支持诉讼的荷兰跨国企业研究中心 SOMO 的说明，集体诉讼采用默认纳入、可以退出的方式，数据被交出的客户除非主动退出都在索赔范围内。
 
@@ -137,8 +141,8 @@ Telenor 回应时同意企业应在进入不稳定市场前规划负责任的撤
 
 出售时用户数据的转移，中国大陆的《中华人民共和国个人信息保护法》要求因合并、分立等原因转移个人信息时，告知个人接收方的名称和联系方式。接收方变更处理目的要重新取得同意，条文没有给个人拒绝转移的程序。台湾则由国家通讯传播委员会在核准营业转让时考量用户权益，条文没有写数据如何转移。《个人信息保护法》的这项规定写的是合并、分立等情形，Telenor 出售的是子公司 100% 的股权，本文没有查证规定是否适用于出售子公司股权的交易。
 
-数据被交出的缅甸客户默认纳入集体诉讼，想退出的人要主动表示，其他读者不必做任何事。
+依 9 月 17 日的裁定，数据被交出的缅甸客户默认纳入集体诉讼，想退出的人要主动表示，其他读者不必做任何事。
 
 这起案件可以从三个问题比较各方的标准。一是子公司交出数据的行为母公司要不要负责，Telenor 称依当地法律必须提供，原告主张母公司明知风险仍授权。二是电信运营商面对政府的要求时，保护员工与保护用户的责任如何取舍。三是撤出与留下各有什么代价，用户数据与监控设备是否应该跟着出售，Telenor 称当地法律要求保存、不能删除数据。
 
-依 SOMO 与 OSJI，Telenor 对 9 月 17 日裁定的上诉期是一个月，约到 10 月 17 日。到 10 月 23 日，没有查到上诉的消息。之后可以留意法院的开庭时间，以及两项侦查是否起诉。
+依 NRK 10 月 18 日的报道，Telenor 已经上诉，主张案件不符合集体诉讼的要件。之后可以留意上诉法院的裁定，以及两项侦查是否起诉。

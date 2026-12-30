@@ -92,6 +92,16 @@ Under the minimum standards agreed jointly by the federal government and the sta
 
 Excluding a single shop relies on its merchant identifier, and excluding a whole sector relies on the category code. Going by how this works, every transaction carries details of the merchant; netzpolitik.org's reporting in 2024 also noted that providers cannot tell which specific products a cardholder bought. One provider's data protection notice for cardholders states that data which have to be retained under general commercial and tax law are kept for ten years.
 
+:::figure Purchase records held by the payment card provider
+Every card payment carries the merchant identifier and category code, so the card provider holds records of which shops, and which kinds of shops, a cardholder has visited. The provider cannot tell which specific products were bought.
+- `holder` Cardholder
+- `pay` Pays
+- `shop` Shop
+- `shop-data` Shop and type
+- `items` Products bought
+- `issuer` Provider
+:::
+
 As of early November, 12 states let each person withdraw 50 euros in cash a month, while Thuringia, Bremen and Rhineland-Palatinate allow more. Berlin suspended its limit in November and is not among the 12. The 50-euro figure comes from a recommendation in a June 2024 resolution of the conference of state premiers, which is not binding on the states, and the Asylum Seekers' Benefits Act (AsylbLG), the legal basis for the benefits, sets no cap. By then, courts had issued only interim rulings in urgent proceedings (provisional decisions made before a full hearing), with mixed results, and the main proceedings in Hamburg and elsewhere had not been decided.
 
 Supporters of the card, such as the city of Hanover, also point out that cardholders no longer have to go to an office each month to collect money and can make payments without a bank account. The Society for Civil Rights (GFF), a civil rights organisation supporting the lawsuits, argues that a flat 50-euro limit puts the subsistence minimum at risk. According to NRW's guidance, where it can be shown in an individual case that essential costs cannot be covered any other way, the authority can raise the amount as an exception, on application or on its own initiative.

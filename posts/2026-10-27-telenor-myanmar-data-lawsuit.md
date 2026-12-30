@@ -1,7 +1,7 @@
 ---
 title: Telenor 緬甸用戶資料案的訴訟與偵查
 description: Telenor 的緬甸子公司在 2021 年政變後把用戶資料交給軍方，挪威母公司因此面對集體訴訟，法院 9 月 17 日允許訴訟繼續進行。挪威警方另對母公司展開兩項刑事偵查。Telenor 表示依當地法律必須提供資料，員工拒絕可能面臨監禁、酷刑或死刑。案件也牽涉電信業者撤出一國時，用戶資料與監控設備如何處理。
-date: 2026-10-27T00:05:00+08:00
+date: {created: 2026-10-27T00:05:00+08:00, updated: 2026-12-30T07:40:00+08:00}
 slug: telenor-myanmar-data-lawsuit
 categories:
   - surveillance
@@ -17,6 +17,10 @@ sources:
     url: https://www.somo.nl/norwegian-court-green-lights-class-action-lawsuit-against-telecoms-giant/
     publisher: SOMO
     date: 2026-09-17
+  - title: Telenor anker i Myanmar-saken. Hyklersk, mener saksøkerne
+    url: https://www.nrk.no/dokumentar/telenor-kjemper-for-a-unnga-soksmalet-fra-kundene-i-myanmar-1.18057745
+    publisher: NRK
+    date: 2026-10-18
   - title: "PST og Kripos: Etterforskninger mot Telenor ASA"
     url: https://www.politiet.no/siste-nytt/kripos/nyhet/2026-09-15/pressemelding
     publisher: Politiet
@@ -88,7 +92,7 @@ authors:
   - anoni-net
 ---
 
-Telenor 的緬甸子公司在 2021 年 2 月政變後把用戶資料交給軍方，挪威母公司 Telenor ASA 因此面對集體訴訟。瑞典非營利組織 Justice and Accountability Initiative（JAI）4 月 8 日在挪威的 Asker and Bærum 地方法院提起訴訟，代表資料被交出的緬甸客戶，每人求償 9,000 歐元。法院 9 月 17 日駁回 Telenor 的程序異議，允許案件以集體訴訟的方式進行，這項裁定還沒有判斷 Telenor 有沒有責任。挪威警方另外對 Telenor ASA 展開兩項刑事偵查，挪威政府持有 Telenor 約 54% 的股份。
+Telenor 的緬甸子公司在 2021 年 2 月政變後把用戶資料交給軍方，挪威母公司 Telenor ASA 因此面對集體訴訟。瑞典非營利組織 Justice and Accountability Initiative（JAI）4 月 8 日在挪威的 Asker and Bærum 地方法院提起訴訟，代表資料被交出的緬甸客戶，每人求償 9,000 歐元。法院 9 月 17 日駁回 Telenor 的程序異議，允許案件以集體訴訟的方式進行，這項裁定還沒有判斷 Telenor 有沒有責任，Telenor 已經上訴。挪威警方另外對 Telenor ASA 展開兩項刑事偵查，挪威政府持有 Telenor 約 54% 的股份。
 
 依另一個支持訴訟的組織開放社會正義倡議（OSJI）的新聞稿，政變後軍方經常要求 Telenor 的緬甸子公司提供特定使用者的資料，原告已知至少 1,253 個號碼的資料被交出。原告主張 Telenor ASA 沒有阻止，或明知風險仍授權子公司交出資料，要為此負責。依同樣支持訴訟的荷蘭跨國企業研究中心 SOMO 的說明，集體訴訟採預設納入、可以退出的方式，資料被交出的客戶除非主動退出都在求償範圍內。
 
@@ -118,8 +122,8 @@ Telenor 回應時同意企業應在進入不穩定市場前規劃負責任的撤
 
 中華電信、台灣大哥大與遠傳這三家都在永續報告或 ESG 頁面揭露政府調閱的件數。依各家的揭露，中華電信 2025 年 247,032 件、遠傳 2025 年 253,731 件、台灣大哥大 2024 年 270,578 件。三家的年份、統計單位與計算方式各自不同，中華電信 2025 年起也調整了計算方式，所以不能直接比較多寡。
 
-資料被交出的緬甸客戶預設納入集體訴訟，想退出的人要主動表示，其他讀者不必做任何事。
+依 9 月 17 日的裁定，資料被交出的緬甸客戶預設納入集體訴訟，想退出的人要主動表示，其他讀者不必做任何事。
 
 這起案件可以從三個問題比較各方的標準。一是子公司交出資料的行為母公司要不要負責，Telenor 稱依當地法律必須提供，原告主張母公司明知風險仍授權。二是電信業者面對政府的要求時，保護員工與保護用戶的責任如何取捨。三是撤出與留下各有什麼代價，用戶資料與監控設備是否應該跟著出售，Telenor 稱當地法律要求保存、不能刪除資料。
 
-依 SOMO 與 OSJI，Telenor 對 9 月 17 日裁定的上訴期是一個月，約到 10 月 17 日。到 10 月 23 日，沒有查到上訴的消息。之後可以留意法院的開庭時間，以及兩項偵查是否起訴。
+依 NRK 10 月 18 日的報導，Telenor 已經上訴，主張案件不符合集體訴訟的要件。之後可以留意上訴法院的裁定，以及兩項偵查是否起訴。

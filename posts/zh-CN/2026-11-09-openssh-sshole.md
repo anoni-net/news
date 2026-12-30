@@ -1,7 +1,7 @@
 ---
 title: OpenSSH 在 musl 系统上的长密码登录绕过漏洞
-description: OpenSSH 11 月 5 日发布 10.6p2，修补超长密码可以登录没有设密码账号的漏洞。只有 Linux 上用 musl libc、不经 PAM 验证密码的 sshd 在范围内，例如 Alpine Linux。依 OpenSSH 维护者与 HKCERT 的说明，Debian、Ubuntu、Red Hat 这类用 glibc 的系统不在范围内，到 11 月 8 日两家发行版的跟踪页还没有标为不受影响。到 11 月 8 日，中国的漏洞库（CNVD、CNNVD）无法读取，没有取得相关条目。在 Alpine 上运行 sshd 的人要更新或关闭密码登录。
-date: 2026-11-09T00:00:00+08:00
+description: OpenSSH 11 月 5 日发布 10.6p2，修补超长密码可以登录没有设密码账号的漏洞。只有 Linux 上用 musl libc、不经 PAM 验证密码的 sshd 在范围内，例如 Alpine Linux。依 OpenSSH 维护者与 HKCERT 的说明，Debian、Ubuntu、Red Hat 这类用 glibc 的系统不在范围内。美国 CISA 11 月 9 日把漏洞列入已知遭利用漏洞目录。到 11 月 8 日，中国的漏洞库（CNVD、CNNVD）无法读取，没有取得相关条目。在 Alpine 上运行 sshd 的人要更新或关闭密码登录。
+date: {created: 2026-11-09T00:00:00+08:00, updated: 2026-12-30T07:40:00+08:00}
 slug: openssh-sshole
 categories:
   - security
@@ -50,6 +50,12 @@ sources:
     url: https://www.hkcert.org/security-bulletin/openssh-multiple-vulnerabilities_20261106
     publisher: HKCERT
     date: 2026-11-06
+  - title: Known Exploited Vulnerabilities Catalog
+    url: https://www.cisa.gov/known-exploited-vulnerabilities-catalog
+    publisher: CISA
+  - title: SSHole
+    url: https://sshole.events.greynoise.io/
+    publisher: GreyNoise
   - title: 資安警訊
     url: https://www.twcert.org.tw/tw/lp-169-1.html
     publisher: TWCERT/CC
@@ -77,11 +83,11 @@ OpenSSH 在 11 月 5 日发布 10.6p2，修补一个用超长密码就能登录�
 
 OpenSSH 的发布说明写他们认为根本原因在 sshd 之外，但可以在 sshd 这一端避开。依 Ars Technica 的报道，一位 musl 开发者的立场是问题出在调用端的用法，musl 本身没有 bug。他也提到 musl 计划在之后的版本修改这个机制。
 
-漏洞之后获得 CVE（公开漏洞的统一编号）CVE-2026-123158，严重度评分（CVSS，满分 10）为 8.1。到 11 月 8 日，OpenSSH、Alpine、Ars Technica 与 iThome 都没有提到实际被利用的案例，HKCERT 的通报则写已经有公开的 PoC（证明漏洞能被利用的程序）。依 Ars Technica 引述安全公司 Detectify 的说法，Shodan（扫描全网络设备的搜索引擎）列出约 2,200 万台开着 SSH 22 端口的系统。Ars 的评估是其中只有一部分符合条件，但逐台测试又快又容易，找出受影响的设备不需要花太多力气。
+漏洞之后获得 CVE（公开漏洞的统一编号）CVE-2026-123158，严重度评分（CVSS，满分 10）为 8.1。HKCERT 11 月 6 日的通报写已经有公开的 PoC（证明漏洞能被利用的程序）。安全公司 GreyNoise 11 月 7 日首次观测到攻击者成功入侵它部署的诱捕节点，美国 CISA 11 月 9 日把漏洞列入已知遭利用漏洞目录（KEV）。依 Ars Technica 引述安全公司 Detectify 的说法，Shodan（扫描全网络设备的搜索引擎）列出约 2,200 万台开着 SSH 22 端口的系统。Ars 的评估是其中只有一部分符合条件，但逐台测试又快又容易，找出受影响的设备不需要花太多力气。
 
 ## 导读观点 {#perspective}
 
-Red Hat 的说明页写旗下产品不受影响，因为产品里的 OpenSSH 链接的是 glibc，也默认使用 PAM。到 11 月 8 日，Debian 的跟踪页把 bookworm、trixie 的 OpenSSH 标成 vulnerable、紧急程度标 unimportant，Ubuntu 的页面则标「Needs evaluation」。Debian 的表以 sid 的 `1:10.6p2-1` 为修正版本，更早的版本都标 vulnerable，本文据此推论是依版本号标示。紧急程度标 unimportant，也与 HKCERT、OpenSSH 维护者写的 glibc 系统不受影响一致。
+Red Hat 的说明页写旗下产品不受影响，因为产品里的 OpenSSH 链接的是 glibc，也默认使用 PAM。到 12 月 29 日，Ubuntu 的跟踪页已把 `openssh` 标成不受影响。Debian 的表格仍把 bookworm、trixie 标成 vulnerable，紧急程度是 unimportant，并注明 Debian 编译的软件包不受影响。
 
 Ars 的报道写 Docker Hub 上的 Alpine 基础镜像下载超过 10 亿次，不过依 Alpine 的公告，容器里没有运行 sshd 的用户不受影响。用 cloud-init（云主机第一次开机时应用设置的工具）写入 `PasswordAuthentication no` 的云镜像也不在范围内。
 
@@ -99,4 +105,4 @@ Ars 的报道写 Docker Hub 上的 Alpine 基础镜像下载超过 10 亿次，�
 
 暂时无法更新时可以关闭密码登录。依 oss-security 的通报，关闭之后就能避开漏洞，代价是不能再用密码登录。Alpine 的公告提醒先确认密钥登录可用，并保留当前的连接直到新的登录测试成功。
 
-公告也列出事后检查的方法，看登录日志里有没有没设密码的账号出现 `Accepted password`，无法排除时把机器当成已被入侵处理。只用 Debian、Ubuntu、Red Hat 系统的人，依维护者与 HKCERT 的说明不需要为这个漏洞改设置。这是依 glibc 与 PAM 的条件推论，到 11 月 8 日 Debian 与 Ubuntu 的跟踪页还没有跟着更新。
+公告也列出事后检查的方法，看登录日志里有没有没设密码的账号出现 `Accepted password`，无法排除时把机器当成已被入侵处理。只用 Debian、Ubuntu、Red Hat 系统的人，依维护者与 HKCERT 的说明不需要为这个漏洞改设置。Ubuntu 与 Debian 的跟踪页也写明自家的软件包不受影响。
