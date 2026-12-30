@@ -63,6 +63,16 @@ Google 10 月 6 日公告，.gh（迦納）、.sl（獅子山）與 .as（美屬
 
 Google 先用 CRLSets（Chrome 緊急封鎖特定憑證用的清單）封鎖 Google 網域的憑證，並請簽發的憑證機構撤銷。之後從憑證透明度（CT，公開記錄每一張已簽發憑證的日誌）找到可能受同一波攻擊影響的其他組織，包括幾個全球大型品牌與廣泛使用的線上服務，也在 Chrome 封鎖了這些憑證。
 
+:::figure 未經授權憑證的發現與 Chrome 的封鎖範圍
+Google 從公開的憑證日誌找到這批未經授權的憑證，並在 Chrome 封鎖。這項封鎖無法可靠地保護其他瀏覽器的使用者，Google 也不能保證已經全部找出。
+- `cert` 未經授權憑證
+- `log` 公開日誌
+- `block` 找到的憑證
+- `chrome` Chrome 已擋下
+- `unsure` 不保證擋下
+- `others` 其他瀏覽器
+:::
+
 Let's Encrypt 的工作人員在論壇確認，該機構簽發過 Google 與 YouTube 的憑證，已經撤銷。澳洲媒體 iTnews 自行比對 CT 紀錄與 Chrome 的封鎖清單，找到 9 月 22 日到 27 日之間發給攻擊者的 32 張憑證。CircleID 註明這個數字還沒有經過其他人獨立重現。
 
 ## 導讀觀點 {#perspective}

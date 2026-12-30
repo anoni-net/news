@@ -114,6 +114,15 @@ Utah has required age verification since 2023 for businesses whose websites cons
 
 Aylo, which runs adult sites including Pornhub, challenged only the location provision, and that is the only part the injunction covers. Its complaint says it does not object in principle to age verification if it is technically feasible, enforced evenly and protective of privacy. The court wrote that both sides agree no website can determine every user's location perfectly, and that the provision contains no word like "reasonable", so it in effect demands perfection. To avoid liability a site would have to age-verify users everywhere, so the court found the provision likely violates the dormant Commerce Clause, the constitutional principle that limits state laws from unduly burdening commerce outside the state.
 
+:::figure Utah's VPN provision and age checks (paused, Sept 2026)
+Both sides agree that no website can determine every user's location perfectly. According to the ruling, adult sites would have to age-verify users everywhere to avoid liability. The court has paused the provision.
+- `local` Utah user on a VPN
+- `you` You, elsewhere
+- `site` Site cannot be certain
+- `paused` State provision paused
+- `all` Age checks for everyone
+:::
+
 Both federal bills let copyright owners ask a court to designate a foreign piracy site, then seek an order requiring service providers to stop users in the United States from reaching it. H.R. 10364, the American Copyright Protection Act, introduced on 14 September, covers broadband providers, DNS services and VPNs, except those with fewer than 100,000 monthly US users. The DEFEND IP Act (H.R. 10575, with a Senate companion S. 5529), introduced on 24 September, covers broadband providers with at least 50,000 subscribers and public DNS services with annual revenue over $100 million. It excludes providers that offer only VPN services or only encrypted DNS.
 
 ## Perspective {#perspective}

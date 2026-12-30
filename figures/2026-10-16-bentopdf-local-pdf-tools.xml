@@ -1,0 +1,13 @@
+<!-- 流向圖解：粗框是你的電腦，PDF 只在裡面處理。右邊兩處把程式送進瀏覽器 -->
+<figure kind="flow" height="226">
+  <box x="6" y="44" w="226" h="132" tone="key"/>
+  <label text="stay" x="119" y="68" tone="key"/>
+  <line d="M79 110H151" tone="key"/>
+  <line d="M286 54C252 58 244 96 217 103" arrow="end"/>
+  <line d="M286 172C252 166 244 124 217 117" arrow="end"/>
+  <label text="code" x="300" y="117"/>
+  <node icon="file-document-outline" x="52" y="110" label="pdf"/>
+  <node icon="application-outline" x="178" y="110" label="browser"/>
+  <node icon="web" x="316" y="50" label="site"/>
+  <node icon="server" x="316" y="172" label="cdn"/>
+</figure>

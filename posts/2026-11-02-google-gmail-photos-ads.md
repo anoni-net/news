@@ -48,7 +48,7 @@ Google 隱私權政策 10 月 16 日生效的版本，在「不會根據雲端�
 
 依 The Verge 10 月 23 日的報導，已經透過個人化智慧服務把 Gmail、相簿連到 AI 模式（AI Mode，用對話回答問題的搜尋功能）等搜尋工具的人，現在可能看到依信件與相片內容投放的廣告。依政策的版本對照頁，10 月 1 日版沒有句尾的「unless you choose to make data from these services available to other Google services that support personalized ads」。新增的句子寫到使用者可以讓搜尋或 Gemini 應用程式存取相簿、Gmail 與雲端硬碟的資料，搜尋可能處理其中一部分資料來將內容個人化，包括廣告。描述廣告的句子也從依「興趣與活動」，改成依「興趣、活動或來自 Google 服務的個人化內容」。
 
-:::figure Gmail 與相簿資料用於個人化廣告的條件（2026/11）
+:::figure Gmail 與相簿的個人化廣告條件（2026/11）
 沒有把 Gmail 或相簿連到其他 Google 服務的人，信件與相片內容不用於個人化廣告。自行連到 Google 搜尋的人，一部分資料可能用於個人化廣告。
 - `yours` 你的 Gmail 與相簿
 - `unlinked` 沒有連到其他服務

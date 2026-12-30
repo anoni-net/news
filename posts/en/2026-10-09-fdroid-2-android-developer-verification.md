@@ -88,6 +88,16 @@ Google's verification asks developers to prove their identity and register packa
 
 The advanced flow involves turning on developer mode, confirming no one is coaching you, restarting and re-authenticating, then waiting one day before confirming with a fingerprint, face or PIN to allow unverified apps for 7 days or indefinitely. Google's help page says the requirement does not apply to devices running AOSP (the Android Open Source Project), uncertified devices or regions where Google Mobile Services are unsupported.
 
+:::figure Android developer verification and app installs (Oct 2026)
+As of 2 October 2026, installing apps from F-Droid or a website is unaffected. Google plans to extend verification worldwide in 2027. Unregistered apps on certified devices would then need a one-day wait or the developer tool ADB.
+- `you` Your Android
+- `now` Now
+- `direct` Direct install unaffected
+- `later` Unregistered apps from 2027
+- `wait` One-day wait
+- `adb` Install with ADB
+:::
+
 ## Perspective {#perspective}
 
 The two models answer "can I trust this app?" differently. Google asks developers to prove who they are, while F-Droid relies on public source code and signs apps with its own key, or with the original developer's key when the build is reproducible. Under Google's rules, only the developer can register a package name. F-Droid wrote in September 2025 that it cannot require developers to register with Google or take over the package names of the open-source apps it distributes.

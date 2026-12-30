@@ -50,6 +50,15 @@ authors:
 
 Android 17 QPR1, which Google began rolling out on 15 September to every Pixel from the Pixel 6 through the Pixel 11 series, adds new APIs for app developers at API level 37.1, including a new `android.hardware.hid` package. Its source code has not been released to the Android Open Source Project (AOSP). According to GrapheneOS, no release since Android 3.x has added new APIs without going through AOSP. Non-Pixel phones and AOSP-based systems will get them with Android 17 QPR2 in December.
 
+:::figure Availability of the new Android 17 QPR1 APIs (September 2026)
+Pixels from the Pixel 6 on, running Google's own system, get the new Android 17 QPR1 APIs in September. Other brands and AOSP-based systems such as GrapheneOS wait for QPR2 in December.
+- `you` Your phone
+- `pixel` Stock Pixel
+- `sept` New APIs in September
+- `others` Other phones and systems
+- `dec` December, with QPR2
+:::
+
 GrapheneOS's announcement says it had ported its code to QPR1 before the release but as of 27 September did not have permission to ship it, so it is backporting Pixel firmware, kernel drivers and HALs to Android 17 instead. It also says the September Pixel Update Bulletin carries patches to standard Android components that were missing from the September Android Security Bulletin, and that a GPL source request it made on 1 September took more than two weeks to be answered.
 
 ## Perspective {#perspective}

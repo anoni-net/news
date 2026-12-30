@@ -68,6 +68,16 @@ Brave launched Email Aliases on 27 August. From desktop version 1.94, you can si
 
 A prompt to create an alias appears in a site's email field, and if it does not, you can right-click the field and choose "New Email Alias". Brave's announcement and privacy policy say Brave does not read the emails and only performs standard spam and virus filtering. Messages are deleted within seconds of delivery, failed deliveries are retried for up to 24 hours, and the forwarding runs on Amazon Web Services. The announcement also warns that some forwarded mail may land in spam at first.
 
+:::figure Brave email aliases between a website and your real address
+You sign up with an alias. The site's mail goes to that alias, and Brave forwards it to the address on your Brave account. The site is not given your real address.
+- `site` Website
+- `alias` Via alias
+- `brave` Brave
+- `forward` Forwards
+- `inbox` Your inbox
+- `real` Real address not shared
+:::
+
 The Brave account launched the same day signs in with OPAQUE, a protocol that lets a server verify a user without holding the password, published as RFC 9807 in July 2025. Brave's post says the password itself is never sent to its servers. The same post says OPAQUE does not stop phishing on its own and does not make weak passwords strong.
 
 ## Perspective {#perspective}

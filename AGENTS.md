@@ -38,7 +38,7 @@ uv run tools/prose_check.py posts/<檔名>.md posts/zh-CN/<檔名>.md posts/en/<
 uv run tools/ready_check.py posts/<檔名>.md  # 開 PR 前一次執行 prose_check、寫作風格、front matter 與 build.py --check，只印沒通過的項目
 uv run pytest -q
 ./tools/make_og.sh                 # 改了 tools/og.html 或標語之後，重新產生三個語系的預覽圖
-uv run tools/figure_preview.py posts/<檔名>.md  # 畫圖解時的預覽、文字重疊檢查與盲測用的圖，見 guides/figures.md
+uv run tools/figure_preview.py posts/<檔名>.md ...  # 畫圖解時的預覽、標籤間距的檢查與盲測用的圖，見 guides/figures.md
 tools/figure_blind.sh .cache/figures/<檔名>/blind.png  # 請沒有專案背景的模擬讀者看圖，見 guides/figures.md
 uv run tools/ingest_images.py --dry-run posts/<檔名>.md  # 維護者：試跑搬圖
 uv run tools/fetch_favicons.py --dry-run posts/<檔名>.md  # 維護者：試抓原文網站的圖示

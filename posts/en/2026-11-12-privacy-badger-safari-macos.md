@@ -76,7 +76,7 @@ According to the announcement, Safari's default browsing mode limits the informa
 
 :::figure Privacy Badger's blocking scope in Safari on the Mac
 Privacy Badger stops the third-party trackers it recognises from loading in the first place. Data collected by the sites you visit directly is outside its scope.
-- `collect` Still collects data
+- `collect` Site's own data not blocked
 - `you` Safari on Mac
 - `site` Site you visit
 - `badger` Privacy Badger

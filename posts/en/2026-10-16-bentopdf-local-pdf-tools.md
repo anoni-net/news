@@ -71,6 +71,16 @@ It's FOSS introduced the open-source PDF toolkit BentoPDF on 10 October; its web
 
 The project's privacy policy says processing is done by JavaScript and WebAssembly libraries running on the user's device and that files are not uploaded, and that the site uses no cookies or analytics. Components such as PyMuPDF, used for compression and PDF-to-Word conversion, are not part of BentoPDF's own source code; the README says the browser downloads them from jsDelivr, a third-party service that distributes code files for websites, when they are used. The OCR page likewise says the OCR engine and selected language packs are downloaded on first use, while the scanned pages and recognized text stay on the device.
 
+:::figure Local file processing and code downloads in BentoPDF
+According to its developers, PDFs are processed in your browser and files are not uploaded. The browser loads the program from the BentoPDF website, and some features download components from jsDelivr when used.
+- `stay` Files stay on your device
+- `pdf` PDF
+- `browser` Browser
+- `code` Code downloads
+- `site` Official site
+- `cdn` jsDelivr
+:::
+
 The code is published on GitHub under AGPL-3.0, with a separate one-time US$79 commercial license for closed-source products. The project was started by a single developer, and its about page says more than 60 people have since contributed code, translations and fixes. People who would rather not use the website can run it on their own computer or server with Docker, which packages the whole program into a ready-to-run bundle.
 
 ## Perspective {#perspective}

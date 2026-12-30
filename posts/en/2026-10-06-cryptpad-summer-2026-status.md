@@ -90,6 +90,14 @@ According to the June post-mortem, the server did not rate-limit WebSocket conne
 
 The team had intended a 90-day embargo, but the reporter disputed it because the previous policy did not state it clearly. The CVE was published 34 days after 2026.2.1. The new policy, published in June, keeps a CVE private for at least 90 days after the fixed release.
 
+:::figure CryptPad's 90-day embargo after a security fix
+Under CryptPad's new security policy, vulnerability details stay private for at least 90 days after a fixed release. The embargo gives administrators who host their own instance time to upgrade.
+- `fix` Fix released
+- `days` At least 90 days
+- `upgrade` Time for admins to upgrade
+- `public` Details public
+:::
+
 For post-quantum cryptography, the team chose NIST's ML-KEM, used to exchange keys, and ML-DSA, used for digital signatures. In experiments the two were combined with CryptPad's existing public-key cryptography in a hybrid way. Most of CryptPad ran smoothly, but some parts became too slow to use. According to the post, a draft adding both algorithms to the browser's Web Cryptography API should be two orders of magnitude faster than an external library.
 
 The flagship instance, cryptpad.fr, will drop French-language support because the support team no longer has a French speaker. An Autumn Release bundling two releases' worth of improvements is coming, with no release date announced as of 29 September.

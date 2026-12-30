@@ -1,0 +1,12 @@
+<!-- 流向圖解：橘色是未經授權的憑證，粗線是從公開日誌找到後在 Chrome 封鎖，下方是封鎖無法可靠保護的其他瀏覽器 -->
+<figure kind="flow" height="248">
+  <line d="M77 62H140" arrow="end"/>
+  <line d="M207 62H272" tone="key" arrow="end"/>
+  <label text="block" x="241" y="22" tone="key" wrap="12"/>
+  <line d="M48 130V188H272" arrow="end"/>
+  <label text="unsure" x="166" y="176"/>
+  <node icon="alert" x="48" y="62" tone="risk" label="cert" wrap="13"/>
+  <node icon="format-list-bulleted" x="178" y="62" label="log"/>
+  <node icon="application-outline" x="306" y="62" tone="key" label="chrome"/>
+  <node icon="application-outline" x="306" y="188" label="others" wrap="14"/>
+</figure>

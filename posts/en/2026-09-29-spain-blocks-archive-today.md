@@ -40,6 +40,16 @@ The Second Section of Spain's Intellectual Property Commission, part of the Mini
 
 Spanish site Banda Ancha, which first reported the block, reports that it took effect at some operators in mid-August and has since spread to every operator in the intellectual property protocol. Over HTTPS the sites fail with a connection error, and over plain HTTP users are redirected to a ministry page calling the site "illegal". According to Reclaim The Net, that protocol, signed in 2021 by the ministry, rights holders and major ISPs, commits operators to block mirror sites within 24 hours of notice from a technical committee. The domains were missing from the ministry's published list of blocked sites when the first reports appeared, after its 11 September update, and were added in the update of 25 September.
 
+:::figure The administrative block on archive.today, without a court ruling
+Acting on a rights holder's complaint, Spain's Ministry of Culture made an administrative decision that telecom operators carry out, with no court ruling. On the networks of participating operators, users there cannot reach archive.today or its mirrors.
+- `holder` Rights holder
+- `ministry` Spanish ministry
+- `nocourt` No court ruling
+- `you` Users there
+- `isp` Telecom operators
+- `archive` archive.today
+:::
+
 ## Perspective {#perspective}
 
 archive.today saves snapshots of web pages so that people can still read them after the original is removed or altered. Spain blocked the whole service rather than a single snapshot, which, according to Reclaim The Net, is not new there: the same method has been used against sites carrying sports broadcasts. Everything stored on the service is now unreachable for most users in Spain, through a procedure that needs no court and extends to mirrors.

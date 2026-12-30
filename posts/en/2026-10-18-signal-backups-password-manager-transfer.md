@@ -88,6 +88,20 @@ Signal released iOS 8.30 on 28 September, and according to its blog, encrypted b
 
 According to the support centre, Signal Secure Backups is hosted by Signal and protected by a 64-character recovery key that is never shared with the Signal service. If the key is lost, the backup cannot be restored, and Signal cannot recover it. As of 18 October the free plan backs up all text messages and the last 45 days of media, while a US$1.99 monthly plan stores up to 100 GB of media. View-once messages and messages set to disappear within 24 hours are left out.
 
+:::figure Restoring Signal encrypted backups on a new phone with a recovery key
+Signal Secure Backups stores an encrypted backup with Signal and restores it on your new phone. The recovery key is never shared with the Signal service. You keep it yourself, and the backup cannot be restored if the key is lost.
+- `old` Old phone
+- `backup` Encrypted
+- `signal` Hosted by Signal
+- `restore` Restore
+- `new` New phone
+- `key` Recovery key
+- `you` You
+- `keep` Keep safe
+- `use` Needed to restore
+- `lost` Lost key, no restore
+:::
+
 Per Signal's blog, a new hosted backup is created every 24 hours and the previous one is deleted. The troubleshooting page notes that a backup can only be restored during first-time setup, using the same phone number.
 
 If both phones are at hand and on the same platform, a device-to-device transfer moves the chat history to the new phone and leaves nothing on the old one. In iOS 8.30, Signal uses Wi-Fi Aware to set up a local end-to-end encrypted link between two iPhones, which the blog credits with better speed and reliability.

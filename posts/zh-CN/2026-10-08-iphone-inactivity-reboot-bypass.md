@@ -97,6 +97,17 @@ TechCrunch 2024 年 11 月的报道写到两种状态的差别。手机开机之
 
 根据 Apple 的安全性指南，iOS 18.1 与 iPadOS 18.1 起的“自动重启”由“安全隔区”（芯片里专门处理密钥的独立子系统）监控设备的解锁事件，设备长时间处于锁定状态就会自动重启。重启会让设备从 AFU 转为 BFU，并从内存清除敏感的安全密钥和瞬态数据。iOS 18.4 起，管理员可以打开或关闭这项机制，受监督设备（公司或学校通过设备管理统一设置的 iPhone）默认关闭。Apple 的文件没有写出要锁定多久，研究者 2024 年 11 月的实测是 72 小时，TechCrunch 当时的报道也写到 Magnet 确认了这个数字。
 
+:::figure iPhone 自动重启前后的数据状态
+据 TechCrunch 的说法，开机后还没输入密码时，数据完全加密。输入过一次密码之后，即使锁着也有部分数据没有加密。长时间锁定时 iPhone 会自动重启，回到完全加密的状态，研究者实测是 72 小时。
+- `before` 首次 解锁前
+- `full` 数据完全加密
+- `passcode` 输入密码
+- `after` 首次 解锁后
+- `partial` 部分未加密
+- `restart` 自动重启
+- `hours` 实测锁定 72 小时
+:::
+
 Privacy Guides 转述视频的说法，Evidence Preservation Mode 会在 AFU 状态“捕捉”iPhone，重启之后 AFU 状态也不会消失。据 TechSpot 的转述，视频里的员工说，Graykey 在取得初步访问、进入保存状态之后会关闭手机的无线电（Wi-Fi、蓝牙与移动网络）。员工也说 Graykey Preserve 能保留缓存的位置数据、最近删除的照片与 iMessage，这些数据原本会在一段时间后清除。据 Privacy Guides 的转述，视频没有说明技术细节。
 
 Magnet 官网的 Graykey 产品页到 10 月 7 日为止写到，Graykey 能保护数据提取不受自动重启计时器影响。同一页对 Graykey Preserve 的说明只提到 iOS。
