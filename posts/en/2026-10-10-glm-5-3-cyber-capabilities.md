@@ -76,17 +76,6 @@ Anthropic's first abliteration took about 2,200 GPU hours (roughly US$4,400), an
 
 In Anthropic's own testing, safeguarded Claude models used through the API blocked the cover story, and the other two techniques are not generally feasible against Claude, since its API offers no way to prefill reasoning and its weights are not released. No model-generated code ran in these bypass tests, which the report calls an imperfect measure of real-world behaviour.
 
-:::figure GLM-5.3's safeguards when self-hosted
-According to Zhipu, the request classifier and execution monitor apply only to its hosted services. People who run the public weights themselves get only the model's safety training, and according to Anthropic's report, changing the weights can strip out refusals.
-- `classify` Request classifier
-- `monitor` Execution monitor
-- `training` Safety training
-- `hosted` Zhipu's service
-- `self` Self-hosted
-- `missing` Not included
-- `removable` Can be removed
-:::
-
 ## Perspective {#perspective}
 
 A model's tendency to refuse harmful requests is trained into the same weights as everything else it can do. When a model is served through an API, its developer can add filters and monitoring around it. Once the weights are public, people run the model on their own machines without those outer layers, and nobody needs the developer's permission to change the weights.
