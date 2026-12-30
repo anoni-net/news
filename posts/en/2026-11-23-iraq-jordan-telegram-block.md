@@ -65,6 +65,16 @@ According to the commission's announcement, Telegram had not dealt with unlawful
 
 OONI Probe is run by users on their own networks, its results are published, and its dates are counted in Coordinated Universal Time (UTC). Before the block Iraq had 67 to 80 Telegram tests a day, with almost no anomalies. On the 16th, 33 of 72 tests were anomalous, and from the 17th every test was. According to a 19 November post compiling both countries' measurements on net4people, a public forum for discussing internet censorship, WhatsApp and Signal tests in Iraq stayed at their usual level that same week.
 
+:::figure OONI's Telegram test and its public results
+Local users run the test on their own networks, and the results are published on OONI Explorer. People elsewhere can see when the Telegram tests turned anomalous without installing anything.
+- `tester` Local user
+- `app` Telegram
+- `abnormal` Anomalous test result
+- `record` OONI Explorer
+- `lookup` No install needed
+- `you` You
+:::
+
 Jordan has far fewer measurements, between 1 and 8 a day before the block, none of them anomalous. On the 15th, 7 of 13 were anomalous, and from the 16th all of them were. Since OONI counts days in UTC and Jordan's local time is three hours ahead, the last three hours of 15 November UTC already fell on the 16th in Jordan. From these figures it is not possible to tell whether the anomalies began before the announcement.
 
 ## Perspective {#perspective}

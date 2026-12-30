@@ -63,6 +63,17 @@ According to PLAID's announcement of 16 November, the attacker exploited a vulne
 
 The 20 November announcement sorts the data that companies entrusted to KARTE into four categories, and because some companies fall into more than one, the per-category counts cannot be added up; the announcement gives no overall total. The two categories that concern website users directly are customer data the companies imported, such as member data (570 companies), and records of visitors' page views and clicks (487 companies), and in each case it is part of that data that leaked or may have leaked. The other two are cached data that KARTE held temporarily, which includes visitor identifiers, and credentials for connecting to services such as email delivery, the equivalent of keys or passwords. The credentials contain no personal data, but if they are not revoked they could be used to access those services.
 
+:::figure The leak of website visitors' data through a marketing platform
+Companies import member data into the marketing platform, and code on their web pages sends visitors' page views and clicks to the same place. After the intrusion, part of both kinds of data leaked or may have leaked.
+- `you` You
+- `site` Company site
+- `member` Member data
+- `browse` Page views and clicks
+- `platform` Marketing platform
+- `leak` Partial leak
+- `attacker` Attacker
+:::
+
 The affected companies also include ones whose contracts with PLAID had fully or partly ended, a correction the 20 November announcement made to what PLAID said on 16 November. Under the terms of service this data should have been deleted when the contracts ended, but it remained because of lapses in staff operations and management, and PLAID plans to delete it and send notifications once the verification it will carry out for resuming the service is complete.
 
 Company notices began appearing on 17 November, and by 21 November the Japanese security blog piyolog had listed 108 organisations that had published one. What leaked varies widely from company to company, and the two examples below are ones whose original notices we checked. MUFG Bank's notice covers about 6.5 million records containing only customers' gender, age and area of residence, with no names or contact details. DHC's covers about 19.11 million records, including names, email addresses, dates of birth and member IDs, but not login passwords or credit card data.

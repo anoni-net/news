@@ -1,0 +1,12 @@
+<!-- 流向圖解：遠端站用短波把郵件送到閘道站，再連上網際網路。粗線是接收範圍內的其他人也能接收 -->
+<figure kind="flow" height="264">
+  <line d="M69 64H162" arrow="end"/>
+  <line d="M225 64H280" arrow="end"/>
+  <line d="M118 64V160" tone="risk" arrow="end"/>
+  <label text="wave" x="118" y="50" wrap="12"/>
+  <label text="receive" x="134" y="149" align="start" tone="risk" wrap="26"/>
+  <node icon="access-point" x="42" y="64" label="remote" wrap="10"/>
+  <node icon="access-point" x="198" y="64" label="gateway" wrap="12"/>
+  <node icon="web" x="316" y="64" label="internet"/>
+  <node icon="account-group-outline" x="118" y="200" r="27" tone="risk" label="anyone" wrap="24"/>
+</figure>

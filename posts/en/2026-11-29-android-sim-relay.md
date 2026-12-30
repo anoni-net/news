@@ -51,6 +51,16 @@ When Taiwan's telecom carriers rolled out international call voice alerts across
 
 With offers of work from home, minding equipment or loans, or by posing as police and prosecutors who need help with an investigation, scam rings get members of the public to take in the equipment and insert SIM cards registered in their own names, so the number on caller ID may be the recruit's own. Anyone asked to put their SIM card into a device someone else supplied, or to keep such a device running at home, is being recruited in this way. People who agree may be billed for large call charges, and may also face criminal liability and civil claims. According to the CIB's warning, government agencies, police and prosecutors never ask the public to sign up for a phone number, hand over a SIM card, install an unknown app or set up communications equipment on their behalf.
 
+:::figure Taiwanese numbers on overseas scam calls and how to verify
+Overseas scam calls are placed through SIM cards in equipment inside Taiwan, so they look like domestic calls. When a caller claims to be from an agency, hang up, look up the official number yourself, or call 165 to check.
+- `abroad` Scam centre abroad
+- `sim` Taiwanese SIM card
+- `shown` Taiwanese number
+- `you` Your phone
+- `hangup` Hang up
+- `official` Call the official number
+:::
+
 ## Perspective {#perspective}
 
 From a caller ID number, all you can learn is which SIM card in Taiwan placed the call. The CIB classes the phone-based setups as DMT relay equipment as well, and iThome's report describes calls placed through a DMT as showing up as domestic calls. Putting the two together, a call relayed through an Android phone would also show the domestic number of the SIM card inside it. Who is calling, and from where, cannot be worked out from the number.
