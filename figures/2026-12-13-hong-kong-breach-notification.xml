@@ -1,0 +1,12 @@
+<!-- 流向圖解：你留在機構的個資外洩，走橘色粗線。下方的虛線是修例之前可能沒有發生的通知 -->
+<figure kind="flow" height="222">
+  <line d="M67 78H142" arrow="end"/>
+  <icon icon="card-account-details-outline" x="104.5" y="78" size="20" gap="yes"/>
+  <line d="M208 78H278" tone="risk" arrow="end"/>
+  <node icon="alert" x="318" y="78" r="29" tone="risk" label="leak" at="above"/>
+  <line d="M180 108V146Q180 172 154 172H66Q40 172 40 146V115" dash="yes" arrow="end"/>
+  <badge icon="close-thick" x="110" y="172"/>
+  <label text="notice" x="110" y="206"/>
+  <node icon="account" x="40" y="78" label="you" at="above"/>
+  <node icon="database-outline" x="180" y="78" r="27" label="org" at="above"/>
+</figure>

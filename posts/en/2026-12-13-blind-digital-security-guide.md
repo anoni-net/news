@@ -29,6 +29,15 @@ Most digital security advice assumes the reader can see the screen, such as chec
 
 The guide grew out of focus group discussions in April 2026 with representatives of the visually impaired community who are comfortable with their devices and use the internet regularly. According to the guide, most of the barriers come from how systems are designed, such as buttons without a label that a screen reader can read out. Image CAPTCHAs (tests meant to tell people from bots) are completely unusable, and audio CAPTCHAs are often hard to make out, in a foreign language or poorly recorded. Asking someone nearby to step in gets past these checkpoints, at the cost of the user's privacy and autonomy.
 
+:::figure Image CAPTCHA barriers and the cost of asking for help
+Screen readers cannot read out image CAPTCHAs, so blind and visually impaired people cannot pass a CAPTCHA alone. Asking someone nearby to step in gets them past it, at the cost of privacy and autonomy.
+- `you` Blind user
+- `captcha` Unreadable CAPTCHA
+- `helper` Someone steps in
+- `cost` Less privacy and autonomy
+- `login` Website login
+:::
+
 The guide also records people using one password across several accounts, writing passwords on paper or in braille notes, and relying on automatic login. The authors present these habits as adaptations to the limits of current systems, which do not yet fully support accessible security management.
 
 The hands-on chapters in the second half give keyboard commands and touch gestures for screen readers on computers and phones, with each step stopping at what gets read aloud (for example, press Tab until you hear a particular option, then press Enter). When someone checks device information in the system settings, the screen reader sometimes reads out only a "Copy" button. The guide's workaround is to copy the information, paste it into a text editor and read it line by line with the arrow keys.
