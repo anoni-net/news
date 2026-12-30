@@ -46,6 +46,18 @@ authors:
 
 依 FAQ 的比較，Orbot 比較安全，內建的 Tor 比較穩定。使用內建的 Tor 時，真實 IP 會經由 WebRTC（瀏覽器直接傳輸影音與資料的技術）洩漏給造訪的網站，音訊與影片串流也無法經過 Tor。FAQ 裡的原因是 Apple 提供並強制使用的瀏覽器引擎 WebKit（引擎是解析與顯示網頁的核心元件）。Orbot 使用 Apple 的 Network Extensions（網路擴充功能），Apple 只給它 50 MB 記憶體，Tor 客戶端接近上限時會被終止並重新啟動。
 
+:::figure iPhone 上經 Tor 瀏覽網頁的選擇（2026/11）
+Onion Browser 有兩種連線方式。依常見問題頁，要對網站隱藏 IP 時適合搭配 Orbot，使用內建的 Tor 時，真實 IP 會洩漏給造訪的網站。完整的 Tor Browser 還不能安裝，第一個測試版排在標示為 2027 年 4 月的那一季。
+- `onion` Onion Browser
+- `you` 你的 iPhone
+- `orbot` 搭配 Orbot
+- `builtin` 內建 Tor
+- `fit` 適合隱藏 IP
+- `leak` 真實 IP 會洩漏
+- `full` 完整 Tor Browser
+- `later` 還不能安裝
+:::
+
 依 FAQ，Onion Browser 會在離開前景時自動清除資料、預設不保留快取與 cookie，也能偵測網站的 .onion 位址並自動切換。至於瀏覽器指紋（網站用裝置與瀏覽器的細節辨識訪客的手法），FAQ 裡的說法是 iOS 內建的 WebKit 能調整的地方很少，最好的做法是跟其他 iOS 使用者看起來一樣。
 
 只想讓整台 iPhone 的連線走 Tor 時，也可以用 Orbot 搭配 Safari。依 FAQ，Orbot 把裝置上所有流量都送進 Tor，搭配 Safari 時同樣有 Tor 的效果。Orbot 被終止時 Safari 的連線會如何，FAQ 裡沒有交代。

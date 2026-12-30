@@ -82,6 +82,16 @@ According to the Privacy Hub, human reviewers assess whether Gemini's responses 
 
 Chats are disconnected from the account before being sent to Google's trained service providers for review. Reviewed chats and related data (such as language, device type and location info) are retained for up to three years, the page makes no distinction by reason for review, and deleting history does not delete them. Chats held after History is turned off are likewise kept for up to three years if they are reviewed. We infer that names or addresses a user types into a chat remain in the text.
 
+:::figure Training option and human review for Gemini chats (December 2026)
+For personal accounts held by people 18 or over, the chat content checkbox is on by default, and chats are used to train AI models while History is on. Clearing it opts out of training only, except when feedback is sent. A subset of chats still goes to human reviewers, and reviewed chats are kept for up to three years.
+- `chat` Your chats
+- `box` On by default
+- `untick` Can be unchecked
+- `train` Trains AI models
+- `human` Some reviewed by humans
+- `years` Kept up to 3 years
+:::
+
 ## Perspective {#perspective}
 
 With both History and the chat content checkbox left on, ordinary chats are kept for 18 months by default and used for training, and some are reviewed by humans. With only the checkbox cleared, history is still kept and future chats are not used for training unless the user sends feedback, but Google still reviews them and uses them to improve its services in other ways.

@@ -66,6 +66,17 @@ EFF's article groups tower dumps and geofence warrants together as "reverse loca
 
 According to EFF's article, the bodies of two victims were found beside a remote highway in California, and police found a car belonging to one of them several miles away on the same highway. Police then sought a tower dump warrant covering that stretch of road and eventually obtained location data on nearly 1,700 unique phones.
 
+:::figure Phone location data handed over under a tower dump warrant
+With one warrant, police require a mobile carrier to hand over location data for every phone in a given place at a given time. Phones within range of the tower that have nothing to do with the case are included.
+- `warrant` Warrant
+- `range` Tower range
+- `suspect` Linked phone
+- `others` Unrelated phones
+- `carrier` Carrier
+- `police` Police
+- `every` Location of every phone
+:::
+
 According to the ruling as quoted by The Register, a federal district court in Nevada held in 2025 that a tower dump is a search under the Fourth Amendment to the US Constitution, which bars unreasonable searches and seizures, and that the warrant in this case was a general warrant (one not limited to particular targets) forbidden by the amendment. The court still suppressed no evidence, because it appeared to be the first court within the Ninth Circuit to reach that conclusion and because the good faith exception applied. Under that exception, evidence can generally still be used when officers believed they were acting lawfully under a warrant. The defendant then appealed to the Ninth Circuit.
 
 EFF and the ACLU make three arguments in the brief, according to EFF's article. The Supreme Court's geofence ruling strengthens the case that tower dumps are unconstitutional general warrants, since police cannot search everyone in an area without probable cause, the concrete grounds a warrant requires, to believe all of them were involved. If the court still allows these warrants, it must limit their scope and duration, require notice to the people affected and require irrelevant data to be deleted afterwards. The brief also asks the court to set aside the good faith exception and actually decide the constitutional question.

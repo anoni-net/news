@@ -1,0 +1,17 @@
+<!-- 判斷圖：粗線是多數系統不受影響，Alpine 要四個條件同時成立才需要更新 -->
+<figure kind="decision" height="298">
+  <line d="M66 84C96 84 86 40 116 40H280" tone="key" arrow="end"/>
+  <line d="M42 146V194H77" arrow="end"/>
+  <line d="M266 194H284" arrow="end"/>
+  <label text="most" x="190" y="28" tone="key"/>
+  <node icon="server" x="42" y="84" label="you" wrap="10"/>
+  <node icon="check-bold" x="316" y="40" r="27" tone="key" label="safe" wrap="14"/>
+  <label text="alpine" x="42" y="218" wrap="8"/>
+  <box x="86" y="100" w="180" h="190"/>
+  <label text="all" x="176" y="120"/>
+  <node icon="tune-variant" x="136" y="152" r="18" label="pam" wrap="10"/>
+  <node icon="key-variant" x="222" y="152" r="18" label="login" wrap="10"/>
+  <node icon="account-alert-outline" x="136" y="228" r="18" label="star" wrap="10"/>
+  <node icon="account" x="222" y="228" r="18" label="other" wrap="10"/>
+  <node icon="update" x="320" y="194" label="update" wrap="10"/>
+</figure>

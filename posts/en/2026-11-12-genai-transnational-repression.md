@@ -47,6 +47,16 @@ The researchers cite Freedom House's definition, under which digital transnation
 
 The researchers group the report's cases into four shifts. The first is cost: digital repression used to depend on language skills, trained intelligence analysts and software engineers, and the researchers read the cases as showing that AI can replace part of that. The second is the processing of open information, since diaspora communities leave large amounts of data on social media, messaging apps, public databases and organisational websites. An AI assistant can compile that scattered data into intelligence reports used to reconstruct personal networks, infer political leanings and locate people, and even to flag their vulnerabilities.
 
+:::figure Uses of diaspora communities' public data after AI compilation
+Scattered data that diaspora communities leave on social media, messaging apps and public databases can be compiled by an AI assistant into intelligence reports used to map relationships, infer political leanings and find locations.
+- `public` Public data
+- `ai` AI assistant
+- `report` Intelligence report
+- `ties` Social ties
+- `views` Political views
+- `place` Location
+:::
+
 The third shift is building models into fixed workflows, so that a handful of staff can oversee repeated, partly automated surveillance reporting; in one case the system automatically reviewed 15 to 30 or more foreign media articles a day. Fourth, surveillance output can support physical surveillance, coercion, the recruitment of informants and the disruption of civil society groups' work. The researchers also note that the report does not show this reconnaissance led to physical attacks.
 
 According to the report's cases, the model was also used to translate and write messages in dialect, generate multilingual posts for fake online personas, and write code for surveillance tools such as browser extensions. One operation was still at a trial stage and had more than 255 synthetic social media accounts ready, which the report takes as a sign that the accounts were prepared in advance for later use. Unlike the follow-on surveillance described in an earlier news investigation, the report found no evidence that these accounts had been used against real targets before Anthropic banned them. Another operation planned mass reporting and bot amplification against journalists at an exile media outlet, and the report describes this as a plan rather than something carried out.

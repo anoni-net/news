@@ -74,6 +74,15 @@ According to EFF's announcement, Privacy Badger already has more than 4 million 
 
 According to the announcement, Safari's default browsing mode limits the information trackers can access but still lets them load. Privacy Badger stops trackers from loading in the first place, so it can block tracking techniques that get around Safari's protections. Widgets such as embedded tweets, comment sections and video players can share data even if the user never clicks them, and Privacy Badger replaces them with placeholders that load only when clicked.
 
+:::figure Privacy Badger's blocking scope in Safari on the Mac
+Privacy Badger stops the third-party trackers it recognises from loading in the first place. Data collected by the sites you visit directly is outside its scope.
+- `collect` Still collects data
+- `you` Safari on Mac
+- `site` Site you visit
+- `badger` Privacy Badger
+- `tracker` Third-party trackers
+:::
+
 Privacy Badger also automatically sends the Global Privacy Control (GPC) signal, which tells websites not to sell or share the user's personal data. The announcement lists US states including California, Colorado, New Jersey and Connecticut as places where GPC already has legal effect.
 
 The Safari version is a free install from the Mac App Store, with EFF as the seller. The announcement warns that installing an extension in Safari takes more steps than in other browsers, and links to Apple's instructions. This is the first release of the Safari version, and problems can be reported by email to `extension-devs@eff.org` or on GitHub.

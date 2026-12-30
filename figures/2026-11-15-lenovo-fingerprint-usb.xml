@@ -1,0 +1,15 @@
+<!-- 流向圖解：指紋只決定隨身碟能否連上電腦。橘色粗線是取得隨身碟的人可能直接讀取卡上未加密的檔案 -->
+<figure kind="flow" height="264">
+  <box x="116" y="6" w="116" h="252"/>
+  <line d="M65 74H141" arrow="end"/>
+  <line d="M205 74H285" arrow="end"/>
+  <line d="M65 184H141" tone="risk" arrow="end"/>
+  <line d="M205 184H285" tone="risk" arrow="end"/>
+  <label text="drive" x="174" y="28"/>
+  <node icon="account" x="38" y="74" label="you"/>
+  <node icon="fingerprint" x="174" y="74" label="finger" wrap="14"/>
+  <node icon="laptop" x="318" y="74" label="connect" wrap="12"/>
+  <node icon="account-alert-outline" x="38" y="184" label="finder" wrap="10"/>
+  <node icon="sd" x="174" y="184" tone="risk" label="card" wrap="14"/>
+  <node icon="file-document-outline" x="318" y="184" tone="risk" label="files" wrap="12"/>
+</figure>

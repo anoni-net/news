@@ -1,0 +1,13 @@
+<!-- 流向圖解：粗線是商場鏡頭的畫面可能傳到警方的銳眼計劃，影像約一個月後刪除，臉部辨識只在查案或尋人時使用 -->
+<figure kind="flow" height="250">
+  <line d="M61 112H93" arrow="end"/>
+  <line d="M154 112H184" tone="key" arrow="end"/>
+  <line d="M245 102C268 96 262 50 275 50" arrow="end"/>
+  <line d="M245 122C268 128 262 172 275 172" arrow="end"/>
+  <node icon="account" x="34" y="112" label="you" wrap="8"/>
+  <node icon="camera-outline" x="126" y="112" label="mall" wrap="10"/>
+  <node icon="database-outline" x="220" y="112" r="27" tone="key" label="police" wrap="12"/>
+  <label text="plan" x="172" y="66" wrap="22"/>
+  <node icon="image-outline" x="310" y="50" label="footage" wrap="12"/>
+  <node icon="account-search-outline" x="310" y="172" label="face" wrap="12"/>
+</figure>

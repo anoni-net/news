@@ -1,0 +1,13 @@
+<!-- 流向圖解：橘色粗線是預設勾選時對話用於訓練，可以取消勾選。部分對話仍會經過人工審查，最多保留三年 -->
+<figure kind="flow" height="246">
+  <line d="M69 102C96 96 86 50 114 50H140" tone="risk" arrow="end"/>
+  <line d="M208 50H284" tone="risk" arrow="end"/>
+  <line d="M69 122C96 128 86 182 114 182H144" arrow="end"/>
+  <line d="M206 182H284" arrow="end"/>
+  <node icon="message-text-outline" x="42" y="112" label="chat" wrap="10"/>
+  <node icon="checkbox-marked-outline" x="176" y="50" r="27" tone="risk" label="box" wrap="18"/>
+  <label text="untick" x="176" y="112" scale="small" wrap="20"/>
+  <node icon="brain" x="318" y="50" tone="risk" label="train" wrap="12"/>
+  <node icon="account-search-outline" x="176" y="182" label="human" wrap="18"/>
+  <node icon="calendar" x="318" y="182" label="years" wrap="12"/>
+</figure>
