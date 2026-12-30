@@ -83,6 +83,14 @@ iThome 10 月 29 日报道了这两次更新。依 CISA 的项目页，SCuBA（�
 
 依 ScubaGear 的 README，工具用 PowerShell 向 Microsoft 365 的 API 查询设置，再交给 OPA（Open Policy Agent，依规则文件比对数据的策略引擎）比对。比对用的规则照基线文档写成，结果输出成 HTML、JSON 与 CSV。基线涵盖 Entra ID、Exchange Online、Teams、SharePoint 与 OneDrive、Power BI、Power Platform，以及高级威胁防护的 Security Suite。依 ScubaGear 的报告说明，报告存在运行那台电脑的文件夹里，其中只列未通过强制项目的 `ActionPlan.csv` 可以填写原因与改善时程。
 
+:::figure ScubaGear 检查 Microsoft 365 设置的流程
+组织的管理员在自己的电脑运行 ScubaGear。工具读取 Microsoft 365 的设置，跟 CISA 公开的安全设置基线比对，再把报告存在同一台电脑。个人账号不在范围内。
+- `baseline` CISA 公开的基线
+- `settings` 你管理的 云端设置
+- `tool` ScubaGear 比对
+- `report` 报告存在 你的电脑
+:::
+
 ScubaGoggles 的做法相近，主要通过 Google Admin SDK 导出设置与管理日志，再输出 HTML 与 JSON 的报告。基线涵盖 Gmail、云端硬盘与文档、Meet、日历、Chat、Classroom、协作平台、群组与 Gemini 等服务。ScubaGear 的 README 写到控制项已对应 NIST SP 800-53（美国联邦信息系统的安全控制目录）与 MITRE ATT&CK（攻击手法的分类知识库），ScubaGoggles 的 README 也列有对照表。
 
 依版本说明，ScubaGear 2.0.0 新增 Power BI 的检查、一条封锁高风险 Entra AI 代理程序的策略，以及比较两次运行结果的功能。ScubaGoggles 1.1.0 新增一条 Meet 的策略与比较功能的初版，Gemini 的基线从 Alpha 改为 Beta。BOD 25-01 要求的设置在 ScubaGoggles 这一版没有新增、移除或修改。

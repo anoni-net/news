@@ -54,6 +54,15 @@ EFF's post of 28 October says Excluded Apps fulfils one of the asks in its Encry
 
 According to EFF, after updating to 27.2 you open Excluded Apps under Siri in Settings and tap Add Apps to choose the apps to exclude. Siri AI then cannot access that app's content, and some features may stop working. EFF's example is that once Messages is excluded, you can no longer have Siri AI read or reply to messages for you. On-screen awareness, which lets you call up Siri and ask about what is on screen, also stops working for excluded apps, so with Signal excluded you cannot ask Siri to pick out any information on the Signal screen.
 
+:::figure Siri AI access to excluded and other apps in iOS 27.2
+According to EFF, Siri AI cannot access the content of an app on the exclusion list or pick out anything on its screen, and some features may stop working. Siri AI can still access apps that are not excluded.
+- `excluded` Apps you exclude
+- `blocked` No content or screen access
+- `others` Other apps
+- `open` Still accessible
+- `siri` Siri AI
+:::
+
 EFF writes that when Siri AI launched, blocking it from an app took several toggles, and the alternative was turning Siri AI off entirely. Our 27 September post, based on EFF's earlier article, said neither users nor app developers could block on-screen awareness, and that the way to limit access was turning off Show Content in Search app by app. The 27.2 exclusion list puts this in one place and covers on-screen awareness too, and in EFF's view the lost features show that the setting works.
 
 EFF also checked where Android stands. According to EFF, in the Gemini app you tap your profile picture and go to Settings > Personal Intelligence > Connected Apps to revoke apps you do not want Gemini to access. EFF likes that the list is opt-in but finds the process less than intuitive. Signal does not support Gemini's app access feature at all, so it is not on the list, and Gemini cannot read Signal's content directly.

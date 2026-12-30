@@ -86,6 +86,14 @@ iThome reported on the two releases on 29 October. According to CISA's project p
 
 According to ScubaGear's README, the tool uses PowerShell to query Microsoft 365 APIs for settings and hands them to OPA (Open Policy Agent, a policy engine that checks data against rule files). The rules it checks against are written from the baseline documents, and the results come out as HTML, JSON and CSV. The baselines cover Entra ID, Exchange Online, Teams, SharePoint and OneDrive, Power BI, Power Platform, and Security Suite for advanced threat protection. According to ScubaGear's notes on reports, the report is saved to a folder on the computer that ran it, and one file, `ActionPlan.csv`, lists only the mandatory items that failed and has fields for a reason and a remediation timeline.
 
+:::figure Flow of a ScubaGear check on Microsoft 365 settings
+An organisation's administrator runs ScubaGear on their own computer. The tool reads Microsoft 365 settings, checks them against CISA's public baselines and saves the report on the same computer. Personal accounts are out of scope.
+- `baseline` Public CISA baseline
+- `settings` Settings you manage
+- `tool` ScubaGear check
+- `report` Report on your computer
+:::
+
 ScubaGoggles works in a similar way, exporting settings and admin logs mainly through the Google Admin SDK and producing HTML and JSON reports. Its baselines cover Gmail, Drive and Docs, Meet, Calendar, Chat, Classroom, Sites, Groups and Gemini, among other services. ScubaGear's README says its controls have been mapped to NIST SP 800-53 (the catalogue of security controls for US federal information systems) and MITRE ATT&CK (a knowledge base that classifies attack techniques), and the ScubaGoggles README also lists mappings.
 
 According to the release notes, ScubaGear 2.0.0 adds checks for Power BI, a policy that blocks high-risk Entra AI agents, and a feature for comparing the results of two runs. ScubaGoggles 1.1.0 adds a Meet policy and a first version of the comparison feature, and moves the Gemini baseline from Alpha to Beta. This ScubaGoggles release adds, removes or changes none of the configurations required under BOD 25-01.

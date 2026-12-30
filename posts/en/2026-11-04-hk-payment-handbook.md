@@ -37,6 +37,18 @@ In the handbook's walk-through of a wire transfer, the sending bank, any interme
 
 Joint holders, authorised signatories, family members and frequent counterparties all go into the account profile, and according to the handbook scrutiny "can flow in both directions", so the people someone transacts with can come under scrutiny too. Significant or unexplained changes in account activity, transactions involving unknown third parties, the use of cryptocurrency, and unusual frequency or amounts can all trigger closer monitoring. Because these systems "evaluate patterns rather than intent", legitimate activity can be flagged as well, and an institution may file a report without notifying the customer.
 
+:::figure Identity access and suspicious transaction reports in wire transfers
+As the handbook describes it, the sending, intermediary and receiving banks can all view the full identities of sender and recipient. Banks file suspicious transaction reports with a financial intelligence unit and may do so without notifying the customer.
+- `you` You
+- `send` Sending bank
+- `mid` Middle bank
+- `receive` Receiving bank
+- `payee` Recipient
+- `ids` All see both identities
+- `report` If seen as suspicious
+- `fiu` Financial intelligence unit
+:::
+
 The seven strategies, in order, are to limit the information shared to the minimum required by law, structure your financial life, know the transaction flow, maintain consistent banking habits, know the company, know your rights, and be prepared. Concrete steps include not opting into voluntary programmes when opening an account and removing unnecessary joint holders and connected accounts. Once something goes wrong with an account, Article 19 recommends documenting everything, not acting alone and seeking legal advice.
 
 Article 19 lists five questions to ask when choosing a provider: whether it requires formal legal process before sharing data, whether it challenges overbroad requests, whether it notifies users when their data is requested, where it stores data, and whether it publishes a transparency report. Providers' public documents differ, with some committing to formal legal process and to challenging overbroad requests, and others reserving room to share data without a court order. An appendix rates each provider on the basis of its public documents, with a note that the column on responses to government requests "reflects each company's public commitment only — compliance cannot be independently verified".
