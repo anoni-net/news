@@ -58,6 +58,15 @@ authors:
 
 同一份文件也提到，macOS 與 Xcode Command Line Tools 附的 curl、git、python3、ruby、perl 與 openssl，會拿 `/etc/ssl/cert.pem` 這個檔案驗證憑證。憑證連到檔案裡的根時，這些工具不檢查 Apple 的封鎖，也不檢查憑證有沒有被撤銷。Apple 寫這個檔案會在之後的 macOS 更新裡更新，沒有寫是哪個版本、什麼時候推出。
 
+:::figure Mac 上 eMudhra 憑證的封鎖範圍（2026/11/2）
+Safari、Mail 等 App 已經自動封鎖受影響的憑證，使用者不必另外設定。macOS 內建的 git、curl 等命令列工具在之後的軟體更新之前，仍可能接受這些憑證。
+- `you` 你的 Mac
+- `apps` Safari、Mail 等
+- `blocked` 已封鎖 受影響憑證
+- `cli` 內建命令列工具
+- `accept` 仍可能 接受憑證
+:::
+
 一位 Mozilla 工程師為事件架設了說明頁，10 月 28 日另外寫了一頁談 Apple 的工具。依該頁，10 月 26 日推出的 macOS 27.2 沒有修正問題，還讓使用者手動移除根憑證的處理失效。位在連線路徑上的攻擊者可以讓 git 從 `https://` 遠端取得攻擊者挑的程式碼，也能攔截 GitHub token 這類登入資訊。到 11 月 2 日，本文沒有查到 macOS 27.2 之後的修正版本。
 
 Microsoft 10 月 28 日在 Microsoft 365 訊息中心的公告提到，Windows 的不信任憑證清單（Disallowed Certificate Trust List）已經封鎖受影響的憑證機構。Edge 與 WebView2（Windows App 內嵌網頁用的元件）另外透過元件更新收到 CRLSet，也就是在背景下載的封鎖清單，不必安裝新版瀏覽器。公告也寫到 Microsoft 已發布 Windows 與 Edge 的更新，從信任清單移除這些憑證階層的相關憑證，沒有寫 Edge 的日期。

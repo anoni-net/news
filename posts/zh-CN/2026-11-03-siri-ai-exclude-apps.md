@@ -53,6 +53,15 @@ EFF 10 月 28 日的文章写到，Excluded Apps 回应了 EFF 在 2026 年稍�
 
 依 EFF 的说明，更新到 27.2 之后在“设置”的 Siri 点进 Excluded Apps，再点 Add Apps 选择要排除的 App。排除之后 Siri AI 无法读取该 App 的内容，也可能少掉部分功能。EFF 举的例子是排除信息 App 之后，就不能请 Siri AI 朗读或回复信息。屏幕感知（叫出 Siri 询问眼前画面内容的功能）对排除的 App 也不再运作，排除 Signal 之后，无法请 Siri 识别 Signal 画面上的任何信息。
 
+:::figure iOS 27.2 的 Siri AI 排除列表与读取范围
+依 EFF 的说明，加入排除列表的 App，Siri AI 无法读取它的内容，也无法识别它的画面，部分功能可能因此少掉。没有排除的 App，Siri AI 仍可以读取。
+- `excluded` 你排除的 App
+- `blocked` 无法读取内容与画面
+- `others` 其他 App
+- `open` 仍可以读取
+- `siri` Siri AI
+:::
+
 EFF 提到 Siri AI 刚推出时，要封锁它读取某个 App 需要切换好几个选项，不然就只能整个关掉 Siri AI。本站 9 月 27 日的导读依 EFF 当时的文章，写到用户与 App 开发者都无法封锁屏幕感知，限制读取的做法是逐一在各 App 关闭 Show Content in Search。27.2 的排除列表集中在一处，也涵盖屏幕感知，EFF 认为少掉功能正好代表设置生效。
 
 文章也检查了 Android 的现状。依 EFF 的说明，在 Gemini App 点用户照片后进入 Settings > Personal Intelligence > Connected Apps，可以撤销不想让 Gemini 读取的 App。EFF 肯定这份列表采用选择加入（opt-in），但认为流程不够直观。Signal 完全不支持 Gemini 的 App 访问功能，所以不在列表上，Gemini 也无法直接读取 Signal 的内容。
