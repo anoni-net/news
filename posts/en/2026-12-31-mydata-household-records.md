@@ -1,0 +1,105 @@
+---
+title: Bypassed identity checks on Taiwan's MyData platform and the possible leak of 458,986 households' records
+short_title: MyData identity check bypass in Taiwan
+description: Identity checks on MyData, the Taiwanese government's platform for downloading personal data, were bypassed, and the household registration records of 458,986 households may have been improperly downloaded or read. People can check whether they are affected by typing check.moda.gov.tw into a browser themselves. Tests by news outlets found that the lookup asks for a national ID number, name and date of birth. The Ministry of Digital Affairs says it will not notify people by text message, email, messaging app or any other means, so do not click links in messages that claim to be such a notice.
+meta_description: Records of 458,986 households in Taiwan may have been improperly downloaded or read via MyData. How to check if you are affected, and what to ignore.
+date: 2026-12-31T00:05:00+08:00
+slug: mydata-household-records
+categories: [security]
+regions:
+  - TW
+related:
+  - title: Recognizing and preventing phishing
+    url: https://anoni.net/docs/en/tools/phishing/
+sources:
+  - title: 因應AI新型態資安風險 數發部籲強化API驗證及系統安全管理
+    url: https://moda.gov.tw/press/press-releases/21940
+    publisher: 數位發展部
+    date: 2026-12-29
+  - title: 因應AI新型態資安風險 數發部籲強化API驗證及系統安全管理
+    url: https://mydata.nat.gov.tw/article/news/detail/3666d529-5c25-4abf-b018-653dc25061b2
+    publisher: MyData
+    date: 2026-12-30
+  - title: 數位發展部公告MyData平臺資安事件之受影響當事人可至戶所申請變更國民身分證字號
+    url: https://www.ris.gov.tw/app/portal/2121?sn=26364299
+    publisher: 內政部戶政司
+    date: 2026-12-30
+  - title: 今10點查個資外洩有你嗎？數發部MyData遭駭45.8萬戶 查詢網址曝
+    url: https://www.nownews.com/news/6904736
+    publisher: NOWnews
+    date: 2026-12-30
+  - title: 數發部Mydata被駭今查個資外洩！輸入錯誤仍「沒有外流」一堆人驚呆　發現外流這樣做
+    url: https://www.knews.com.tw/news/CA84103C7D6E49F6B2118E39DDDB9807
+    publisher: 知新聞
+    date: 2026-12-30
+  - title: 數發部MyData平台遭入侵 全台逾45萬戶個資疑似外洩
+    url: https://news.pts.org.tw/article/842169
+    publisher: 公視新聞網
+    date: 2026-12-29
+  - title: 隱私權保護政策
+    url: https://mydata.nat.gov.tw/sp/privacypolicy
+    publisher: MyData
+  - title: 個人資料保護法（修正前條文）
+    url: https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=I0050021
+    publisher: 全國法規資料庫
+  - title: 個人資料保護法
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021
+    publisher: 全國法規資料庫
+  - title: 個人資料保護法施行細則
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050022
+    publisher: 全國法規資料庫
+  - title: 預告訂定「個人資料事故通知通報及應變辦法」草案
+    url: https://www.pdpc.gov.tw/News_Content/20/1099
+    publisher: 個人資料保護委員會籌備處
+    date: 2026-01-22
+  - title: 개인정보 보호법
+    url: https://www.law.go.kr/LSW/lsInfoP.do?lsId=011357
+    publisher: 국가법령정보센터
+  - title: 개인정보 보호법 시행령
+    url: https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=289537
+    publisher: 국가법령정보센터
+  - title: Personal Data Protection Act
+    url: https://www.pdpc.gov.sg/overview-of-pdpa/the-legislation/personal-data-protection-act
+    publisher: PDPC
+  - title: Personal Data Protection Act 2012, Part 6A
+    url: https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P16A-
+    publisher: Singapore Statutes Online
+authors:
+  - anoni-net
+---
+
+Taiwan's Ministry of Digital Affairs (MODA) announced on 29 December that the identity verification program on MyData had been bypassed, and that the household registration records of 458,986 households may have been improperly downloaded or read. That is about 4.6% of household registration records nationwide, counted by household. MyData is a government platform where people who verify their identity and give consent can download the personal data that agencies hold on them, or pass it to an agency for an application. Since 10:00 on 30 December, people have been able to check whether they are affected by typing `check.moda.gov.tw` into a browser themselves, or by following the notice on the MyData website to the lookup page.
+
+The lookup asks for a national ID number, a name and a date of birth, with the year in Taiwan's Minguo calendar (2026 is year 115), according to tests by news outlets. Check the entries before submitting them, because the news site 知新聞 reported that people who mistyped their date of birth were still told "沒有外流" (not leaked). MODA's press release says it will not notify those affected "by text message, email, messaging app or any other means". If a message or a paper letter claims to come from MODA, do not provide the information it asks for, and go to the lookup site yourself to check.
+
+People whose lookup shows that their data was leaked can apply to change their national ID number at the household registration office where they are registered. The Ministry of the Interior's Department of Household Registration announced on 30 December that there is no charge. Applicants need to bring their national ID card and household certificate, and can either supply a photo or reuse the image the office has on file. Once the office confirms that nothing bars the change, it issues a new ID card and household certificate at the same time.
+
+People who have never used MyData can use the lookup too, since it only needs the three items above. As of 30 December, officials had not said whether people who never used MyData, or other members of the same household, are also affected, or whether one person's result applies to the whole household. MODA says the data suspected of leaking consists of the fields on a household registration transcript, such as the national ID number, and does not include credit cards, bank accounts, mobile numbers or email addresses.
+
+The bypassed program went into use in July 2026, and MODA believes the attackers began reading data in early November. On 16 December MODA found an abnormal rise in activity on the system, reported it within an hour to the Administration for Cyber Security and the Executive Yuan (Taiwan's cabinet), and took steps to block the attack. The bypassed program has since been taken out of service, and MODA says the verification programs now available are working normally. MODA told the public only at a press conference on 29 December, with the lookup opening a day later, and as of 30 December officials had not explained the 13-day gap.
+
+:::figure The 13 days between discovery and disclosure in the MyData incident
+The Ministry of Digital Affairs found the anomaly on 16 December and reported it within an hour to the Administration for Cyber Security and the Executive Yuan. It told the public 13 days later, on 29 December, and opened a lookup on 30 December for people to check whether they are affected.
+- `found` Found and reported
+- `gap` 13 days
+- `public` Made public
+- `public-date` 29 Dec
+- `found-date` 16 Dec
+- `lookup` 30 Dec lookup
+:::
+
+## Perspective {#perspective}
+
+MyData is convenient because it is connected to other agencies, and can fetch data from them through an application programming interface (API, a channel for systems to exchange data). MODA believes that neither MyData nor the Ministry of the Interior's household registration system was directly broken into, and that the attackers, once past the verification program, obtained household registration and national ID card data through the API. If that is right, data can still leak from the other end of a connection even when the system that keeps it has not been breached. The failure was in a verification program the government had commissioned, and what concerns us is that people who did nothing wrong now have to find out for themselves whether they were harmed.
+
+MODA gives two reasons for not notifying people individually: the data suspected of leaking contains no contact details such as mobile numbers or email addresses, and it wants to prevent scams. We think the second has merit, because if officials also sent texts with links, people would find it harder to tell which ones were fake. But with only a notice and a lookup site, people who miss the news will not know there is anything to check. The same problem came up with the [passport photo leak at Taiwan's Bureau of Consular Affairs](https://anoni.net/news/en/2026/11/boca-passport-leak/), where the only public channels as of 15 November were an announcement and a hotline.
+
+We, a community based in Taiwan, hope the government will reconsider its decision not to notify people individually. Household registration offices already have registered addresses, so those affected could be told by letter. We also know that letters have limits: writing to more than 400,000 households takes money and time, the letters could be imitated, and some may never arrive because a registered address is not always where someone lives. If the government first announced that letters were coming and that they would contain no links, recipients would have a way to tell real ones from fake ones.
+
+If a vulnerability had to be fixed or the scope established before the announcement, we hope the government will say so. People need to know the reason before they can judge whether a 13-day wait was justified.
+
+Under Taiwan's current Personal Data Protection Act, the duty to notify applies only when an agency has violated the Act, and only after the facts have been established. The Act's enforcement rules require prompt notification in writing or by similar means but set no number of days, and allow a notice online or in the news media instead when the cost would be too high.
+
+South Korea's Personal Information Protection Act comes with a fixed deadline: its enforcement decree, as amended with effect from 11 September 2026, requires personal information controllers to notify the people concerned, in writing or by similar means, within 72 hours of learning of a leak. The notice may wait if urgent action is needed to stop the leak spreading, or if a natural disaster or other unavoidable circumstance makes it impossible, but it must follow immediately afterwards. Controllers with good reason, such as having no contact details, can instead post a notice on their website for at least 30 days. Singapore's Personal Data Protection Act generally does not apply to public agencies' collection, use or disclosure of personal data, so by our reading its breach notification duties would generally not cover a leak at a government ministry.
+
+In Taiwan, amendments promulgated in November 2025 would require agencies to notify people once they learn of a leak, but as of 30 December they had not taken effect. A draft of the notification rules, published in January 2026 by the Preparatory Office of the Personal Data Protection Commission, would require agencies to notify each person within 72 hours of learning of a leak, or to explain why they could not and notify them afterwards. The sooner people know, the sooner they can guard against impersonation scams. We hope the amendments take effect soon, and that the final rules keep the 72-hour limit.
