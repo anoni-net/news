@@ -1,0 +1,13 @@
+<!-- 流向圖解：上方的虛線是螢幕閱讀器念不出圖片驗證碼，無法自行通過。下方的橘色粗線是請旁人代為操作 -->
+<figure kind="flow" height="236">
+  <line d="M60 100C88 100 80 48 112 48H129" arrow="end"/>
+  <line d="M194 48C250 48 236 98 281 98" dash="yes" arrow="end"/>
+  <badge icon="close-thick" x="238" y="73"/>
+  <line d="M60 122C88 122 80 170 112 170H127" tone="risk" arrow="end"/>
+  <line d="M194 170C250 170 236 120 281 120" tone="risk" arrow="end"/>
+  <node icon="account" x="35" y="111" label="you" wrap="10"/>
+  <node icon="image-outline" x="166" y="48" r="27" label="captcha"/>
+  <node icon="account" x="166" y="170" r="27" tone="risk" label="helper"/>
+  <label text="cost" x="256" y="188" tone="risk" wrap="14"/>
+  <node icon="web" x="318" y="109" r="27" label="login" wrap="10"/>
+</figure>

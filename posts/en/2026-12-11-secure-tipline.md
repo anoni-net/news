@@ -51,6 +51,18 @@ On the leaker's side, the risk lies in the contact details themselves: the Signa
 
 In the SecureDrop directory, each listed organisation has its own page recording its onion address, a 56-character string that can only be reached over Tor (the onion routing network). When the address on an organisation's own tips page does not match the directory record, the organisation's directory page carries a warning not to contact that SecureDrop.
 
+:::figure SecureDrop address check before sending a tip
+Before sending a tip, compare the onion address on the organisation's tips page with the one in the SecureDrop directory. Submit only if the two match, and do not submit anything if they differ.
+- `you` You
+- `compare` Compare addresses
+- `page` Tips page
+- `directory` Directory
+- `same` Match
+- `different` No match
+- `send` OK to send
+- `stop` Do not send
+:::
+
 ## Perspective {#perspective}
 
 A Signal account that goes unused for 120 days is deactivated automatically, and its username becomes available for anyone to register; this is FPF's inference from Signal's code. About a week after an account changes its username, the old one likewise becomes available. Under this mechanism, even a username that matches the tips page character for character does not show that the account is still in the organisation's hands. An onion address, by contrast, is derived from the service's public key, and only whoever holds the matching private key can run a service at that address.

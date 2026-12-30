@@ -60,6 +60,17 @@ Satellite internet depends on spectrum, licences and gateways (the points where 
 
 Satellites are of more use when an outage is caused by an accident. The commentary's example is the 2022 volcanic eruption in Tonga, which severed the country's only undersea cable; a satellite link was able to route around the damage. That link, however, carried far less than the damaged cable had. Users also have little recourse and no easy way to switch when an operator changes its terms of access, updates its software or adjusts its payment plans.
 
+:::figure Tools installed before a shutdown and the limits of satellite internet
+While the internet still works, install tools that work in different ways, such as one that disguises traffic as a web connection and one that relays it through volunteers' proxies. Tools can still be blocked, and satellite internet can be cut off too, so it is only a supplement.
+- `you` You
+- `ready` Installed beforehand
+- `disguise` Disguised traffic
+- `volunteers` Volunteer proxies
+- `satellite` Satellite
+- `cut` Can be cut off too
+- `internet` Internet
+:::
+
 ## Perspective {#perspective}
 
 People living where shutdowns may happen can use the time while the internet still works to install tools that work in different ways and check that they connect. One kind disguises traffic as an ordinary web connection, for example, while another relays it through volunteers' proxies. It also helps to learn how to set tools up for family members, and to check with someone you know where a configuration file forwarded by others came from. In the report's observations, people who stayed connected usually had more than one tool installed and switched between them as conditions changed.

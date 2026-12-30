@@ -1,0 +1,17 @@
+<!-- 判斷圖：比對爆料頁與目錄上的位址。粗線是不相符時不要送出，細線是相符才送出 -->
+<figure kind="decision" height="226">
+  <line d="M54 106H69" arrow="end"/>
+  <box x="80" y="52" w="138" h="122"/>
+  <label text="compare" x="149" y="72"/>
+  <node icon="file-document-outline" x="116" y="106" r="21" label="page" wrap="8"/>
+  <node icon="file-document-outline" x="182" y="106" r="21" label="directory" wrap="8"/>
+  <line d="M218 88C236 88 224 46 242 46H284" arrow="end"/>
+  <line d="M218 126C236 126 224 164 242 164H282" tone="key" arrow="end"/>
+  <badge icon="check-bold" x="264" y="46"/>
+  <badge icon="close-thick" x="263" y="164" tone="key"/>
+  <label text="same" x="258" y="28" scale="small"/>
+  <label text="different" x="256" y="192" scale="small"/>
+  <node icon="account" x="30" y="106" r="23" label="you"/>
+  <node icon="message-lock-outline" x="320" y="46" label="send"/>
+  <node icon="close-thick" x="320" y="164" r="27" tone="key" label="stop"/>
+</figure>
