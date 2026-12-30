@@ -58,6 +58,19 @@ On 7 October, Google described on its official blog how AISeal (Android on-devic
 
 According to the announcement, AISeal is built on the Android Virtualization Framework (AVF) and pKVM, a hypervisor (the low-level software that partitions and isolates virtual machines). The protected space is designed to hold three kinds of services at once: an encrypted personal database, model inference running on the device, and AI agents that combine the two. In the announcement's example, an assistant queries the personal database and summarizes your schedule inside the isolated space, and outbound controls are designed to let only the final answer return to the operating system (something only possible once inference moves into AISeal). According to the Android Open Source Project (AOSP) documentation, even if the host (the Android system that normally runs apps) is compromised, it cannot read the protected virtual machine's memory.
 
+:::figure Isolation in the first phase of AISeal on Android 17 (October 2026)
+According to Google's announcement, AISeal is designed to isolate the personal data that on-device AI uses from the operating system. The first phase covers only storage, with model inference and AI agents to come later. As of 20 October, Google had not said which devices have it enabled.
+- `phone` Inside an Android 17 phone
+- `cannot` No access by design
+- `os` Operating system
+- `first` Isolated in phase one
+- `storage` Your personal data
+- `later` To be added later
+- `inference` Inference
+- `agent` AI agents
+- `unknown` Devices not yet announced
+:::
+
 On the chip side, according to the announcement, MediaTek has announced support on the Dimensity 9600 Pro, and Qualcomm's Snapdragon chipsets will support AISeal through AVF. pKVM itself received SESIP (a security evaluation scheme) Level 5 certification in 2025, described in the announcement as the highest vulnerability testing tier under ISO 15408 (the announcement does not say AISeal itself is certified). According to the source code tagged Android 17, AOSP already includes the AISeal framework. In the same source code, the service is off by default and only starts once the device property `service.aiseal.enable` is set to 1, a step that by our inference the phone maker takes.
 
 ## Perspective {#perspective}

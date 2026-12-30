@@ -63,6 +63,18 @@ Per the Commission's press release, social media and video-sharing platforms wou
 
 On the Commission's policy page, users can prove they are over 18 without sharing other personal data, and per the press release the app retains no identity documents or biometric data. The app is nicknamed the "mini wallet" and shares the technical specifications of the EU Digital Identity Wallets. In version 1.1.0 of the specification, published on 2 September, apps and websites must implement zero-knowledge proofs (a way to prove a condition without revealing anything else), falling back to a plain method only on devices without support. Under the plain method, an issuer that keeps records and colludes with websites can trace users.
 
+:::figure Two proof methods in the EU age verification app and tracing risk
+Supported devices use zero-knowledge proofs, which in the Commission's model give websites nothing to match with issuer records. Others use a plain method, under which an issuer that keeps records and colludes with a website can trace users. EDRi argues strict unlinkability is out of reach even with the proofs.
+- `you` Your device
+- `yes` Supported
+- `no` Unsupported
+- `zkp` Zero-knowledge proof
+- `nomatch` Nothing for sites to match
+- `plain` Plain method
+- `trace` Traceable if they collude
+- `both` Issuer and website
+:::
+
 In a technical analysis on 7 September, European Digital Rights (EDRi) concluded that the tools, pitched as "ready" and "privacy-preserving", fail on both counts. Its point on zero-knowledge proofs quotes an earlier version of the specification, in which they were optional. EDRi argues that online safety can be reached by other routes and calls for refusing to build age verification. By its analysis, the law requires the underlying wallet to "ensure" unlinkability (proofs that cannot be tied to one person) where relevant, and the Commission has weakened this to "hindering" linkage.
 
 ## Perspective {#perspective}

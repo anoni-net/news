@@ -1,0 +1,12 @@
+<!-- 判斷圖：兩條路的請求都直接送往 YouTube，橘色粗線是登入之後能對應到帳號 -->
+<figure kind="decision" height="246">
+  <line d="M67 104C104 96 98 52 139 52" arrow="end"/>
+  <line d="M67 128C104 136 98 176 139 176" tone="risk" arrow="end"/>
+  <line d="M205 52H272" arrow="end"/>
+  <line d="M205 176H272" tone="risk" arrow="end"/>
+  <node icon="cellphone" label="you" wrap="10" x="40" y="116"/>
+  <node icon="application-outline" label="anon" wrap="14" x="174" y="52"/>
+  <node icon="web" label="direct" wrap="14" x="306" y="52"/>
+  <node icon="card-account-details-outline" label="login" wrap="14" x="174" y="176"/>
+  <node icon="web" tone="risk" label="linked" wrap="14" x="306" y="176"/>
+</figure>

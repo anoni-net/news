@@ -70,6 +70,15 @@ A US Senate subcommittee held a hearing on 23 September on Flock Safety's networ
 
 The Electronic Frontier Foundation (EFF) requested Flock search logs from agencies under public records laws and published its analysis on 14 September. Officers are supposed to give a reason for each search, and the logs EFF found include `LOL`, `idk`, `TBD` and strings of keyboard mashing, with more than 30 agencies running over 6,300 searches with `TBD`. According to the Texas Tribune, the governor of Texas ordered state agencies on the night of 27 August to pause funding for Flock cameras. On 31 August, Florida's Department of Transportation ordered plate readers removed from state highways within 30 days and stopped issuing new permits, though per EFF the order does not reach city streets or private land, and Texas agencies can still use other funding.
 
+:::figure US plate reader searches and the reasons on record
+Cameras log each passing vehicle's plate, time and place, and police can search the records later. Officers are supposed to give a reason for each search, but some of the logs EFF found say only TBD.
+- `car` Your car
+- `camera` Plate reader
+- `log` Plate, time and place
+- `police` Police search
+- `reason` Some reasons just “TBD”
+:::
+
 The woman at the hearing was arrested over a hit-and-run on Interstate 4 in Florida in October 2025 that killed three people. According to her federal complaint, a Flock camera recorded her black Dodge Durango heading east about three miles west of the scene two minutes before the crash, and by the complaint's time-and-distance reckoning she had already driven past the crash site when it happened. State troopers arrested her in April 2026 on eight felony charges, and she spent 13 days in jail. Prosecutors declined to proceed on 22 May, and another woman, alleged to have driven a maroon Durango, was arrested later.
 
 In a civil rights suit against two troopers, she alleges that they claimed damage on her car in the warrant affidavit and in court testimony that was not there, and that the affidavit did not mention a 911 call describing a maroon Durango with a partial plate. As of 1 October, the two troopers' response to these allegations was not available to read, and the Florida Highway Patrol did not respond to Fox News.

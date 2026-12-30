@@ -1,0 +1,17 @@
+<!-- 時間軸：橫軸照實際時間比例。粗線是測試環境先改發 64 天憑證到正式生效的期間，兩條虛線是預設效期縮短的日期 -->
+<figure kind="timeline" height="212">
+  <axis x="22" y="132" w="316" from="2026.6" to="2028.8"/>
+  <label text="what" x="180" y="22"/>
+  <line d="M@2027.11 66V132" dash="yes"/>
+  <line d="M@2028.126 66V132" dash="yes"/>
+  <label text="first" x="@2027.11" y="56" scale="small"/>
+  <label text="second" x="@2028.126" y="56" scale="small"/>
+  <label text="ninety" x="52" y="106" scale="large"/>
+  <label text="sixty" x="168" y="106" scale="large" tone="key"/>
+  <label text="fortyfive" x="290" y="106" scale="large"/>
+  <!-- 箭頭畫在端點外 9，兩端剛好對到測試環境先改的日期與正式生效日 -->
+  <line d="M@2026.786 132V168" dash="yes"/>
+  <line d="M57.7 178H86.3" tone="key" arrow="both"/>
+  <label text="start" x="50" y="202" scale="small"/>
+  <label text="test" x="106" y="183" tone="key" align="start"/>
+</figure>

@@ -76,7 +76,7 @@ If the bill passes, data from public bodies could be pseudonymized and gathered 
 - `pseudonym` Names replaced
 - `system` Integrated system
 - `research` AI-bio research
-- `consent` No consent required
+- `consent` Some data without consent
 :::
 
 Article 4 provides that, except where other laws contain special provisions, the use of biodata and AI-bio research and development are governed by this Act. According to the statement, the PIPC is concerned that if the Act were applied ahead of the Personal Information Protection Act (개인정보 보호법), the existing system of protections would be weakened.

@@ -38,6 +38,16 @@ On-screen awareness lets you ask Siri about whatever is on screen. EFF's example
 
 EFF's settings: to keep Siri AI out of an app, turn off Show Content in Search for that app in Settings. To return to the old Siri, set Allowed Siri Version to Siri Classic under Screen Time, Content & Privacy Restrictions. Siri AI does not train on your interactions by default, and consent given during setup can be withdrawn by turning off Improve Siri & Dictation under Privacy & Security, Analytics & Improvements. Apple's help page covers the Mac, where macOS 27 offers Siri Classic after Siri is turned off and each summary feature has its own switch.
 
+:::figure App settings and on-screen awareness in iOS 27's Siri AI
+With Show Content in Search turned off for an app, Siri AI no longer draws on its content when answering general questions. Whatever is on screen can still be read through on-screen awareness and may be sent to Apple's Private Cloud Compute servers.
+- `phone` Your iPhone
+- `app` App with access off
+- `screen` Chat on screen
+- `siri` Siri AI
+- `maybe` May be sent
+- `pcc` Apple servers
+:::
+
 ## Perspective {#perspective}
 
 According to EFF, the "Private" in Private Cloud Compute means the system is designed so that Apple cannot see or keep the data. It does not promise that the data stays encrypted or stays on the device. Using it means trusting that Apple's servers behave as designed, whereas end-to-end encryption only needs the keys to stay on your own devices.

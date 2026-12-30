@@ -1,0 +1,17 @@
+<!-- 流向圖解：粗線是加密後的對話。Brave 與運算區各只看得到 IP 位址與對話內容的其中一項 -->
+<figure kind="flow" height="246">
+  <label text="model" x="180" y="22" tone="key"/>
+  <line d="M69 82H143" tone="key" arrow="end"/>
+  <line d="M209 82H279" tone="key" arrow="end"/>
+  <dot x="106" y="82"/>
+  <dot x="244" y="82"/>
+  <node icon="laptop" x="42" y="82" label="you" wrap="10"/>
+  <node icon="server" x="180" y="82" label="brave" wrap="14"/>
+  <node icon="chip" x="316" y="82" r="27" tone="key" label="tee" wrap="12"/>
+  <label text="ip" x="180" y="152" scale="small"/>
+  <label text="nocontent" x="180" y="172" scale="small"/>
+  <label text="content" x="308" y="162" scale="small"/>
+  <label text="noip" x="308" y="182" scale="small"/>
+  <dot x="112" y="218"/>
+  <label text="legend" x="126" y="222.5" scale="small" align="start"/>
+</figure>

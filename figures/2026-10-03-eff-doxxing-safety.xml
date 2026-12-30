@@ -1,0 +1,13 @@
+<!-- 流向圖解：上框是平時的準備，粗框是事發時的應變，第一步是記錄事件 -->
+<figure kind="flow" height="276">
+  <box x="14" y="6" w="332" h="124"/>
+  <label text="before" x="180" y="27"/>
+  <node icon="magnify" x="70" y="62" r="22" label="check" wrap="14"/>
+  <node icon="delete-outline" x="180" y="62" r="22" label="remove" wrap="14"/>
+  <node icon="lock-outline" x="290" y="62" r="22" label="private" wrap="14"/>
+  <box x="14" y="142" w="332" h="126" tone="key"/>
+  <label text="after" x="180" y="164" tone="key"/>
+  <node icon="pencil-outline" x="70" y="200" r="22" tone="key" label="log" wrap="14"/>
+  <node icon="key-variant" x="180" y="200" r="22" label="twofa" wrap="14"/>
+  <node icon="sim-outline" x="290" y="200" r="22" label="pin" wrap="14"/>
+</figure>

@@ -1,0 +1,14 @@
+<!-- 流向圖解：粗線是行政決定直接交給業者執行，沒有經過法院。橘色是讀者連不到封存服務 -->
+<figure kind="flow" height="262">
+  <line d="M77 78H146" arrow="end"/>
+  <line d="M180 106V159" tone="key" arrow="end"/>
+  <line d="M71 196H146" arrow="end"/>
+  <line d="M209 196H272" tone="risk" dash="yes" arrow="end"/>
+  <badge icon="close-thick" x="241" y="196" tone="risk"/>
+  <label text="nocourt" x="248" y="138" tone="key"/>
+  <node icon="account-voice" x="48" y="78" label="holder" at="above" wrap="14"/>
+  <node icon="bank-outline" x="180" y="78" tone="key" label="ministry" at="above" wrap="18"/>
+  <node icon="account" x="42" y="196" label="you"/>
+  <node icon="access-point" x="180" y="196" label="isp" wrap="14"/>
+  <node icon="file-document-multiple-outline" x="306" y="196" label="archive" wrap="14"/>
+</figure>

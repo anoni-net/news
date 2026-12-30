@@ -1,0 +1,15 @@
+<!-- 範圍圖：虛線框是載入前擋掉的，粗框是開啟之後仍會出現的 -->
+<figure kind="scope" height="252">
+  <line d="M66 111C80 100 74 60 92 60" dash="yes"/>
+  <line d="M66 129C80 140 74 186 92 186" tone="key"/>
+  <box x="92" y="6" w="264" h="108" dash="yes"/>
+  <label text="blocked" x="224" y="27"/>
+  <node icon="bullhorn-outline" x="164" y="60" r="20" tone="off" label="third" wrap="16"/>
+  <node icon="account-search-outline" x="284" y="60" r="20" tone="off" label="tracker"/>
+  <box x="92" y="128" w="264" h="118" tone="key"/>
+  <label text="left" x="224" y="149" tone="key"/>
+  <node icon="web" x="140" y="182" r="20" label="own" wrap="9"/>
+  <node icon="magnify" x="225" y="182" r="20" label="search" wrap="7"/>
+  <node icon="tag-outline" x="306" y="182" r="20" label="tab" wrap="10"/>
+  <node icon="cellphone" x="40" y="120" label="app" wrap="8"/>
+</figure>
