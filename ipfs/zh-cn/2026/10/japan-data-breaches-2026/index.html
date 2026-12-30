@@ -29,6 +29,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image:alt" content="日本 2026 年 9 月起接连发生的网站入侵与个人信息外泄">
 <meta property="article:published_time" content="2026-10-12T00:05:00+08:00">
+<meta property="article:modified_time" content="2026-12-30T07:40:00+08:00">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -261,7 +262,8 @@
       "url": "https://www.cac.gov.cn/2025-09/15/c_1759583017717009.htm"
     }
   ],
-  "articleSection": "安全与诈骗"
+  "articleSection": "安全与诈骗",
+  "dateModified": "2026-12-30T07:40:00+08:00"
 }
 </script>
 <script type="application/ld+json">
@@ -307,6 +309,7 @@
     <p class="story__byline">
       <span class="story__sources"><a href="#sources"><span class="favicon-stack"><img src="/news/assets/favicons/jpcert.or.jp-a2f016e7.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/metabase.com-f3a925eb.png" width="16" height="16" alt="" decoding="async"><img src="/news/assets/favicons/cyber.go.jp-58e1884f.png" width="16" height="16" alt="" decoding="async"></span> <span>整理 39 篇原文，来自 JPCERT/CC、Metabase、内閣官房国家サイバー統括室 等 32 个出处</span></a></span>
       <span>导读：anoni.net 社区</span>
+      <span>更正于 <time datetime="2026-12-30T07:40:00+08:00">2026 年 12 月 30 日</time></span>
     </p>
 <nav class="story__langs" role="navigation" aria-label="其他语言"><svg class="icon" viewBox="0 0 24 24" width="1em" height="1em" fill="currentColor" aria-hidden="true" focusable="false"><path d="M12.87,15.07L10.33,12.56L10.36,12.53C12.1,10.59 13.34,8.36 14.07,6H17V4H10V2H8V4H1V6H12.17C11.5,7.92 10.44,9.75 9,11.35C8.07,10.32 7.3,9.19 6.69,8H4.69C5.42,9.63 6.42,11.17 7.67,12.56L2.58,17.58L4,19L9,14L12.11,17.11L12.87,15.07M18.5,10H16.5L12,22H14L15.12,19H19.87L21,22H23L18.5,10M15.88,17L17.5,12.67L19.12,17H15.88Z" /></svg> 其他语言：<a href="/news/2026/10/japan-data-breaches-2026/" hreflang="zh-Hant" lang="zh-Hant">正體中文</a>、<a href="/news/en/2026/10/japan-data-breaches-2026/" hreflang="en" lang="en">English</a></nav>
     <aside class="listen" data-read-aloud hidden>
@@ -332,12 +335,12 @@
 <p>烧肉连锁店焼肉きんぐ（Yakiniku King）10 月 5 日公告，官方 App 约 1,079 万条会员数据外泄，包含 App 登录的名称、Email 与电话。便利店 Lawson 的公告写到，App 上用来向用户本人显示数据的安全机制遭到入侵，约 216 万条会员数据外泄。二手书店 BOOKOFF 10 月 9 日公告会员数据被外部取得，可能外泄的最多约 643 万条（以会员编号计）。旅游订票网站 skyticket 同一天公告三条不同路径的入侵，其中一条约 1,464 万条。</p>
 <p>FAQ 系统 i-ask 的运营公司公告，攻击者 10 月 2 日晚间未经授权登录管理网站并放置程序，可能从同一台服务器取得最多 5 家客户企业的咨询记录。客户之一大和证券公告约 11 万名客户的姓名、Email 与账户号码可能外泄，并提醒这些信息无法用来登录证券账户或交易。药厂的医疗人员网站 Pharma DIGITAL 由外包厂商运营，会员数据库遭到入侵，最多约 51.4 万名医疗人员的数据可能外泄。</p>
 <p>同一时期也有勒索软件攻击，依日本科技媒体 TECH+ 的整理，京王电铁 9 月 26 日确认集团的服务器遭到勒索软件攻击。JPCERT/CC 的警示列出的范围是造成大量个人信息外泄的攻击类型，跟平常断续发生的勒索软件事件分开。</p>
-<p>JPCERT/CC 的警示写到，掌握的信息有限而且零散，也不代表所有事件都用同一种手法。警示依收到的通报把手法分成四类，第一类是针对每个目标扫描各种已知漏洞，也可能窃取配置文件与备份文件。</p>
+<p>JPCERT/CC 的警示写到，掌握的信息有限而且零散，也不代表所有事件都用同一种手法。到 10 月 9 日为止，警示依收到的通报把手法分成四类，第一类是针对每个目标扫描各种已知漏洞，也可能窃取配置文件与备份文件。</p>
 <p>第二类针对手机 App 的管理用 API（程序之间交换数据的接口），通报的做法包括分析公开的 App 找出 API 的地址与密钥、攻击界面上没有的内部 API（例如修改用户权限或创建账号），以及使用从其他系统窃取的 API 密钥。第三类是前面提到的 Metabase 漏洞。10 月 9 日更新时加上的第四类，是在应用程序服务器放置 WAR 文件（Java 网页程序的打包文件），当作 web shell（让攻击者远程下指令的程序）。</p>
 <p>警示里没有受害组织的名称，也没有写哪个事件对应哪一类手法。Macnica 依公告写的原因分成漏洞、认证、配置三类，7 月以后的 81 件只有 16 件归得进去，65 件的说明不足。主机服务商 SAKURA internet 9 月 10 日的第三次公告写到，销售管理系统里约 136 万个会员账号的数据可能外泄。SAKURA internet 与放松美容预约服务 EPARK 的公告内容都是为了避免同样的攻击而不公布入侵路径。</p>
 <p>依 The Japan Times 的报道，内阁官房长官 10 月 6 日表示，目前不清楚这些事件是否相关。到 10 月 9 日为止，本文没有查到攻击者宣称犯案，也没有查到日本官方判断是否为同一个团体。数字大臣 10 月 6 日在记者会请民众不要重复使用密码、设置多因素认证，并从官方网站或 App 进入，不要点可疑 Email 与短信里的链接。日本的个人信息主管机关个人信息保护委员会（日文原名：個人情報保護委員会） 10 月 7 日发布警示，提醒业者做好安全管理措施，并删除不再需要的个人信息。</p>
 <p>内阁官房的国家网络安全统括室（NCO）10 月 9 日请处理大量个人信息的业者，尽快检视 Web 系统、供应链（包含外包厂商）与数据的管理。NCO 在同一份文件里也请受害组织把攻击的技术信息分享给 NCO、主管机关与专门机构。金融厅同一天要求金融机构，在线确认身份时再检查证件影像与本人照片有没有不自然的地方。</p>
-<p>NHK 10 月 6 日报道的导言写到，有网络安全公司依 7 月以后受害增加的情况，认为攻击很可能用了 AI。Macnica 的文章写到没有发现能断定用了 AI 的记录或痕迹。作者认为攻击者要大范围反复探查网站，靠人工并不实际，因此很难排除用了 AI。NCO 的文件只用一句话提到包含滥用 AI 在内的攻击手法越来越高明，JPCERT/CC 与信息处理推进机构（IPA）的警示没有提到 AI。</p>
+<p>NHK 10 月 6 日报道的导言写到，有网络安全公司依 7 月以后受害增加的情况，认为攻击很可能用了 AI。Macnica 的文章写到没有发现能断定用了 AI 的记录或痕迹。作者认为攻击者要大范围反复探查网站，靠人工并不实际，因此很难排除用了 AI。NCO 的文件只用一句话提到包含滥用 AI 在内的攻击手法越来越高明，信息处理推进机构（IPA）的警示没有提到 AI。JPCERT/CC 10 月 23 日在警示加上第五类，是滥用 AI 渗透测试工具的攻击尝试。</p>
 <h2 id="perspective">导读观点</h2>
 <p>手机 App 背后的 API 是给 App 调用的，但 App 本身可以下载与分析，JPCERT/CC 列的第二类做法之一就是从 App 找出 API 的地址与密钥。JPCERT/CC 对 API 列的对策是每个端点都做访问控制、限制单位时间的请求次数，并避免长期有效的 token。个人信息保护委员会 10 月 7 日修订的警示另外列出一个示例，攻击者登录服务之后改写网址或会员 ID 这类参数，就取得其他用户的数据。委员会建议每次访问都确认这个用户有没有权限读这条数据，会员 ID 改用随机值，并限制访问次数。</p>
 <p>Times Car 的公告列出的外泄对象包含会员、退会者与没有完成入会的人。Times Car 的常见问题页写到，姓名、住址与生日依税法保存 7 年，驾照信息与影像为了防止冒用也保存 7 年。个人信息保护委员会在警示里提醒业者，不再需要的个人信息应该尽快删除，并确认保存的法令依据。</p>
