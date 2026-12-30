@@ -43,6 +43,7 @@ tools/figure_blind.sh .cache/figures/<檔名>/blind.png  # 請沒有專案背景
 uv run tools/ingest_images.py --dry-run posts/<檔名>.md  # 維護者：試跑搬圖
 uv run tools/fetch_favicons.py --dry-run posts/<檔名>.md  # 維護者：試抓原文網站的圖示
 uv run tools/bluesky_post.py --dry-run  # 列出這一輪會發到 Bluesky 的貼文，見 SPEC.md「Bluesky」
+uv run tools/bluesky_avatar.py --dry-run  # 比對 Bluesky 帳號的頭像跟 repo 裡的是否相同，見 SPEC.md「Bluesky」
 uv run tools/indexnow_submit.py --dry-run  # 列出這一輪會送給 IndexNow 的網址，見 SPEC.md「IndexNow」
 uv run tools/make_cards.py --dry-run    # 維護者：產生還沒有或已過期的預覽卡片，見 SPEC.md「預覽卡片」
 ```
