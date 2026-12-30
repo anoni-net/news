@@ -59,18 +59,16 @@ Cisco Talos published a report on 30 September about a cyber-espionage cluster i
 
 Talos's report says the attacker built the card from four inline PNG images and wrapped the whole card in a link to an attacker-controlled Cloudflare Pages address. Clicking it downloads an HTA file, run by Windows's mshta.exe, which leads through a five-stage chain to a Rust-based backdoor called Antino while a decoy PDF is shown to the victim. The sample email, written in traditional Chinese, invited the recipient to speak at a workshop for about 50 minutes for a NT$3,500 fee, and one decoy document copied a public ruling from Taiwan's Ministry of Finance on legislators' expenses word for word.
 
-Talos also writes that the visible sender impersonated an institution the recipient trusted. In one message Talos reviewed, the envelope sender used the attacker's own domain and passed SPF but failed DMARC, both checks that receiving servers use to verify the sending domain. The impersonated institution's domain had a DMARC policy that was not enforced, so the message was still delivered.
-
-:::figure Fake attachment images and real attachments in desktop Gmail
-The phishing emails use images in the body to imitate an attachment preview, and a click starts an infection on Windows computers. According to Gmail's help page, hovering over a real attachment shows Download and Add to Drive icons.
+:::figure Fake Gmail attachment images and the hidden backdoor
+The phishing emails use images in the body to imitate Gmail's attachment preview, and a click starts an infection on Windows computers. The victim is shown a decoy PDF while the infection leads to a backdoor.
 - `mail` Email
 - `fake` Fake card image
 - `click` Click
-- `infected` Infection starts
-- `real` Real attachment
-- `hover` Hover
-- `icon` Download icon shows
+- `decoy` Decoy PDF on screen
+- `backdoor` Hidden backdoor
 :::
+
+Talos also writes that the visible sender impersonated an institution the recipient trusted. In one message Talos reviewed, the envelope sender used the attacker's own domain and passed SPF but failed DMARC, both checks that receiving servers use to verify the sending domain. The impersonated institution's domain had a DMARC policy that was not enforced, so the message was still delivered.
 
 ## Perspective {#perspective}
 
