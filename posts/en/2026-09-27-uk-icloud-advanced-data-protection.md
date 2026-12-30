@@ -62,6 +62,17 @@ The Washington Post reported in February 2025 that the UK had issued a technical
 
 The 15 categories end-to-end encrypted by default, such as iCloud Keychain and Health data, are unaffected, as are iMessage and FaceTime. For UK users without ADP, 10 categories including iCloud Backup, iCloud Drive, Photos and Notes fall back to standard data protection, with keys held in Apple's data centres. Apple cannot switch ADP off for existing UK users, because only their trusted devices can change the setting, and as of 21 September it had published no deadline for them to do it themselves.
 
+:::figure iCloud key custody in the UK and elsewhere (September 2026)
+With Advanced Data Protection (ADP) on, the keys stay on your trusted devices. Outside the UK, anyone eligible can turn it on. UK users who did so before the February 2025 change still had it as of 21 September 2026. For UK users without it, Apple holds the keys to 10 categories such as backups and can decrypt them on lawful demand.
+- `abroad` Outside UK, ADP turned on
+- `kept` UK, already turned on
+- `without` UK, not turned on
+- `you` Your iCloud
+- `mine` Keys on your devices
+- `apple` Keys held by Apple
+- `lawful` Can decrypt on lawful demand
+:::
+
 EFF wrote in October 2025 that the UK had reportedly narrowed the notice to UK users. Apple filed a new complaint with the Investigatory Powers Tribunal in July 2026, and as of 27 September the dispute is unresolved.
 
 ## Perspective {#perspective}
