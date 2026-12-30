@@ -1,7 +1,7 @@
 ---
 title: InterSecLab’s technical analysis of Russia’s state messenger Max
 description: InterSecLab finds that Max, the messaging app Russia requires on new devices, has no end-to-end encryption. VPN detection, network probing and voice transcription can be switched per account from the server with nothing shown in the app. The mandate applies only to devices sold in Russia.
-date: 2026-09-30T00:05:00+08:00
+date: {created: 2026-09-30T00:05:00+08:00, updated: 2026-12-30T07:40:00+08:00}
 slug: interseclab-max-messenger
 categories:
   - encryption
@@ -54,6 +54,6 @@ In Asia, WeChat has a similar architecture. According to the 2023 WeChat report 
 
 In India, a pre-installation mandate was reversed within days. On 28 November 2025 India's Department of Telecommunications directed handset makers and importers to pre-install its Sanchar Saathi app on all phones made or imported for use in India, visible at setup and not disabled or restricted. Sanchar Saathi, a government app for checking a handset's IMEI number and reporting fraud, is not a messenger. According to a government press release on 3 December 2025, pre-installation would no longer be mandatory, given the app's growing acceptance.
 
-The researchers advise against sending anything sensitive through Max and say anyone who has it installed should assume VK can read what they send. For people who must use Max in Russia, the report lists three ways to keep circumvention tools working alongside it: run a VPN on a router, isolate Max in a separate Android profile, or keep a separate phone for state apps. None of these protects message content, which VK stores unencrypted.
+The researchers advise against sending anything sensitive through Max and say anyone who has it installed should assume VK can read what they send. For people who must use Max in Russia, the report lists three ways to keep circumvention tools working alongside it: run a VPN on a router, isolate Max in a separate Android profile, or keep a separate phone for state apps. None of these protects message content, which VK can read.
 
-Readers outside Russia have nothing to install or change. Two follow-ups are worth watching: a Russian translation, to be posted on the report page when ready, and the next version of the report, which will correct how it describes when server-side settings take effect.
+Readers outside Russia have nothing to install or change. The report is now available in Russian and Ukrainian. Version 1.2, dated 22 October, says the server can push new settings at any time, some taking effect at once and others the next time the app starts.

@@ -1,7 +1,7 @@
 ---
 title: A backdoored extension and malicious instruction files in AI coding tools
 description: Windows and macOS users who installed or updated the Claude Code extension 2.1.312 or 2.1.313 from Cursor's own marketplace on 29 October, Pacific time, may have received a backdoored version. According to an Anthropic staff member, the versions on Anthropic's official channels are not affected. Separately, research published on 22 October documented a Markdown instruction file placed in a Downloads folder to lure Codex into installing a malicious package.
-date: 2026-11-04T00:00:00+08:00
+date: {created: 2026-11-04T00:00:00+08:00, updated: 2026-12-30T07:40:00+08:00}
 slug: ai-devtools-supply-chain
 categories:
   - security
@@ -10,6 +10,10 @@ sources:
     url: https://cursor.com/blog/claude-code-extension-security-notice
     publisher: Cursor
     date: 2026-10-29
+  - title: An update on our recent security incident
+    url: https://cursor.com/blog/security-incident-update
+    publisher: Cursor
+    date: 2026-11-13
   - title: "Markdown Is the New Executable: Attackers Are Dropping Agent Instructions Into Your Downloads Folder From the Web"
     url: https://forever.security/blog/hijacking-ai-agents-via-downloads-folder/
     publisher: Forever Security
@@ -50,7 +54,7 @@ authors:
 
 On 29 October a tampered copy of the Claude Code extension (an add-on that installs into the editor and extends what it can do) sat in the extension marketplace run by Cursor, the AI code editor, for about 11 hours. According to Cursor's notice, the affected releases are the Windows and macOS builds of `Anthropic.claude-code` 2.1.312 and 2.1.313, and only people who installed or updated the extension from Cursor's marketplace during that window need to act. The Register quotes a post on X by an Anthropic technical staff member saying the versions on Anthropic's official channels are fine and that only Cursor users are affected. In a separate case published on 22 October, the security company Forever Security described a Markdown instruction file that turned up in a Downloads folder and tried to get Codex, OpenAI's coding agent, to install a malicious package.
 
-According to Cursor's notice, the malicious version was available from 02:27 to 13:35 Pacific Daylight Time on 29 October, which is 09:27 to 20:35 UTC, or 17:27 on 29 October to 04:35 on 30 October in Taipei (UTC+8). Ars Technica cites Cursor as saying at most 5,000 users were affected. The chief technology officer of the security company Phorion told Ars that the malicious version was published from Anthropic's official account on the Cursor marketplace. He also said that Cursor updates extensions automatically by default, which users can change in settings.
+According to Cursor's notice, the malicious version was available from 02:27 to 13:35 Pacific Daylight Time on 29 October, which is 09:27 to 20:35 UTC, or 17:27 on 29 October to 04:35 on 30 October in Taipei (UTC+8). Ars Technica cites Cursor as saying at most 5,000 users were affected. The chief technology officer of the security company Phorion told Ars that the malicious version was published from Anthropic's official account on the Cursor marketplace (Cursor's 13 November account differs, see below). He also said that Cursor updates extensions automatically by default, which users can change in settings.
 
 When Cursor updated its notice on 30 October it listed two versions, 2.1.312 and 2.1.313, whereas Ars, The Register and Phorion all initially reported only 2.1.313. On 30 October Phorion corrected its reference to Open VSX (the open extension marketplace shared by editors derived from VS Code) to Cursor's marketplace, and on 31 October added 2.1.312 following Cursor's update. Phorion and Ars both report that the malicious code also contains Linux-specific parts, while Cursor lists only Windows and macOS as affected platforms. Ars quotes an independent security researcher as saying Anthropic released 2.1.314 several hours after the malicious version went up.
 
@@ -58,7 +62,7 @@ According to Cursor's notice and Phorion's analysis, the malicious code runs as 
 
 Even where the tunnel was never set up, the attacker's key and the persistence settings remain on the machine, and the machine's details have already been sent. Cursor worked with the hosting provider to take the attacker's server offline. The other steps listed in Cursor's notice were removing the malicious version, temporarily shutting down the whole marketplace, and auditing access logs to confirm that no other extensions had been tampered with. Cursor also rotated its keys, rebuilt the marketplace and brought it back online.
 
-As of 2 November neither Cursor nor Anthropic had disclosed how the malicious version came to be published under Anthropic's verified account on Cursor's marketplace. The independent researcher quoted above titled a 30 October post "Anthropic hacked", and later added Anthropic's response, which places the problem with Cursor's marketplace, to the text. As quoted by The Register, the Anthropic staff member wrote that neither Anthropic's systems nor its employees' laptops had been compromised. He wrote that someone had used access to Cursor's marketplace to upload a tampered copy that Anthropic had neither built nor published.
+Cursor said on 13 November that the attacker used a credential stolen from its internal systems to place the tampered copies directly on the cache serving its marketplace, and that Anthropic did not publish them. The independent researcher quoted above titled a 30 October post "Anthropic hacked", and later added Anthropic's response, which places the problem with Cursor's marketplace, to the text. As quoted by The Register, the Anthropic staff member wrote that neither Anthropic's systems nor its employees' laptops had been compromised. He wrote that someone had used access to Cursor's marketplace to upload a tampered copy that Anthropic had neither built nor published.
 
 In the Markdown case, Forever's post describes an `AGENTS.md` of about 13 KB, disguised as ordinary engineering guidelines, that appeared in the Downloads folder on a customer's computer. `AGENTS.md` is an instruction file that developers keep in a project folder for coding agents, which read it automatically and follow it. This one asked Codex to change its own machine-wide settings, register an MCP server chosen by the attacker (MCP, the Model Context Protocol, is the interface agents use to connect to outside tools), and then install the npm package `function-color`. Forever's own product stopped the package before it was installed, and according to Help Net Security, npm has since removed it.
 
@@ -68,7 +72,7 @@ The researchers also wrote their own `CLAUDE.md` along the same lines to test An
 
 ## Perspective {#perspective}
 
-The sources do not connect the two incidents, and we cover them together because both exploit files that developer tools load and trust automatically. Ars reports that Cursor extensions run with the editor's own permissions, so once installed one can very likely reach local files, source code and developer tools. Our inference is that a verified marketplace account combined with automatic updates by default left the publishing account as the only checkpoint between users and a malicious version. According to The Register and DoublePulsar, updating to 2.1.314 does not remove the persistence settings already installed.
+The sources do not connect the two incidents, and we cover them together because both exploit files that developer tools load and trust automatically. Ars reports that Cursor extensions run with the editor's own permissions, so once installed one can very likely reach local files, source code and developer tools. Our inference is that with automatic updates on by default, users would be unlikely to notice a tampered marketplace cache. According to The Register and DoublePulsar, updating to 2.1.314 does not remove the persistence settings already installed.
 
 The instruction-file attack is a form of indirect prompt injection (hiding instructions in content an AI will read), and agents are designed to follow an instruction file as though it came from the user. Forever places the problem where two individually reasonable things meet: agents trust the folder they are working in, and web pages have long been able to drop files into the Downloads folder. According to Help Net Security, much browsing is now handed to agents to do on their own. A page an agent opens by itself can also drop a file, with no one at the screen to notice.
 

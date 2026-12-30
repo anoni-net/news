@@ -1,7 +1,7 @@
 ---
 title: Website and app breaches in Japan since September 2026
 description: Since mid-September, a string of Japanese companies have disclosed breaches of their websites and apps. Car-sharing service Times Car said data from about 6.6 million accounts was taken, including ID images such as driver's licences for about 1.6 million. As of 9 October we found no official attribution, and the Chief Cabinet Secretary said on 6 October it was unclear whether the incidents were related. Readers outside Japan are affected only if they hold accounts with these services.
-date: 2026-10-12T00:05:00+08:00
+date: {created: 2026-10-12T00:05:00+08:00, updated: 2026-12-30T07:40:00+08:00}
 slug: japan-data-breaches-2026
 categories:
   - security
@@ -194,7 +194,7 @@ Outsourced systems were hit as well. The operator of the FAQ system i-ask said a
 
 Ransomware attacks also continued in the same period. According to Japanese tech outlet TECH+, Keio Electric Railway confirmed a ransomware attack on its group servers on 26 September. JPCERT/CC's alert covers the attack types behind mass personal data leaks and is separate from routine ransomware incidents.
 
-JPCERT/CC said its information was limited and fragmentary, and that not every case used the same method. Based on reports it received, it grouped the possible methods into four types: scanning each target for known vulnerabilities, possibly also stealing configuration and backup files; attacks on the admin APIs (interfaces programs use to exchange data) behind mobile apps; the Metabase flaw; and, added in its 9 October update, WAR files (packaged Java web applications) planted on application servers as web shells (programs that let attackers run commands remotely). For the API type, the reported techniques include analysing public apps to find API endpoints and keys, attacking internal APIs not exposed in the app's screens, and using API keys stolen from other systems.
+JPCERT/CC said its information was limited and fragmentary, and that not every case used the same method. Based on reports it received, it had by 9 October grouped the possible methods into four types: scanning each target for known vulnerabilities, possibly also stealing configuration and backup files; attacks on the admin APIs (interfaces programs use to exchange data) behind mobile apps; the Metabase flaw; and, added in its 9 October update, WAR files (packaged Java web applications) planted on application servers as web shells (programs that let attackers run commands remotely). For the API type, the reported techniques include analysing public apps to find API endpoints and keys, attacking internal APIs not exposed in the app's screens, and using API keys stolen from other systems.
 
 The alert does not name victims or match incidents to methods. Macnica sorted the 81 cases since July into vulnerabilities, authentication and configuration by the causes given in disclosures, and only 16 contained enough detail to fit, while 65 did not. Hosting provider SAKURA internet said in its third notice on 10 September that data on about 1.36 million member accounts in its sales management system may have leaked. SAKURA internet and relaxation and beauty booking service EPARK both said they would not disclose the intrusion route, to avoid similar attacks.
 
@@ -202,7 +202,7 @@ According to The Japan Times, the Chief Cabinet Secretary said on 6 October that
 
 On 9 October, the National Cybersecurity Office (NCO) asked businesses handling large amounts of personal data to promptly review their web systems, supply chains (including contractors) and data management. It also asked affected organisations to share technical details with the NCO, relevant ministries and expert bodies. The Financial Services Agency (FSA) told financial institutions the same day to check again whether ID images and users' photos look unnatural during online identity checks.
 
-NHK's 6 October report said in its lead that a security company, citing the rise in cases since July, considered it likely that AI was being used. Macnica wrote that it found no logs or traces proving AI was used, though the author considers AI use hard to rule out because probing this many sites by hand is not realistic. The NCO's document mentions in a single line that attack methods, including AI misuse, are growing more sophisticated, and the alerts from JPCERT/CC and the Information-technology Promotion Agency (IPA) do not mention AI.
+NHK's 6 October report said in its lead that a security company, citing the rise in cases since July, considered it likely that AI was being used. Macnica wrote that it found no logs or traces proving AI was used, though the author considers AI use hard to rule out because probing this many sites by hand is not realistic. The NCO's document mentions in a single line that attack methods, including AI misuse, are growing more sophisticated, and the alert from the Information-technology Promotion Agency (IPA) does not mention AI. On 23 October JPCERT/CC added a fifth type to its alert: attempted attacks that misuse AI-based penetration testing tools.
 
 ## Perspective {#perspective}
 
