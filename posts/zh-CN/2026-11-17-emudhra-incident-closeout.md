@@ -52,6 +52,16 @@ authors:
 
 在 Mac 上用内置的 git、curl、python3 等工具连 `https://` 网址的人，要把系统更新到上述其中一个版本，其他人不必另外设置。依 Apple 的支持文档，Safari、Mail 与使用 Apple 网络和安全框架的 App 早已自动封锁受影响的证书，不必安装更新。依 Microsoft 的公告，Edge 与 WebView2 的相关更新通过组件推送。
 
+:::figure eMudhra 证书事件后需要更新的 Mac 用户
+只用 Safari、Mail 这类 App 的人不必另外处理。在 Mac 上用内置的 git、curl 等命令行工具连网站的人，要更新 macOS。
+- `you` 你的 Mac
+- `event` 证书事件之后
+- `apps` 只用 Safari、Mail
+- `none` 不必处理
+- `cli` 内置命令行工具
+- `update` 更新 macOS
+:::
+
 依 Apple 11 月 9 日改版的支持文档，从 macOS 27.2.1 起，macOS 与 Xcode Command Line Tools 附带的命令行工具也会拦下受影响的 12 份中间证书。10 月吊销的八张 ECDSA 中间证书里有六张是 TLS 用的中间证书，每张各有两份证书，合计 12 份。两份分别连到 eMudhra 的根 emSign ECC Root CA - G3，以及经 Sectigo 交叉签名连到 AAA Certificate Services。更新同时从 `/etc/ssl/cert.pem` 移除五张根证书，包括这两张根与 emSign Root CA - G1，macOS 26 与 macOS 15 对应的修复版是 26.7.3 与 15.8.3。
 
 依事故报告，eMudhra 在 11 月 7 日吊销八张 RSA-4096 的中间证书（G2B 与 G2C 系列）。加上 10 月 18 日吊销的八张 ECDSA 中间证书，受影响的中间证书共 16 张。11 月 7 日填的吊销理由是停止营运（`cessationOfOperation`），前一批 ECDSA 中间证书填的是 CA 私钥泄露（`caCompromise`）。

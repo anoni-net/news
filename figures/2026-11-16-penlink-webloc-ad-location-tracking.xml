@@ -1,0 +1,12 @@
+<!-- 流向圖解：手機的位置經由 App 與廣告進到定位監控系統，粗線是機關取得位置，並推斷住家與工作地 -->
+<figure kind="flow" height="226">
+  <line d="M65 70H98" arrow="end"/>
+  <line d="M161 70H191" arrow="end"/>
+  <line d="M257 70H284" tone="risk" arrow="end"/>
+  <line d="M230 98V134" tone="risk" arrow="end"/>
+  <node icon="cellphone" x="38" y="70" label="you"/>
+  <node icon="bullhorn-outline" x="134" y="70" label="apps" wrap="8"/>
+  <node icon="map-marker-outline" x="230" y="70" r="27" tone="risk" label="system" at="above" wrap="12"/>
+  <node icon="bank-outline" x="320" y="70" label="agency" wrap="12"/>
+  <node icon="home-outline" x="230" y="170" tone="risk" label="home" wrap="22"/>
+</figure>

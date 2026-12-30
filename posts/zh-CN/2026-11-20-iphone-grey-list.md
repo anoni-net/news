@@ -51,6 +51,18 @@ authors:
 
 根据 Swipeblocked 的说明，预测文本从不提供清单上的词组，即使那是最明显的下一个词。多数词组也无法用滑动输入打出，键盘会改选别的字，有时选得不合常理。键盘还可能改掉前一个已经输入的字，例如网站演示滑出「left wing conspiracy」的 conspiracy 时，前面的 wing 会变成 wrong。比对只认完全相同的词序，换个说法就可能通过。
 
+:::figure iPhone 键盘清单对三种输入方式的影响
+遇到清单上的词组，一个字母一个字母输入不受影响。用滑动输入时，多数会变成别的字。预测文本的建议里不会出现这些词组。
+- `you` 你的 iPhone
+- `phrase` 清单上的词组
+- `type` 逐字输入
+- `swipe` 滑动输入
+- `predict` 预测文本
+- `ok` 正常输入
+- `wrong` 多数变成别的字
+- `hidden` 不会出现在建议
+:::
+
 Reuters 在 iPhone 上试了研究者列出的一小部分词组，全部都难以滑动输入，或不会出现在建议里。滑动输入「United Ireland」常变成「United Iceland」，「Sleepy Joe」变成「Sleepy hope」。「Dictator Trump」可以滑动输入，但不会出现在建议里，Swipeblocked 也把它列为只排除建议、仍可滑动输入的词组。
 
 依 Swipeblocked 的变更页，英文清单在 2020 年的 iOS 14.0 约有 1,700 条，到 iOS 27.0 增加到 4,513 条。Apple 会随 iOS 新版更新清单，两版之间也通过 iPhone 在后台下载的语言数据更新。「dictator Trump」在 iOS 16.1 加入，「President Trump」与「President Bush」从 2022 年的一次更新起被挡，在 iOS 26.3 移除。iOS 27.0 唯一新增的是「Zionist propaganda」。

@@ -56,6 +56,16 @@ authors:
 
 在 Mac 上用內建的 git、curl、python3 等工具連 `https://` 網址的人，要把系統更新到上述其中一個版本，其他人不必另外設定。依 Apple 的支援文件，Safari、Mail 與使用 Apple 網路與安全框架的 App 早已自動封鎖受影響的憑證，不必安裝更新。依 Microsoft 的公告，Edge 與 WebView2 的相關更新透過元件推送。
 
+:::figure eMudhra 憑證事件後需要更新的 Mac 使用者
+只用 Safari、Mail 這類 App 的人不必另外處理。在 Mac 上用內建的 git、curl 等命令列工具連網站的人，要更新 macOS。
+- `you` 你的 Mac
+- `event` 憑證事件之後
+- `apps` 只用 Safari、Mail
+- `none` 不必處理
+- `cli` 內建命令列工具
+- `update` 更新 macOS
+:::
+
 依 Apple 11 月 9 日改版的支援文件，從 macOS 27.2.1 起，macOS 與 Xcode Command Line Tools 附的命令列工具也會擋下受影響的 12 份中繼憑證。10 月撤銷的八張 ECDSA 中繼裡有六張是 TLS 用的中繼，每張各有兩份憑證，合計 12 份。兩份分別連到 eMudhra 的根 emSign ECC Root CA - G3，以及經 Sectigo 交叉簽署連到 AAA Certificate Services。更新同時從 `/etc/ssl/cert.pem` 移除五張根憑證，包括這兩張根與 emSign Root CA - G1，macOS 26 與 macOS 15 對應的修正版是 26.7.3 與 15.8.3。
 
 依事故報告，eMudhra 在 11 月 7 日撤銷八張 RSA-4096 的中繼憑證（G2B 與 G2C 系列）。加上 10 月 18 日撤銷的八張 ECDSA 中繼，受影響的中繼憑證共 16 張。11 月 7 日填的撤銷理由是停止營運（`cessationOfOperation`），前一批 ECDSA 中繼填的是 CA 私鑰外洩（`caCompromise`）。

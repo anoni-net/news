@@ -83,6 +83,17 @@ GrapheneOS 11 月 11 日的貼文寫到，Android 17 QPR2 替 Pixel 11 加入了
 
 GrapheneOS 11 月 13 日的貼文提到，Pixel 11 要等 Android 17 QPR2 推送到 AOSP、GrapheneOS 對 QPR2 的移植完成之後才能支援。GrapheneOS 等的是 QPR2 的原始碼進入 AOSP，Google 推送 QPR2 給 Pixel 手機的更新不算在內（本文依貼文的說法推論）。到 11 月 14 日，本文沒有查到 QPR2 已經進入 AOSP 的紀錄。
 
+:::figure 安裝 GrapheneOS 的機型選擇（2026/11）
+到 2026 年 11 月 14 日，要安裝 GrapheneOS 可以選已經支援的 Pixel 8 到 Pixel 10a。Pixel 11 還不能安裝，要等 Android 17 QPR2 的原始碼釋出，GrapheneOS 也完成移植。
+- `you` 你
+- `now` 可安裝 GrapheneOS
+- `ready` Pixel 8 到 10a
+- `wait` 等這兩步完成
+- `source` 原始碼釋出
+- `port` 完成移植
+- `next` Pixel 11
+:::
+
 GrapheneOS 11 月 11 日談 QPR2 移植進度的貼文提到，移植接近完成，先替已支援的機型推出之後再加入 Pixel 11。貼文也寫到 QPR2 之後的主要優先是完成 Motorola 新機 Signature 27 的支援，Pixel 11 的支援早已大致完成，同樣可以在 QPR2 之後推出。到 11 月 14 日，GrapheneOS 沒有公布 Pixel 11 加入的時程。Privacy Guides 報導這件事的標題是「GrapheneOS Announces Pixel 11 Support Can Be Completed Now」，GrapheneOS 自己的貼文寫的仍是 QPR2 進入 AOSP、移植完成之後。
 
 到 11 月 14 日，Pixel 11 與 MTE 的說法只有 GrapheneOS 一方。Google 8 月 12 日的 Pixel 11 發表文沒有提到 MTE，Android Developers 的 QPR2 版本說明也沒有 MTE 的條目，本文沒有查到 Google 對 Pixel 11 MTE 的說明。

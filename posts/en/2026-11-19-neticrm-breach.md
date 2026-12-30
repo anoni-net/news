@@ -63,6 +63,17 @@ The account of the intrusion comes from the provider's statement in iThome's rep
 
 In its statement of 10 November, the provider treated the admin accounts of client websites and the email account settings used for sending mail as possibly exposed, and said admin passwords were stored hashed (a one-way transformation that cannot be turned back into the password directly). According to what a client organisation relayed on the evening of 10 November, the breached machine was the provider's internal technical management server, not the server holding donation records. By 11 November, the provider's statement was that this server had administrative access to other servers, so every client server was being checked and rebuilt. Client websites and the netiCRM service might be temporarily unavailable during the rebuild.
 
+:::figure Donor data after the intrusion at netiCRM's provider (Nov 2026)
+An attacker broke into the provider's management server, which has admin rights over client servers. One organisation announced that its donation database had been copied. Donor data at the other organisations was still under investigation.
+- `attacker` Attacker
+- `host` Management server
+- `access` Admin
+- `copied` One group
+- `dup` DB copied
+- `others` Others
+- `checking` Investigating
+:::
+
 According to the provider's statement of 11 November as relayed by iThome, its clients are more than 500 non-profit organisations. The provider had isolated the affected systems, identified the point of entry and replaced all leaked keys, and had also scanned and updated every client's mail server. Rebuilding the official website `neticrm.tw`, an investigation with outside experts and monitoring each server for anomalies were still under way at the time of the report, and the provider said the outside security firm it contacted had no staff available to help for now. When we, a community based in Taiwan, fetched `neticrm.tw` with a script on 14 November, we received only a verification page, so every statement from the provider in this article is relayed through iThome or client organisations.
 
 ## Perspective {#perspective}

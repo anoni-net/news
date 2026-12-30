@@ -83,6 +83,17 @@ In a post on 11 November, GrapheneOS wrote that Android 17 QPR2 has added MTE su
 
 In a post on 13 November, GrapheneOS wrote that the Pixel 11 can be supported after Android 17 QPR2 is pushed to AOSP and its port to QPR2 is completed. What GrapheneOS is waiting for is the QPR2 source code reaching AOSP, and Google's QPR2 update to Pixel phones does not count (our inference from the wording of the post). As of 14 November, we could not find any record of QPR2 having reached AOSP.
 
+:::figure Phone choices for installing GrapheneOS (Nov 2026)
+As of 14 November 2026, people installing GrapheneOS can choose the supported Pixel 8 to Pixel 10a. The Pixel 11 has to wait until the Android 17 QPR2 source code is released and GrapheneOS finishes its port.
+- `you` You
+- `now` Installing now
+- `ready` Pixel 8 to 10a
+- `wait` Two steps pending
+- `source` Source
+- `port` Port
+- `next` Pixel 11
+:::
+
 In its 11 November post on QPR2 progress, GrapheneOS wrote that the port is nearly complete and that Pixel 11 support can be added after it ships for the already supported devices. According to the same post, completing support for Motorola's new Signature 27 is the main priority after QPR2, and since Pixel 11 support was essentially finished long ago, it can also ship after QPR2. As of 14 November, GrapheneOS had not announced a timeline for adding the Pixel 11. Privacy Guides ran the story under the headline "GrapheneOS Announces Pixel 11 Support Can Be Completed Now", while GrapheneOS's own posts still put support after QPR2 reaches AOSP and the port is finished.
 
 As of 14 November, the account of the Pixel 11 and MTE comes from GrapheneOS alone. Google's Pixel 11 launch post of 12 August does not mention MTE, the Android Developers release notes for QPR2 have no entry on MTE, and we could not find any explanation from Google about MTE on the Pixel 11.

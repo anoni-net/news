@@ -70,6 +70,15 @@ authors:
 
 Taiwan's Bureau of Consular Affairs (BOCA), part of the Ministry of Foreign Affairs, announced on 9 November that some of its websites had been broken into, and in an update on 12 November confirmed that three kinds of data had been taken without authorisation. The largest set is passport photos: some of the photos people uploaded between 3 September and 2 November through individual online appointments, bulk applications filed by travel agencies and the conditional online passport renewal service, 72,702 files in all. Applications made over the counter or through the one-stop service at household registration offices are not included, and the official Q&A notes that not everyone who applied through those three channels in that period is affected. According to the bureau, passports already issued remain valid, and people confirmed to be within the scope can apply for a free replacement until 14 May 2027.
 
+:::figure Passport validity and replacement after the photo leak (Nov 2026)
+Passports already issued remain valid. People who applied through online appointments, travel agencies or conditional online renewal from 3 September to 2 November, and whose photos are confirmed leaked, can choose a free replacement until 14 May 2027.
+- `you` You
+- `leaked` Photo leak confirmed
+- `valid` Passport still valid
+- `renew` Free replacement
+- `choice` Optional
+:::
+
 According to BOCA's announcement, it began finding signs on the afternoon of 4 November that some of its websites had been intruded upon, and it immediately isolated the servers involved, preserved evidence and reported the incident to the cybersecurity authority. The websites came back online after the code was repaired and security tested. Citing a digital forensics report, the official Q&A says no leak of other personal data, such as names, dates of birth, national ID numbers or passport numbers, has been found. As of 15 November, official documents did not state the cause of the intrusion or name the contractor involved.
 
 The second set is scanned letters of authorisation verified by Taiwan's representative office in New York between 26 October 2011 and 6 November 2026, 26,072 files in all. According to the Q&A on these letters, they were verified for overseas Taiwanese living in New York, New Jersey, Pennsylvania and Connecticut who authorised relatives or friends in Taiwan to handle matters on their behalf. Cases handled in Taiwan or at other overseas missions are not included. Original letters still within their authorisation period remain valid and do not need to be redone.

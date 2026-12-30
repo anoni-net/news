@@ -1,0 +1,17 @@
+<!-- 流向圖解：兩個請求走同一條路徑到同一台伺服器，被審查的網域停在審查設備，粗框標出設備的位置 -->
+<figure kind="flow" height="226">
+  <line d="M58 92C72 72 76 62 94 62H270C282 62 290 68 297 77" arrow="end"/>
+  <line d="M58 126C72 146 76 156 94 156H204"/>
+  <box x="100" y="38" w="52" h="142"/>
+  <box x="204" y="38" w="56" h="142" tone="key"/>
+  <icon icon="router-wireless" x="126" y="109" size="30"/>
+  <icon icon="wall" x="232" y="109" size="32" tone="key"/>
+  <badge icon="close-thick" x="204" y="156"/>
+  <label text="control" x="50" y="46"/>
+  <label text="tested" x="50" y="198"/>
+  <label text="router" x="126" y="28"/>
+  <label text="box" x="232" y="202" tone="key" wrap="18"/>
+  <icon icon="map-marker-outline" x="232" y="22" size="26" tone="key"/>
+  <node icon="laptop" x="38" y="109" label="you" wrap="8"/>
+  <node icon="server" x="322" y="109" label="site" wrap="10"/>
+</figure>

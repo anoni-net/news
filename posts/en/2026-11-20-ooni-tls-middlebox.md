@@ -44,9 +44,30 @@ A middlebox is a network device sitting between the user and a website that insp
 
 In the steps the announcement describes, Probe first uses traceroute (a tool that lists the routers packets pass through along the way) to map the path to a target server. It then sends requests for a control domain and for a censored domain to the same server, making the requests expire at different points along the path. From this OONI can tell where censorship begins and find the network location of the censoring device. The same data can also help show whether the device is deployed close to the user or in another network, or even another country.
 
+:::figure OONI's method for locating censorship equipment
+OONI Probe sends requests for a control domain and a censored domain to the same server, then compares the results along the path to find the point where the censorship begins.
+- `you` Your Probe
+- `router` Router
+- `box` Censor's location
+- `site` Target server
+- `control` Control
+- `tested` Censored
+:::
+
 For each router on the path, the default mode records three things: the country of its IP address, the AS (autonomous system, a set of networks on the internet run by one operator or institution) it belongs to, and the AS's organisation name. The announcement's assessment is that the default mode brings no new risk beyond other Probe tests and OONI's risk documentation, since a third party cannot do any analysis that identifies a user from routers' countries and ASes alone. The cost is limited usefulness, because a censoring device can only be confirmed in a country or network when it sits deep inside it.
 
 The advanced mode also records each router's IP address and the round-trip time (RTT) for packets to reach each router and come back. The announcement says this exposes users to more risk than existing Probe tests. A third party could use the routers' timing and location to triangulate the city where Probe was run, and could work back from the path to the user's /24 prefix (a block of 256 IP addresses sharing the first three numbers). In the worst case, if only one IP address in that block was in use at the time, the user's IP address could be found as well.
+
+:::figure Published data and location risk in two OONI Probe modes
+The default mode records only the country and network of each router, which OONI assesses as not enough to identify users. The opt-in advanced mode also records router IP addresses and round-trip times, from which others may estimate the user's city.
+- `you` You
+- `basic` Default mode
+- `coarse` Country, network
+- `unknown` Hard to identify
+- `advanced` Opt-in advanced
+- `fine` Router IP, timing
+- `city` May reveal city
+:::
 
 The announcement also describes a more realistic scenario, in which a third party can estimate the user's city and network but would find it hard to single out a specific person. OONI's reasoning is that a network has many live IP addresses and many people in the same city run the test. Because of these risks the advanced mode is opt-in only. In return, it can locate a censoring device even when it sits on the boundary between two countries or two networks, and it allows censorship to be measured city by city, which the announcement says the OONI community has long asked for.
 
