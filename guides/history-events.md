@@ -30,6 +30,9 @@
 - 已用 2027 `01-05`｜事件｜事件日期 1895-01-05｜FR｜軍官德雷福斯在巴黎軍事學校的院子裡被當眾拔去軍階、折斷佩劍｜1894 年 12 月審判時，情報單位把一份秘密檔案交給法官，被告與辯護人都不知情，1899 年最高法院撤銷原判的理由之一是法官看過這份秘密文件，而文件後來被認為與他無關，1906 年確認無罪｜來源：「L'affaire Dreyfus」https://www.justice.gouv.fr/actualites/actualite/laffaire-dreyfus ，發布者：法國司法部（2011-08-23）。「La Dégradation」https://fr.wikisource.org/wiki/Histoire_de_l%E2%80%99Affaire_Dreyfus/T1/11 ，支持德雷福斯的作者 1901 年的著作。1899 年判決全文 https://fr.wikisource.org/wiki/Histoire_de_l%E2%80%99Affaire_Dreyfus/T5/6 ｜日期已對到官方頁面（2026-12-30 核對。1895-01-06 的報紙原版沒有讀到。秘密檔案交付的時點，司法部寫評議開始時，1901 年的著作寫辯論開始前的休庭。法官事後對檔案影響程度的說法不一，不要寫成判決只靠秘密檔案。2013 年上網的是整套軍事卷宗，來源沒有寫明秘密檔案是否在內）｜畫面：鐵柵欄外數千人圍觀，他向部隊高喊「Soldats ! on dégrade un innocent !」。隔年續寫可用 2025-11-17 追授准將的法律與 2026-07-12 首次舉行的全國紀念日
 - `01-05`｜事件｜事件日期 1982-01-05｜KR｜韓國決定解除實施約 37 年的夜間通行禁令，當天 24 時起生效，停戰線接壤與沿海部分地區除外｜1945 年起以國家安全與治安為由的夜間行動管制，在全國多數地區結束｜來源：「야간 통행금지 해제」https://theme.archives.go.kr/next/daily/viewMain.do?selectDay=19820105 ，發布者：韓國國家記錄院｜日期已對到官方頁面（2026-12-30 核對，屬於行動管制，不在隱私、匿名網路與網路審查的主軸，2027 的 `also` 沒有收）
 - `01-05`｜事件｜事件日期 2004-01-05｜US｜US-VISIT 開始施行，持非移民簽證的外國人從指定的機場與海港入境時要按捺指紋、拍攝照片｜美國入出境管理系統以生物特徵核對外國人身分的第一階段｜來源：「Notice to Nonimmigrant Aliens Subject To Be Enrolled in the United States Visitor and Immigrant Status Indicator Technology System」https://www.govinfo.gov/content/pkg/FR-2004-01-05/pdf/03-32333.pdf ，發布者：Federal Register（2004-01-05）｜日期已對到一手來源（2026-12-30 核對，2027 寫稿時當 01-05 的 `also`）
+- 已用 2027 `01-06`｜事件｜事件日期 1977-01-06｜CS（布拉格）｜三人開車寄送與遞交《七七憲章》時，被國家安全局攔下帶走，連署人親筆寫下姓名與地址的卡片當天落入警方手中｜連署人原定隨憲章公開姓名，卡片收進偵查卷宗後，暫不公開姓名的至少 12 人也曝光。到 4 月 1 日警方偵訊 251 人，多為連署人｜來源：捷克極權政體研究所的連署卡展板 https://www.ustrcr.cz/data/pdf/charta77/panel01.pdf 與 https://www.ustrcr.cz/data/pdf/charta77/panel02.pdf 。「Rozvoz Charty 77 odstartovala honička Landovského a Havla s policií」https://echo24.cz/a/wjShr/rozvoz-charty-77-odstartovala-honicka-landovskeho-a-havla-s-policii ，發布者：Echo24（2017-01-05）。「Prague: The Story of the Chartists」https://www.nybooks.com/articles/1977/08/04/prague-the-story-of-the-chartists/ ，發布者：The New York Review of Books（1977-08-04）。1977-01-06 立案決定書的英譯 https://nsarchive.gwu.edu/sites/default/files/documents/roe1qp-90xik/cz06.pdf ，發布者：National Security Archive｜日期已對到一手來源（2026-12-30 核對。連署人數有 240、241、242 三種寫法，發言人當天的聲明列出四人被扣。暫不公開姓名的人數，當事人事後說 20 到 40 人。卡片是在車上還是住處扣到，沒有逐件紀錄，也沒有來源寫警方照卡片找人）｜畫面：約八輛車圍上來，劇作家在車裡說爭取人權的奮鬥開頭可真順利。塞進郵筒約 40 封信、卡片按姓氏字首分裝，2027 年沒有使用
+- `01-06`｜事件｜事件日期 1838-01-06｜US｜紐澤西 Speedwell 鐵工廠以約兩英里的電線傳送電報訊息｜電報起步的示範｜來源：「Samuel Morse unveils the telegraph, revolutionizing communication」https://www.history.com/this-day-in-history/january-6/morse-demonstrates-telegraph ，發布者：HISTORY｜日期有出入（HISTORY 寫 1 月 6 日首次示範，維基百科寫 1 月 6 日首次傳訊成功、1 月 11 日首次公開示範，2026-12-30 查證時史密森尼檔案館的頁面打不開，2027 的 `also` 沒有收）
+- `01-06`｜事件｜事件日期 2011-01-06｜TN｜突尼西亞的抗爭期間，兩名網路運動者失去聯絡，無國界記者組織接獲通報，至少六名部落客與運動者被捕或失聯｜抗爭期間對網路運動者的搜捕，同時有電子郵件與 Facebook 帳號遭釣魚盜用｜來源：「Tunisia arrests bloggers and rapper」https://www.aljazeera.com/news/2011/1/7/tunisia-arrests-bloggers-and-rapper ，發布者：Al Jazeera（2011-01-07）｜日期已對到當時的報導（2026-12-30 核對，2027 寫稿時當 01-06 的 `also`。六人是通報的總數，沒有寫都在 1 月 6 日）
 - `01-25`｜法律與判決｜事件日期 1999-01-25｜TW｜出版法經總統令廢止（1930 年制定，最後一次修正是 1997-05-07 的第 8、46 條）｜戒嚴與威權時期出版登記的主要法源終止｜來源：「出版法 沿革」https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=P0030001 ，發布者：法務部全國法規資料庫（沿革第 8 項「中華民國八十八年一月二十五日總統華總一義字第 8800015690 號令公布廢止」）｜日期已對到一手來源
 - `01-29`｜法律與判決｜事件日期 2014-01-29｜TW｜總統令修正公布通保法第 1、5～7、12、13、15、16、18、27、32 條，增訂第 3-1、11-1、16-1、18-1、32-1 條，自公布後五個月施行｜2007 年後的修正，增訂條文含第 3-1、11-1、16-1、18-1、32-1 條（內容要對條文）｜來源：「通訊保障及監察法 沿革」https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=K0060044 ，發布者：法務部全國法規資料庫（沿革第 4 項）｜日期已對到一手來源
 - `03-19`｜事件｜事件日期 2004-03-19｜US｜Tor 0.0.2 釋出，公告寫這是 2002 年 9 月 0.0.1 之後的第一個 actual-release｜Tor 早期公開版本的一個節點（0.0.1 只有月份，沒有日）｜來源：「Tor 0.0.2 is out」https://archive.torproject.org/websites/lists.torproject.org/pipermail/tor-announce/2004-March/000053.html ，發布者：Tor 專案 tor-announce 郵件列表（Fri Mar 19 09:18:18 UTC 2004，副本 tor002.txt）｜日期已對到一手來源（Tor 的 2002-09-20 alpha 版與 2003 年開放原始碼釋出日沒有一手來源，不列）
@@ -162,6 +165,7 @@
 - `01-02` 2009 越南兩家報紙的總編輯遭撤換
 - `01-03` 2013 《南方周末》被改寫的新年社論
 - `01-03` 2016 香港銅鑼灣書店五人失蹤後的抗議
+- `01-06` 2011 突尼西亞抗爭期間的部落客搜捕
 - `11-29` 1934 戒嚴法的郵電與出版條款
 - `11-30` 1980 韓國言論統廢合與 TBC、DBS 停播
 - `12-01` 2010 Amazon 停止託管維基解密
@@ -187,6 +191,7 @@
 - `01-04` 1970 異議學者持變造護照離開台灣
 - `01-04` 1975 美國設立委員會調查 CIA 在境內的活動
 - `01-05` 1895 德雷福斯的公開拔階與沒有告知辯方的秘密檔案
+- `01-06` 1977 《七七憲章》連署卡落入秘密警察手中
 - `12-15` 1791 美國第四修正案
 - `12-18` 1967 美國電話竊聽需令狀
 - `12-18` 1996 印度電話竊聽程序準則
