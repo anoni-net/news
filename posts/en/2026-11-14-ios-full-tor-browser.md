@@ -47,6 +47,18 @@ According to the Onion Browser FAQ, Tor hides the websites you visit from anyone
 
 In the FAQ's comparison, Orbot is safer and the built-in Tor is more stable. With the built-in Tor, your real IP address leaks to the sites you visit through WebRTC (the browser technology for sending audio, video and data directly), and audio and video streams cannot go through Tor. The FAQ attributes this to WebKit, the browser engine (the core component that parses and displays web pages) that Apple supplies and requires. Orbot uses Apple's Network Extensions, which Apple limits to 50 MB of memory, and the Tor client is killed and restarted when it nears that limit.
 
+:::figure Options for browsing through Tor on an iPhone (November 2026)
+Onion Browser connects in two ways. According to its FAQ, pairing it with Orbot suits people who need to hide their IP from sites, while the built-in Tor leaks the real IP. The full Tor Browser cannot be installed yet, with a first Alpha scheduled for the quarter labelled April 2027.
+- `onion` Onion Browser
+- `you` Your iPhone
+- `orbot` With Orbot
+- `builtin` Built-in Tor
+- `fit` Suits hiding your IP
+- `leak` Real IP leaks
+- `full` Full Tor Browser
+- `later` Not available yet
+:::
+
 According to the FAQ, Onion Browser clears its data automatically when it leaves the foreground, keeps no cache or cookies by default, and can detect a site's .onion address and switch to it. On browser fingerprinting (identifying visitors from details of their device and browser), the FAQ's advice is that iOS's built-in WebKit has very few settings to change, so the best approach is to look like every other iOS user.
 
 Anyone who only wants all of an iPhone's traffic to go through Tor can use Orbot with Safari. According to the FAQ, Orbot sends all device traffic into Tor, so the benefits of Tor apply with Safari as well. The FAQ does not cover what happens to Safari's connections when Orbot is killed.

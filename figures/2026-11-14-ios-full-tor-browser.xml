@@ -1,0 +1,18 @@
+<!-- 判斷圖：iPhone 上的 Onion Browser 有兩種連線方式，粗線是搭配 Orbot，橘色是內建 Tor 會洩漏真實 IP。完整的 Tor Browser 還不能安裝 -->
+<figure kind="decision" height="284">
+  <box x="88" y="4" w="116" h="190"/>
+  <line d="M65 92C94 88 80 66 110 66" tone="key" arrow="end"/>
+  <line d="M65 112C94 116 80 146 112 146" arrow="end"/>
+  <line d="M38 168V238H114" dash="yes" tone="off" arrow="end"/>
+  <line d="M177 66H221" tone="key" arrow="end"/>
+  <line d="M175 146H221" tone="risk" arrow="end"/>
+  <label text="onion" x="146" y="24"/>
+  <node icon="cellphone" x="38" y="102" label="you" wrap="8"/>
+  <node icon="application-outline" x="146" y="66" r="25" tone="key" label="orbot" wrap="16"/>
+  <node icon="application-outline" x="146" y="146" r="23" label="builtin" wrap="16"/>
+  <node icon="application-outline" x="146" y="238" r="22" tone="off"/>
+  <label text="fit" x="236" y="71" align="start" tone="key" wrap="14"/>
+  <label text="leak" x="236" y="151" align="start" tone="risk" wrap="14"/>
+  <label text="full" x="184" y="235" align="start"/>
+  <label text="later" x="184" y="254" align="start" scale="small"/>
+</figure>

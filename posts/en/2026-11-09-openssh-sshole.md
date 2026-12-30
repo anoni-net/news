@@ -81,6 +81,20 @@ OpenSSH released 10.6p2 on 5 November, fixing a flaw that let anyone log in to a
 
 Alpine's security advisory lists four conditions that must all hold. sshd is Alpine's default `openssh-server` package, which has no PAM, or the PAM-enabled build set to `UsePAM no`. Password login is left on, which is the OpenSSH default. The machine has an account whose password field is `*` (common for accounts that log in only with keys and have no password set), and at least one other account with a password.
 
+:::figure Reach of the OpenSSH long-password flaw and conditions for updating
+Systems that use glibc, such as Debian, Ubuntu and Red Hat, are not affected. A machine running sshd on Alpine Linux is affected only when four conditions all hold, and then OpenSSH needs updating. Other musl systems with OpenSSH installed also need checking.
+- `you` Your server
+- `most` Debian, Ubuntu and more
+- `safe` Not affected
+- `alpine` Alpine
+- `all` All four true
+- `pam` No PAM
+- `login` Password login on
+- `star` No-password account
+- `other` One with password
+- `update` Update OpenSSH
+:::
+
 When the conditions are met, an attacker who knows the name of that `*` account can log in by sending any password between 257 and 1,024 bytes long. According to the advisory, it takes one connection and works every time.
 
 According to the same advisory, without PAM sshd runs the received password through `crypt()` to produce a hash and compares it with the account's password field. When the field is too short to hold a salt (a random value mixed into the password before hashing), sshd borrows the salt from another account. Given a password longer than 256 bytes, musl's `crypt()` returns the string `*` as an error marker, which is identical to the field of an account with no password, so the comparison matches. According to the report on the oss-security mailing list, the fix checks for a minimum hash length and no longer accepts `*`.

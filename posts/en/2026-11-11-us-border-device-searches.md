@@ -65,6 +65,18 @@ Under the directive, officers may not intentionally use a device to reach inform
 
 The body of the directive does not distinguish between US citizens and foreign travellers in what follows a refusal to provide a passcode. According to CBP's explanatory page, whether a device can be inspected does not by itself decide admission, and a US citizen will not be refused entry on that ground alone. The same page says a citizen's device may still be detained and clearance may take longer, while for foreign travellers the matter can be weighed in the admission decision. FPF's article puts the possible detention at days or weeks and the checklist at days to months, and the checklist warns that refusing may bring scrutiny of a green card holder's permanent resident status, and that foreign nationals arriving on a visa or under the visa waiver programme may be denied entry.
 
+:::figure Possible consequences of refusing to unlock a device at the US border
+After a refusal, anyone's device may be detained. According to CBP, a US citizen will not be refused entry on that ground alone. A green card holder's resident status may come under scrutiny, and a visitor on a visa or visa waiver may be denied entry.
+- `refuse` You refuse
+- `held` Any device may be held
+- `citizen` US citizen
+- `resident` Green card holder
+- `visitor` Foreign visitor
+- `enter` Not refused for this alone
+- `review` Status may be scrutinized
+- `denied` May be denied entry
+:::
+
 ## Perspective {#perspective}
 
 The US Supreme Court has not yet ruled on border searches of phones, and the federal courts of appeals differ depending on how the search is done. EFF's July article reports that the Fourth Circuit held manual searches to be routine, needing neither a warrant nor individualised suspicion. On 18 September the legal blog Volokh Conspiracy summarised a Second Circuit ruling from the day before, which likewise held that a manual search of a phone needs no warrant and no suspicion at all; the traveller in that case was a lawful permanent resident of the US. We have not read either ruling in full.

@@ -1,0 +1,14 @@
+<!-- 流向圖解：海外社群公開的資料經 AI 整理成情報報告，粗線是用來推斷關係、傾向與位置 -->
+<figure kind="flow" height="264">
+  <line d="M63 115H93" arrow="end"/>
+  <line d="M155 115H185" tone="risk" arrow="end"/>
+  <line d="M245 104C268 96 262 38 286 38" tone="risk" arrow="end"/>
+  <line d="M249 115H286" tone="risk" arrow="end"/>
+  <line d="M245 126C268 134 262 200 286 200" tone="risk" arrow="end"/>
+  <node icon="web" x="36" y="115" label="public" wrap="10"/>
+  <node icon="brain" x="127" y="115" label="ai" wrap="10"/>
+  <node icon="file-document-outline" x="219" y="115" tone="risk" label="report" wrap="10"/>
+  <node icon="account-group-outline" x="318" y="38" r="22" label="ties" wrap="12"/>
+  <node icon="account-voice" x="318" y="115" r="22" label="views" wrap="12"/>
+  <node icon="map-marker-outline" x="318" y="200" r="22" label="place" wrap="12"/>
+</figure>
