@@ -37,6 +37,16 @@ On a real network, researchers only learn whether a bypass succeeded or failed. 
 
 The researchers used CircumVolve to find 47 distinct strategies across the five protocols, 27 of which are, to the authors' knowledge, not documented in earlier work. At least one bypass was found for every protocol tested in every country, but a strategy does not necessarily work everywhere, and the authors "did not expect any strategy to work universally". In runs that did find a bypass, the median LLM API cost before the first successful evasion was less than US$1. The limitations the authors acknowledge include using a single model, GPT-5.1, for all experiments, and rewriting only the first packet of a connection for QUIC and TLS.
 
+:::figure The path of circumvention strategies from research to users
+Researchers have a language model rewrite circumvention programs and test them repeatedly, keeping the strategies that work. Tool developers must then integrate them, and users get them only after a tool update. No settings need changing for now.
+- `model` LLM rewrites
+- `test` Repeated testing
+- `strategy` Circumvention strategies
+- `developer` Added by tool developers
+- `after` After a tool update
+- `you` You, no action for now
+:::
+
 ## Perspective {#perspective}
 
 In the ethics section, the authors argue that "censors must perfectly parse all protocols while evaders need only one overlooked edge case." With CircumVolve, the researchers hand the large number of attempts needed to find such edge cases to an LLM, which can adjust the next round of changes to how the censorship equipment responded. The authors suggest that some of the DNS strategies could be difficult to discover through fuzzing (testing with randomly varied inputs) alone.

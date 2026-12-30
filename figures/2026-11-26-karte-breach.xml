@@ -1,0 +1,14 @@
+<!-- 流向圖解：會員資料由企業匯入，瀏覽紀錄直接送到行銷平台，兩種資料都有一部分外洩（粗線） -->
+<figure kind="flow" height="274">
+  <line d="M69 76H135" arrow="end"/>
+  <line d="M198 76H271" arrow="end"/>
+  <line d="M46 106C52 138 70 146 104 146H236C266 146 280 136 291 115" arrow="end"/>
+  <line d="M308 105V181" tone="risk" arrow="end"/>
+  <label text="member" x="234" y="54" scale="small" wrap="8"/>
+  <label text="browse" x="160" y="168" wrap="18"/>
+  <label text="leak" x="258" y="176" tone="risk"/>
+  <node icon="account" x="42" y="76" label="you" at="above"/>
+  <node icon="storefront-outline" x="170" y="76" label="site"/>
+  <node icon="server" x="308" y="76" r="27" label="platform" at="above" wrap="12"/>
+  <node icon="account-alert-outline" x="308" y="220" tone="risk" label="attacker"/>
+</figure>

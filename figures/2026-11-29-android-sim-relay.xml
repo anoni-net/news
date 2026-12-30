@@ -1,0 +1,13 @@
+<!-- 流向圖解：境外的詐騙電話經國內的 SIM 卡撥出，顯示國內號碼。藍色粗線是掛斷後自行查號碼撥打 -->
+<figure kind="flow" height="262">
+  <line d="M71 64H139" tone="risk" arrow="end"/>
+  <line d="M207 64H277" tone="risk" arrow="end"/>
+  <line d="M314 112V151" tone="key" arrow="end"/>
+  <line d="M285 190H223" tone="key" arrow="end"/>
+  <label text="shown" x="244" y="28" tone="risk" wrap="14"/>
+  <node icon="account-alert-outline" x="44" y="64" tone="risk" label="abroad" wrap="12"/>
+  <node icon="sim-outline" x="178" y="64" tone="risk" label="sim" wrap="14"/>
+  <node icon="cellphone" x="314" y="64" label="you" wrap="10"/>
+  <node icon="phone-hangup-outline" x="314" y="190" tone="key" label="hangup"/>
+  <node icon="phone-outline" x="182" y="190" r="27" tone="key" label="official" wrap="20"/>
+</figure>

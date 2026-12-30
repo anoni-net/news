@@ -1,0 +1,14 @@
+<!-- 流向圖解：電腦上建立通行金鑰時，粗線是啟用後存進 Bitwarden 保管庫並同步，細線是存在系統內建的工具 -->
+<figure kind="flow" height="250">
+  <line d="M69 124H103" arrow="end"/>
+  <line d="M165 124C190 124 172 64 196 64H199" tone="key" arrow="end"/>
+  <line d="M165 124C190 124 172 186 196 186H204" arrow="end"/>
+  <line d="M268 64H281" tone="key" arrow="end"/>
+  <label text="enable" x="150" y="50" tone="key" wrap="12"/>
+  <label text="without" x="146" y="204" wrap="12"/>
+  <node icon="laptop" x="42" y="124" label="computer" wrap="10"/>
+  <node icon="key-variant" x="138" y="124" label="window" wrap="12"/>
+  <node icon="lock-outline" x="240" y="64" r="27" tone="key" label="vault" wrap="12"/>
+  <node icon="cellphone" x="320" y="64" label="devices" wrap="8"/>
+  <node icon="tune-variant" x="240" y="186" label="builtin" wrap="18"/>
+</figure>

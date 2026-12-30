@@ -1,0 +1,12 @@
+<!-- 流向圖解：粗線是付款，徽章服務保留付款紀錄。細線是出示徽章，對方只收到類型與到期日 -->
+<figure kind="flow" height="262">
+  <line d="M66 108C92 96 84 56 112 56H262" tone="key" arrow="end"/>
+  <line d="M66 134C92 146 84 186 112 186H267" arrow="end"/>
+  <icon icon="credit-card-outline" x="187" y="56" size="22" tone="key" gap="yes"/>
+  <label text="pay" x="187" y="34" tone="key"/>
+  <label text="show" x="188" y="174"/>
+  <label text="only" x="188" y="206" scale="small" wrap="18"/>
+  <node icon="account" x="42" y="121" label="you"/>
+  <node icon="receipt-text-outline" x="302" y="56" r="27" tone="key" label="service" wrap="14"/>
+  <node icon="account-group-outline" x="302" y="186" label="others" wrap="14"/>
+</figure>

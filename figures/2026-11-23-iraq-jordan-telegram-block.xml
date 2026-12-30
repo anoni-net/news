@@ -1,0 +1,12 @@
+<!-- 流向圖解：當地的使用者執行測試，結果公開。粗線是你不必安裝，直接查公開的紀錄 -->
+<figure kind="flow" height="248">
+  <line d="M77 66H277" arrow="end"/>
+  <line d="M48 94V149" arrow="end"/>
+  <line d="M284 188H90" tone="key" arrow="end"/>
+  <label text="abnormal" x="178" y="54"/>
+  <label text="lookup" x="184" y="176" tone="key" wrap="20"/>
+  <node icon="laptop" x="48" y="66" label="tester" at="above" wrap="16"/>
+  <node icon="message-text-outline" x="314" y="66" label="app"/>
+  <node icon="database-outline" x="50" y="188" r="27" tone="key" label="record" wrap="14"/>
+  <node icon="account" x="312" y="188" label="you"/>
+</figure>

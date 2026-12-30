@@ -47,6 +47,16 @@ Shortwave signals are reflected by the ionosphere in the upper atmosphere, so th
 
 In an article on the Public Interest Technology Group website, the founder wrote that HERMES first compresses the data and then passes email along with UUCP, an early protocol designed to cope with interrupted connections. According to the project manual, a gateway station (the point where the shortwave network meets the internet) is usually set up somewhere with internet access, and each community with no other means of communication gets a remote station.
 
+:::figure HERMES email routes and the reach of shortwave signals
+Communities without internet access send email over shortwave to a gateway station, which connects to the internet. Within range, anyone with a receiver can pick up the shortwave signal.
+- `remote` Remote community
+- `wave` Shortwave
+- `gateway` Gateway station
+- `internet` Internet
+- `receive` Receivable within range
+- `anyone` Anyone with a receiver
+:::
+
 The largest HERMES deployment has nearly 90 radios, and according to ARDC's write-up some of the sites take days to reach on foot or by boat. Rhizomatica works with local partners and concentrates training on a small group of community members, with the aim that communities install, operate and maintain the system themselves. In the interview, the founder described a pilot project that put HERMES on 10 or 11 fishing boats, one of which broke down 100 or 200 kilometres offshore. He said the crew used HERMES to send their GPS position and a distress message, and both the crew and the boat were rescued.
 
 According to ARDC, Mercury can also be used on its own, without HERMES, so amateur radio operators can connect it to their own radios. Some operators are already using it to exchange email, and have reported bugs and contributed changes.

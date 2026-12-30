@@ -1,0 +1,14 @@
+<!-- 流向圖解：上排是研究者的做法，模型改寫與實測反覆進行。虛線是還沒發生的整合，之後才會到使用者手上 -->
+<figure kind="flow" height="256">
+  <line d="M75 52H139" arrow="end"/>
+  <line d="M141 72H81" arrow="end"/>
+  <line d="M206 62H266" arrow="end"/>
+  <line d="M302 128V149" dash="yes" arrow="end"/>
+  <line d="M273 186H92" tone="key" dash="yes" arrow="end"/>
+  <label text="after" x="186" y="174" tone="key" wrap="22"/>
+  <node icon="creation-outline" x="46" y="62" label="model" wrap="14"/>
+  <node icon="web" x="176" y="62" label="test" wrap="14"/>
+  <node icon="file-code-outline" x="302" y="62" label="strategy" wrap="14"/>
+  <node icon="application-outline" x="302" y="186" label="developer" wrap="14"/>
+  <node icon="account" x="52" y="186" r="27" tone="key" label="you" wrap="18"/>
+</figure>

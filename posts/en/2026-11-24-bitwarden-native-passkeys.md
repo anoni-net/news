@@ -57,6 +57,17 @@ Bitwarden began storing passkeys in its browser extension and mobile apps in ear
 
 A passkey created through the system dialog becomes a login item in the vault and can be managed from any Bitwarden app. If the vault already holds a login item with the same username, the passkey is added to that item automatically. If that item already contains a passkey, an overwrite warning appears first.
 
+:::figure Passkey storage with Bitwarden desktop as the provider
+Once Bitwarden is set as the passkey provider in Windows 11 or macOS, passkeys created on the computer can be saved in the vault and synced to other devices. Without that setting, they might end up in the system default tool.
+- `computer` Your computer
+- `window` Passkey
+- `enable` Once enabled
+- `without` Not enabled
+- `vault` Bitwarden
+- `devices` Other devices
+- `builtin` System default tool
+:::
+
 ## Perspective {#perspective}
 
 The integration matters to people already using Bitwarden on Windows 11 or macOS, and those who do not use Bitwarden are unaffected. Once it is set up, passkeys created on the computer can be saved to Bitwarden and synced with the account to other devices, rather than staying in the system's default tool. In our reading of how the announcement describes syncing, the private keys follow the Bitwarden account, so the way that account is protected and recovered also bears on these passkeys. For anyone who later wants to move them to another password manager, the protocol for direct transfer is still a draft.
