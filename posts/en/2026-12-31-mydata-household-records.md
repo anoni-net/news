@@ -28,9 +28,17 @@ sources:
     url: https://www.nownews.com/news/6904736
     publisher: NOWnews
     date: 2026-12-30
-  - title: 數發部Mydata被駭今查個資外洩！輸入錯誤仍「沒有外流」一堆人驚呆　發現外流這樣做
-    url: https://www.knews.com.tw/news/CA84103C7D6E49F6B2118E39DDDB9807
-    publisher: 知新聞
+  - title: MyData查詢個資打錯也顯示沒外流！數發部解釋「故意設計」
+    url: https://www.nownews.com/news/6904938
+    publisher: NOWnews
+    date: 2026-12-30
+  - title: MyData資安事件 內政部：個資外洩民眾可變更身分證字號
+    url: https://www.cna.com.tw/news/aipl/202612300198.aspx
+    publisher: 中央社
+    date: 2026-12-30
+  - title: 【MyData遭駭】延遲13天公布挨轟、在野喊國賠　數發部回應了
+    url: https://www.taisounds.com/news/content/76/318195
+    publisher: 太報
     date: 2026-12-30
   - title: 數發部MyData平台遭入侵 全台逾45萬戶個資疑似外洩
     url: https://news.pts.org.tw/article/842169
@@ -70,13 +78,17 @@ authors:
 
 Taiwan's Ministry of Digital Affairs (MODA) announced on 29 December that the identity verification program on MyData had been bypassed, and that the household registration records of 458,986 households may have been improperly downloaded or read. That is about 4.6% of household registration records nationwide, counted by household. MyData is a government platform where people who verify their identity and give consent can download the personal data that agencies hold on them, or pass it to an agency for an application. Since 10:00 on 30 December, people have been able to check whether they are affected by typing `check.moda.gov.tw` into a browser themselves, or by following the notice on the MyData website to the lookup page.
 
-The lookup asks for a national ID number, a name and a date of birth, with the year in Taiwan's Minguo calendar (2026 is year 115), according to tests by news outlets. Check the entries before submitting them, because the news site 知新聞 reported that people who mistyped their date of birth were still told "沒有外流" (not leaked). MODA's press release says it will not notify those affected "by text message, email, messaging app or any other means". If a message or a paper letter claims to come from MODA, do not provide the information it asks for, and go to the lookup site yourself to check.
+The lookup asks for a national ID number, a name and a date of birth, with the year in Taiwan's Minguo calendar (2026 is year 115), according to tests by news outlets. Check the entries before submitting them, because if any of the three is wrong the system will say it found no record of a leak. MODA's press release says it will not notify those affected "by text message, email, messaging app or any other means". If a message or a paper letter claims to come from MODA, do not provide the information it asks for, and go to the lookup site yourself to check.
 
 People whose lookup shows that their data was leaked can apply to change their national ID number at the household registration office where they are registered. The Ministry of the Interior's Department of Household Registration announced on 30 December that there is no charge. Applicants need to bring their national ID card and household certificate, and can either supply a photo or reuse the image the office has on file. Once the office confirms that nothing bars the change, it issues a new ID card and household certificate at the same time.
 
-People who have never used MyData can use the lookup too, since it only needs the three items above. As of 30 December, officials had not said whether people who never used MyData, or other members of the same household, are also affected, or whether one person's result applies to the whole household. MODA says the data suspected of leaking consists of the fields on a household registration transcript, such as the national ID number, and does not include credit cards, bank accounts, mobile numbers or email addresses.
+If the lookup shows a leak of "戶政國民身分證資料" (national ID card data held by household registration offices), people can also keep their number and take their ID card to any household registration office for a free replacement.
 
-The bypassed program went into use in July 2026, and MODA believes the attackers began reading data in early November. On 16 December MODA found an abnormal rise in activity on the system, reported it within an hour to the Administration for Cyber Security and the Executive Yuan (Taiwan's cabinet), and took steps to block the attack. The bypassed program has since been taken out of service, and MODA says the verification programs now available are working normally. MODA told the public only at a press conference on 29 December, with the lookup opening a day later, and as of 30 December officials had not explained the 13-day gap.
+People who have never used MyData, and other members of a household, can each use the lookup too, since it only needs the three items above. As of 30 December, officials had not said whether people who never used MyData are also affected, or whether one person's result applies to the whole household. The Ministry of the Interior says the incident involves the records of entire households. MODA says the data suspected of leaking consists of the fields on a household registration transcript, such as the national ID number, and does not include credit cards, bank accounts, mobile numbers or email addresses.
+
+The bypassed program went into use in July 2026, and MODA believes the attackers began reading data in early November. On 16 December MODA found an abnormal rise in activity on the system, reported it within an hour to the Administration for Cyber Security and the Executive Yuan (Taiwan's cabinet), and took steps to block the attack. The bypassed program has since been taken out of service, and MODA says the verification programs now available are working normally. MODA told the public only at a press conference on 29 December, with the lookup opening a day later.
+
+On the evening of 30 December, MODA responded to questions about the 13-day gap. It said MyData does not store people's personal data, so it first had to assess whether there had been a leak and how far it reached. Once it found that household registration data might have leaked, it also had to compare records with the agency that holds the data to establish who was affected and how they could be notified.
 
 :::figure The 13 days between discovery and disclosure in the MyData incident
 The Ministry of Digital Affairs found the anomaly on 16 December and reported it within an hour to the Administration for Cyber Security and the Executive Yuan. It told the public 13 days later, on 29 December, and opened a lookup on 30 December for people to check whether they are affected.
@@ -96,7 +108,7 @@ MODA gives two reasons for not notifying people individually: the data suspected
 
 We, a community based in Taiwan, hope the government will reconsider its decision not to notify people individually. Household registration offices already have registered addresses, so those affected could be told by letter. We also know that letters have limits: writing to more than 400,000 households takes money and time, the letters could be imitated, and some may never arrive because a registered address is not always where someone lives. If the government first announced that letters were coming and that they would contain no links, recipients would have a way to tell real ones from fake ones.
 
-If a vulnerability had to be fixed or the scope established before the announcement, we hope the government will say so. People need to know the reason before they can judge whether a 13-day wait was justified.
+Establishing who was affected takes time, and we understand that reason. But MODA already suspected a leak on 16 December and reported it to the cabinet that day. We think it could have told the public what it knew then and warned people about impersonation scams, and opened the lookup once it had confirmed who was affected.
 
 Under Taiwan's current Personal Data Protection Act, the duty to notify applies only when an agency has violated the Act, and only after the facts have been established. The Act's enforcement rules require prompt notification in writing or by similar means but set no number of days, and allow a notice online or in the news media instead when the cost would be too high.
 
