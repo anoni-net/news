@@ -67,6 +67,7 @@ authors:
 - `indian` 印度手机号
 - `check` SIM 卡在手机里
 - `continue` 继续使用
+- `unbound` 仍无法绑定
 - `limited` 限制、登出
 :::
 
