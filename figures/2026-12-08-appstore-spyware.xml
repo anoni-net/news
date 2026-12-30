@@ -1,0 +1,15 @@
+<!-- 流向圖解：上方的虛線是更新系統後擋下的 WhatsApp 資料，下方的粗線是使用者同意權限之後仍會被取得的資料 -->
+<figure kind="flow" height="232">
+  <line d="M83 44H290Q316 44 316 70V127" dash="yes" arrow="end"/>
+  <badge icon="close-thick" x="186.5" y="44"/>
+  <label text="blocked" x="186.5" y="28"/>
+  <node icon="message-text-outline" x="56" y="44" label="chats" wrap="18"/>
+  <line d="M250 165H279" tone="risk" arrow="end"/>
+  <box x="4" y="112" w="246" h="112" tone="risk"/>
+  <label text="granted" x="127" y="134" tone="risk"/>
+  <node icon="microphone" x="34" y="170" r="20" label="mic"/>
+  <node icon="map-marker-outline" x="94" y="170" r="20" label="place"/>
+  <node icon="contacts-outline" x="158" y="170" r="20" label="contacts"/>
+  <node icon="image-outline" x="219" y="170" r="20" label="photos"/>
+  <node icon="bug" x="316" y="165" r="27" tone="risk" label="spyware"/>
+</figure>

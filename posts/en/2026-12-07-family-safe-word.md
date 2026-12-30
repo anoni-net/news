@@ -63,7 +63,27 @@ When the author was a child, the family had a password of its own, kept for emer
 
 To check who is on the line, you first ask the other person to read out the first three digits of the current code, and they then ask you for the last three. The author asks for checks in both directions because "it's very easy for a scammer to say 'Yes, that's the correct code' without knowing the actual code." Reading half each lets both checks use the same code, without waiting 30 seconds for the next one. The cost is that three digits allow only 1,000 combinations, so a scammer has a one-in-a-thousand chance of guessing right, which the author considers an acceptable risk.
 
+:::figure Two-way check with a shared family code
+Each phone combines the family's shared key with the current time to compute the same six digits. The other person reads out the first three digits and you read out the last three, so each side can check that the other knows the same code.
+- `key` Shared key
+- `you` You
+- `family` Family
+- `first` First 3 of the shared code
+- `last` Then the last 3
+:::
+
 Among the limits the author lists, if a phone is stolen, unlocked or hacked, whoever holds it can read out the correct code. In the author's words, "You have verified the code, but not the person." The scheme also cannot stop someone coercing a family member, or someone sitting between the two people and relaying the numbers each side reads out.
+
+:::figure Hanging up and checking when a caller has no code word
+If the caller cannot give the code word or something feels wrong, hang up first, then call the number you already have or ask another family member. A correct answer only proves that the caller knows the agreed secret.
+- `you` You
+- `wrong` No code word
+- `hangup` Hang up
+- `number` Call known number
+- `others` Ask a relative
+- `right` Correct code word
+- `secret` Only proves they know
+:::
 
 ## Perspective {#perspective}
 

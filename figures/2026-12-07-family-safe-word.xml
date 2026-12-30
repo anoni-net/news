@@ -1,0 +1,12 @@
+<!-- 流向圖解：兩支手機用同一把密鑰算出同一組碼，對方先念前三位，你再念後三位 -->
+<figure kind="flow" height="212">
+  <line d="M152 40H78Q52 40 52 66V93" arrow="end"/>
+  <line d="M208 40H282Q308 40 308 66V93" arrow="end"/>
+  <line d="M279 116H90" tone="key" arrow="end"/>
+  <line d="M81 148H270" tone="key" arrow="end"/>
+  <label text="first" x="180" y="106" tone="key"/>
+  <label text="last" x="180" y="172" tone="key"/>
+  <node icon="key-variant" x="180" y="40" label="key"/>
+  <node icon="cellphone" x="52" y="132" r="29" label="you"/>
+  <node icon="cellphone" x="308" y="132" r="29" label="family"/>
+</figure>

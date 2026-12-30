@@ -1,0 +1,13 @@
+<!-- 判斷圖：粗線是已經看到核取方塊的人，取消勾選後記錄可以保留。細線是還沒看到的人，目前只能關閉記錄 -->
+<figure kind="decision" height="232">
+  <line d="M62 100C92 100 82 50 116 50H281" tone="key" arrow="end"/>
+  <line d="M62 118C92 118 84 172 116 172H284" arrow="end"/>
+  <label text="shown" x="190" y="38" tone="key"/>
+  <label text="missing" x="190" y="194"/>
+  <label text="goal" x="178" y="115"/>
+  <node icon="account" x="36" y="109" label="you"/>
+  <node icon="checkbox-blank-outline" x="318" y="50" r="27" tone="key" label="uncheck"/>
+  <label text="kept" x="318" y="110" scale="small"/>
+  <node icon="history" x="318" y="172" r="25" label="off"/>
+  <badge icon="close-thick" x="338" y="154"/>
+</figure>
