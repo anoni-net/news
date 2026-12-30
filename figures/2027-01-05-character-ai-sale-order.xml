@@ -1,0 +1,14 @@
+<!-- 判斷圖：買家保管舊對話，本人決定之前不得使用。粗框是由你決定，保留與不保留兩條線粗細相同 -->
+<figure kind="decision" height="232">
+  <line d="M82 109H139" arrow="end"/>
+  <line d="M203 100C234 100 216 50 246 50H286" arrow="end"/>
+  <line d="M203 118C234 118 216 172 246 172H286" arrow="end"/>
+  <label text="keep" x="252" y="34"/>
+  <label text="refuse" x="252" y="194"/>
+  <label text="silent" x="244" y="212" scale="small"/>
+  <node icon="lock-outline" x="54" y="109" label="store"/>
+  <label text="locked" x="54" y="168" scale="small"/>
+  <node icon="account" x="175" y="109" r="27" tone="key" label="you"/>
+  <node icon="message-text-outline" x="320" y="50" label="use"/>
+  <node icon="delete-outline" x="320" y="172" label="delete"/>
+</figure>
