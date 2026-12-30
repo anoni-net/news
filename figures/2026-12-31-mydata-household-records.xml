@@ -1,0 +1,17 @@
+<!-- 時間軸：發現與通報是 2026 年 12 月 16 日，公布是 12 月 29 日，隔天開放查詢。位置用（年內第幾天 − 1）÷ 365 換算 -->
+<figure kind="timeline" height="176">
+  <axis x="24" y="130" w="222" from="2026.94871" to="2026.99468"/>
+  <line d="M@2026.95616 88V130"/>
+  <line d="M@2026.99178 90V130" tone="key"/>
+  <bar x1="@2026.95616" x2="@2026.99178" y="130" tone="key"/>
+  <!-- 箭頭畫在端點外 9，兩端對到發現與公布 -->
+  <line d="M69 108H223" tone="key" arrow="both"/>
+  <label text="gap" x="146" y="98" tone="key" scale="large"/>
+  <node icon="magnify" x="@2026.95616" y="66" r="22" label="found" at="above" wrap="14"/>
+  <node icon="bullhorn-outline" x="@2026.99178" y="66" r="22" tone="key" label="public" at="above" wrap="14"/>
+  <label text="found-date" x="@2026.95616" y="156"/>
+  <label text="public-date" x="@2026.99178" y="156"/>
+  <!-- 開放查詢在公布隔天，標籤放在軸的右邊，跟公布的日期分開 -->
+  <dot x="@2026.99452" y="130"/>
+  <label text="lookup" x="262" y="135" align="start" wrap="14"/>
+</figure>
