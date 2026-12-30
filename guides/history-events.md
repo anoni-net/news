@@ -36,6 +36,8 @@
 - 已用 2027 `01-08`｜事件｜事件日期 2009-01-08｜LK（可倫坡）｜《The Sunday Leader》總編輯開車上班途中遇襲，當天死亡，報社 1 月 11 日刊出署名他的社論｜社論預告了他的死，也寫到總統下令的調查不會有結果。警方多次重啟調查又停滯，2026-12-08 公安部長在國會表示再度重啟｜來源：「Top Sri Lankan editor shot dead」http://news.bbc.co.uk/2/hi/south_asia/7817422.stm ，發布者：BBC News（2009-01-08）。社論全文的轉載 https://newmatilda.com/2009/01/22/and-then-they-came-me/ ，發布者：New Matilda（2009-01-22）。「Evidence unfolding before courts on Lasantha's Murder」https://www.dailymirror.lk/expose/Evidence-unfolding-before-courts-on-Lasantha-s-Murder/333-147877 ，發布者：Daily Mirror。「Sri Lanka must deliver justice for Lasantha Wickrematunge as murder probe reopens」https://cpj.org/2026/12/sri-lanka-must-deliver-justice-for-lasantha-wickrematunge-as-murder-probe-reopens/ ，發布者：CPJ（2026-12-17）｜日期已對到當時的報導（2026-12-30 核對。死因有槍傷、頭骨刺傷與鈍器毆打三種說法，攻擊者人數也不一致，不要擇一寫成事實。社論有同事代筆的說法，沒有核對到原文，所以寫「署名他的社論」）｜畫面：遇害前在筆記本寫下兩個機車車牌號碼，警方紀錄簿登記號碼的幾頁後來被抽走。隔年續寫可用重啟調查的結果
 - `01-08`｜法律與判決｜事件日期 1974-01-08｜KR｜總統發布緊急措施第 1 號，當天 17 時施行，批評憲法、主張修憲或散布謠言的人可以不經法官的令狀逮捕，處 15 年以下徒刑｜維新體制以緊急措施處罰言論的開始｜來源：「대통령긴급조치제1호」https://ko.wikisource.org/wiki/%EB%8C%80%ED%86%B5%EB%A0%B9%EA%B8%B4%EA%B8%89%EC%A1%B0%EC%B9%98%EC%A0%9C1%ED%98%B8 ，發布者：韓文維基文庫｜日期已對到條文（2026-12-30 核對，2027 寫稿時當 01-08 的 `also`。憲法法院 2013-03-21 宣告違憲只見於搜尋摘要，寫之前要核對）
 - `01-08`｜事件｜事件日期 1996-01-08｜TR｜土耳其記者在伊斯坦堡採訪獄中死者的葬禮時遭警方拘押，之後死亡｜警察因記者在拘押中死亡而受審｜來源：「CPJ Expresses Dismay Over Goktepe Verdict」https://cpj.org/1999/07/cpj-expresses-dismay-over-goktepe-verdict/ ，發布者：CPJ（1999-07-12）｜只有二手來源（2026-12-30 查證，受審人數與刑度各來源不一。以特定個人為主角，`also` 不收，是 2027 年 `01-08` 主事件的備選）
+- 已用 2027 `01-10`｜事件｜事件日期 1908-01-10｜ZA（英屬川斯瓦）｜甘地在約翰尼斯堡因違反 48 小時離境命令被判監兩個月、不服勞役，命令的起因是拒絕依 1907 年的亞洲人登記法登記｜登記法適用亞洲男性，警察可隨時查驗登記證，按指紋寫在施行規則。1 月底以自願登記和解，8 月 16 日焚燒登記證｜來源：《甘地全集》第 8 卷 https://commons.wikimedia.org/wiki/File:The_Collected_Works_of_Mahatma_Gandhi,_vol._8.pdf （冊頁 119 甘地 1908 年 3 月自述「It was on the 10th of January, 1908, in the afternoon of a Friday」，冊頁 36 至 38 庭審報導）。第 7 卷 https://commons.wikimedia.org/wiki/File:The_Collected_Works_of_Mahatma_Gandhi,_vol._7.pdf （附錄收登記法與施行規則）。上院辯論 https://api.parliament.uk/historic-hansard/lords/1907/may/29/transvaal-registration-bill ，發布者：Hansard（1907-05-29）｜日期已對到接近當時的紀錄（2026-12-30 查證。South African History Online 寫 1 月 11 日，不採。同判的人數各來源不同，登記法何時廢止沒有查，不寫成從未廢除）｜畫面：支持者擠滿法院入口，他請求判最重的刑，裁判官說這多少是政治犯罪。8 月把登記證放進大鍋澆上石蠟點燃，當時的報紙寫約 1,300 張
+- `01-10`｜事件｜事件日期 2013-01-10｜CN｜《南方周末》新年獻詞遭改、員工罷工之後照常出刊，新的一期沒有提到爭議｜接續 `01-03` 那一條｜來源：「Special Feature: The 'Southern Weekly' Controversy」https://freedomhouse.org/report/china-media-bulletin/special-feature-southern-weekly-controversy ，發布者：Freedom House（2013-01-17）｜只有二手來源（2026-12-30 核對，2027 寫稿時當 01-10 的 `also`）
 - `01-25`｜法律與判決｜事件日期 1999-01-25｜TW｜出版法經總統令廢止（1930 年制定，最後一次修正是 1997-05-07 的第 8、46 條）｜戒嚴與威權時期出版登記的主要法源終止｜來源：「出版法 沿革」https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=P0030001 ，發布者：法務部全國法規資料庫（沿革第 8 項「中華民國八十八年一月二十五日總統華總一義字第 8800015690 號令公布廢止」）｜日期已對到一手來源
 - `01-29`｜法律與判決｜事件日期 2014-01-29｜TW｜總統令修正公布通保法第 1、5～7、12、13、15、16、18、27、32 條，增訂第 3-1、11-1、16-1、18-1、32-1 條，自公布後五個月施行｜2007 年後的修正，增訂條文含第 3-1、11-1、16-1、18-1、32-1 條（內容要對條文）｜來源：「通訊保障及監察法 沿革」https://law.moj.gov.tw/LawClass/LawHistory.aspx?pcode=K0060044 ，發布者：法務部全國法規資料庫（沿革第 4 項）｜日期已對到一手來源
 - `03-19`｜事件｜事件日期 2004-03-19｜US｜Tor 0.0.2 釋出，公告寫這是 2002 年 9 月 0.0.1 之後的第一個 actual-release｜Tor 早期公開版本的一個節點（0.0.1 只有月份，沒有日）｜來源：「Tor 0.0.2 is out」https://archive.torproject.org/websites/lists.torproject.org/pipermail/tor-announce/2004-March/000053.html ，發布者：Tor 專案 tor-announce 郵件列表（Fri Mar 19 09:18:18 UTC 2004，副本 tor002.txt）｜日期已對到一手來源（Tor 的 2002-09-20 alpha 版與 2003 年開放原始碼釋出日沒有一手來源，不列）
@@ -171,6 +173,7 @@
 - `01-06` 2011 突尼西亞抗爭期間的部落客搜捕
 - `01-08` 1974 韓國緊急措施第 1 號
 - `01-08` 2009 斯里蘭卡總編輯遇害與死後刊出的社論
+- `01-10` 2013 《南方周末》罷工後的新一期
 - `11-29` 1934 戒嚴法的郵電與出版條款
 - `11-30` 1980 韓國言論統廢合與 TBC、DBS 停播
 - `12-01` 2010 Amazon 停止託管維基解密
@@ -213,6 +216,7 @@
 
 ### 身分與實名
 - `01-05` 2004 美國 US-VISIT 對入境外國人採集指紋與照片
+- `01-10` 1908 川斯瓦的亞洲人登記制度與甘地入獄
 - `12-11` 2014 香港金鐘清場時的離場登記
 - `12-12` 1931 戶籍法
 - `12-25` 1946 憲法的秘密通訊自由與戶籍的並行（憲法面）
