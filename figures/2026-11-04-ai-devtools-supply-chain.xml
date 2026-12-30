@@ -1,0 +1,12 @@
+<!-- 流向圖解：竄改版擴充套件從市集進到電腦。橘色是資料送給攻擊者，粗框是留在電腦上的金鑰與設定 -->
+<figure kind="flow" height="258">
+  <line d="M71 62H132" arrow="end"/>
+  <line d="M202 62H282" tone="risk" arrow="end"/>
+  <line d="M170 122V158" tone="key" arrow="end"/>
+  <dot x="242" y="62" tone="risk"/>
+  <node icon="storefront-outline" x="44" y="62" label="market" wrap="12"/>
+  <node icon="laptop" x="170" y="62" r="27" label="you"/>
+  <node icon="account-alert-outline" x="318" y="62" tone="risk" label="attacker"/>
+  <label text="sent" x="243" y="34" tone="risk" wrap="14"/>
+  <node icon="key-variant" x="170" y="194" tone="key" label="left" wrap="26"/>
+</figure>

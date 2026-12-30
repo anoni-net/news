@@ -57,6 +57,15 @@ authors:
 
 同一份文档也提到，macOS 与 Xcode Command Line Tools 附带的 curl、git、python3、ruby、perl 与 openssl，会拿 `/etc/ssl/cert.pem` 这个文件验证证书。证书连到文件里的根时，这些工具不检查 Apple 的封锁，也不检查证书有没有被吊销。Apple 写这个文件会在之后的 macOS 更新里更新，没有写是哪个版本、什么时候推出。
 
+:::figure Mac 上 eMudhra 证书的封锁范围（2026/11/2）
+Safari、Mail 等 App 已经自动封锁受影响的证书，用户不必另外设置。macOS 内置的 git、curl 等命令行工具在之后的软件更新之前，仍可能接受这些证书。
+- `you` 你的 Mac
+- `apps` Safari、Mail 等
+- `blocked` 已封锁 受影响证书
+- `cli` 内置命令行工具
+- `accept` 仍可能 接受证书
+:::
+
 一位 Mozilla 工程师为事件搭建了说明页，10 月 28 日另外写了一页谈 Apple 的工具。依该页，10 月 26 日推出的 macOS 27.2 没有修复问题，还让用户手动移除根证书的处理失效。位于连接路径上的攻击者可以让 git 从 `https://` 远程取得攻击者挑的代码，也能拦截 GitHub token 这类登录信息。到 11 月 2 日，本文没有查到 macOS 27.2 之后的修复版本。
 
 Microsoft 10 月 28 日在 Microsoft 365 消息中心的公告提到，Windows 的不信任证书列表（Disallowed Certificate Trust List）已经封锁受影响的证书颁发机构。Edge 与 WebView2（Windows App 内嵌网页用的组件）另外通过组件更新收到 CRLSet，也就是在后台下载的封锁列表，不必安装新版浏览器。公告也写到 Microsoft 已发布 Windows 与 Edge 的更新，从信任列表移除这些证书层级的相关证书，没有写 Edge 的日期。

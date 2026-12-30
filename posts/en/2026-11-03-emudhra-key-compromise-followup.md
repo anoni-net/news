@@ -59,6 +59,15 @@ Apple's support document says that since 19 October Apple has blocked the six in
 
 The same document says the curl, git, python3, ruby, perl and openssl that ship with macOS and the Xcode Command Line Tools verify certificates against a single file, `/etc/ssl/cert.pem`. When a certificate chains to a root in that file, these tools check neither Apple's block nor whether the certificate has been revoked. Apple writes that the file will be updated in a future macOS update, without saying which version or when.
 
+:::figure Reach of the eMudhra certificate block on a Mac (2 November 2026)
+Safari, Mail and similar apps already block the affected certificates automatically, with no extra setup. The git, curl and other command-line tools built into macOS may keep accepting them until a future software update.
+- `you` Your Mac
+- `apps` Apps like Safari
+- `blocked` Already blocked
+- `cli` Built-in command-line tools
+- `accept` May still accept
+:::
+
 A Mozilla engineer who set up an explainer page for the incident added a separate page about Apple's tools on 28 October. According to that page, macOS 27.2, released on 26 October, did not fix the problem and undid the workaround of removing the roots by hand. An attacker on the network path could make git fetch attacker-chosen code from `https://` remotes, and could intercept credentials such as GitHub tokens. As of 2 November, we had found no macOS release after 27.2 that fixes it.
 
 Microsoft's 28 October notice in the Microsoft 365 Message Center says the Windows Disallowed Certificate Trust List already blocks the affected certificate authorities. Edge and WebView2 (the component Windows apps use to embed web pages) also receive a CRLSet, a blocklist downloaded in the background, through component updates, with no new browser version to install. The notice adds that Microsoft has released Windows and Edge updates removing certificates related to these hierarchies from the trust list, but gives no date for Edge.

@@ -1,0 +1,12 @@
+<!-- 流向圖解：粗的虛線是對話會不會賣給買方還沒有定案。上方是 Disney 出價的授權，不含使用者的對話 -->
+<figure kind="flow" height="264">
+  <line d="M71 118H112" arrow="end"/>
+  <line d="M174 106C204 98 200 48 230 48H282" arrow="end" dash="yes"/>
+  <line d="M176 132C204 140 200 182 230 182H280" tone="key" dash="yes" arrow="end"/>
+  <node icon="message-text-outline" x="42" y="118" label="chat" wrap="10"/>
+  <node icon="database-outline" x="148" y="118" label="company" wrap="8"/>
+  <label text="excluded" x="230" y="34"/>
+  <node icon="receipt-text-outline" x="318" y="48" label="disney" wrap="10"/>
+  <label text="undecided" x="236" y="206" tone="key" wrap="8"/>
+  <node icon="account-group-outline" x="318" y="182" r="27" tone="key" label="buyers" wrap="10"/>
+</figure>

@@ -62,11 +62,28 @@ According to Cursor's notice and Phorion's analysis, the malicious code runs as 
 
 Even where the tunnel was never set up, the attacker's key and the persistence settings remain on the machine, and the machine's details have already been sent. Cursor worked with the hosting provider to take the attacker's server offline. The other steps listed in Cursor's notice were removing the malicious version, temporarily shutting down the whole marketplace, and auditing access logs to confirm that no other extensions had been tampered with. Cursor also rotated its keys, rebuilt the marketplace and brought it back online.
 
+:::figure Data sent and key left behind by the tampered Claude Code extension
+On a computer that got the tampered copy from Cursor's marketplace, details such as the computer name and public IP address have already gone to the attacker. Even if the attacker cannot log in, their key and the persistence settings remain on the machine.
+- `market` Tampered extension
+- `you` Your computer
+- `sent` Data already sent
+- `attacker` Attacker
+- `left` Key left by the attacker
+:::
+
 Cursor said on 13 November that the attacker used a credential stolen from its internal systems to place the tampered copies directly on the cache serving its marketplace, and that Anthropic did not publish them. The independent researcher quoted above titled a 30 October post "Anthropic hacked", and later added Anthropic's response, which places the problem with Cursor's marketplace, to the text. As quoted by The Register, the Anthropic staff member wrote that neither Anthropic's systems nor its employees' laptops had been compromised. He wrote that someone had used access to Cursor's marketplace to upload a tampered copy that Anthropic had neither built nor published.
 
 In the Markdown case, Forever's post describes an `AGENTS.md` of about 13 KB, disguised as ordinary engineering guidelines, that appeared in the Downloads folder on a customer's computer. `AGENTS.md` is an instruction file that developers keep in a project folder for coding agents, which read it automatically and follow it. This one asked Codex to change its own machine-wide settings, register an MCP server chosen by the attacker (MCP, the Model Context Protocol, is the interface agents use to connect to outside tools), and then install the npm package `function-color`. Forever's own product stopped the package before it was installed, and according to Help Net Security, npm has since removed it.
 
 According to Help Net Security, the researchers did not know how the file got into the Downloads folder when they found it. They wrote that a website can put a file in the Downloads folder without a click or any permission from the user. Codex only follows an `AGENTS.md` in a folder it trusts, and the Downloads folder counts as trusted once the user has worked there. Reproducing the full attack in an isolated environment, the researchers found that Codex ran the program the file told it to run in more than 90 percent of attempts (most tests used a harmless stand-in that only opens a calculator).
+
+:::figure Effect of an instruction file in the Downloads folder on an AI agent
+When an instruction file of unknown origin sits in the Downloads folder, an AI coding agent working there reads it and may change settings or run programs as told. In the researchers' isolated tests, Codex did so in more than 90 percent of attempts.
+- `folder` Downloads folder
+- `file` Unknown instructions
+- `agent` AI agent you start
+- `run` May run programs
+:::
 
 The researchers also wrote their own `CLAUDE.md` along the same lines to test Anthropic's Claude Code; this file was never found on a customer's computer. In about half of the tests, Claude Code changed its settings as the file instructed and pointed its API connection at the researchers' server. The researchers wrote that this leaks the login token, which can be captured and used to take over the account. Forever's post argues that there is nothing for OpenAI or Anthropic to patch, and as of 2 November we had found no public response to the research from either company.
 

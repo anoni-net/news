@@ -69,6 +69,16 @@ The version of Google's privacy policy that took effect on 16 October adds an ex
 
 According to The Verge's report of 23 October, people who have already used Personal Intelligence to connect Gmail or Photos to AI Mode (a search feature that answers questions conversationally) and other Search tools may now see ads based on the content of their email and photos. Google's comparison of the two versions shows that the 1 October text did not have the closing clause "unless you choose to make data from these services available to other Google services that support personalized ads". A new sentence states that users may allow Search or Gemini Apps to access data from Photos, Gmail and Drive, and that Search may process some of that data to personalize content, including ads. The sentence on ads also changed from ads based on "interests and activity" to ads based on "interests, activity, or personalized content from Google services".
 
+:::figure Conditions for ad use of Gmail and Photos data (November 2026)
+For people who have not connected Gmail or Photos to other Google services, email and photo content is not used for personalized ads. For people who chose to connect them to Google Search, some of that data may be used for personalized ads.
+- `yours` Your Gmail and Photos
+- `unlinked` Not connected
+- `ads` personalized ads
+- `unused` Not used for
+- `linked` Connected to Search
+- `maybe` May be used for
+:::
+
 In the example in the policy's additional context, a user asks Search about a recent hotel booking, and Search may use booking details from an email to suggest things to do near the hotel. According to the Search help page, connecting once gives all Search services access to Gmail and Photos, including Google Search, AI Mode, Discover (the feed of recommended articles on the Google app's home screen), Maps, Shopping, Flights, Hotels, Translate and News. Drive, which the policy mentions, was not among the apps that could be connected on the help page when we checked on 1 November. Ask Maps in Google Maps (a feature for asking about routes and places conversationally) can also be connected to Gmail, and as of 1 November its listed regions in Asia were only India, Japan and Indonesia, not Taiwan.
 
 ## Perspective {#perspective}

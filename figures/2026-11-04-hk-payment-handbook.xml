@@ -1,0 +1,18 @@
+<!-- 流向圖解：一筆電匯經過三家銀行，粗框是每一站都能查閱雙方身分。下面是可疑交易報告，可能沒有通知當事人 -->
+<figure kind="flow" height="272">
+  <box x="62" y="10" w="230" h="140" tone="key"/>
+  <line d="M53 56H66" arrow="end"/>
+  <line d="M117 56H144" arrow="end"/>
+  <line d="M195 56H222" arrow="end"/>
+  <line d="M273 56H298" arrow="end"/>
+  <line d="M174 150V185" arrow="end"/>
+  <node icon="account" x="32" y="56" r="19" label="you"/>
+  <node icon="bank-outline" x="96" y="56" r="19" label="send" wrap="9"/>
+  <node icon="bank-outline" x="174" y="56" r="19" label="mid" wrap="9"/>
+  <node icon="bank-outline" x="252" y="56" r="19" label="receive" wrap="9"/>
+  <node icon="account" x="328" y="56" r="19" label="payee" wrap="9"/>
+  <icon icon="card-account-details-outline" x="96" y="130" size="22" tone="key"/>
+  <label text="ids" x="112" y="135" tone="key" align="start"/>
+  <node icon="account-search-outline" x="174" y="218" r="22" label="fiu" wrap="30"/>
+  <label text="report" x="186" y="172" align="start"/>
+</figure>
