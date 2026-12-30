@@ -54,6 +54,17 @@ The studies use the term technology-facilitated violence for harm committed, ass
 
 All four studies found a digital divide, with limited internet access, devices and skills leaving communities more exposed to disinformation, fraud, surveillance and attacks. The research began in 2024 with more than 20 Indigenous communities across the four countries, using feminist participatory methods with community researchers at every stage. Responses documented include communities running their own radio station, social media accounts and intranet, and setting their own digital protection practices. One conclusion is that the true cost of outside digital technologies and infrastructure for such communities needs better evaluation, taking into account their relationship with their environment and culture.
 
+:::figure Apps and codes visible on a shared phone
+When family members, neighbours and co-workers share one phone, whoever picks it up can see logged-in apps, notifications and SMS codes. The people sharing it need to agree on how they protect it.
+- `you` You
+- `others` Other users
+- `phone` Shared phone
+- `visible` Visible to all
+- `apps` Logged-in apps
+- `notices` Notifications
+- `codes` SMS codes
+:::
+
 ## Perspective {#perspective}
 
 The research team behind one of the reports found that in many cases a single phone is shared among family members, neighbours and co-workers, so they treat digital security as a matter for the household, neighbourhood and community, not only the individual. Participants named only a few protective practices, such as setting social media profiles to private and avoiding topics that could provoke attacks, which the report notes is itself a form of silencing.

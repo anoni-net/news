@@ -1,0 +1,12 @@
+<!-- 判斷圖：粗線是現在從 F-Droid 或網站安裝不受影響。虛線框是 2027 年擴大後，沒有註冊的 App 的兩種安裝方式 -->
+<figure kind="decision" height="252">
+  <line d="M62 100C96 100 84 50 120 50H280" tone="key" arrow="end"/>
+  <line d="M62 118C86 118 72 180 101 180" dash="yes" arrow="end"/>
+  <label text="now" x="194" y="38" tone="key"/>
+  <node icon="cellphone" x="36" y="109" label="you" wrap="10"/>
+  <node icon="check-bold" x="318" y="50" r="27" tone="key" label="direct" wrap="12"/>
+  <box x="112" y="126" w="240" h="120" dash="yes"/>
+  <label text="later" x="232" y="146"/>
+  <node icon="calendar" x="174" y="180" r="20" label="wait" wrap="14"/>
+  <node icon="console" x="290" y="180" r="20" label="adb" wrap="14"/>
+</figure>

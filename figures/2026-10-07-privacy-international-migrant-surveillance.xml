@@ -1,0 +1,13 @@
+<!-- 流向圖解：手機被扣押之後，四種資料都可能被讀出來，包含已刪除的內容，讀出的資料用來審查庇護申請 -->
+<figure kind="flow" height="224">
+  <line d="M66 108H89" tone="risk" arrow="end"/>
+  <line d="M258 108H284" arrow="end"/>
+  <box x="98" y="8" w="160" h="208" tone="risk"/>
+  <label text="read" x="178" y="32" tone="risk"/>
+  <node icon="cellphone" x="40" y="108" label="phone" wrap="10"/>
+  <node icon="image-outline" x="138" y="66" r="19" label="photo"/>
+  <node icon="contacts-outline" x="218" y="66" r="19" label="contacts"/>
+  <node icon="delete-outline" x="138" y="150" r="19" label="deleted" wrap="10"/>
+  <node icon="map-marker-outline" x="218" y="150" r="19" label="place" wrap="10"/>
+  <node icon="account-search-outline" x="318" y="108" label="review" wrap="10"/>
+</figure>

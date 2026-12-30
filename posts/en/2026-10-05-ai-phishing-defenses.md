@@ -52,6 +52,17 @@ FPF cites KnowBe4, a security awareness training company, which estimates AI-ass
 
 The automated techniques in this research include reconnaissance on targets, more personalised lures, small variations such as in subject lines to avoid detection, and lures in several languages. The result reads as if written for the recipient, for example impersonating a colleague.
 
+:::figure One-time codes and passkeys on a phishing site
+A one-time code can be stolen through a fake website. According to Google's security blog, a device signing in with a passkey shares its sign-in signature only with Google's websites and apps, never with a phishing site.
+- `you` You
+- `otp` One-time code
+- `passkey` Passkey
+- `stolen` Can be stolen
+- `only` Real site only
+- `fake` Fake website
+- `real` Real website
+:::
+
 ## Perspective {#perspective}
 
 Large language models imitate a voice well, so spotting scams by bad grammar or clumsy translation is likely becoming unreliable, in Chinese as in English. FPF's four red flags do not depend on the writing: a sender address that does not match, or merely resembles, the claimed organisation; links unrelated to the service; pressure or urgency; and unsolicited attachments. FPF suggests typing addresses yourself and previewing dubious files in Google Drive or converting them with Dangerzone.

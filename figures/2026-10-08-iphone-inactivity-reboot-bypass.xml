@@ -1,0 +1,12 @@
+<!-- 流向圖解：輸入密碼後進入部分資料沒有加密的狀態，粗線是長時間鎖定後自動重新啟動，回到完全加密。廠商宣稱的繞過手法未經驗證，不畫 -->
+<figure kind="flow" height="214">
+  <line d="M96 76H252" arrow="end"/>
+  <line d="M266 104H108" tone="key" arrow="end"/>
+  <label text="passcode" x="180" y="64"/>
+  <label text="restart" x="180" y="126" tone="key"/>
+  <label text="hours" x="180" y="146" scale="small"/>
+  <node icon="lock-outline" x="66" y="90" r="30" tone="key" label="before" wrap="10"/>
+  <node icon="cellphone" x="294" y="90" r="30" tone="risk" label="after" wrap="10"/>
+  <label text="full" x="66" y="180" tone="key" wrap="14"/>
+  <label text="partial" x="294" y="180" tone="risk" wrap="14"/>
+</figure>

@@ -61,6 +61,17 @@ Talos's report says the attacker built the card from four inline PNG images and 
 
 Talos also writes that the visible sender impersonated an institution the recipient trusted. In one message Talos reviewed, the envelope sender used the attacker's own domain and passed SPF but failed DMARC, both checks that receiving servers use to verify the sending domain. The impersonated institution's domain had a DMARC policy that was not enforced, so the message was still delivered.
 
+:::figure Fake attachment images and real attachments in desktop Gmail
+The phishing emails use images in the body to imitate an attachment preview, and a click starts an infection on Windows computers. According to Gmail's help page, hovering over a real attachment shows Download and Add to Drive icons.
+- `mail` Email
+- `fake` Fake card image
+- `click` Click
+- `infected` Infection starts
+- `real` Real attachment
+- `hover` Hover
+- `icon` Download icon shows
+:::
+
 ## Perspective {#perspective}
 
 Talos's report says Gmail rendered the attacker's HTML faithfully in the browser, which is why an image in the body can look exactly like an attachment card. iThome reported that the fake card sits below the message text, and Gmail's help page places real attachments at the bottom of the message, so in our reading position alone does not tell them apart. According to Gmail's help page, hovering over a real attachment shows a Download icon and an Add to Drive icon.

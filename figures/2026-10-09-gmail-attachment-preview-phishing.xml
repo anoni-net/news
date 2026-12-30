@@ -1,0 +1,14 @@
+<!-- 判斷圖：上面是內文裡仿冒附件的圖片，點下去電腦會被感染。下面是真正的附件，游標懸停會出現下載圖示 -->
+<figure kind="decision" height="256">
+  <line d="M62 100C92 100 82 50 110 50" tone="risk" arrow="end"/>
+  <line d="M62 122C92 122 82 178 112 178" arrow="end"/>
+  <line d="M173 50H282" tone="risk" arrow="end"/>
+  <line d="M171 178H284" arrow="end"/>
+  <label text="click" x="230" y="38" tone="risk"/>
+  <label text="hover" x="230" y="166"/>
+  <node icon="email-outline" x="36" y="111" label="mail" wrap="10"/>
+  <node icon="image-outline" x="146" y="50" r="27" tone="risk" label="fake" wrap="12"/>
+  <node icon="file-document-outline" x="146" y="178" label="real" wrap="12"/>
+  <node icon="bug" x="318" y="50" r="27" tone="risk" label="infected" wrap="12"/>
+  <node icon="download" x="318" y="178" label="icon" wrap="12"/>
+</figure>
