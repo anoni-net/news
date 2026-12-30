@@ -76,6 +76,16 @@ Providers can already scan content that is not end-to-end encrypted on a volunta
 
 For people who use encrypted messaging apps such as Signal, their messages were, as of late November, provisionally outside the scanning under negotiation. In June, netzpolitik summarised leaked internal documents and wrote that the Commission, the Council and the Parliament had "provisionally agreed" in the trilogue (the procedure in which the three institutions merge their versions into a single text) to exclude encrypted content, though this could still change before the final text. A Council document from July also records that the Parliament made the protection of end-to-end encrypted communications a condition for discussing detection.
 
+:::figure Provisional scope of the EU message scanning talks (Nov 2026)
+As of late November 2026, end-to-end encrypted chats are provisionally outside the scanning under negotiation. Providers can already choose to scan chats that are not end-to-end encrypted.
+- `excluded` Not for now
+- `voluntary` Voluntary scanning
+- `you` You
+- `encrypted` End-to-end encrypted
+- `plain` No end-to-end encryption
+- `scan` Scanning
+:::
+
 The three positions on scope are set out in an 18 November diplomatic cable from Germany's Permanent Representation to the EU, an internal report first covered by the French subscription outlet Contexte and later published in full by netzpolitik.org. According to the cable, at least nine countries back the "full scope", under which providers could voluntarily search for known material (images already confirmed and available for matching) and new material (images not yet in any database), and could also detect grooming (adults approaching children online with the intent of sexually abusing them). Several other countries support known and new material, and some want known material only.
 
 The Parliament wants searches to target specific users, to be approved in advance and to cover only known material; that is the Presidency's account in the cable, and netzpolitik describes the approval as coming from a judge. Detection orders are different from voluntary scanning: the authorities issue them to require a specific service to carry out detection, whereas voluntary scanning is the provider's own decision. The Parliament's 2023 position required such orders to be approved by a judicial authority, limited in time and used as a last resort. The Council's July record also notes that the Parliament could accept detection orders alongside voluntary searches, provided they target specific people and come with the necessary safeguards.

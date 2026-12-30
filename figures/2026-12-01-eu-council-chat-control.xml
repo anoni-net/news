@@ -1,0 +1,14 @@
+<!-- 範圍圖：端對端加密的對話暫時排除在掃描範圍外（虛線打叉），其他對話業者可以自願掃描（細線） -->
+<figure kind="scope" height="260">
+  <line d="M58 104C84 92 80 66 106 66H121" tone="key" arrow="end"/>
+  <line d="M58 126C84 138 80 176 106 176H123" arrow="end"/>
+  <line d="M184 66H222C256 66 250 104 273 110" dash="yes" arrow="end"/>
+  <line d="M180 176H222C256 176 250 134 273 128" arrow="end"/>
+  <badge icon="close-thick" x="203" y="66"/>
+  <label text="excluded" x="240" y="48" tone="key" wrap="12"/>
+  <label text="voluntary" x="264" y="198" wrap="12"/>
+  <node icon="account" x="36" y="115" label="you" r="24"/>
+  <node icon="message-lock-outline" x="156" y="66" r="27" tone="key" label="encrypted" at="above" wrap="20"/>
+  <node icon="message-text-outline" x="156" y="176" label="plain" wrap="14"/>
+  <node icon="magnify" x="312" y="119" r="28" label="scan" wrap="10"/>
+</figure>

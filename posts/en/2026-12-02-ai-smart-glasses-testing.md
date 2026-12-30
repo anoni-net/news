@@ -73,6 +73,15 @@ People nearby can hardly tell when the glasses are recording, and according to A
 
 Wearers have a hard time finding out where their data goes. All the AI features AP tested process data on external servers, mostly outside the EU, and users are not told which AI models handle their data or which companies it ends up with. Those companies may use it to train new models. For one pair, traffic went to a server in China while the app's privacy statement named Singapore.
 
+:::figure Covered recording lights and data flows in AI camera glasses
+Five of the six pairs tested kept recording after the recording light was covered, which makes it hard for people nearby to notice. The AI features send data to external servers for processing.
+- `recording` Records with light covered
+- `feature` AI features
+- `you` You, filmed
+- `glasses` Someone's glasses
+- `server` External server
+:::
+
 AP found a serious vulnerability in several of the glasses, through which someone nearby can connect to the glasses and take control without the user's login details. Whoever connects could use this to take photos and videos, or to retrieve photos and videos not yet imported to the phone. During testing one pair also made a recording without the user noticing, so wearers do not always know when their glasses are recording.
 
 The Federation of German Consumer Organisations (vzbv) announced on 24 November that it had filed an injunction suit (a lawsuit demanding that specific conduct stop) against Ray-Ban (Luxottica) at the Kammergericht, Berlin's higher regional court. vzbv argues that Ray-Ban's online shop does not tell buyers before the sale is completed that, when the glasses collect data about other people, they themselves may be the party legally responsible. Proceedings against Meta have been initiated, with vzbv arguing that Meta's advertising is misleading and that a small blinking white light is not enough to let people in public spaces know their data is being collected. Neither company signed a cease-and-desist declaration after receiving a warning letter.

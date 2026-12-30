@@ -1,0 +1,16 @@
+<!-- 判斷圖：粗線是不確認年齡也能使用平台。細線是確認年齡，框裡是業者用完資料後的兩件事 -->
+<figure kind="decision" height="264">
+  <line d="M58 96C92 84 84 48 122 48H282" tone="key" arrow="end"/>
+  <line d="M44 135C50 174 56 188 74 188H78" arrow="end"/>
+  <line d="M137 188H176" arrow="end"/>
+  <label text="skip" x="190" y="36" tone="key"/>
+  <label text="feed" x="190" y="70" scale="small"/>
+  <node icon="account" x="36" y="110" label="you" at="above"/>
+  <node icon="format-list-bulleted" x="318" y="48" r="27" tone="key" label="usable" wrap="12"/>
+  <node icon="card-account-details-outline" x="112" y="188" label="verify" wrap="12"/>
+  <box x="187" y="134" w="169" h="108"/>
+  <icon icon="delete-outline" x="205" y="161" size="22"/>
+  <label text="erase" x="221" y="166" align="start" wrap="17"/>
+  <icon icon="file-document-outline" x="205" y="211" size="22"/>
+  <label text="record" x="221" y="216" align="start" wrap="17"/>
+</figure>

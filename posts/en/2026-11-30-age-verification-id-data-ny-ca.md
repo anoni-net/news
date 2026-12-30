@@ -67,6 +67,17 @@ New York's rules apply to platforms where users spend at least 20 percent of the
 
 New York's rules also limit what companies can keep after checking someone's age. They may collect only the minimum data needed, may not use it for any other purpose, and must delete it immediately after use, or de-identify it and use it only in that state. What must be kept for five years is a record tied to the account, such as the date, the method used and whether the result was adult or minor, and under the rules, no other personally identifying data beyond this record is required to be kept. When a platform hires an outside verification company, that company is bound by the same rules.
 
+:::figure Age checks and data retention on New York social platforms
+People who prefer not to confirm their age can still use the platform and see content in a set sequence. When someone does confirm, the company must delete or de-identify the data after use and keep a record of the check for five years.
+- `you` You
+- `skip` No age check
+- `feed` Content in a set sequence
+- `usable` Still usable
+- `verify` Age check
+- `erase` Deleted or de-identified
+- `record` Record kept five years
+:::
+
 IDScan, an ID scanning company in Louisiana that scans IDs at in-person counters for clients such as car rental companies and cannabis dispensaries, was reported in September to have had client data stolen from its cloud platform. A seller on the dark web claimed to hold more than 153 million driver's licences from the United States and Canada, and after interviewing people whose IDs were being sold, KrebsOnSecurity concluded that the data appears to come from IDScan. The breach and age checks on social media are separate matters, and the link between them comes from KrebsOnSecurity's observations and a privacy researcher it interviewed.
 
 ## Perspective {#perspective}

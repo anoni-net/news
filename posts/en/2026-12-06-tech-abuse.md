@@ -76,6 +76,15 @@ The figures count how many times each method was mentioned per 100 consultations
 
 As the report explains, messaging apps offer the use of the same chat account on a computer as a regular feature. A link takes little time to set up and then runs in the background for a while without being easily noticed. Someone signed in to another person's Google or Apple account can, depending on the settings, see their photos, email, contacts, passwords saved in the browser and the websites they have visited, and possibly their location too if a family group has been set up.
 
+:::figure A safety plan before changing phone and account settings
+If you find an unfamiliar linked device, make a safety plan before changing any settings. The Coalition Against Stalkerware warns that major changes to settings may be noticed by the other person and lead to more harassment and violence.
+- `direct` Major settings changes
+- `device` Unfamiliar device
+- `plan` Safety plan first
+- `handle` Then change settings
+- `notice` They may notice
+:::
+
 ## Perspective {#perspective}
 
 Going by the report's description of linking as quick to set up and running in the background, an abuser may need access to an unlocked phone only once, or only need to know the account password, and then need no further access to the phone for some time. The Coalition Against Stalkerware, an international alliance working against stalkerware, also writes in its guidance that using stalkerware does not require any particular technical skills. If someone is secretly keeping track of what you do, stalkerware may not be involved at all. Linked devices and Google and Apple accounts, the most common of these methods, can be checked from the lists below, and for other accounts the place to look is each platform's sign-in history.

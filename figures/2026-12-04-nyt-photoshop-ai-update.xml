@@ -1,0 +1,15 @@
+<!-- 流向圖解：粗線是用過生成式工具後自動寫入檔案的 AI 標記。虛線是內容憑證的設定，關掉也不影響標記 -->
+<figure kind="flow" height="256">
+  <line d="M66 84H93" arrow="end"/>
+  <line d="M154 84H207" tone="key" arrow="end"/>
+  <line d="M274 84H287" arrow="end"/>
+  <label text="auto" x="184" y="46" tone="key" wrap="14"/>
+  <line d="M154 188H244V152" tone="off" dash="yes" arrow="end"/>
+  <label text="same" x="258" y="207" align="start" scale="small" wrap="12"/>
+  <badge icon="close-thick" x="199" y="188"/>
+  <node icon="image-outline" x="40" y="84" label="photo" wrap="8"/>
+  <node icon="creation-outline" x="128" y="84" label="tool" wrap="11"/>
+  <node icon="file-document-outline" x="244" y="84" r="28" tone="key" label="tagged" wrap="12"/>
+  <node icon="web" x="322" y="84" label="platform" wrap="10"/>
+  <node icon="tune-variant" x="128" y="188" label="setting" wrap="22"/>
+</figure>

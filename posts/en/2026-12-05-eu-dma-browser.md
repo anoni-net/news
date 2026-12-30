@@ -52,6 +52,16 @@ The signatories write that more than two and a half years after the DMA took eff
 
 On 27 November OWA relayed what the Commission had told Politico, that "browser competition is one of the priorities of the Digital Markets Act", and that it is in talks with Apple. In the same post OWA asks the Commission to "move beyond dialogue" and begin formal enforcement proceedings, and the open letter states that the signatories are "not asking for new legislation or additional obligations". According to iThinkDifferent's account of Politico's Fair Play newsletter, the Commission is asking the signatory groups how rival browsers can compete with Safari, and has not said whether it will open formal proceedings against Apple. As of 1 December, the Commission's statement had brought no new rules, and Apple had not responded publicly to the letter.
 
+:::figure The WebKit engine shared by iPhone browsers (Dec 2026)
+As of December 2026, Safari, Firefox and other browsers on the iPhone all use the same WebKit engine to handle web pages. Switching browsers changes the interface and the settings.
+- `differ` Own interface and settings
+- `safari` Safari
+- `firefox` Firefox
+- `others` Others
+- `webkit` WebKit engine
+- `page` Page you view
+:::
+
 ## Perspective {#perspective}
 
 Mozilla's post says many of Firefox's features are built into Gecko, which is why Mozilla cannot easily bring the full Firefox to the iPhone. Switching to another browser on iOS changes the interface and the settings, while web pages are still handled by WebKit. As our [14 November article](https://anoni.net/news/en/2026/11/ios-full-tor-browser/) set out, Tor Browser is built on Gecko and has no iOS version. According to the same article, Onion Browser on the iPhone (an open-source browser that connects through the Tor onion routing network) is limited by WebKit, leaving little that can be adjusted against browser fingerprinting (identifying visitors from details of their device and browser).

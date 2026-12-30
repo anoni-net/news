@@ -57,6 +57,17 @@ People who want to keep their documents on their own computers now have another 
 
 Editing local files needs no network, so work can carry on when the connection drops or an online service goes down, and users decide which files go to the cloud. For real-time co-editing, users add a Nextcloud server's address in the app, sign in, and open files stored on that server. One app can connect to several Nextcloud servers at once, and ownCloud, Seafile and Moodle are among the other platforms listed in the project's description on GitHub.
 
+:::figure Where files go in the Nextcloud Office desktop app
+Editing files on your own computer needs no network. You connect to a Nextcloud server only when you want to edit with others, and the administrator of that server can read the files stored there.
+- `computer` Your computer
+- `file` Local file
+- `offline` No network
+- `optional` Opt in
+- `server` Server
+- `coauthor` Co-editors
+- `admin` Admin can read
+:::
+
 The desktop app uses the fonts installed on the computer, and according to the announcement, collaborators who do not have the same fonts will see substitute fonts. A document laid out in a particular Chinese typeface may therefore look different on someone else's computer.
 
 The Nextcloud install page offers digitally signed builds intended for production use, and organisations that need professional support can buy a separate subscription from Nextcloud. The unsigned community builds on GitHub are meant for testing and contributing.

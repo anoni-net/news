@@ -54,6 +54,16 @@ authors:
 
 OWA 在 11 月 27 日转述执委会对 Politico 的说法，执委会称「browser competition is one of the priorities of the Digital Markets Act」（浏览器竞争是 DMA 的优先事项之一）。OWA 在同一篇文章要求执委会「move beyond dialogue」（不要停在对话）并启动正式的执法程序，公开信里也写了不要求新的立法或额外的义务。依 iThinkDifferent 转述 Politico 的 Fair Play 电子报，执委会正向联署的团体询问其他浏览器要如何跟 Safari 竞争，尚未表示是否对 Apple 启动正式程序。到 12 月 1 日，执委会的说法没有带来新的规定，Apple 对公开信也没有公开回应。
 
+:::figure iPhone 浏览器共用的 WebKit 引擎（2026/12）
+到 2026 年 12 月，iPhone 上的 Safari、Firefox 与其他浏览器都用同一个 WebKit 引擎处理网页，换浏览器时换到的是界面与设置。
+- `differ` 界面与设置不同
+- `safari` Safari
+- `firefox` Firefox
+- `others` 其他浏览器
+- `webkit` WebKit 引擎
+- `page` 你看的网页
+:::
+
 ## 导读观点 {#perspective}
 
 依 Mozilla 的文章，Firefox 的许多功能实现在 Gecko 里，所以 Mozilla 很难把完整的 Firefox 带到 iPhone。iOS 上换一款浏览器，换到的是界面与设置，网页仍然交给 WebKit 处理。本站 [11 月 14 日的导读](https://anoni.net/news/2026/11/ios-full-tor-browser/)整理过，以 Gecko 为基础的 Tor Browser 没有 iOS 版。依同一篇的整理，iPhone 上的 Onion Browser（经 Tor 连接的开源浏览器）受 WebKit 限制，浏览器指纹（网站用设备与浏览器的细节识别访客的手法）能调整的地方很少。

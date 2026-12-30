@@ -63,6 +63,17 @@ Merchants on the online store platform BVShop reported that customers had receiv
 
 Every company that published the leaked fields said credit card numbers were not among them, but names, phone numbers, addresses and order contents are already enough to write an order notification that looks real. A single provider handles data for hundreds of merchants at once, so when it is breached, the customers of all those merchants can be affected. According to PayNow's preliminary investigation as explained to iThome, about 500 merchants were affected, and the leaked data includes buyers' names, addresses, mobile phone numbers and invoice details. iThome's weekly roundup of 6 November had already reported that the 91APP incident affected more than a thousand brands.
 
+:::figure Order data leaked from service providers and fake order notices
+Brands pass order data to store platforms, logistics companies and e-invoicing providers. After a provider is breached, scammers use the real order data to send fake order notices.
+- `leak` Leak
+- `fake` Fake order notice
+- `order` Order data
+- `you` You
+- `brand` Brand
+- `vendor` Provider
+- `scammer` Scammers
+:::
+
 In these messages and calls, scammers claim that an order has a problem, a payment was taken twice or a refund is due, and then ask the recipient to use an ATM or online banking; these are the scam lines PayNow warned consumers to watch for in connection with this incident. When Taiwan's Criminal Investigation Bureau (CIB) compiled third-quarter cases of impersonated businesses in October, it called the tactic of posing as a company's customer service a "fake purchase anomaly" (假消費異常) scam, with lines that also include an instalment plan or recurring charge supposedly set up by mistake. The scammers then pose as bank staff and ask victims to transfer money through online banking or buy game points to cancel the setting. The Executive Yuan's (Taiwan's cabinet) Anti-Fraud Command Center has also advised people not to panic when a caller can recite their national ID number or address, and to hang up and call the 165 anti-fraud hotline to check.
 
 ## Perspective {#perspective}

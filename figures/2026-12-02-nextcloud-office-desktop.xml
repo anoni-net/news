@@ -1,0 +1,15 @@
+<!-- 流向圖解：粗框是只留在自己電腦上的檔案。細線是自行連上伺服器之後，合作者與管理者都能讀取 -->
+<figure kind="flow" height="250">
+  <box x="8" y="44" w="120" h="152" tone="key"/>
+  <label text="computer" x="68" y="70" tone="key"/>
+  <node icon="file-document-outline" x="68" y="112" r="26" tone="key" label="file" wrap="14"/>
+  <label text="offline" x="68" y="180" scale="small"/>
+  <line d="M128 90H192" arrow="end"/>
+  <label text="optional" x="163" y="76" scale="small" wrap="10"/>
+  <line d="M256 90H285" arrow="end"/>
+  <line d="M228 116V163" tone="risk" arrow="end"/>
+  <node icon="server" x="228" y="90" r="26" label="server" at="above" wrap="12"/>
+  <node icon="account-group-outline" x="320" y="90" r="25" label="coauthor" wrap="10"/>
+  <node icon="account" x="228" y="196" r="24" tone="risk"/>
+  <label text="admin" x="262" y="201" align="start" tone="risk" wrap="11"/>
+</figure>

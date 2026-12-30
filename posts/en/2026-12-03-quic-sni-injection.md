@@ -53,6 +53,15 @@ Encrypting a connection with HTTPS or HTTP/3 (the newest version of the protocol
 
 When TLS (the encryption protocol behind HTTPS) sets up an encrypted connection, it sends the site's name, the Server Name Indication (SNI), in plaintext, and our piece on [the TLS Middlebox experiment in OONI Probe](https://anoni.net/news/en/2026/11/ooni-tls-middlebox/) covered equipment that intercepts connections based on SNI. HTTP/3 runs on a transport protocol called QUIC, which encrypts traffic from the very first packet, and that packet carries the SNI as well. Under RFC 9001, the QUIC standard, the keys for the first packet are derived from the connection ID and a fixed value published in the standard. Because the connection ID sits in an unencrypted field at the start of the packet, anyone passively watching the network can derive the keys and decrypt the packet's contents.
 
+:::figure The site name still readable in an encrypted connection
+HTTPS and HTTP/3 encrypt the contents of a connection, but equipment in the middle of the network may still read the name of the site from the packets that open it.
+- `content` Encrypted
+- `you` You
+- `middle` Network equipment
+- `site` Website
+- `name` Readable site name
+:::
+
 Since April 2024 Chinese censorship equipment has decrypted the first QUIC packet of connections at scale, read the site name and applied filtering rules to it, as researchers documented in a paper at USENIX Security 2025. When that packet names a domain on the blocklist, the equipment drops the client's subsequent packets to the server for three minutes, for the same combination of client address, server address and server port.
 
 According to the poster, this time the censorship equipment injects two forged QUIC packets. One is a `CONNECTION_CLOSE`, which asks for the connection to be closed, and the other is a Version Negotiation packet, which a server normally sends only when it does not support the QUIC version the client is using. The poster also observed the forged packets arriving before the server's genuine response, and described them as a newly added blocking method. As of 30 November this was the only report, with no other replies in the thread and no public independent measurements yet.

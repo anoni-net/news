@@ -1,0 +1,14 @@
+<!-- 流向圖解：連線內容已加密（細線），中間的設備仍讀得出要連的網站名稱（粗線） -->
+<figure kind="flow" height="224">
+  <line d="M69 140H143" arrow="end"/>
+  <line d="M208 140H281" arrow="end"/>
+  <line d="M180 112V83" tone="risk" arrow="end"/>
+  <icon icon="lock-outline" x="106" y="140" size="20" gap="yes"/>
+  <icon icon="lock-outline" x="244.5" y="140" size="20" gap="yes"/>
+  <label text="content" x="106" y="114" scale="small" wrap="10"/>
+  <node icon="laptop" x="42" y="140" r="27" label="you"/>
+  <node icon="router-wireless" x="180" y="140" r="28" label="middle" wrap="14"/>
+  <node icon="web" x="316" y="140" r="26" label="site"/>
+  <node icon="magnify" x="180" y="49" r="25" tone="risk"/>
+  <label text="name" x="214" y="54" align="start" tone="risk" wrap="13"/>
+</figure>

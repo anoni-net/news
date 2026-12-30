@@ -70,6 +70,15 @@ The Android app turns on Screen security automatically only when it detects an A
 
 In the same post, Signal asks operating system vendors to give developers an easy, documented way to opt their apps out of AI reading and processing. The Record reports that Apple did not immediately respond, and that Microsoft and Google declined to comment.
 
+:::figure Signal chats on an unprotected device at the other end (Nov 2026)
+Messages are encrypted in transit but already decrypted once they appear on the other person's screen. If that person has turned the protection off, or uses a device without it, the AI in the operating system may still read the chat.
+- `encrypted` Encrypted
+- `unprotected` May be read
+- `you` Your phone
+- `other` Their screen
+- `ai` System AI
+:::
+
 ## Perspective {#perspective}
 
 End-to-end encryption protects messages in transit and on the server, so only the devices of the people in the conversation can decrypt them. By the time a message is on screen it has already been decrypted, and the screen content the operating system can access is the same as what the user sees, so a built-in AI reading the screen does not need to break any encryption. Signal's blog says that the operating system's AI features weaken Signal's ability to guarantee privacy on its own.
