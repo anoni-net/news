@@ -1,0 +1,17 @@
+<!-- 範圍圖：外框是手機。粗框是第一階段的隔離空間，作業系統設計成讀不到，虛線框是之後才會加入的部分 -->
+<figure kind="scope" height="282">
+  <box x="4" y="4" w="352" h="274"/>
+  <label text="phone" x="180" y="26"/>
+  <line d="M80 92H139" dash="yes" arrow="end"/>
+  <badge icon="close-thick" x="109.5" y="92"/>
+  <label text="cannot" x="110" y="54" scale="small" wrap="10"/>
+  <node icon="cellphone" x="50" y="92" label="os" wrap="10"/>
+  <box x="150" y="40" w="198" h="100" tone="key"/>
+  <label text="first" x="249" y="61" tone="key"/>
+  <node icon="database-outline" x="249" y="92" r="18" tone="key" label="storage" wrap="26"/>
+  <box x="150" y="152" w="198" h="94" dash="yes"/>
+  <label text="later" x="249" y="173"/>
+  <node icon="brain" x="200" y="202" r="18" tone="off" label="inference" wrap="14"/>
+  <node icon="creation-outline" x="300" y="202" r="18" tone="off" label="agent" wrap="14"/>
+  <label text="unknown" x="180" y="267" scale="small" wrap="30"/>
+</figure>

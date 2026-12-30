@@ -72,6 +72,15 @@ GrapheneOS 是以 Android 開源程式碼為基礎的隱私強化手機系統，
 
 Secure Paste 預設不阻擋讀取，GrapheneOS 在 Mastodon 的回覆說明這是要自己開啟的功能，設定程式碼的預設值也是允許讀取。依設定程式碼，開關在「Settings > Security & privacy > Privacy controls > Clipboard access」，官方的使用說明沒有寫路徑。全域預設的選項是「Allow」與「Blocked」，每個 App 另外可以選「Allow」、「Paste only」，或用「Follow system clipboard access setting」跟著全域預設。設定程式碼的說明文字也提醒，改成 Paste only 可能讓某些 App 無法正常運作。
 
+:::figure GrapheneOS 剪貼簿讀取限制（2026/10）
+在 GrapheneOS 把 App 設成 Paste only 之後，App 讀不到其他 App 複製的內容，使用者仍可以自行貼上。目前使用的鍵盤以及部分 App 與系統功能，一律可以讀取剪貼簿。這項功能預設沒有開啟。
+- `read` App 自行讀取
+- `paste` 你手動貼上
+- `copied` 你複製的內容
+- `app` Paste only 的 App
+- `keyboard` 鍵盤仍可讀取
+:::
+
 之後的 2026091900 版把擋下讀取時的通知間隔從 1 分鐘縮短為 6 秒，這則通知可以逐 App 關閉。2026092500 版改善了設定畫面，到 10 月 21 日的 2026102100 版，發布紀錄沒有再列出剪貼簿相關的條目。
 
 依設定程式碼的說明文字，全域開關不套用到系統 App。目前使用的鍵盤以及部分 App 與系統功能，一律可以讀取剪貼簿。
