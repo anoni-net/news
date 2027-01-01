@@ -139,10 +139,10 @@ zh-TW 審完之後寫另外兩個版本。zh-CN 主要是照 zh-TW 轉成簡體�
 
 ## 分派多段對話
 
-一次要寫好幾天的稿件，或替好幾篇補圖解時，用本機的子代理（Claude Code 的 `Agent`）分派，一個發布日或一批圖解一個子代理，各自在自己的 worktree 做：
+維護者說要開新的 session 時，就用 `create_session` 開，不換成其他方式。維護者沒有指定，一次又要寫好幾天的稿件，或替好幾篇補圖解時，用本機的子代理（Claude Code 的 `Agent`）分派，一個發布日或一批圖解一個子代理，各自在自己的 worktree 做：
 
 - 主對話先把 worktree 與分支開好，路徑寫進指示。子代理照 `news-write-day` 執行，再派 `.claude/agents/` 的 `news-*` 查資料、寫稿與審稿。子代理不能再派子代理時，由主對話直接派 `news-*`，一天用一個 worktree 與一個 `/tmp/news-<slug>/` 目錄
-- 不用 `claude-code-remote` 的 `create_session`、`send_message`、`interrupt_session`、`create_trigger`、`update_trigger`、`delete_trigger`。這些工具的呼叫會跳核准卡，本機的允許規則擋不掉（anthropics/claude-code#107454），2026-12-30 加了允許規則之後，`delete_trigger` 仍然跳了一次。同一天有三段對話停在核准畫面，1/9 的稿件因此停了將近兩小時
+- 維護者沒有要求時，不用 `claude-code-remote` 的 `create_session`、`send_message`、`interrupt_session`、`create_trigger`、`update_trigger`、`delete_trigger`。這些工具的呼叫會跳核准卡，本機的允許規則擋不掉（anthropics/claude-code#107454），2026-12-30 加了允許規則之後，`delete_trigger` 仍然跳了一次。同一天有三段對話停在核准畫面，1/9 的稿件因此停了將近兩小時
 - 要跟同一台電腦上的其他對話說話時，用本機的 `SendMessage`，名稱從 `ListAgents` 取得。沒有這個工具時，讀對方在 `~/.claude/projects/` 底下的對話紀錄，或看 PR 與編輯台的狀態
 - 之後才要做的事，先用本機計時，例如 `CronCreate` 或在背景執行的等待指令。本機的計時在對話結束之後就消失，隔天以後的事才用 `send_later`，只排給自己這段對話。過時的提醒讓它自己觸發，看過就略過，不為了整理去刪除或更新
 - 預設一次一個，前一個做完再派下一個。2026-11 中旬一天的兩篇導讀與一則導讀歷史約 26 到 35 美元，四段同時執行，半小時就用完 5 小時的用量上限。維護者要求加速時才同時派
