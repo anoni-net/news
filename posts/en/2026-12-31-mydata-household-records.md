@@ -1,9 +1,9 @@
 ---
 title: Bypassed identity checks on Taiwan's MyData platform and the possible leak of 458,986 households' records
 short_title: MyData identity check bypass in Taiwan
-description: Identity checks on MyData, the Taiwanese government's platform for downloading personal data, were bypassed, and the household registration records of 458,986 households may have been improperly downloaded or read. People can check whether they are affected by typing check.moda.gov.tw into a browser themselves. Tests by news outlets found that the lookup asks for a national ID number, name and date of birth. The Ministry of Digital Affairs says it will not notify people by text message, email, messaging app or any other means, so do not click links in messages that claim to be such a notice.
+description: Identity checks on MyData, the Taiwanese government's platform for downloading personal data, were bypassed, and the household registration records of 458,986 households may have been improperly downloaded or read. People can check whether they are affected by typing check.moda.gov.tw into a browser themselves. Tests by news outlets found that the lookup asks for a national ID number, name and date of birth. On 31 December the Ministry of Digital Affairs said it would notify those affected by paper letter. It does not use text messages, email or messaging apps, so do not click links in messages that claim to be such a notice.
 meta_description: Records of 458,986 households in Taiwan may have been improperly downloaded or read via MyData. How to check if you are affected, and what to ignore.
-date: 2026-12-31T00:05:00+08:00
+date: {created: 2026-12-31T00:05:00+08:00, updated: 2027-01-01T11:48:00+08:00}
 slug: mydata-household-records
 categories: [security]
 regions:
@@ -72,13 +72,23 @@ sources:
   - title: Personal Data Protection Act 2012, Part 6A
     url: https://sso.agc.gov.sg/Act/PDPA2012?ProvIds=P16A-
     publisher: Singapore Statutes Online
+  - title: MyData事件波及45.8萬戶 數發部：寄紙本通知當事人
+    url: https://www.cna.com.tw/news/aipl/202612310160.aspx
+    publisher: 中央社
+    date: 2026-12-31
+  - title: MyData個資外洩將主動寄發紙本通知信，卓榮泰要求全面檢討資安防護
+    url: https://www.ithome.com.tw/news/181838
+    publisher: iThome
+    date: 2026-12-31
 authors:
   - anoni-net
 ---
 
 Taiwan's Ministry of Digital Affairs (MODA) announced on 29 December that the identity verification program on MyData had been bypassed, and that the household registration records of 458,986 households may have been improperly downloaded or read. That is about 4.6% of household registration records nationwide, counted by household. MyData is a government platform where people who verify their identity and give consent can download the personal data that agencies hold on them, or pass it to an agency for an application. Since 10:00 on 30 December, people have been able to check whether they are affected by typing `check.moda.gov.tw` into a browser themselves, or by following the notice on the MyData website to the lookup page.
 
-The lookup asks for a national ID number, a name and a date of birth, with the year in Taiwan's Minguo calendar (2026 is year 115), according to tests by news outlets. Check the entries before submitting them, because if any of the three is wrong the system will say it found no record of a leak. MODA's press release says it will not notify those affected "by text message, email, messaging app or any other means". If a message or a paper letter claims to come from MODA, do not provide the information it asks for, and go to the lookup site yourself to check.
+The lookup asks for a national ID number, a name and a date of birth, with the year in Taiwan's Minguo calendar (2026 is year 115), according to tests by news outlets. Check the entries before submitting them, because if any of the three is wrong the system will say it found no record of a leak.
+
+On 31 December MODA said it would send paper letters to those affected. It has not said when, but the lookup is already open. Notices by text message, email or messaging app should still not be trusted. If a paper letter arrives, do not give your details through a phone number or web address printed on it, and go to the lookup site yourself to check.
 
 People whose lookup shows that their data was leaked can apply to change their national ID number at the household registration office where they are registered. The Ministry of the Interior's Department of Household Registration announced on 30 December that there is no charge. Applicants need to bring their national ID card and household certificate, and can either supply a photo or reuse the image the office has on file. Once the office confirms that nothing bars the change, it issues a new ID card and household certificate at the same time.
 
@@ -89,6 +99,8 @@ People who have never used MyData, and other members of a household, can each us
 The bypassed program went into use in July 2026, and MODA believes the attackers began reading data in early November. On 16 December MODA found an abnormal rise in activity on the system, reported it within an hour to the Administration for Cyber Security and the Executive Yuan (Taiwan's cabinet), and took steps to block the attack. The bypassed program has since been taken out of service, and MODA says the verification programs now available are working normally. MODA told the public only at a press conference on 29 December, with the lookup opening a day later.
 
 On the evening of 30 December, MODA responded to questions about the 13-day gap. It said MyData does not store people's personal data, so it first had to assess whether there had been a leak and how far it reached. Once it found that household registration data might have leaked, it also had to compare records with the agency that holds the data to establish who was affected and how they could be notified.
+
+On 31 December the premier told a cabinet meeting that those affected should be notified individually. At the press conference afterwards, the digital affairs minister said MODA would work with the Ministry of the Interior to send them paper letters. Letters were not sent at the outset because they take time to prepare, the minister said, so the lookup site was opened first.
 
 :::figure The 13 days between discovery and disclosure in the MyData incident
 The Ministry of Digital Affairs found the anomaly on 16 December and reported it within an hour to the Administration for Cyber Security and the Executive Yuan. It told the public 13 days later, on 29 December, and opened a lookup on 30 December for people to check whether they are affected.
@@ -104,9 +116,9 @@ The Ministry of Digital Affairs found the anomaly on 16 December and reported it
 
 MyData is convenient because it is connected to other agencies, and can fetch data from them through an application programming interface (API, a channel for systems to exchange data). MODA believes that neither MyData nor the Ministry of the Interior's household registration system was directly broken into, and that the attackers, once past the verification program, obtained household registration and national ID card data through the API. If that is right, data can still leak from the other end of a connection even when the system that keeps it has not been breached. The failure was in a verification program the government had commissioned, and what concerns us is that people who did nothing wrong now have to find out for themselves whether they were harmed.
 
-MODA gives two reasons for not notifying people individually: the data suspected of leaking contains no contact details such as mobile numbers or email addresses, and it wants to prevent scams. We think the second has merit, because if officials also sent texts with links, people would find it harder to tell which ones were fake. But with only a notice and a lookup site, people who miss the news will not know there is anything to check. In the [passport photo leak at Taiwan's Bureau of Consular Affairs](https://anoni.net/news/en/2026/11/boca-passport-leak/), too, the only public channels as of 15 November were an announcement and a hotline.
+MODA initially gave two reasons for not notifying people individually: the data suspected of leaking contains no contact details such as mobile numbers or email addresses, and it wants to prevent scams. We think the second has merit, because if officials also sent texts with links, people would find it harder to tell which ones were fake. But with only a notice and a lookup site, people who miss the news will not know there is anything to check. In the [passport photo leak at Taiwan's Bureau of Consular Affairs](https://anoni.net/news/en/2026/11/boca-passport-leak/), too, the only public channels as of 15 November were an announcement and a hotline.
 
-We, a community based in Taiwan, hope the government will reconsider its decision not to notify people individually. Household registration offices already have registered addresses, so those affected could be told by letter. We also know that letters have limits: writing to more than 400,000 households takes money and time, the letters could be imitated, and some may never arrive because a registered address is not always where someone lives. If the government first announced that letters were coming and that they would contain no links, recipients would have a way to tell real ones from fake ones.
+When this article went online on 31 December, we, a community based in Taiwan, suggested that those affected be told by letter. MODA announced paper letters the same day, and we welcome the change. Letters still have limits: they can be imitated, and some may never arrive because a registered address is not always where someone lives. Before the letters go out, we hope the government will publish when they will be sent and what they look like, and state that they contain no links and ask for no information, so that recipients can tell real ones from fake ones.
 
 Establishing who was affected takes time, and we understand that reason. But MODA already suspected a leak on 16 December and reported it to the cabinet that day. We think it could have told the public what it knew then and warned people about impersonation scams, and opened the lookup once it had confirmed who was affected.
 
