@@ -6,7 +6,191 @@
 <atom:link href="http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/feed.xml" rel="self" type="application/rss+xml"/>
 <description>從科技與開源的角度，導讀國際隱私、匿名網路與網路審查的新聞，每篇附上原文與導讀觀點。</description>
 <language>zh-TW</language>
-<lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 00:10:00 +0800</lastBuildDate>
+<item>
+<title>每週短訊 2026 第 53 週</title>
+<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2027/01/weekly-brief-2026-w53/</link>
+<guid isPermaLink="false">anoni-news:2027/01/weekly-brief-2026-w53</guid>
+<pubDate>Sat, 02 Jan 2027 00:10:00 +0800</pubDate>
+<dc:creator>anoni.net 社群</dc:creator>
+<description>9 則新聞：CloudFront 共用網域的解析誤停、台灣好市多與宏碁資訊代管售票系統的個資事件、荷蘭法院對 Meta 智慧眼鏡的停售命令、OpenWrt 25.12.7 的漏洞修補、Freenet 1.0、日本全家網路列印 App 的外洩、香港 48 小時外洩通報的修例方向、南韓連結資訊（CI）的外洩與憲法訴願，以及英國大眾運輸可能導入的即時臉部辨識。</description>
+<content:encoded>&lt;p&gt;整理 20 篇原文，來自 iThome、自由時報、Focus Taiwan 等 16 個出處&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;第 53 週收 9 則，公告與報導在 2026 年 12 月 13 日到 12 月 25 日之間發布。&lt;/p&gt;
+&lt;h2 id=&#34;cloudfront-dns-block&#34;&gt;CloudFront 共用網域的解析誤停&lt;/h2&gt;
+&lt;p&gt;許多網站使用亞馬遜的內容傳遞服務 CloudFront，並共用同一個網域。&lt;code&gt;cloudfront.net&lt;/code&gt; 2026 年 12 月 23 日傍晚在台灣被停止解析，LINE Pay、SHOPLINE、公視新聞網與多款網路遊戲因此陸續傳出服務異常。依 iThome 的報導，台灣網路資訊中心（TWNIC）照刑事局的處分清單在下午 4 時 51 分執行，6 時 25 分恢復。依報導引述的民間實測，中華電信 HiNet 的 DNS 到晚間 7 時 27 分左右才恢復正常。&lt;/p&gt;
+&lt;p&gt;警方彙整涉詐網址時誤把 &lt;code&gt;cloudfront.net&lt;/code&gt; 列入清單，依自由時報報導的刑事局說明，送出前也沒有與白名單比對剔除。刑事局表示會加強送出前的複核、擴充白名單，並與 TWNIC 研議緊急解除的機制。依 iThome 的報導，微軟 Azure 的共用網域 &lt;code&gt;azurewebsites.net&lt;/code&gt; 在 2025 年 7 月也曾因刑事局的疏失被停止解析近 2 小時。&lt;/p&gt;
+&lt;h2 id=&#34;taiwan-data-breaches&#34;&gt;台灣好市多與宏碁資訊代管售票系統的個資事件&lt;/h2&gt;
+&lt;p&gt;台灣好市多 2026 年 12 月 24 日表示，870 名會員的紀錄遭未經授權存取，駭客利用的是遭盜用的會員帳號。依中央社英文網站 Focus Taiwan 的報導，其中 511 筆含有個人資料，其餘 359 筆只有會員卡號。遭存取的欄位包括姓名、電子郵件、電話、住址與身分證字號，公司表示密碼與完整的信用卡資料不在其中。公司表示已通知受影響的會員，並建議會員留意詐騙、定期更換密碼。&lt;/p&gt;
+&lt;p&gt;宏碁資訊替客戶維運的售票平台遭到攻擊，富邦悍將、中信兄弟與味全龍的部分售票網會員可能受到影響。依 ETtoday 的報導，三支球隊也陸續公告，提醒會員慎防假冒客服與釣魚訊息。依 iThome 的報導，宏碁資訊 2026 年 12 月 14 日揭露這起攻擊，兩天後補充說明。可能外洩的資料包括姓名、身分證字號、加密的手機號碼、電子郵件、地址與生日，不含付款資訊。&lt;/p&gt;
+&lt;h2 id=&#34;meta-glasses-netherlands&#34;&gt;荷蘭法院對 Meta 智慧眼鏡的停售命令&lt;/h2&gt;
+&lt;p&gt;Meta 的智慧眼鏡在荷蘭被法院命令立即停止販售，包括透過其他通路的販售。阿姆斯特丹法院 2026 年 12 月 24 日在暫時處分程序（kort geding）作出判決。法官初步認定，可以預見這款眼鏡的使用會大規模、結構性地侵害旁人的隱私。提告的是防制網路性侵害的 Offlimits，以及關注大型科技公司影響力的 The Firewall。&lt;/p&gt;
+&lt;p&gt;已售出的眼鏡不在停售範圍，法院也駁回了要求 Meta 修改這些眼鏡錄影功能的請求。判決另外禁止 Meta 在沒有歐盟《一般資料保護規則》（GDPR）合法基礎的情況下，處理眼鏡拍到、可以辨識出荷蘭居民的影音，包括用來訓練 AI 模型。&lt;/p&gt;
+&lt;p&gt;停售與資料處理兩項禁令各針對 Meta 旗下的一家公司。2027 年 1 月 18 日起，沒有遵守的公司每天要付給原告 10 萬歐元，各自的上限是 1,000 萬歐元。依澳洲 ABC News 的報導，Meta 當天表示不同意判決並將上訴，稱眼鏡的隱私防護遠多於智慧型手機、也符合適用的法規。The Firewall 的公告寫到，判決在上訴期間仍可執行。&lt;/p&gt;
+&lt;h2 id=&#34;openwrt-25-12-7&#34;&gt;OpenWrt 25.12.7 的重大漏洞修補&lt;/h2&gt;
+&lt;p&gt;路由器使用開源韌體 OpenWrt 的人，應更新到 2026 年 12 月 21 日釋出的 25.12.7 或之後的版本。新版修補網頁管理介面所用伺服器 uhttpd 的重大漏洞，攻擊者只要能連到管理介面，不必登入就可能以最高權限執行指令。OpenWrt 的公告寫到，預設的防火牆會擋下從網際網路對管理介面的連線。在預設設定下，攻擊者需要先連上區域網路，或其他可以連到管理介面的網路。&lt;/p&gt;
+&lt;p&gt;暫時無法更新時，公告裡的建議是只讓受信任的裝置或網路連到管理介面。不需要網頁介面的人可以停用 uhttpd，改用 SSH 管理。依 iThome 的報導，更換管理員密碼無法防範這個漏洞，24.10 或更早的版本系列也沒有修補。使用舊版的人需要升級到 25.12.7 或之後的版本，或照前述方式限制管理介面的連線。&lt;/p&gt;
+&lt;h2 id=&#34;freenet-1-0&#34;&gt;沒有內建匿名性的 Freenet 1.0&lt;/h2&gt;
+&lt;p&gt;去中心化網路平台 Freenet 在 2026 年 12 月 25 日發布 1.0，開發者不必架設伺服器就能提供網站與即時應用，由使用者的節點分擔頻寬、儲存與運算。官方 FAQ 寫明，目前的版本沒有提供內建的匿名性，也不應該當成匿名系統來依賴。1.0 代表官方承諾之後的更新會與現有的應用相容，發布公告同時寫到，Freenet 在許多方面仍屬實驗性質。&lt;/p&gt;
+&lt;p&gt;現在的 Freenet 與過去同名、設計上著重匿名性的舊版是兩套軟體。新版從 2019 年開始重新設計，2023 年 3 月改用 Freenet 這個名稱。舊版同時分出成為獨立專案，現在名為 Hyphanet，由原本的團隊繼續開發。&lt;/p&gt;
+&lt;h2 id=&#34;familymart-japan-print&#34;&gt;日本全家網路列印 App 的外洩&lt;/h2&gt;
+&lt;p&gt;2026 年 11 月底到 12 月中，用日本全家便利商店網路列印手機 App（ファミマネットワークプリント）上傳過檔案的人，檔案的預覽縮圖與列印編號等資料可能已經外洩。依 Impress Watch 的報導，可能受影響的是日本時間 11 月 30 日 14 時 47 分到 12 月 16 日 11 時 40 分（台北時間各早 1 小時）上傳的部分資料，共 365,303 筆。多頁的檔案只有第一頁的縮圖受影響，從網頁版上傳的資料則不受影響。&lt;/p&gt;
+&lt;p&gt;全家在 2026 年 12 月 17 日暫停這個 App 的服務。App 不收集姓名、聯絡方式與付款資訊，但上傳的內容本身可能含有個人資料。依 iThome 轉述的官方提醒，在這段期間用 App 上傳過檔案的人，應留意可疑的電子郵件、簡訊與電話。&lt;/p&gt;
+&lt;h2 id=&#34;hong-kong-48-hours&#34;&gt;香港 48 小時外洩通報的修例方向&lt;/h2&gt;
+&lt;p&gt;香港政府建議修例，要求機構發現個人資料外洩之後 48 小時內通報私隱專員。機構也要通知受影響的當事人。建議文件在 2026 年 12 月 16 日提交立法會，政制事務委員會 12 月 21 日開會討論。到 2026 年 12 月 28 日，通報與通知都屬自願，修例也還沒有條例草案。&lt;/p&gt;
+&lt;p&gt;本站 &lt;a href=&#34;http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/hong-kong-breach-notification/&#34;&gt;2026 年 12 月 13 日的導讀&lt;/a&gt;發布時，時限、門檻與罰款額都還沒有公布。文件裡提出的通報門檻與加拿大大致相同，以外洩是否有造成「重大損害的實際風險」判斷。文件裡也提出，違反通報要求的機構最高可罰 800 萬港元，前一個財政年度香港營業額超過 8,000 萬港元的機構則最高可罰營業額的 10%。依香港自由新聞（HKFP）的報導，私隱專員公署 2026 年到 11 月底收到 345 宗外洩通報，比前一年同期多 53%。&lt;/p&gt;
+&lt;h2 id=&#34;korea-ci-leaks&#34;&gt;南韓連結資訊（CI）的外洩與憲法訴願&lt;/h2&gt;
+&lt;p&gt;南韓四個公民團體 2026 年 12 月 22 日向憲法法院提交意見書，要求儘速判斷「連結資訊」（CI）制度是否違憲。CI 是把住民登錄號碼（南韓的身分證字號）單向加密後產生的識別碼。針對這項制度的憲法訴願在 2024 年 10 月提出，到意見書提交時還在審理。&lt;/p&gt;
+&lt;p&gt;團體主張 CI 外洩後無法收回，還能用來串起不同來源的個人資料，因為同一個人在各項服務的 CI 都相同。團體認為，這樣可以拼湊出近乎完整的個人側寫。團體把提出訴願之後公開的主要事故相加，統計約有 2,700 萬筆 CI 外洩。&lt;/p&gt;
+&lt;p&gt;意見書的新聞稿也提到 2026 年 12 月報導的 NHN PAYCO 外洩事件，姓名與手機號碼外洩時是加密的，CI 則是沒有加密的明文。依團體的轉述，主管的政府委員會 2025 年 1 月曾向憲法法院表示，這項制度沒有特別的副作用或受害案例的報告。&lt;/p&gt;
+&lt;h2 id=&#34;uk-transport-lfr&#34;&gt;英國大眾運輸可能導入的即時臉部辨識&lt;/h2&gt;
+&lt;p&gt;英國政府 2026 年 12 月 18 日公布打擊反社會行為的措施，寫到可能在部分大眾運輸導入即時臉部辨識，威脅他人的乘客也可能被禁止搭乘。公告裡的理由是維護其他乘客的安全，同一份公告裡也寫到幾個警察單位使用這項技術已有成效。&lt;/p&gt;
+&lt;p&gt;Privacy Guides 的作者在文章裡批評，這會讓政府能夠追蹤誰在哪裡搭車。&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（20 篇）&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/181659&#34;&gt;刑事局打詐封鎖AWS CloudFront共用網域，繼去年Azure事件再波及合法網路服務&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-24&#34;&gt;2026 年 12 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://news.ltn.com.tw/news/society/breakingnews/5683144&#34;&gt;誤停止解析AWS CloudFront 刑事局：將檢討作業流程&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;自由時報&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-24&#34;&gt;2026 年 12 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://focustaiwan.tw/business/202612240017&#34;&gt;Taiwan Costco says 870 members&amp;#39; records accessed in data breach&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Focus Taiwan&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-24&#34;&gt;2026 年 12 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/181423&#34;&gt;宏碁資訊代管的售票系統個資外洩、瑞奧服務後臺遭外部攻擊&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-17&#34;&gt;2026 年 12 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://finance.ettoday.net/news/3290014&#34;&gt;售票系統遭駭「3球隊遭殃」！球團均證實：會員資料外洩&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;ETtoday&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-16&#34;&gt;2026 年 12 月 16 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://data.rechtspraak.nl/uitspraken/content?id=ECLI:NL:RBAMS:2026:12601&#34;&gt;ECLI:NL:RBAMS:2026:12601&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Rechtbank Amsterdam&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-24&#34;&gt;2026 年 12 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.abc.net.au/news/2026-12-24/dutch-court-bans-sale-of-meta-glasses/107536098&#34;&gt;Dutch court bans sale of Meta glasses, citing privacy concerns&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;ABC News（澳洲）&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-24&#34;&gt;2026 年 12 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct&#34;&gt;Offlimits and The Firewall Win: Judge Bans Meta Glasses Effective Immediately&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The Firewall&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-24&#34;&gt;2026 年 12 月 24 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://openwall.com/lists/oss-security/2026/12/21/1&#34;&gt;OpenWRT: uhttpd pre-auth RCE etc. prior to 25.12.7&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;oss-security&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-21&#34;&gt;2026 年 12 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/openwrt/uhttpd/security/advisories/GHSA-788h-w5m4-j5xv&#34;&gt;uhttpd: unauthenticated heap corruption in the ubus list method allows remote code execution as root&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;OpenWrt&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-13&#34;&gt;2026 年 12 月 13 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/181610&#34;&gt;OpenWrt發布更新，修補存在13年的網頁伺服器元件重大漏洞&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-23&#34;&gt;2026 年 12 月 23 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freenet.org/about/news/freenet-1-0/&#34;&gt;Freenet 1.0&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Freenet&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-25&#34;&gt;2026 年 12 月 25 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://freenet.org/about/faq/&#34;&gt;Frequently Asked Questions&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Freenet&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.watch.impress.co.jp/docs/news/2166253.html&#34;&gt;ファミマの「ネットワークプリント」に不正アクセス サムネ36万件漏えい&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Impress Watch&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-19&#34;&gt;2026 年 12 月 19 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/181510&#34;&gt;日本全家便利商店網路列印服務遭駭，逾36萬筆列印資訊恐外洩&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-21&#34;&gt;2026 年 12 月 21 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.legco.gov.hk/yr2026/chinese/panels/ca/papers/ca20261221cb2-1837-1-c.pdf&#34;&gt;修訂《個人資料(私隱)條例》以應對個人資料私隱和安全挑戰&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;香港立法會政制事務委員會&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-16&#34;&gt;2026 年 12 月 16 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://hongkongfp.com/2026/12/17/hong-kong-mulls-mandatory-48-hour-data-breach-reporting-rule-fines-up-to-hk8m-amid-surge-in-cyberattacks/&#34;&gt;Hong Kong mulls mandatory 48-hour data breach reporting rule with large fines, amid surge in cyberattacks&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Hong Kong Free Press&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-17&#34;&gt;2026 年 12 月 17 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://digitaljustice.kr/54944/&#34;&gt;[보도자료] 끝없는 ‘온라인 주민등록번호’ 연계정보(CI) 유출, 헌법재판소의 신속한 위헌 판단 촉구&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;디지털정의네트워크&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-22&#34;&gt;2026 年 12 月 22 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.gov.uk/government/news/new-crackdown-on-antisocial-behaviour-18-december-2026&#34;&gt;New crackdown on antisocial behaviour: 18 December 2026&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GOV.UK&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-18&#34;&gt;2026 年 12 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.privacyguides.org/news/2026/12/22/uk-proposes-live-facial-recognition-on-public-transport-to-curb-antisocial-behavior/&#34;&gt;UK Proposes Live Facial Recognition on Public Transport to Curb &amp;#34;Antisocial Behavior&amp;#34;&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Privacy Guides&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-22&#34;&gt;2026 年 12 月 22 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Cloudflare 1.1.1.1 在比利時的停用與公共 DNS 封鎖命令</title>
 <link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2027/01/cloudflare-1111-belgium/</link>
@@ -1995,92 +2179,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;2026 年 12 月 3 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>泰國反對黨領袖 iPhone 上的 Paragon 間諜軟體與五次入侵</title>
-<link>http://news.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/2026/12/paragon-thailand-spyware/</link>
-<guid isPermaLink="false">anoni-news:2026/12/paragon-thailand-spyware</guid>
-<pubDate>Thu, 17 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net 社群</dc:creator>
-<description>Citizen Lab 12 月 10 日公布，泰國反對黨領袖的 iPhone 被 Paragon 的間諜軟體入侵，間諜軟體的部分功能設定成在重新開機與 iOS 更新之後繼續運作。多數人從未成為這類攻擊的目標，收到 Apple 威脅通知的人可以開啟封閉模式並尋求專業協助。</description>
-<content:encoded>&lt;p&gt;整理 9 篇原文，來自 The Citizen Lab、The Record、iLaw 等 7 個出處&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;擔心手機被裝了間諜軟體時，最常聽到的建議是更新系統、重新開機。多倫多大學的研究機構 Citizen Lab 在 12 月 10 日公布，泰國反對黨領袖的 iPhone 在 2026 年被間諜軟體公司 Paragon 的產品入侵，外傳訊息等部分功能設定成在重新開機與 iOS 更新之後繼續運作。Apple 的說明頁寫多數人從未成為這類攻擊的目標，iPhone 的封閉模式（Lockdown Mode，iOS 16 起提供的強化防護）是為因身分或工作而可能被個別鎖定的極少數人設計。其他人仍應持續更新系統，更新會修補攻擊者用來入侵的已知漏洞。&lt;/p&gt;
-&lt;p&gt;當事人的手機在 2 月大選前後被入侵兩次，之後到 6 月又有三次，時間都貼近選舉、國會開議這類政治時刻。Citizen Lab 研判 2 月最初的入侵經由一項 Apple 的服務，Apple 之後的修改已經緩解了這條入侵途徑。Citizen Lab 應當事人的要求分析手機，並在他同意之後公開結果。&lt;/p&gt;
-&lt;p&gt;3 月到 6 月的三次入侵，都利用了 2 月的感染在作業系統檔案裡留下的改動。報告的解讀是，間諜軟體可能修改了作業系統，方便日後再次入侵。Citizen Lab 也研判，攻擊者可能從 2 月起一直對手機保有某種程度的存取，直到 Citizen Lab 在 11 月開始收集鑑識資料為止。收集之後，手機也可能仍在感染。&lt;/p&gt;
-&lt;p&gt;Citizen Lab 不指認是哪一個 Paragon 客戶發動攻擊。辨識這次感染的跡象，先前在義大利的案件裡已經被 Citizen Lab 判定出自 Paragon。Paragon 的母公司 RedLattice，沒有回覆 The Record 的詢問。&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;導讀觀點&lt;/h2&gt;
-&lt;p&gt;系統更新修補攻擊者用來進入手機的漏洞，重新開機則會清掉只在記憶體裡執行的程式。從報告的描述來看，Paragon 的間諜軟體有部分功能設定成在這兩個步驟之後繼續運作。所以更新能補上入口，已經留在手機上的部分卻可能還在。數位權利組織 Access Now 的法律顧問向 The Record 表示，這些常見做法可能不足以清除 Paragon 的間諜軟體，報告本身則沒有對手機能否清除下結論。&lt;/p&gt;
-&lt;p&gt;Paragon 的間諜軟體能利用 iOS 內建的功能，持續上傳通話紀錄與端對端加密通訊軟體的訊息。端對端加密保護的是傳送途中的訊息，訊息到了手機上就會解密顯示。手機本身被入侵時，間諜軟體可以在這一端讀取內容。&lt;/p&gt;
-&lt;p&gt;Apple 的威脅通知是個別使用者被這類間諜軟體鎖定時發出的警示，不會要求點任何連結。說明頁列出的步驟包括開啟封閉模式，以及向 Access Now 全年無休的數位安全求助專線尋求協助。開啟封閉模式之後多數訊息附件會被擋下、部分網站可能無法正常運作，但能否防住這次的攻擊，到我們查證的 12 月 12 日還沒有公開的資料。Access Now 的專線支援十種語言，其中沒有中文，需要改用英文或其他支援的語言聯絡。&lt;/p&gt;
-&lt;p&gt;國際特赦組織的 Security Lab 發布的鑑識工具 MVT（Mobile Verification Toolkit），用來在當事人同意下檢查手機上有沒有已知間諜軟體的跡象。MVT 的說明裡也寫到，只靠公開的入侵跡象無法判定一支手機是乾淨的。自行掃描沒有發現異狀，不代表手機沒有被入侵。&lt;/p&gt;
-&lt;p&gt;Citizen Lab 的調查到 12 月 10 日仍在進行。之後若 Apple 在 iOS 更新的說明裡列出對應的漏洞，讀者可以對照自己手機的版本。&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;原文（9 篇）&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://citizenlab.ca/research/thai-opposition-leader-hacked-with-paragon-spyware-during-2026-elections/&#34;&gt;Thai Opposition Leader Hacked With Paragon Spyware During 2026 Elections&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The Citizen Lab&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;2026 年 12 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://therecord.media/researchers-find-novel-paragon-spyware-persistent-snooping-thailand&#34;&gt;Researchers find novel Paragon spyware allowing unique ‘persistent’ snooping&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;The Record&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;2026 年 12 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.ilaw.or.th/articles/60206&#34;&gt;&amp;#34;Paragon Solutions&amp;#34; ผู้ผลิตสปายแวร์ตัวล่าสุดที่ใช้เจาะข้อมูลผู้นำฝ่ายค้าน&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;iLaw&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;2026 年 12 月 10 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://techcrunch.com/2026/03/05/italian-prosecutors-confirm-journalist-was-hacked-with-paragon-spyware/&#34;&gt;Italian prosecutors confirm journalist was hacked with Paragon spyware&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;TechCrunch&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-03-05&#34;&gt;2026 年 3 月 5 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/102174&#34;&gt;About Apple threat notifications and protecting against mercenary spyware&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-13&#34;&gt;2026 年 8 月 13 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/105120&#34;&gt;About Lockdown Mode&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-14&#34;&gt;2026 年 9 月 14 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.apple.com/zh-tw/105120&#34;&gt;關於「封閉模式」&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;原文日期&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-18&#34;&gt;2026 年 9 月 18 日&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.accessnow.org/help/&#34;&gt;Digital Security Helpline&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;Access Now&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://github.com/mvt-project/mvt&#34;&gt;mvt-project/mvt&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;出處&lt;/dt&gt;&lt;dd&gt;GitHub&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
