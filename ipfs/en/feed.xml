@@ -6,7 +6,131 @@
 <atom:link href="https://anoni.net/news/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Fri, 01 Jan 2027 00:00:00 +0800</lastBuildDate>
+<lastBuildDate>Sat, 02 Jan 2027 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Cloudflare&#39;s withdrawal of 1.1.1.1 from Belgium and blocking orders for public DNS</title>
+<link>https://anoni.net/news/en/2027/01/cloudflare-1111-belgium/</link>
+<guid isPermaLink="false">anoni-news:en/2027/01/cloudflare-1111-belgium</guid>
+<pubDate>Sat, 02 Jan 2027 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>From 9 January 2027, devices in Belgium that use Cloudflare&#39;s 1.1.1.1 for DNS may be unable to open websites and apps. A court ordered the public DNS resolvers of Cloudflare, Google and Cisco to block pirate streaming sites, and Cloudflare has announced that it will withdraw the whole service from Belgium. Users outside Belgium keep the service, though IP addresses in neighbouring areas may be affected by geolocation errors.</description>
+<content:encoded>&lt;p&gt;Based on 10 sources, including Cloudflare, FPS Economy, RTBF&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;Devices in Belgium that use Cloudflare&#39;s 1.1.1.1 for DNS may be unable to open websites and apps from 9 January 2027, the day Cloudflare stops resolving domain names for Belgian IP addresses. 1.1.1.1 is a free public DNS resolver, a service that translates domain names into the IP addresses of servers, and people can use it in place of the default resolver from their internet provider. Readers outside Belgium can keep using it, although IP addresses in neighbouring areas such as northern France and the southern Netherlands may be mistaken for Belgian ones. Cloudflare&#39;s connection tool WARP and its Zero Trust service for businesses are not affected.&lt;/p&gt;
+&lt;p&gt;The withdrawal stems from a court order to block pirate streaming sites, sought by rightsholders including the sports broadcaster DAZN. According to a decision of 7 September 2026 by the anti-piracy department of Belgium&#39;s Federal Public Service Economy, the French-speaking Commercial Court of Brussels ordered five Belgian internet providers, along with Cloudflare, Google and Cisco, in March 2025 to block a list of sites in their own resolvers. The blocking covers only access from Belgian territory. After hearing both sides, the court in August 2026 upheld most of this interim order, dropping only the requirement that the three public resolver operators redirect users to a warning page.&lt;/p&gt;
+&lt;p&gt;The court gave the three companies 3 months from service of the August 2026 order to put the blocks in place. After that, a company that still does not comply faces a penalty of €100,000 for each day on which matches DAZN has the rights to are broadcast live, up to €20 million per company. All three have appealed, and they are handling the period before the appeal is decided differently. According to TorrentFreak, citing the Belgian news agency Belga, Google is able and willing to comply with the blocking order, while Cloudflare and Cisco have chosen to withdraw:&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Public DNS resolver&lt;/th&gt;
+&lt;th&gt;Position as of 28 December 2026&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Cloudflare 1.1.1.1&lt;/td&gt;
+&lt;td&gt;Withdrawal from Belgium announced for 9 January 2027&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Cisco OpenDNS&lt;/td&gt;
+&lt;td&gt;Withdrawn from Belgium since 17 December 2026&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Google Public DNS (8.8.8.8)&lt;/td&gt;
+&lt;td&gt;Still available, with Belgium listed on Google&#39;s help page as a place where it blocks under orders&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;figure class=&#34;diagram&#34;&gt;&lt;figcaption&gt;Effects of a blocklist and a nationwide shutdown on other websites&lt;/figcaption&gt;&lt;p class=&#34;diagram__alt&#34;&gt;In Belgium, Google blocks the piracy sites named in the order and other websites still open. Cloudflare stops its service there on 9 January 2027, so devices that use only 1.1.1.1 cannot open other websites either.&lt;/p&gt;&lt;/figure&gt;
+
+&lt;p&gt;The court&#39;s reason for including public resolvers was that blocking there strengthens the blocks imposed on internet providers. It found that public resolvers are technically able to block, and that the companies had not shown the cost or the effect on service quality to be disproportionate. Blocking starts only an hour and a half before each match, which is meant to make it harder for people to plan around it in advance. The court also held that geolocation errors would affect only a small number of people near the border who were trying to reach the listed sites.&lt;/p&gt;
+&lt;p&gt;DAZN regards the withdrawal as Cloudflare&#39;s own choice, and told the Belgian broadcaster RTBF that neither DAZN nor the court had asked for it. Its statement to RTBF adds that the court had ordered targeted blocking of sites engaged in large-scale piracy, and that piracy causes considerable harm to consumers, to sport, and to the clubs and competitions that depend on income from broadcast rights.&lt;/p&gt;
+&lt;p&gt;Cloudflare considers country-specific blocking of individual sites both unworkable and deeply problematic, because it would require fundamental changes to 1.1.1.1 that would harm performance and user privacy. The company accepts that rightsholders have a legitimate interest in preventing piracy, but argues that a resolver can only block an entire domain, legal content included, and that doing so barely hinders piracy. Its announcement says penalties will begin to accrue in January 2027, before its appeal is heard, and Cloudflare therefore calls withdrawal its only viable option for avoiding substantial penalties. Cisco&#39;s reasons are similar, namely that an architecture shared worldwide cannot deliver the selective, geolocated and constantly updated blocking the order requires.&lt;/p&gt;
+&lt;p&gt;Most home users in Belgium automatically use their internet provider&#39;s resolver, and the Centre for Cybersecurity Belgium, quoted by RTBF, expects that they should not be directly affected. DNS Belgium, which manages the .be domain, estimates that about 9.4% of Belgian internet users use Cloudflare&#39;s resolver and less than 1% use OpenDNS, a rough figure based on queries for .be domains and reported by Techzine. Cloudflare&#39;s announcement also says that some routers and sensors ship with a public resolver such as 1.1.1.1 hardcoded, and their owners may have no way to change it.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;In Belgium, the three public resolvers named in the order have chosen one of two approaches, blocking under it or withdrawing. What concerns us, a community based in Taiwan, is that in both cases the cost falls on users who had no part in the lawsuit. Where a resolver blocks, users lose an option that is not filtered under the order, and any legal content on a blocked domain becomes unreachable too. Withdrawal reaches further, because 1.1.1.1 users who never watch pirate streams also have to change their settings, and some do not even know which resolver their devices use.&lt;/p&gt;
+&lt;p&gt;Blocking the listed sites and withdrawing from a whole country both start with working out from the IP address which country a query comes from. When only the listed sites are blocked, the resolver does not return IP addresses for those domains, and other sites open as usual. When the service is withdrawn from the country, every query gets an error, and a device set only to 1.1.1.1 with no backup cannot open even sites that have nothing to do with piracy.&lt;/p&gt;
+&lt;p&gt;Google is willing to comply with the blocking, and the court found it technically possible. In its announcement, Cloudflare goes beyond the technical arguments and also opposes blocking sites through public resolvers. We therefore think the withdrawal of 1.1.1.1 also reflects a choice on Cloudflare&#39;s part.&lt;/p&gt;
+&lt;p&gt;Quad9, another public DNS resolver, made a similar choice and stopped serving users in France on 24 November 2026 (see &lt;a href=&#34;https://anoni.net/news/en/2026/10/quad9-exit-france/&#34; target=&#34;_blank&#34;&gt;our earlier briefing&lt;/a&gt;). Quad9&#39;s announcement says the IP geolocation data it uses to identify French users could also be used to block only the listed sites. It chose not to, because it believes DNS is not the right place to enforce blocking, and because geolocation is imprecise and would affect users in other countries.&lt;/p&gt;
+&lt;p&gt;Taiwan and India show two different situations for public resolvers. In Taiwan, a January 2025 procedure from the Ministry of Digital Affairs lets participating internet access providers stop resolving specific domains on the basis of a court ruling or a lawful administrative decision, for example under laws on fraud or child sexual exploitation, and it expressly leaves out public resolvers that users set up themselves. India is among the places where Google Public DNS blocks domains under court and government orders, according to Google&#39;s help page as of 28 December 2026. A 2019 Delhi High Court judgment on pirate sites, which allowed mirror sites to be added to the block without a new lawsuit, was directed at internet providers.&lt;/p&gt;
+&lt;p&gt;Readers in Belgium who are unsure whether they are using 1.1.1.1 can open &lt;code&gt;one.one.one.one/help&lt;/code&gt; in a browser before 9 January 2027 and look at the &#34;Connected to 1.1.1.1&#34; line. The result applies only to the current browser, so routers, televisions and other connected devices need to be checked separately. Anyone who sees &#34;Yes&#34; and is not using WARP or Zero Trust needs to change DNS resolver, and the setting may be in the router or the company network.&lt;/p&gt;
+&lt;p&gt;DNS Belgium recommends switching to the internet provider&#39;s resolver and setting up a separate backup as well. The trade-off is that the provider then handles the queries, and the five internet providers must also block under the March 2025 order, so the listed sites will be just as unreachable while blocking is active.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (10)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.cloudflare.com/1111-withdrawal-from-belgium/&#34;&gt;Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cloudflare&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;10 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.cloudflare.com/quad9-withdrawal-from-france/&#34;&gt;Quad9’s withdrawal from France: A canary in the coal mine&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Cloudflare&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-17&#34;&gt;17 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://torrentfreak.com/images/260907-BAPO-D-FR-025-EN.pdf&#34;&gt;DECISION OF THE DEPARTMENT FOR COMBATING INFRINGEMENTS OF COPYRIGHT AND RELATED RIGHTS COMMITTED ONLINE AND THE ILLEGAL EXPLOITATION OF ONLINE GAMES OF CHANCE&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;FPS Economy&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-09-07&#34;&gt;7 September 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.rtbf.be/article/lutte-contre-l-iptv-et-les-sites-de-streaming-illegaux-faut-il-s-attendre-a-des-perturbations-dans-l-acces-a-internet-11828718&#34;&gt;Lutte contre l’IPTV et les sites de streaming illégaux : faut-il s’attendre à des perturbations dans l’accès à Internet ?&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;RTBF&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-12&#34;&gt;12 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://torrentfreak.com/google-appeals-belgian-pirate-dns-blocking-order-keeps-8-8-8-8-online/&#34;&gt;Google Appeals Belgian Pirate DNS Blocking Order, Keeps 8.8.8.8 Online&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;TorrentFreak&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-16&#34;&gt;16 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://developers.google.com/speed/public-dns/blocking&#34;&gt;Blocking Behavior&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google for Developers&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-14&#34;&gt;14 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.techzine.com/news/infrastructure/146684/dns-belgium-warns-of-disruptions-following-cloudflares-departure/&#34;&gt;DNS Belgium warns of disruptions following Cloudflare’s departure&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Techzine&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-18&#34;&gt;18 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://quad9.net/news/blog/quad9-service-deactivation-in-france/&#34;&gt;Quad9 Service Deactivation in France&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Quad9&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-24&#34;&gt;24 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www-api.moda.gov.tw/File/Get/moda/zh-tw/Qv1tZuiNEVfsLIl&#34;&gt;運用 DNS RPZ 自律機制停止解析違法網站處理參考程序&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;數位發展部&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-01-09&#34;&gt;9 January 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://globalfreedomofexpression.columbia.edu/wp-content/uploads/2019/07/UTV-Software-Communications-Ltd.-v.-1337X.TO_.pdf&#34;&gt;UTV Software Communication Ltd. v. 1337X.TO, CS(COMM) 724/2017&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Delhi High Court&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2019-04-10&#34;&gt;10 April 2019&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Four Google and ChatGPT privacy settings to review in the New Year</title>
 <link>https://anoni.net/news/en/2027/01/new-year-privacy-settings/</link>
@@ -2328,116 +2452,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Citizen Lab&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2022-07-17&#34;&gt;17 July 2022&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Revoking access and deleting data after Meta Muse&#39;s launch in Taiwan</title>
-<link>https://anoni.net/news/en/2026/12/muse-taiwan-withdraw-delete/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/muse-taiwan-withdraw-delete</guid>
-<pubDate>Wed, 16 Dec 2026 11:55:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Meta&#39;s AI agent Muse launched in Taiwan on 10 December. Many people have since discussed how to opt out or narrow what it can access, for example by deleting the app, switching off AI training or pasting in a block of text telling the AI to forget. Most of these steps only withdraw permission for future use. Data that Muse has already read or turned into memories has to be deleted separately, and every setting Meta has published sits in the user&#39;s own account.</description>
-<content:encoded>&lt;p&gt;Based on 11 sources, including 中央社, The Korea Times, 星島日報&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;Meta&#39;s personal AI agent Muse launched in Taiwan on 10 December, after the United States, Japan, the European Union and other places, and went live in Hong Kong and South Korea on the same day. According to Meta&#39;s press release as reported by Taiwan&#39;s Central News Agency (CNA), Muse runs in a cloud virtual environment dedicated to each user, and keeps working on time-consuming tasks after the app is closed. Since the launch, many people have discussed how to opt out or narrow what Muse can access: deleting the app, switching off AI training, setting Gmail to read-only, or pasting a &#34;forgetting spell&#34; into the chat box that tells the AI to forget everything. With read-only access Muse can read mail but cannot send it on the user&#39;s behalf, so the contents of mail sent to the user may still be read even if the sender does not use Muse.&lt;/p&gt;
-&lt;p&gt;Deleting the app from a phone is not among the deletion methods listed on Meta&#39;s help pages, and it does not cancel a paid subscription. According to a summary by the blog SmartScope (updated on 10 December), the help pages list three ways to delete data: deleting individual messages and other data, resetting Muse, and deleting the Meta account.&lt;/p&gt;
-&lt;p&gt;Connectors are the permissions that let Muse link up with other services such as Gmail and calendars. In SmartScope&#39;s summary, disconnecting a connector stops Muse from exchanging data with that service, but information Muse retrieved before the disconnection may remain in its memory or chat history. Mail that has already been sent cannot be recalled.&lt;/p&gt;
-&lt;figure class=&#34;diagram&#34;&gt;&lt;figcaption&gt;Data Muse may still hold after a mailbox is disconnected&lt;/figcaption&gt;&lt;p class=&#34;diagram__alt&#34;&gt;According to SmartScope&amp;#x27;s summary, disconnecting the mailbox stops Muse from exchanging data with it. Information it retrieved earlier may remain in its memory or chat history and has to be deleted separately.&lt;/p&gt;&lt;/figure&gt;
-
-&lt;p&gt;According to Meta&#39;s published settings guide, as carried by Taiwanese media, once &#34;Help improve our AI models&#34; (the AI training setting) is switched off, past and future interactions will not be used for future model training. According to SmartScope&#39;s summary of the Japanese help page, the setting is on by default when Muse is first used.&lt;/p&gt;
-&lt;p&gt;Users can view, edit or delete what is in Muse&#39;s memory, and according to the settings guide they can also ask Muse in a chat to forget information about a particular topic or person. SmartScope&#39;s summary of the help pages also says that information learned from deleted content may remain in Muse&#39;s memory, and describes a request to forget only as clearing information as far as possible.&lt;/p&gt;
-&lt;p&gt;The &#34;forgetting spell&#34; was shared on Threads by an online influencer, for users to paste into the chat box as a declaration withdrawing their consent. It asks Muse to permanently delete personal data, including chat history and memories, and to stop using it for model training.&lt;/p&gt;
-&lt;p&gt;Mail can contain information about family, friends, colleagues and clients. According to Meta&#39;s settings guide, once a mailbox is connected Muse does not download the entire inbox unless asked to, and it filters out one-time verification codes and password reset links in mail. The risk to this information in mail was a concern a legislator raised on 14 December in Taiwan&#39;s Legislative Yuan, and the Minister of the National Science and Technology Council (NSTC) replied that the relevant ministries were speeding up work on usage guidance for the public. As of 14 December, that guidance had not been published.&lt;/p&gt;
-&lt;p&gt;Montana&#39;s attorney general is concerned about whether Muse collects contact information about people who never signed up, and about Muse building profiles (records that gather information about one person in one place) of the people around its users. TVBS, citing Reuters, reported that Montana announced in November that it was leading a multistate investigation, and that Florida&#39;s attorney general said on 14 December that the office had served Meta with a subpoena and joined the investigation. A Meta spokesperson responded that safety and security are the company&#39;s priorities, and that Muse has been strengthened through employee testing, red teaming (simulating attackers to find weaknesses) and a private bug bounty programme.&lt;/p&gt;
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;Giving Muse read-only access to a mailbox keeps it from sending mail on the user&#39;s behalf, but reading mail still means reading what the mail says.&lt;/p&gt;
-&lt;p&gt;Switching off the AI training setting does not necessarily take back data already used for training, because the wording of Meta&#39;s settings guide, as carried by Taiwanese media, covers only future model training. In December 2024 the European Data Protection Board (EDPB, the body through which EU data protection authorities cooperate) adopted an opinion on AI models. Where the opinion describes post-training techniques that &#34;attempt to remove or suppress personal data&#34;, the verb is attempt, which does not guarantee that the data is removed.&lt;/p&gt;
-&lt;p&gt;The deletion and the end to training that the forgetting spell asks for fall under two separate places in Meta&#39;s settings guide: asking Muse in a chat to forget a particular topic or person, and the AI training setting and the reset under Data Controls.&lt;/p&gt;
-&lt;p&gt;In Meta&#39;s published settings guide, every item a person can act on sits under the user&#39;s own account, and people who do not use Muse have no corresponding item in these settings. For mail they send, or data mentioned in that mail, deleting memories, resetting Muse or deleting the account is left to the person who uses Muse, as far as these settings go.&lt;/p&gt;
-&lt;p&gt;In Hong Kong, where Muse launched on the same day as in Taiwan, the public has been advised to understand the risks before using AI agents and to keep the data given to AI to a minimum, according to a reminder from the Office of the Privacy Commissioner for Personal Data (PCPD) reported by Sing Tao Daily. The PCPD considers agentic AI (AI that carries out multi-step tasks on its own) to carry higher privacy risks than ordinary AI chatbots, citing system security, excessive access permissions and personal data being used for a different purpose. The risks the PCPD listed also include a greater chance of third parties viewing, copying or leaking personal data without authorisation. Its advice on data minimisation includes avoiding excessive or indiscriminate collection of data for AI use and setting a maximum period for keeping personal data, along with using the latest version of software obtained from official channels.&lt;/p&gt;
-&lt;p&gt;People who want to keep using Muse with less exposure can adjust a few settings described in Meta&#39;s published settings guide, as carried by Taiwanese media, reaching Settings through the menu at the top left and then the gear icon at the bottom left. Under Data Controls, switch off &#34;Help improve our AI models&#34;, and under Connectors, disconnect any service that is not needed and go through the individual permissions of each connected service. In Permissions, once the default permissions for connectors and for internet access are set to ask every time, Muse shows a prompt asking for approval before it reads data through a connector or uses its browser to view a website. Memories can be searched, edited or deleted in the memory section reached through the personal AI agent icon.&lt;/p&gt;
-&lt;p&gt;SmartScope&#39;s suggested sequence for leaving Muse starts with downloading your data under Data Controls in Settings (Download your Muse data). Next come disconnecting connectors and resetting Muse (Reset Muse), and last of all switching off the AI training setting. A reset permanently deletes chat history, files and tasks in progress, and cannot be undone. Since the help pages give no account of what happens to data after the app is deleted, SmartScope recommends completing these deletions first and removing the app last.&lt;/p&gt;
-&lt;p&gt;Meta&#39;s help pages also contain nothing on whether a reset revokes the authorisation granted on Google&#39;s side, so it is worth checking separately on the Google Account page that lists connected third-party apps, and removing access if Muse appears there. Delete the Meta account only when everything needs to go, since Facebook and Instagram are affected as well. None of these steps recalls mail that has already been sent, and data already used for training cannot necessarily be taken back.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (11)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.cna.com.tw/news/ait/202612100045.aspx&#34;&gt;Muse是什麼？Meta個人AI代理　可串接在地服務、連結IG整理資訊&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中央社&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;10 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.koreatimes.co.kr/business/tech-science/20261210/metas-muse-enters-korea-as-ai-agent-race-heats-up&#34;&gt;Meta&amp;#39;s Muse enters Korea as AI agent race heats up&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;The Korea Times&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-10&#34;&gt;10 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.stheadline.com/daily-hongkong/3646712/&#34;&gt;Meta Muse攻港  私隱署提醒代理式AI洩密風險較高&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;星島日報&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-11&#34;&gt;11 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://tw.news.yahoo.com/5-privacy-and-security-settings-for-muse-officially-043740138.html&#34;&gt;Meta 官方公開 5 招 Muse 保障個人隱私安全的設定&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;壹哥的科技生活&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-15&#34;&gt;15 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://smartscope.blog/en/blog/meta-muse-data-deletion-steps-stopping-use-reset-2026/&#34;&gt;How to Delete Muse Chat History, Reset Muse or Delete Your Account&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;SmartScope&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-10-25&#34;&gt;25 October 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://newtalk.tw/news/view/2026-12-11/1076529&#34;&gt;Meta Muse登台掀試用潮！一天清掉961封信 資安專家示警：別急著交出所有權限&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;新頭殼&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-11&#34;&gt;11 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://tech.udn.com/tech/story/123454/9933647&#34;&gt;台人瘋Muse！他戒慎恐懼「免費商品就是本人」 曝「遺忘咒」讓AI忘掉一切&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;聯合新聞網&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-11&#34;&gt;11 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://tw.news.yahoo.com/meta-ai%E5%8A%A9%E7%90%86muse%E7%99%BB%E5%8F%B0-%E7%AB%8B%E5%A7%94%E6%86%82%E5%80%8B%E8%B3%87%E9%81%AD%E7%9C%8B%E5%85%89-%E5%9C%8B%E7%A7%91%E6%9C%83%E5%9B%9E%E6%87%89%E4%BA%86-024519492.html&#34;&gt;Meta AI助理MUSE登台 立委憂個資遭看光 國科會回應了&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中時新聞網&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-14&#34;&gt;14 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://news.tvbs.com.tw/tech/4065349&#34;&gt;Meta AI 代理 Muse 涉隱私疑慮　佛州發出傳票加入跨州調查&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;TVBS 新聞&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-15&#34;&gt;15 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://support.google.com/accounts/answer/13533235?hl=zh-Hant&#34;&gt;管理 Google 帳戶與第三方應用程式之間的連結&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Google&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://edpb.europa.eu/system/files/2024-12/edpb_opinion_202428_ai-models_en.pdf&#34;&gt;Opinion 28/2024 on certain data protection aspects related to the processing of personal data in the context of AI models&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;EDPB&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2024-12-17&#34;&gt;17 December 2024&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
