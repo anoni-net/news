@@ -1,6 +1,6 @@
 ---
 name: news-dispatch-day
-description: 派一個本機的子代理，在自己的 worktree 寫 anoni.net/news 某一天的稿件。維護者說「開一個新的 session 完成 12/21 的內容」、「啟用一個 session 寫明天的導讀」、「這天寫完就接著派下一天」時使用。維護者說「開一個新的 session」時也用子代理，不用 create_session。要在目前這段對話直接寫稿時改用 news-write-day。
+description: 派一個本機的子代理，在自己的 worktree 寫 anoni.net/news 某一天的稿件。維護者說「這天寫完就接著派下一天」時使用。要在目前這段對話直接寫稿時改用 news-write-day。
 ---
 
 # 分派某一天的稿件
