@@ -1,0 +1,12 @@
+<!-- 判斷圖：粗線是瀏覽器已經自動封鎖，多數人不必處理。橘色是不經過瀏覽器的程式，更新之前仍會信任 -->
+<figure kind="decision" height="236">
+  <line d="M69 98C100 90 92 50 126 50H281" tone="key" arrow="end"/>
+  <line d="M69 120C100 128 92 164 126 164H282" tone="risk" arrow="end"/>
+  <icon icon="web" x="203.5" y="50" size="22" gap="yes" tone="key"/>
+  <icon icon="console" x="204" y="164" size="22" gap="yes" tone="risk"/>
+  <label text="browser" x="203.5" y="84" tone="key" wrap="20"/>
+  <label text="tools" x="204" y="200" tone="risk" wrap="18"/>
+  <node icon="laptop" x="42" y="109" label="you" wrap="10"/>
+  <node icon="check-bold" x="318" y="50" r="27" tone="key" label="blocked" wrap="12"/>
+  <node icon="alert" x="318" y="164" tone="risk" label="until" wrap="12"/>
+</figure>

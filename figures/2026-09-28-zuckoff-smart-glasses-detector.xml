@@ -1,0 +1,15 @@
+<!-- 範圍圖：上框是掃到訊號時能得知的，粗框是無法得知的 -->
+<figure kind="scope" height="272">
+  <line d="M88 118C116 118 112 58 134 58"/>
+  <line d="M88 134C116 134 112 202 134 202" tone="key"/>
+  <node icon="cellphone" x="58" y="126" r="29" label="scan" wrap="12"/>
+  <box x="134" y="6" w="216" h="120"/>
+  <label text="known" x="242" y="27"/>
+  <node icon="glasses" x="190" y="62" r="22" label="glasses" wrap="10"/>
+  <node icon="signal" x="294" y="62" r="22" label="distance" wrap="10"/>
+  <box x="134" y="138" w="216" h="128" tone="key"/>
+  <label text="unknown" x="242" y="160" tone="key"/>
+  <node icon="camera-outline" x="176" y="198" r="22" label="recording" wrap="10"/>
+  <node icon="account" x="244" y="198" r="22" label="wearer" wrap="10"/>
+  <node icon="arrow-right" x="312" y="198" r="22" label="direction" wrap="10"/>
+</figure>

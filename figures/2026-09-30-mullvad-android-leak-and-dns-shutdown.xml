@@ -1,0 +1,15 @@
+<!-- 流向圖解：橘色粗線是惡意 App 讓封包繞過 VPN，接收的伺服器看到真實 IP。實心圓點是真實 IP -->
+<figure kind="flow" height="252">
+  <line d="M71 60H146" arrow="end"/>
+  <line d="M209 60H284" arrow="end"/>
+  <line d="M42 112V156Q42 182 68 182H280" tone="risk" arrow="end"/>
+  <icon icon="alert" x="121" y="182" size="22" tone="risk" gap="yes"/>
+  <dot x="216" y="182" tone="risk"/>
+  <label text="flaw" x="172" y="160" tone="risk"/>
+  <node icon="cellphone" x="42" y="60" label="you" wrap="12"/>
+  <node icon="lock-outline" x="180" y="60" label="vpn"/>
+  <node icon="web" x="318" y="60" label="site"/>
+  <node icon="server" x="318" y="182" tone="risk" label="receiver" wrap="12"/>
+  <dot x="84" y="236" tone="risk"/>
+  <label text="real" x="97" y="240.5" scale="small" align="start"/>
+</figure>

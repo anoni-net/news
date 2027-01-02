@@ -1,0 +1,14 @@
+<!-- 流向圖解：上方虛線是關閉設定的 App，下方橘色粗線是螢幕感知讀取的畫面內容，可能送到 Apple 的伺服器 -->
+<figure kind="flow" height="262">
+  <box x="6" y="8" w="238" h="246"/>
+  <label text="phone" x="125" y="28" scale="small"/>
+  <line d="M80 72H128C152 72 150 122 170 124" dash="yes"/>
+  <badge icon="close-thick" x="104" y="72"/>
+  <line d="M82 188H122C148 188 144 142 166 140" tone="risk" arrow="end"/>
+  <line d="M230 132H280" tone="risk" arrow="end"/>
+  <label text="maybe" x="292" y="90" tone="risk"/>
+  <node icon="application-outline" x="54" y="72" label="app" wrap="10"/>
+  <node icon="message-text-outline" x="54" y="188" r="27" tone="risk" label="screen" wrap="10"/>
+  <node icon="creation-outline" x="204" y="132" r="27" label="siri"/>
+  <node icon="server" x="318" y="132" r="27" tone="risk" label="pcc" wrap="10"/>
+</figure>

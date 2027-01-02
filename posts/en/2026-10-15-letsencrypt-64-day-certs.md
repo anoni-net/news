@@ -63,6 +63,18 @@ Let's Encrypt announced on 7 October that certificates issued or renewed from 10
 
 The staging environment switches to 64-day certificates on 14 October, and Let's Encrypt recommends testing there first. Under its December 2025 announcement, the default drops again to 45 days on 16 February 2028, and anyone who wants to move early can already choose a 45-day or 6-day profile (a named set of certificate settings requested at issuance).
 
+:::figure Two cuts to the default lifetime of Let's Encrypt certificates
+The default lifetime drops from 90 to 64 days on 10 February 2027 and to 45 days on 16 February 2028. The staging environment switches to 64-day certificates on 14 October 2026, leaving about four months to test before the first change.
+- `what` Default site cert lifetime
+- `ninety` 90 days
+- `sixty` 64 days
+- `fortyfive` 45 days
+- `first` 10 Feb 2027
+- `second` 16 Feb 2028
+- `start` 14 Oct 2026
+- `test` Site owners can test
+:::
+
 Let's Encrypt says shorter lifetimes reduce the risk of key compromise and mis-issuance. A ballot passed in April 2025 by the CA/Browser Forum, where certificate authorities and browser makers set the rules for certificates, cuts the maximum lifetime from 398 days in steps: 200 days from 15 March 2026, 100 days from 15 March 2027 and 47 days from 15 March 2029. Since 64 days is shorter than the 2027 cap, our reading of the two announcements is that it is an intermediate step Let's Encrypt chose before the 47-day limit arrives.
 
 ## Perspective {#perspective}

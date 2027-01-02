@@ -1,0 +1,14 @@
+<!-- 判斷圖：粗線是看到警告時最常見的原因，細線是開發者的除錯工具，虛線是警告不代表的情況 -->
+<figure kind="decision" height="306">
+  <line d="M72 132C112 116 100 50 150 50H214" tone="key" arrow="end"/>
+  <line d="M75 144C110 148 120 162 150 162H222" arrow="end"/>
+  <line d="M72 156C112 172 100 254 150 254H222" dash="yes" arrow="end"/>
+  <badge icon="close-thick" x="186" y="254"/>
+  <label text="mostly" x="172" y="34" tone="key"/>
+  <label text="maybe" x="182" y="148"/>
+  <label text="trust" x="258" y="112" scale="small"/>
+  <node icon="message-alert-outline" x="46" y="144" label="warning" wrap="10"/>
+  <node icon="magnify" x="258" y="50" r="27" tone="key" label="tool" wrap="26"/>
+  <node icon="console" x="258" y="162" label="debug" wrap="26"/>
+  <node icon="bug" x="258" y="254" tone="off" label="malware" wrap="26"/>
+</figure>

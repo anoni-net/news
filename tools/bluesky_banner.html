@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<!-- Bluesky 帳號 @news.anoni.net 的橫幅，3000×1000，由 tools/make_bluesky_banner.sh 用 Chrome 截圖。設計的理由見 SPEC.md「Bluesky」。
+     一格是一個分類，配色與圖案照 tools/card.html 的預覽卡片，畫成放得進六角形的版本，周圍留邊，縮小後仍看得出格子的形狀。
+     這是產圖用的本機檔案，不會進網站，可以用 JavaScript。 -->
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<style>
+  html, body { margin: 0; width: 3000px; height: 1000px; overflow: hidden; background: #003e57; }
+  svg { display: block; }
+</style>
+</head>
+<body>
+<svg id="art" width="3000" height="1000" viewBox="0 0 3000 1000"></svg>
+<script>
+  const INK = "#003e57", NS = "http://www.w3.org/2000/svg";
+  const add = (parent, name, attrs) => {
+    const node = document.createElementNS(NS, name);
+    for (const key in attrs) node.setAttribute(key, attrs[key]);
+    return parent.appendChild(node);
+  };
+  // 平頂的圓角六角形，跟 card.html 相同
+  function hexPath(x, y, r) {
+    const p = Array.from({ length: 6 }, (_, i) => [x + r * Math.cos(i * Math.PI / 3), y + r * Math.sin(i * Math.PI / 3)]);
+    const toward = (a, b) => [b[0] + (a[0] - b[0]) * 0.12, b[1] + (a[1] - b[1]) * 0.12];
+    return p.map((b, i) => `${i ? "L" : "M"}${toward(p[(i + 5) % 6], b)} Q${b} ${toward(p[(i + 1) % 6], b)}`).join("") + "Z";
+  }
+  const hex = (g, x, y, r, fill, extra) => add(g, "path", { d: hexPath(x, y, r), fill, ...extra });
+  // 圍著中心的六個位置
+  const around = (dist, each) => {
+    for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3 + Math.PI / 6; each(dist * Math.cos(a), dist * Math.sin(a), i); }
+  };
+  // 蜂巢格，只取完整落在大六角形裡的格子。reach 是可用的半徑
+  const comb = (r, reach, each) => {
+    for (let q = -9; q <= 9; q++) for (let k = -9; k <= 9; k++) {
+      const x = q * r * 1.5, y = (k + (q % 2 ? 0.5 : 0)) * r * 1.732;
+      if (Math.max(Math.abs(y), Math.abs(x) * 0.866 + Math.abs(y) / 2) <= reach * 0.866 - r * 0.8) each(x, y);
+    }
+  };
+
+  // 分類：[底色, 較深的一階, 圖案]。座標以格子的中心為原點，格子的半徑是 100。
+  // 排列的順序照顏色算過，相鄰兩格的顏色差得最多（見下方的 cell 迴圈）
+  const CELLS = [
+    // 新聞自由：印刷的網點
+    ["#fdba74", "#f28a35", (g, bg, mid) => comb(11, 90, (x, y) => {
+      const t = Math.min(1, Math.max(0.06, (x + y * 0.35 + 82) / 160));
+      hex(g, x, y, 10.6 * Math.sqrt(t), t > 0.66 ? INK : mid);
+    })],
+    // 每週短訊：七天，中間是這一期
+    ["#cbd5e1", "#93a3b8", (g, bg, mid) => {
+      hex(g, 0, 0, 26, INK);
+      around(49, (x, y, i) => i % 3 ? hex(g, x, y, 26, mid) : hex(g, x, y, 24, bg, { stroke: INK, "stroke-width": 4 }));
+    }],
+    // 審查：一道空的缺口把兩邊隔開
+    ["#d8b4fe", "#b583f0", (g, bg, mid) => comb(17, 92, (x, y) => {
+      const d = x * 0.8 + y * 0.6;
+      Math.abs(d) < 17 ? hex(g, x, y, 13.5, "none", { stroke: INK, "stroke-width": 2.5 }) : hex(g, x, y, 15.5, d < 0 ? mid : INK);
+    })],
+    // 追蹤：左右交錯的腳印，越近越大
+    ["#fcd34d", "#efa92b", (g, bg, mid) => {
+      [[42, -58, 12], [2, -42, 14], [30, -6, 16], [-18, 8, 18], [10, 48, 20]].forEach(([x, y, r], i) => {
+        const fill = i > 2 ? INK : mid, step = add(g, "g", { transform: `rotate(24 ${x} ${y})` });
+        hex(step, x, y - r * 0.55, r, fill); hex(step, x, y + r * 0.95, r * 0.52, fill);
+      });
+    }],
+    // 金融：疊起來的錢幣
+    ["#a5b4fc", "#7487f0", (g, bg, mid) => {
+      for (let i = 0; i < 5; i++) hex(g, i % 2 ? 6 : -6, 34 - i * 16, 48, i % 2 ? mid : INK, { stroke: bg, "stroke-width": 5 });
+    }],
+    // 監控：盯著人看的眼睛
+    ["#fca5a5", "#ef6f6f", (g, bg, mid) => { hex(g, 0, 0, 76, mid); hex(g, 0, 0, 52, "#ffffff"); hex(g, -13, 9, 28, INK); }],
+    // 導讀歷史：年輪，圓心偏一邊
+    ["#7dd3fc", "#35aee8", (g, bg, mid) => {
+      for (let i = 0; i < 6; i++) hex(g, 14 - i * 2.8, -8 + i * 1.6, 15 + i * 13, "none", { stroke: i % 2 ? mid : INK, "stroke-width": i % 2 ? 4.5 : 6.5 });
+      hex(g, 14, -8, 5, INK);
+    }],
+    // 資安：裂成兩半
+    ["#f9a8d4", "#ec6fae", (g, bg, mid, id) => {
+      const zig = "L6 -110L-14 -44L16 -8L-16 30L12 66L-6 110";
+      for (const [side, x, fill, move] of [["l", -160, INK, "translate(-6 3) rotate(-4)"], ["r", 160, mid, "translate(7 -3) rotate(4)"]]) {
+        add(add(add(g, "defs", {}), "clipPath", { id: id + side }), "path", { d: `M${x} -110${zig}L${x} 110Z` });
+        add(g, "path", { d: hexPath(0, 0, 70), fill, "clip-path": `url(#${id + side})`, transform: move });
+      }
+    }],
+    // 加密：一層包一層，中間只有一個核心
+    ["#5eead4", "#22c3aa", (g, bg, mid) => [78, 59, 40, 21].forEach((r, i) => hex(g, 0, 0, r, i === 3 ? INK : i % 2 ? bg : mid))],
+    // 專欄：引號
+    ["#f0abfc", "#d56ff0", (g, bg, mid) => {
+      for (const [x, fill] of [[-32, INK], [34, mid]]) {
+        hex(g, x, -16, 29, fill);
+        add(g, "path", { d: `M${x + 28.5} -16C${x + 30} 16 ${x + 13} 40 ${x - 17} 51L${x - 25} 35C${x - 7} 27 ${x + 2} 16 ${x + 2} 4Z`, fill });
+      }
+    }],
+    // 公民團體：圍成一圈的人
+    ["#86efac", "#3fcb70", (g, bg, mid) => {
+      around(50, (x, y, i) => hex(g, x, y, 27, i % 2 ? mid : INK));
+      hex(g, 0, 0, 19, "none", { stroke: INK, "stroke-width": 4 });
+    }],
+    // 手機：訊號格
+    ["#93c5fd", "#5b9df0", (g, bg, mid) => {
+      for (let i = 0; i < 4; i++) for (let j = 0; j <= i; j++) hex(g, -38 + i * 25.5, 42 - j * 29.4 - (i % 2) * 14.7, 16, i < 3 ? INK : mid);
+    }],
+  ];
+
+  const art = document.getElementById("art");
+  // R 是格子的間距，畫出來的六角形小一點，露出底色當縫。
+  // 11 與 8 讓同一個分類彼此離得最遠，每一格的六個鄰居都是不同的分類
+  const R = 196;
+  let serial = 0;
+  for (let q = -1; q < 12; q++) for (let r = -7; r < 6; r++) {
+    const x = 78 + q * R * 1.5, y = 160 + (r + q / 2) * R * Math.sqrt(3);
+    if (x < -R || x > 3000 + R || y < -R || y > 1000 + R) continue;
+    const [bg, mid, draw] = CELLS[(((q * 11 + r * 8) % 12) + 12) % 12];
+    const g = add(art, "g", { transform: `translate(${x} ${y}) scale(${(R - 11) / 100})` });
+    hex(g, 0, 0, 100, bg);
+    draw(g, bg, mid, `c${serial++}`);
+  }
+</script>
+</body>
+</html>

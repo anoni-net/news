@@ -1,0 +1,10 @@
+<!-- 流向圖解：橘色粗線是預約網站把看診資訊送給廣告與社群平台 -->
+<figure kind="flow" height="170">
+  <line d="M71 98H146" arrow="end"/>
+  <line d="M209 98H284" tone="risk" arrow="end"/>
+  <label text="book" x="109" y="84"/>
+  <label text="data" x="247" y="64" tone="risk" wrap="10"/>
+  <node icon="account" x="42" y="98" label="you"/>
+  <node icon="web" x="180" y="98" label="site" wrap="14"/>
+  <node icon="bullhorn-outline" x="318" y="98" tone="risk" label="platform" wrap="12"/>
+</figure>

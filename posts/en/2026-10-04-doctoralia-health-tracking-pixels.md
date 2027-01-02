@@ -57,6 +57,15 @@ US outlet The Markup and Agência Pública, a Brazilian investigative nonprofit,
 
 In Brazil, the site sent searched specialties such as gynaecology to Google, then the doctor's name and appointment time after booking. In Colombia, it sent the doctor's name and appointment time for any specialist to LinkedIn, and bookings in Colombia and Mexico also went to TikTok. Tracking started before visitors entered a name or email. Doctoralia also appeared to use Facebook trackers, though in the cases reviewed Meta received less sensitive information than the others did.
 
+:::figure Appointment data sent from Doctoralia to ad platforms
+In some countries the booking platform Doctoralia sent details such as the doctor's name and appointment time to Google, LinkedIn or TikTok, and what was sent varied by country. Tracking started before visitors entered a name or email.
+- `you` You
+- `book` Booking
+- `site` Booking site
+- `data` Doctor and time
+- `platform` Google and others
+:::
+
 Doctoralia is based in Spain, where the EU's General Data Protection Regulation applies, and its Spanish site sent no searches to outside companies in testing. Docplanner's similar German platform offers a pop-up to switch off tracking cookies, while the Latin American sites' cookie notices offered no immediate opt-out.
 
 Docplanner's statement said the trackers measured its own social media campaigns and that it does not sell personal data. As of 14 September it was conducting a technical and legal review. LinkedIn's response said its policies prohibit its Insight Tag on pages collecting sensitive data, Google's response pointed to policies against collecting private health information, and TikTok did not respond.
