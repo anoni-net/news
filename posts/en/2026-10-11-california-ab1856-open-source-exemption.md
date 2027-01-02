@@ -77,6 +77,17 @@ AB 1856 limits the operating system duty to systems with an account setup featur
 
 The open source exemption was added in the 18 May Assembly amendments. Its only condition is that the licence lets recipients copy, redistribute and modify the software. The text does not mention open source or Linux, does not require non-commercial distribution and does not name any licence, and the exemption appears only in the definition of an operating system provider, not in those of app stores or developers.
 
+:::figure California's age signal and open source exemption (from 2027)
+AB 1043 requires operating systems to ask for the user's age at account setup and provide the age bracket to apps. Those distributing an operating system under a licence that allows copying, redistribution and modification are exempt.
+- `you` Your device
+- `open` Open source licence
+- `exempt` Exempt
+- `closed` Other operating systems
+- `enter` Enter age
+- `range` Age bracket
+- `app` Apps
+:::
+
 Colorado's SB26-051, signed in June, has a similar exemption with the same licence condition plus one more: the distributor must not use technical or contractual restrictions to stop users installing modified versions. Colorado's rules apply from 1 July 2028.
 
 ## Perspective {#perspective}

@@ -69,6 +69,15 @@ The Indian certificate authority eMudhra (certificate brand emSign) had eight in
 
 Chrome and Firefox blocked the six TLS intermediates within hours of the report through automatically pushed blocklists, so most users did not need to update or restart their browsers. The bigger exposure is in programs that do not go through a browser, such as tools and servers written in Node.js, Python, Go or Java, which each keep trusting the certificates until they are updated. Mozilla added on the incident ticket on 20 October that several people had independently computed the keys, and that some of them had made this public.
 
+:::figure Weak-key eMudhra certificates by program type (October 2026)
+Chrome and Firefox automatically blocked the affected website certificates within hours of the report, so most users did not need to update their browsers. Tools and servers written in Node.js, Python, Go or Java each keep trusting them until updated.
+- `browser` Chrome and Firefox
+- `tools` Other tools and servers
+- `you` Your computer
+- `blocked` Weak certs blocked
+- `until` Trusted till update
+:::
+
 According to the preliminary analysis by Mozilla engineers on the Bugzilla incident ticket, all eight are P-384 elliptic-curve keys, each of which should be a randomly chosen 384-bit integer. The actual values were all below 256, so trying 256 numbers in turn is enough to find them. Six of the eight sign TLS certificates for websites and are trusted by Chrome, Mozilla, Microsoft and Apple, while the other two sign code and are trusted by Microsoft.
 
 eMudhra's statement says the eight intermediates were created at a key generation ceremony on 30 April 2025, and the problem went unnoticed for about 18 months and through two independent audits. In eMudhra's preliminary explanation on the incident ticket, the software used in the ceremony was flawed and generated a set of weak keys alongside the intended ones. The two sets had similar labels, and the weak keys were mistakenly used to request the certificates. eMudhra's statement, updated on 21 October, also says the exact root cause is still under investigation.

@@ -1,0 +1,12 @@
+<!-- 流向圖解：粗線是訪客用 Tor Browser 經過 Tor 連到你的網站。虛線是沒有經過 Tor 的瀏覽器連不到 -->
+<figure kind="flow" height="264">
+  <line d="M285 74H217" tone="key" arrow="end"/>
+  <line d="M152 74H88" tone="key" arrow="end"/>
+  <line d="M284 196H48V144" dash="yes" tone="off" arrow="end"/>
+  <badge icon="close-thick" x="166" y="196"/>
+  <node icon="server" x="48" y="74" r="27" tone="key" label="site"/>
+  <node icon="torproject" x="180" y="74" label="tor"/>
+  <node icon="account" x="312" y="74" label="visitor" wrap="12"/>
+  <node icon="web" x="312" y="196" label="other" wrap="14"/>
+  <label text="free" x="180" y="22" wrap="40"/>
+</figure>

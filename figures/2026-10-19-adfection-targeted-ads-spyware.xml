@@ -1,0 +1,13 @@
+<!-- 流向圖解：粗線是沒有被選定的多數人，只收到空白回應。橘色是被選定的目標 -->
+<figure kind="flow" height="250">
+  <line d="M71 118H139" arrow="end"/>
+  <line d="M201 106C236 100 226 56 262 56H273" tone="key" arrow="end"/>
+  <line d="M201 130C236 136 226 176 262 176H275" tone="risk" arrow="end"/>
+  <label text="id" x="106" y="82" wrap="12"/>
+  <label text="most" x="214" y="42" tone="key"/>
+  <label text="chosen" x="214" y="204" tone="risk"/>
+  <node icon="laptop" x="44" y="118" label="you" wrap="12"/>
+  <node icon="server" x="172" y="118" label="server" wrap="12"/>
+  <node icon="checkbox-blank-outline" x="310" y="56" r="27" tone="key" label="blank" wrap="12"/>
+  <node icon="alert" x="310" y="176" tone="risk" label="code" wrap="10"/>
+</figure>

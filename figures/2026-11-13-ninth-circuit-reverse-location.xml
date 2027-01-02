@@ -1,18 +1,18 @@
 <!-- 流向圖解：警方用搜索票向電信業者調取，粗線是基地台範圍內所有手機的位置，包含跟案件無關的手機 -->
 <figure kind="flow" height="232">
   <line d="M318 72V40H214V64" arrow="end"/>
-  <line d="M142 104H179" tone="risk" arrow="end"/>
+  <line d="M150 104H179" tone="risk" arrow="end"/>
   <line d="M241 104H284" tone="risk" arrow="end"/>
   <label text="warrant" x="266" y="28"/>
-  <box x="4" y="8" w="138" h="216"/>
-  <node icon="access-point" x="72" y="42" r="20" label="range" wrap="16"/>
+  <box x="4" y="8" w="146" h="216"/>
+  <node icon="access-point" x="77" y="42" r="20" label="range" wrap="16"/>
   <icon icon="cellphone" x="40" y="136" size="28"/>
   <label text="suspect" x="40" y="186" wrap="8"/>
-  <icon icon="cellphone" x="91" y="120" size="28" tone="risk"/>
-  <icon icon="cellphone" x="117" y="120" size="28" tone="risk"/>
-  <icon icon="cellphone" x="91" y="152" size="28" tone="risk"/>
-  <icon icon="cellphone" x="117" y="152" size="28" tone="risk"/>
-  <label text="others" x="104" y="186" tone="risk" wrap="8"/>
+  <icon icon="cellphone" x="94" y="120" size="28" tone="risk"/>
+  <icon icon="cellphone" x="120" y="120" size="28" tone="risk"/>
+  <icon icon="cellphone" x="94" y="152" size="28" tone="risk"/>
+  <icon icon="cellphone" x="120" y="152" size="28" tone="risk"/>
+  <label text="others" x="107" y="186" tone="risk" wrap="8"/>
   <node icon="server" x="212" y="104" r="24" label="carrier" wrap="10"/>
   <node icon="account-search-outline" x="318" y="104" r="24" label="police" wrap="10"/>
   <label text="every" x="266" y="178" tone="risk" wrap="22"/>

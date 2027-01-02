@@ -38,12 +38,13 @@ uv run tools/prose_check.py posts/<檔名>.md posts/zh-CN/<檔名>.md posts/en/<
 uv run tools/ready_check.py posts/<檔名>.md  # 開 PR 前一次執行 prose_check、寫作風格、front matter 與 build.py --check，只印沒通過的項目
 uv run pytest -q
 ./tools/make_og.sh                 # 改了 tools/og.html 或標語之後，重新產生三個語系的預覽圖
-uv run tools/figure_preview.py posts/<檔名>.md  # 畫圖解時的預覽、文字重疊檢查與盲測用的圖，見 guides/figures.md
+uv run tools/figure_preview.py posts/<檔名>.md ...  # 畫圖解時的預覽、標籤間距的檢查與盲測用的圖，見 guides/figures.md
 tools/figure_blind.sh .cache/figures/<檔名>/blind.png  # 請沒有專案背景的模擬讀者看圖，見 guides/figures.md
 uv run tools/ingest_images.py --dry-run posts/<檔名>.md  # 維護者：試跑搬圖
 uv run tools/fetch_favicons.py --dry-run posts/<檔名>.md  # 維護者：試抓原文網站的圖示
 uv run tools/bluesky_post.py --dry-run  # 列出這一輪會發到 Bluesky 的貼文，見 SPEC.md「Bluesky」
-uv run tools/bluesky_avatar.py --dry-run  # 比對 Bluesky 帳號的頭像跟 repo 裡的是否相同，見 SPEC.md「Bluesky」
+./tools/make_bluesky_banner.sh     # 改了 tools/bluesky_banner.html 之後，重新產生 Bluesky 帳號的橫幅
+uv run tools/bluesky_profile.py --dry-run  # 比對 Bluesky 帳號的頭像與橫幅跟 repo 裡的是否相同，見 SPEC.md「Bluesky」
 uv run tools/indexnow_submit.py --dry-run  # 列出這一輪會送給 IndexNow 的網址，見 SPEC.md「IndexNow」
 uv run tools/make_cards.py --dry-run    # 維護者：產生還沒有或已過期的預覽卡片，見 SPEC.md「預覽卡片」
 ```
@@ -53,7 +54,7 @@ uv run tools/make_cards.py --dry-run    # 維護者：產生還沒有或已過�
 ## 寫一篇
 
 1. 在 `posts/` 新增 `YYYY-MM-DD-<slug>.md`，front matter 與內文格式見 `SPEC.md`「一篇的格式」。`posts/zh-CN/` 與 `posts/en/` 放同檔名的另外兩個版本，寫法見 `guides/posts.md`「三個語系」
-2. `date` 填預定的發布時間，固定在台北時間午夜 0 點（`YYYY-MM-DDT00:00:00+08:00`），三個語系相同。導讀一天一篇，00:05 只留給臨時加發的第二篇，檔名的日期跟著改。最多排到 7 天後，時間到了才上線，見 `SPEC.md`「排程發布」。排不下時取捨題目，不放寬天數，被排掉的稿等進到 7 天內再開 PR。導讀歷史的提早寫稿另有規定，見 `guides/history.md`。要當天馬上上線的，填合併的時間
+2. `date` 填預定的發布時間，固定在台北時間午夜 0 點（`YYYY-MM-DDT00:00:00+08:00`），三個語系相同。導讀一天一篇，00:05 只留給臨時加發的第二篇，檔名的日期跟著改。最多排到 7 天後，時間到了才上線，見 `SPEC.md`「排程發布」。排不下時取捨題目，不放寬天數，被排掉的稿等進到 7 天內再開 PR。導讀歷史的提早寫稿另有規定，見 `guides/history.md`。讀者需要馬上知道的事件，審完排在隔天，要當天上線的填合併的時間，條件見 `guides/maintenance.md`「時效性的稿件」
 3. `categories` 填一個分類，例如 `categories: [encryption]`，三個語系相同。可用的分類與各自收什麼見 `SPEC.md`「分類」
 4. `uv run build.py --check`，錯誤訊息會列出檔名與行號。「網址合約：新增 N 項」是提醒，稿件的 PR 不必處理，新網址由每週短訊的 PR 一次收進合約（見 `SPEC.md`「網址合約」）
 

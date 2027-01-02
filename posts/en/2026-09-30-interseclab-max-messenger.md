@@ -44,6 +44,16 @@ VK's servers can switch network probing, VPN detection, voice transcription and 
 
 Max stops working when it detects a VPN. When the researchers tried to reply to a message, a full-screen instruction to disable the VPN appeared, with no way around it. The check covers only the device, so a VPN on a router goes unnoticed. Max also uploads the address book in cleartext and has voice messages transcribed on VK's servers.
 
+:::figure Data Max sends to its servers and per-account feature switches
+Max has no end-to-end encryption, so VK can read messages on its servers, and it receives the whole address book. The servers can switch features for individual accounts with nothing shown on screen. The researchers found no evidence that these switches were used against specific people.
+- `you` Your Max app
+- `server` Readable by VK
+- `data` Messages and contacts
+- `noe2e` No end-to-end encryption
+- `switch` Per-account switches
+- `silent` Nothing shown on screen
+:::
+
 On 25 September the researchers corrected the report: the Max interface has no "secret chats" feature, and version 1.1 of the PDF, released on 28 September, rewrites that finding. The no-encryption finding, based on plaintext messages captured inside the app, stands.
 
 ## Perspective {#perspective}

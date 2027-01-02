@@ -56,6 +56,17 @@ On 21 September, Privacy International (PI), a UK privacy advocacy group, publis
 
 For each category the report covers how the technology works, its risks, companies reported to be involved and examples by country. Phone extraction can recover photos, contacts, social media accounts, deleted content and metadata such as where a photo was taken, and survey responses describe its use to assess asylum claims, build risk profiles and prosecute. The report names Cellebrite and cites the company's website saying its UFED phone extraction device can get past encryption and other locks.
 
+:::figure Data that phone extraction can recover, and its use
+Immigration authorities can use extraction devices to recover photos and contacts, and also deleted content and where a photo was taken. Survey responses in the report describe the data being used to assess asylum claims, among other purposes.
+- `phone` Phone
+- `read` Can be recovered
+- `photo` Photos
+- `contacts` Contacts
+- `deleted` Deleted content
+- `place` Photo location
+- `review` Asylum review
+:::
+
 GPS tagging uses ankle tags, smartwatches or other devices, and some forms let authorities see a wearer's live location at all times. Citing earlier PI research, the report says GPS tag accuracy appears limited to around 10 metres, with errors of 100 metres or more when signals bounce off tall buildings. Such errors could lead to misreadings of a person's movements and so risk unjust detention or deportation.
 
 The report also says most algorithmic tools in migration cases are highly secretive, so it is unclear how far officers are involved or whether people can meaningfully contest the outcome.

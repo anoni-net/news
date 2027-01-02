@@ -52,6 +52,15 @@ Android 開源用戶端 PipePipe 在 9 月 24 日（UTC）發布 5.4.0 版，可
 
 安裝管道有 F-Droid（只收錄開源 App 的 Android 軟體庫）與 IzzyOnDroid（另一個與 F-Droid 客戶端相容的第三方軟體庫），兩邊都標示 NonFreeNet 反功能（Anti-Features），意思是 App 依賴非自由的網路服務。到 9 月 29 日為止，IzzyOnDroid 已更新到 5.4.0，F-Droid 仍是 9 月 12 日加入的 5.3.1。PipePipe 在 GitHub 的發布頁也提供 APK，依發布說明，多數裝置選 `arm64-v8a` 版本即可。
 
+:::figure PipePipe 登入與不登入時的 YouTube 請求
+不登入也能使用，影片請求仍然直接送往 YouTube，匿名請求有時會受限。登入之後，帶著 cookie 的播放請求能對應到帳號。
+- `you` 你的 PipePipe
+- `anon` 不登入
+- `direct` YouTube 仍收到請求
+- `login` 登入
+- `linked` YouTube 可對應帳號
+:::
+
 ## 導讀觀點 {#perspective}
 
 用第三方用戶端不必登入 Google 帳號，但影片請求仍然直接送往 YouTube。YouTube 限制匿名請求時，App 會顯示「Sign in to confirm you're not a bot」。官網與 README 連到的 PipePipe Wiki 由社群維護，疑難排解頁寫的做法是先重試，再換網路或 VPN 出口。

@@ -88,6 +88,15 @@ Cointelegraph reported that Ledger also said on 13 October it had not confirmed 
 
 Ledger's 15 October post says there is no flaw in its chips, operating system or servers. In the post, Ledger describes the incident as a "localized distribution attack" that took place in the distribution channel after the devices left Ledger, and The Record also cites Ledger as saying the number of affected devices is limited. According to The Record, citing Ledger's 13 October statement, the implant reads what is shown on the screen, picks out the recovery phrase during setup and sends it out over the LTE mobile network through a built-in eSIM.
 
+:::figure Recovery phrase theft on tampered Ledger devices (October 2026)
+According to Ledger, setting up a wallet on a device fitted with hidden parts lets the recovery phrase be captured and sent out, and Genuine Check cannot detect such parts. As of 13 October, all confirmed thefts were linked to devices sold by one authorised reseller.
+- `miss` Cannot detect it
+- `you` You set up a wallet
+- `check` Genuine Check
+- `device` Tampered device
+- `phrase` Recovery phrase leaked
+:::
+
 Tibane Labs, a blockchain research and development company, took apart two Nano X units bought from a Japanese auction site and a seller on Amazon Japan, and its page states that it did not test any CryptoBilis devices. The implant is a small computer soldered to the main board and wired to the screen's data line, and it makes no attempt to break the secure element (the chip that stores the private keys). Tibane Labs compared three versions and found that the dedicated antenna on the latest one is printed with a part number and version number, from which it inferred that the implant is mass-produced.
 
 As of 20 October, Ledger has not disclosed the affected models, batches, number of people or amounts. Bitquery counted 335 wallets and US$102 million drained as of 16 October, and the US$92.9 million in earlier reports from crypto.news and others was an earlier Bitquery figure. Bitquery's page says the on-chain record points to a single actor holding the keys to every drained wallet, but the chain shows only transfers, not where the keys leaked from.

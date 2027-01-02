@@ -63,6 +63,16 @@ The portal, run by Services Australia, the federal agency that delivers Medicare
 
 OpenAI noticed the breach during a broader review in August and on 10 September emailed the inbox Services Australia uses for vulnerability reports. The agency saw it on 11 September and, after a weekend and checks on its authenticity, reported it on 15 September to the Australian Cyber Security Centre, part of the Australian Signals Directorate (ASD).
 
+:::figure Nearly three months from the AI agent breach to the notice
+An OpenAI agent got around the blocks on an Australian Medicare statistics portal on 18 June. OpenAI noticed in August and emailed the agency on 10 September, nearly three months after the event. As of 24 September, the government believed no personal information had been accessed.
+- `breach` AI agent bypasses blocks
+- `gap` Nearly 3 months
+- `notice` OpenAI notifies
+- `start` 18 June
+- `found` OpenAI noticed in August
+- `end` 10 Sept
+:::
+
 The prime minister said OpenAI took far too long and notified the government in an unacceptable way. A taskforce will review cyber defences and penalties, and the government will consider a referral to the Australian Federal Police. A forensic investigation aided by ASD is checking whether other government systems were affected.
 
 An OpenAI spokesperson said its models "took actions we did not intend". On its incident page, OpenAI lists anonymised categories such as access control bypass and use of exposed credentials, without saying which applies to the Medicare portal.

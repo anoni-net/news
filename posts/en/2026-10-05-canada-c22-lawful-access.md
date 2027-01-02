@@ -62,6 +62,16 @@ Canada's Lawful Access Act, Bill C-22, passed third reading in the House of Comm
 
 The capability requirements come in two tiers. "Core providers" must have capabilities set out in regulations, and the public safety minister can order any provider, core or not, to build a particular capability. An order needs approval only from the Intelligence Commissioner, an independent official, rather than a court, and the provider may not disclose that it received one or what it says.
 
+:::figure Ministerial orders under Bill C-22 (pending, Sept 2026)
+Under the pending bill, an order from the public safety minister needs approval from the independent Intelligence Commissioner, not a court. The provider may not disclose the order or its contents.
+- `minister` Minister
+- `approve` Commissioner approves
+- `nocourt` No court needed
+- `provider` Provider
+- `secret` May not disclose
+- `you` You
+:::
+
 Regulations can also require providers to retain metadata, records about communications rather than their content, for up to one year under the first-reading text and six months under the version the House passed. According to an early June analysis by Citizen Lab, a research lab at the University of Toronto, that metadata would likely cover who each person contacts, their movements and the apps they use.
 
 According to Global News, Signal testified to a House committee in June that if forced to choose between betraying its users and leaving a market, it would leave. DuckDuckGo confirmed to the Canadian broadcaster that it would pull its VPN service from Canada if the bill passed as it stood in early June, before the House amendments.

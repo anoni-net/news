@@ -1,0 +1,15 @@
+<!-- 流向圖解：橘色粗線是瀏覽器的特徵送到網站，組成可以重複認出的指紋。清除 cookie 與 VPN 都擋不住 -->
+<figure kind="flow" height="252">
+  <line d="M71 74H279" tone="risk" arrow="end"/>
+  <icon icon="fingerprint" x="175" y="74" size="30" gap="yes" tone="risk"/>
+  <label text="traits" x="175" y="34" tone="risk" wrap="30"/>
+  <line d="M112 164C112 140 130 128 146 114" dash="yes" arrow="end"/>
+  <line d="M248 164C248 140 230 128 214 114" dash="yes" arrow="end"/>
+  <badge icon="close-thick" x="123" y="135"/>
+  <badge icon="close-thick" x="237" y="135"/>
+  <label text="fail" x="180" y="158"/>
+  <node icon="laptop" x="44" y="74" label="you" wrap="10"/>
+  <node icon="web" x="316" y="74" tone="risk" label="site" wrap="12"/>
+  <node icon="delete-outline" x="112" y="192" label="cookie" wrap="16"/>
+  <node icon="lock-outline" x="248" y="192" label="vpn" wrap="16"/>
+</figure>
