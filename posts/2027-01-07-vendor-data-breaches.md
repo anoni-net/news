@@ -1,7 +1,7 @@
 ---
 title: 品牌委託服務商處理的個資與外洩後的通知
 description: IKEA 與 Casio 在 2026 年 12 月公告客戶資料外洩或可能外洩，出事的是它們使用的商品評論工具服務商。台灣替品牌處理訂單與發票的服務商 91APP、PayNow 也發生過資料外洩。有些通知由品牌寄出，有些由服務商寄出。想知道資料在誰手上，可以先詢問品牌。
-date: 2027-01-08T00:00:00+08:00
+date: 2027-01-07T00:00:00+08:00
 slug: vendor-data-breaches
 categories: [security]
 regions:

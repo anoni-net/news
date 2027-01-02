@@ -3,7 +3,7 @@ title: Personal data that brands pass to service providers, and notices after a 
 short_title: IKEA, Casio vendor breaches and notices
 description: In December 2026, IKEA and Casio announced that customer data had leaked or may have leaked, and the breach was at the provider of the product review tool they use. In Taiwan, 91APP and PayNow, which handle orders and invoices for brands, have also had data breaches. Some notices come from the brand and some from the service provider, so if you want to know who holds your data, you can start by asking the brand.
 meta_description: IKEA and Casio customer data leaked or may have leaked through a review tool provider. Who sends breach notices, and why you should ask the brand first.
-date: 2027-01-08T00:00:00+08:00
+date: 2027-01-07T00:00:00+08:00
 slug: vendor-data-breaches
 categories: [security]
 regions:
