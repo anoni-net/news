@@ -41,6 +41,9 @@ sources:
     url: https://www.ithome.com.tw/news/181601
     publisher: iThome
     date: 2026-12-23
+  - title: 重要提醒：提防假冒 IKEA 的詐騙訊息（個資異常事故說明）
+    url: https://www.ikea.com.tw/zh/anti-fraud-statement
+    publisher: IKEA Taiwan
   - title: 香帥蛋糕、一事製菓揭露資安事件，電子發票服務商PayNow對外API遭異常存取，波及500商家
     url: https://www.ithome.com.tw/news/180833
     publisher: iThome
@@ -76,9 +79,11 @@ authors:
 
 If you have bought something from an online store and received an email inviting you to review it, your name and email address may be stored at another company. In December 2026, IKEA and Casio announced that data on customers in some countries had leaked or may have leaked, and in both cases the breach was at the service provider that supplies their product review tool. The items IKEA Germany lists are first names or nicknames, email addresses and purchase information for the products reviewed. Casio's announcement lists names, email addresses and phone numbers as the data that may have leaked, and says credit card data is not included.
 
-IKEA in Taiwan belongs to a different franchise operation from Ingka Group, which runs most IKEA stores and has confirmed the breach. As of a report on 23 December 2026, IKEA in Taiwan had not announced whether it was affected. Customers of other Taiwanese brands may find themselves in a similar position. In October and November 2026, customer data leaked from service providers including 91APP, which processes online orders for brands, and PayNow, which issues e-invoices for merchants.
+IKEA in Taiwan belongs to a different franchise operation from Ingka Group, which runs most IKEA stores and has confirmed the breach. As of 3 January 2027, its website had not said whether it was affected by this breach. A scam warning on the site says customers have received suspicious messages that mention names, phone numbers, delivery addresses and order details, and that the source of the data has not been confirmed. The warning does not mention the review tool provider.
 
-To find out which service providers a brand passes data to, you can start with its privacy policy, though the policy may not name them. KFC Japan announced in December 2026 that a cloud data analysis service it uses had been accessed without authorisation, and that data on members of its app may have leaked. As of 30 December 2026 the incident was still under investigation and the number of people affected had not been confirmed. KFC Japan's policy says only that it may entrust the handling of personal data to outside contractors, and its announcement does not name the company either.
+Service provider breaches have happened in Taiwan too. In October and November 2026, customer data leaked from 91APP, which processes online orders for brands, and from PayNow, which issues e-invoices for merchants.
+
+To find out which service providers a brand passes data to, you can start with its privacy policy, though the policy may not name them. KFC Japan announced in December 2026 that a cloud data analysis service it uses had been accessed without authorisation, and that data on members of its app may have leaked. As of 3 January 2027 the incident was still under investigation and the number of people affected had not been confirmed. KFC Japan's policy says only that it may entrust the handling of personal data to outside contractors, and its announcement does not name the company either.
 
 After a breach, some of the people affected may first see the service provider's name in the brand's announcement. The announcements from IKEA Germany and Casio both name the provider of the review tool as Yotpo.
 
@@ -86,7 +91,7 @@ Some breach notices are sent by the brand. Casio's announcement, for example, sa
 
 Other notices are sent by the service provider. 91APP, for example, emails or texts consumers who may be affected once it has the brand's authorisation. According to 91APP, people who have not received a notice may not be on the list, or the brand may not have given its authorisation yet. Those who may be affected are people who placed an order between 4 April 2025 and 14 October 2026 on the official website or app of a brand that uses 91APP's system, and they can also contact 91APP directly.
 
-Some service providers do not take enquiries from individuals, such as PLAID, the company that runs the Japanese marketing platform KARTE. KARTE was [broken into in November 2026](https://anoni.net/news/en/2026/11/karte-breach/){target="_blank"}, and customer data that companies stored on it leaked or may have leaked. As of 30 December 2026, PLAID was still not answering whether a particular person's data had leaked and was asking people to contact the companies that use KARTE, so the brand is the one to ask first.
+Some service providers do not take enquiries from individuals, such as PLAID, the company that runs the Japanese marketing platform KARTE. KARTE was [broken into in November 2026](https://anoni.net/news/en/2026/11/karte-breach/){target="_blank"}, and customer data that companies stored on it leaked or may have leaked. As of 3 January 2027, PLAID was still not answering whether a particular person's data had leaked and was asking people to contact the companies that use KARTE, so the brand is the one to ask first.
 
 :::figure Notices and enquiries after a service provider breach
 After a breach, the service provider notifies the brand, and the brand notifies you. Some providers notify you directly once the brand has authorised them to. To find out whether you are affected, ask the brand first. Providers that publish a contact point, such as 91APP, also take enquiries directly.
