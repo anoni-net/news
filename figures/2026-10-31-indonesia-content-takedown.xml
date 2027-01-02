@@ -1,0 +1,14 @@
+<!-- 流向圖解：粗線是憲法法院判決後，部會命令平台之前要先通知並附理由。下方是使用者申訴的順序 -->
+<figure kind="flow" height="262">
+  <line d="M71 92H146" tone="key" arrow="end"/>
+  <line d="M209 92H284" arrow="end"/>
+  <line d="M69 206H180V129" arrow="end"/>
+  <line d="M42 178V129" arrow="end"/>
+  <label text="notice" x="111" y="24" tone="key"/>
+  <label text="first" x="244" y="184" wrap="16"/>
+  <label text="second" x="96" y="154" wrap="12"/>
+  <node icon="bank-outline" x="42" y="92" label="ministry" at="above"/>
+  <node icon="web" x="180" y="92" label="platform" at="above"/>
+  <node icon="message-text-outline" x="318" y="92" label="post" wrap="12"/>
+  <node icon="account" x="42" y="206" label="you"/>
+</figure>

@@ -1,0 +1,10 @@
+<!-- 流向圖解：工具讀取雲端設定，跟公開的基準比對。粗線是結果寫成報告，存在管理員自己的電腦 -->
+<figure kind="flow" height="246">
+  <line d="M69 160H128" arrow="end"/>
+  <line d="M164 92V124" arrow="end"/>
+  <line d="M193 160H266" tone="key" arrow="end"/>
+  <node icon="book-open-outline" x="164" y="34" r="22" label="baseline" wrap="26"/>
+  <node icon="tune-variant" x="42" y="160" label="settings" wrap="12"/>
+  <node icon="magnify" x="164" y="160" label="tool" wrap="12"/>
+  <node icon="format-list-bulleted" x="306" y="160" r="29" tone="key" label="report" wrap="14"/>
+</figure>

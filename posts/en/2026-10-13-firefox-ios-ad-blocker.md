@@ -50,6 +50,18 @@ Mozilla announced on 1 September that Firefox on iPhone and iPad now includes a 
 
 The announcement says the blocker uses Apple's WebKit Content Blocker technology and the EasyList filter list to stop many third-party ads and ad-related trackers before they load. Mozilla says extensions work differently on iOS, so it built the feature into the browser, and that it made the feature optional because advertising funds much of the web. Ads served directly by the site, ads in search results and sponsored shortcuts on Firefox's new tab page are not affected.
 
+:::figure Scope of the built-in ad blocker in Firefox for iOS
+Once turned on, the blocker stops many third-party ads and ad-related trackers before they load. Ads served directly by the site, ads in search results and sponsored shortcuts on the new tab page still appear.
+- `app` Firefox for iOS
+- `blocked` Many are blocked
+- `third` Third-party ads
+- `tracker` Ad trackers
+- `left` Still shown
+- `own` Site's own ads
+- `search` Search ads
+- `tab` Sponsored shortcuts
+:::
+
 For blocking ads across a whole Android phone, a personal blog post published on 1 October surveys four approaches for 2026: an ad-blocking DNS service (DNS turns domain names into IP addresses), a VPN service with ad blocking, a local VPN app that does not need root, and editing the system hosts file with root access. As far as the author knows, all of them work by overriding DNS, mapping known advertisers' hostnames to bogus IP addresses.
 
 ## Perspective {#perspective}

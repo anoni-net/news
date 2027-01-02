@@ -40,6 +40,18 @@ The developer bought the glasses, recorded the Bluetooth signals each model broa
 
 The site is also clear about the limits. Most pairs keep advertising while worn, but a few standalone models stay silent, and the App Store listing adds that glasses paired to their owner's phone can go quiet too. Silence is not proof that nobody is recording, a detection is not proof that anyone is, and the app cannot tell who is wearing the glasses or in which direction they are.
 
+:::figure Scope and limits of a ZuckOff scan
+When it picks up a signal, the app can say camera glasses are nearby and estimate a rough distance. It cannot tell whether they are recording, who is wearing them or in which direction they are. Some glasses stay silent, so an empty scan does not mean none are nearby.
+- `scan` Bluetooth scan
+- `known` Known when detected
+- `glasses` Camera glasses nearby
+- `distance` Rough distance
+- `unknown` Not known
+- `recording` Recording
+- `wearer` Wearer
+- `direction` Direction
+:::
+
 ## Perspective {#perspective}
 
 The technique is simple. Camera glasses announce themselves over Bluetooth, and ZuckOff publishes the codes it matches, such as `0x0D53` for Luxottica, which makes Ray-Ban Meta and Oakley Meta. Accuracy depends on how complete and current that table is. The 1.3.0 update notes say second-generation Ray-Ban Meta frames carry a different manufacturer code from the first, which the app had to learn, and the 1.4.0 notes say it had been mistaking some iPhones for camera glasses.

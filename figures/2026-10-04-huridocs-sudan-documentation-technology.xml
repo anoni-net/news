@@ -1,0 +1,14 @@
+<!-- 流向圖解：上排是資訊的傳遞，粗框是沿途要保存的紀錄，缺少時日後可能不能用 -->
+<figure kind="flow" height="268">
+  <line d="M71 38H146" arrow="end"/>
+  <line d="M209 38H284" dash="yes" arrow="end"/>
+  <label text="maybe" x="247" y="26" scale="small"/>
+  <node icon="pencil-outline" x="42" y="38" label="recorder" wrap="12"/>
+  <node icon="magnify" x="180" y="38" label="researcher" wrap="12"/>
+  <node icon="gavel" x="318" y="38" label="prosecutor" wrap="12"/>
+  <box x="14" y="102" w="332" h="116" tone="key"/>
+  <label text="need" x="180" y="124" tone="key"/>
+  <node icon="tag-outline" x="102" y="160" r="22" label="source" wrap="22"/>
+  <node icon="history" x="258" y="160" r="22" label="custody" wrap="22"/>
+  <label text="risk" x="180" y="244"/>
+</figure>

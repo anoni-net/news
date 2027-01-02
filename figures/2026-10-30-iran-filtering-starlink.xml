@@ -1,0 +1,12 @@
+<!-- 流向圖解：上方是一般連線經過國內網路的過濾。衛星連線不經過過濾，政府改用干擾、沒收與處罰，橘色粗線是使用者承擔的風險 -->
+<figure kind="flow" height="252">
+  <line d="M66 106C100 98 100 50 144 50" arrow="end"/>
+  <line d="M210 50C256 50 262 98 285 106" arrow="end"/>
+  <line d="M66 130C100 138 100 176 144 176" tone="risk" arrow="end"/>
+  <line d="M210 176C256 176 262 138 285 130" arrow="end"/>
+  <label text="response" x="180" y="236" tone="risk"/>
+  <node icon="account" x="40" y="118" label="user"/>
+  <node icon="wall" x="178" y="50" label="filter" wrap="22"/>
+  <node icon="satellite-variant" x="178" y="176" tone="risk" label="satellite" wrap="22"/>
+  <node icon="web" x="316" y="118" label="internet" wrap="12"/>
+</figure>

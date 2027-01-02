@@ -1,0 +1,12 @@
+<!-- 範圍圖：粗線是 Privacy Badger 不讓第三方追蹤器載入，造訪的網站自己收集的資料不在範圍內 -->
+<figure kind="scope" height="250">
+  <line d="M69 104C100 98 88 48 118 48H281" arrow="end"/>
+  <line d="M69 124C100 130 88 178 114 178H147" tone="key"/>
+  <line d="M208 178H281" dash="yes" tone="off" arrow="end"/>
+  <badge icon="close-thick" x="244.5" y="178" tone="off"/>
+  <label text="collect" x="192" y="34"/>
+  <node icon="laptop" x="42" y="114" label="you" wrap="10"/>
+  <node icon="web" x="314" y="48" label="site" wrap="12"/>
+  <node icon="wall" x="176" y="178" r="29" tone="key" label="badger" wrap="16"/>
+  <node icon="bullhorn-outline" x="314" y="178" tone="off" label="tracker" wrap="14"/>
+</figure>

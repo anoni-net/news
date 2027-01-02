@@ -84,6 +84,15 @@ authors:
 
 Iran's government fears that its filtering is becoming ineffective against satellite internet, according to a report published on 14 October by Filterwatch, a group that monitors Iran's internet (launched in 2012 by Small Media, a London-based digital rights organisation, and now part of the Miaan Group). In the report's analysis, ordinary filtering is applied on domestic operators' networks and at international gateways. Starlink terminals connect directly to satellites, so their traffic passes through neither. The government's response has therefore shifted to jamming signals, confiscating equipment, punishing users and applying diplomatic pressure, and the penalties and jamming both apply inside Iran.
 
+:::figure Satellite links beyond state filtering and the penalties for users
+In a monitoring group's analysis, ordinary connections are filtered on domestic networks and at international gateways, while satellite links pass through neither. On this analysis, the government has therefore shifted to jamming signals, confiscating equipment and punishing users.
+- `user` User
+- `filter` Domestic filtering
+- `satellite` Satellite internet
+- `internet` Internet
+- `response` Jamming, seizure, penalties
+:::
+
 The Iranian technology outlet Zoomit reported that on 5 October the secretary of the Supreme Council of Cyberspace claimed Iran had disabled Starlink terminals "in a controlled manner" during the unrest of the Iranian month of Dey (roughly late December 2025 to mid-January 2026) and the nationwide shutdown in January. The secretary cited reports on Western websites in support and said Iran had other technologies available. The day before, Iran's foreign ministry summoned Norway's ambassador to protest that Norway had not acted on decisions of the International Telecommunication Union (ITU) Radio Regulations Board to stop unauthorised Starlink transmissions inside Iran.
 
 Iranian officials do not agree on how well the measures work. According to the semi-official Mehr News Agency on 14 September, the CEO of the Telecommunication Infrastructure Company, who is also a deputy minister of communications, said the ministry's official position is that current filtering policy has not been effective, and that decisions do not rest with a single ministry. The CEO estimated Starlink traffic in Iran at about 1 Tbps (one terabit per second), still a low share of national traffic, and said domestic institutions had no precise user figures. The CEO also said international traffic had returned to about 90% of its earlier level.

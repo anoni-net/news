@@ -59,6 +59,16 @@ The UK is a party to the European Convention on State Immunity, whose Article 11
 
 Of the five justices, the three in the majority held that Parliament deliberately left the Convention's presence requirement out of section 5, and that an "act" includes one carried out through software or a device operated remotely. On that view, remotely manipulating a UK computer from abroad is an act in the UK. The two dissenting justices held that section 5 should be read consistently with the Convention, so that it too requires the foreign agent to be present in the UK.
 
+:::figure UK Supreme Court ruling on remote hacking from abroad
+The claimants allege that operators likely abroad broke into their computers in the UK. By 3–2 the UK Supreme Court held that remote operation from abroad counts as an act in the UK, so UK courts can hear the case. Bahrain denies the allegations, which are left for trial.
+- `operator` Operators abroad
+- `claim` Alleged
+- `uk` In the UK
+- `pc` Claimants' computers
+- `court` UK courts can hear it
+- `pending` Hacking claim not yet tried
+:::
+
 ## Perspective {#perspective}
 
 Bahrain argued that the harm was caused by commands entered abroad, with what happened on the claimants' computers as secondary events. One of the dissenting justices likened this to firing a rifle across a border river, placing the act in Bahrain where commands were entered and treating a camera switching on in the UK as its effect. The claimants listed ten classes of acts in the UK, including transmitting installation files, activating microphones and cameras, and logging keystrokes. The majority found that together they amount to surveillance in the UK.

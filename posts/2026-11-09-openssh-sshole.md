@@ -67,6 +67,20 @@ OpenSSH 在 11 月 5 日發布 10.6p2，修補一個用超長密碼就能登入�
 
 依 Alpine 的安全公告，四個條件同時成立才受影響。sshd 用的是 Alpine 預設不含 PAM 的 `openssh-server`，或是含 PAM 的版本但設成 `UsePAM no`。密碼登入保持開啟，這是 OpenSSH 的預設。機器上有密碼欄位為 `*` 的帳號（只用金鑰登入、沒有設密碼的帳號常是這樣），另外至少還有一個帳號設了密碼。
 
+:::figure OpenSSH 長密碼漏洞的影響範圍與更新條件
+Debian、Ubuntu、Red Hat 這類用 glibc 的系統不受影響。Alpine Linux 上有執行 sshd 的機器，四個條件同時成立時才受影響，需要更新 OpenSSH。其他用 musl、又裝了 OpenSSH 的系統也需要檢查。
+- `you` 你的伺服器
+- `most` Debian、Ubuntu 等
+- `safe` 不受影響
+- `alpine` Alpine
+- `all` 同時符合
+- `pam` 不經 PAM
+- `login` 允許 密碼登入
+- `star` 一個帳號 沒設密碼
+- `other` 另一帳號 有密碼
+- `update` 更新 OpenSSH
+:::
+
 符合條件時，攻擊者只要知道那個 `*` 帳號的名稱，送出 257 到 1,024 位元組的任意密碼就能登入。公告寫只需要一次連線，每次都會成功。
 
 依同一份公告的說明，不經 PAM 時 sshd 用 `crypt()` 把收到的密碼算成雜湊，再跟帳號的密碼欄位比對。欄位太短、放不下 salt（混進密碼一起計算的隨機值）時，sshd 會借用其他帳號的 salt。musl 的 `crypt()` 遇到超過 256 位元組的密碼時回傳字串 `*` 當作錯誤標記，跟沒有密碼的帳號欄位相同，比對就成立了。依 oss-security 郵件列表上的通報，修補版改成檢查雜湊的最短長度，不再接受 `*`。

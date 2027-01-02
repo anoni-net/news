@@ -61,6 +61,15 @@ Android Authority reported on 14 October that Android phones verify phone number
 
 Any Google Account signed in on an Android phone gets the number, so people who use several accounts on one phone end up with those accounts tied together by the same number. Per the same help page, verification keeps features such as signing in with a phone number, account recovery, emergency location, finding a lost device, RCS (the newer messaging format that succeeds SMS) and Quick Share working. Google and the carrier periodically reverify the numbers, and carrier charges may apply.
 
+:::figure Google Accounts tied together by one verified number (October 2026)
+According to Google's help page and press reports, automatic phone number verification is on by default. The number is added to every Google Account signed in on the phone, including work and secondary accounts, which ties those accounts together.
+- `same` Same number
+- `number` Your number
+- `phone` Automatic verification
+- `work` Work account
+- `second` Secondary account
+:::
+
 Two Google Play services help pages describe how Google Play services may send and access SMS messages and access call logs in the background to discover and verify the number. The English versions of both pages read "If you opt-in to phone number verification", while the Traditional Chinese versions render it as 如果您啟用電話號碼驗證功能 ("if you turn on phone number verification"). The opt-in wording does not match the on-by-default description, and neither page explains the difference.
 
 The Google Account Help page "Change the phone number on your account & how it's used" lists three uses for a number once it is on an account: sign-in and account recovery, helping people find and contact you through Google services, and showing more relevant ads when "Better ads & Google services" is on. Google's privacy policy, in effect from 16 October, lists the same uses, and the account help page adds that Google does not sell personal information, including phone numbers.

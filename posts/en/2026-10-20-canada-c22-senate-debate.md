@@ -58,6 +58,18 @@ Signal's vice president of strategy and global affairs spoke at a panel held by 
 
 Psiphon told The Globe and Mail on 2 October that it had begun drawing up plans to move its operations out of Canada if the bill passes as it stands. In a written reply, the company's vice president wrote that every line of its open source code is public, so any access capability the bill required would be visible to the whole world, including the authoritarian governments its users are trying to evade. A senior researcher at Citizen Lab argued in an opinion piece in the same newspaper on 9 October that no design lets law enforcement in while giving other attackers no chance to exploit it, and Citizen Lab republished a summary on its website on 16 October.
 
+:::figure Effect of Bill C-22 on users and providers' exit terms (October 2026)
+As of 18 October the bill had not passed second reading in the Senate, and in our assessment readers outside Canada do not need to change any settings now. Both exits are conditional. Signal would leave if ordered to collect and keep more metadata, and Psiphon if the bill passes as it stands.
+- `now` Bill still under debate
+- `you` Outside Canada
+- `keep` No change needed
+- `exit` When providers may leave
+- `retain` Told to keep more metadata
+- `pass` Bill passes as it stands
+- `signal` Signal
+- `psiphon` Psiphon
+:::
+
 According to the sponsor's second reading speech on 8 October, the new law in Part 2 of the bill, which regulates providers' technical capabilities, does not in itself give law enforcement or the Canadian Security Intelligence Service (CSIS) new powers to obtain information. Ministerial orders need approval from the Intelligence Commissioner, an independent official who reviews intelligence authorisations, are subject to independent review and last at most two years. Metadata retention is limited to specified categories for up to six months and excludes communications content and browsing history. A spokesperson for the public safety minister's office told The Globe and Mail that the bill explicitly does not require decrypting end-to-end encrypted information, and does not allow or compel providers to introduce systemic vulnerabilities or backdoors.
 
 ## Perspective {#perspective}

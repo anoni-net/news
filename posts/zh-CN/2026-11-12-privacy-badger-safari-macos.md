@@ -55,6 +55,15 @@ authors:
 
 依公告，Safari 默认的浏览模式会限制追踪器可以获取的信息，但仍让追踪器加载。Privacy Badger 从一开始就不让追踪器加载，可以挡下绕过 Safari 防护的追踪手法。嵌入的推文、评论区与视频播放器这类小组件，即使用户没有点击也可能共享数据，Privacy Badger 会把它们换成点了才加载的占位框。
 
+:::figure Privacy Badger 在 Mac 版 Safari 的阻止范围
+Privacy Badger 从一开始就不让识别出的第三方追踪器加载。直接访问的网站自行收集的数据不在阻止范围内。
+- `collect` 不阻止网站自行收集
+- `you` Mac 版 Safari
+- `site` 访问的网站
+- `badger` Privacy Badger
+- `tracker` 第三方追踪器
+:::
+
 Privacy Badger 也会自动发出全球隐私控制（Global Privacy Control，GPC）信号，告诉网站不要出售或共享用户的个人数据。公告列出加州、科罗拉多、新泽西、康涅狄格等美国的州，写明 GPC 在这些地方已具法律效力。
 
 Safari 版要从 Mac App Store 免费安装，卖家是 EFF。公告提醒 Safari 安装扩展的步骤比其他浏览器复杂，附上 Apple 的说明页。这是 Safari 版的第一个版本，遇到问题可以发邮件到 `extension-devs@eff.org` 或在 GitHub 反馈。

@@ -1,0 +1,15 @@
+<!-- 流向圖解：ACR 開啟時，電視把畫面或聲音轉成指紋送到資料庫，用在推薦、收視統計與廣告 -->
+<figure kind="flow" height="246">
+  <line d="M69 115H145" tone="risk" arrow="end"/>
+  <line d="M209 104C240 96 240 42 281 42" arrow="end"/>
+  <line d="M211 115H281" arrow="end"/>
+  <line d="M209 126C240 134 240 188 281 188" arrow="end"/>
+  <dot x="107" y="115" tone="risk"/>
+  <label text="print" x="104" y="78" tone="risk" wrap="16"/>
+  <node icon="television" x="42" y="115" label="tv" wrap="10"/>
+  <label text="on" x="42" y="174" scale="small"/>
+  <node icon="database-outline" x="182" y="115" r="27" label="db" wrap="12"/>
+  <node icon="format-list-bulleted" x="314" y="42" r="22" label="recommend" wrap="12"/>
+  <node icon="account-group-outline" x="314" y="115" r="22" label="ratings" wrap="12"/>
+  <node icon="bullhorn-outline" x="314" y="188" r="22" label="ads"/>
+</figure>

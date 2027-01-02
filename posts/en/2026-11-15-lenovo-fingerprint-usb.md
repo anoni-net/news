@@ -60,6 +60,17 @@ A USB drive marketed as encrypted or fingerprint-locked does not necessarily hol
 
 The teardown and its conclusion both come from the slides, and what follows relies on their text and on accounts by Tom's Hardware and the security blog HackingPassion. One slide reads "It's just an SD card in a fancy case", and the fingerprint reader controls only the USB connection. As HackingPassion describes it, the fingerprint decides whether the drive connects to the computer, and the files on the card do not depend on it.
 
+:::figure Fingerprint reader and unencrypted files on the first-gen Lenovo FU100
+According to the researcher's slides, the fingerprint only decides whether the drive connects to the computer, and the SD card inside is not encrypted. Someone who gets hold of the drive may be able to read the files on it.
+- `drive` USB drive
+- `you` You
+- `finger` Fingerprint
+- `connect` Connects to computer
+- `finder` Anyone holding it
+- `card` Unencrypted SD card
+- `files` Files may be read
+:::
+
 The "hardware encrypted" and AES-256 (a widely used encryption algorithm) claims appear on the FU100 introduction slide, with the image credited to Alibaba.com. As of 8 November we could not find an FU100 product page on Lenovo's website, so we cannot confirm whether Lenovo's own channels used the same wording.
 
 According to the slides and HackingPassion, the researcher reported the problem to Lenovo on 2 August 2025. A temporary fix on 27 August 2025 added a layer of epoxy over the SD card, and a proper fix was scheduled for December 2025. Lenovo's statement says it worked with the researcher through coordinated disclosure after receiving the report, remediated the issues through hardware and software upgrades, and published a security advisory and three CVEs (public vulnerability identifiers) in January 2026.

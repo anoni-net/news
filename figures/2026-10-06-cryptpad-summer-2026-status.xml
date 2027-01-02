@@ -1,0 +1,12 @@
+<!-- 時間軸：軸上不是年份，小數以千天為單位，.51 是修正發布，.60 是第 90 天。粗線是留給管理者升級的時間 -->
+<figure kind="timeline" height="184">
+  <axis x="24" y="138" w="312" from="2000.495" to="2000.615"/>
+  <line d="M@2000.51 90V138"/>
+  <line d="M@2000.60 90V138"/>
+  <bar x1="@2000.51" x2="@2000.60" y="138" tone="key"/>
+  <node icon="update" x="@2000.51" y="66" r="22" label="fix" at="above"/>
+  <node icon="bullhorn-outline" x="@2000.60" y="66" r="22" label="public" at="above"/>
+  <line d="M72 114H288" dash="yes" arrow="both"/>
+  <label text="days" x="180" y="100" scale="large"/>
+  <label text="upgrade" x="180" y="168" tone="key"/>
+</figure>

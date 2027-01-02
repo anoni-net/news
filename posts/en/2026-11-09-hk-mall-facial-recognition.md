@@ -99,6 +99,16 @@ According to am730 and The Collective HK, during a trial in October the police e
 
 Footage is generally deleted automatically after about a month: HKFP and Sing Tao Headline say 30 days, while HK01 and ID Tech say no more than 31 days. Sing Tao Headline and The Standard add that this does not apply where keeping the data is in the public interest. Data related to facial recognition is kept longer than footage, up to 180 days according to most reports, some of which attribute the figure to sources. HKFP and The Collective HK describe this data as records such as times and locations, while ID Tech says it also includes photos of faces.
 
+:::figure Data flow once Hong Kong malls join SmartView (November 2026)
+Once connected, footage of people passing through a mall may be fed into the police SmartView system. Footage is generally deleted after about a month. Police say facial recognition is used only when investigating crimes or searching for high-risk missing people.
+- `you` You
+- `mall` Mall cameras
+- `police` Police system
+- `plan` Could start by year-end
+- `footage` Deleted in ~1 month
+- `face` Faces matched only in cases
+:::
+
 ## Perspective {#perspective}
 
 According to sources cited by HK01, even after footage has been deleted, the police can use the 180 days of data to establish when and where, and on which camera, a person they searched for appeared. Sing Tao Headline relayed the police reasoning that feature data takes up very little storage, that some criminal cases may have happened six months or a year earlier, and that keeping the data longer improves investigations and cost-effectiveness.

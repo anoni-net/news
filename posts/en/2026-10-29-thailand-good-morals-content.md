@@ -67,6 +67,16 @@ Under the definition sit four types of data. The fourth is a list of 14 categori
 
 The lawsuit targets only two of these categories, along with the definition of "urgent necessity" itself. One covers content that defames, ridicules, refers to or belittles the King, the Queen, the Heir-Apparent, the Regent, members of the royal family or the monarchy. The other covers images or text that demean others and incite hatred, create a sense of division or negative stereotypes, and could lead to social division, conflict and wider violence.
 
+:::figure Thailand's urgent takedown procedure and the lawsuit (October 2026)
+The notification defines "urgent necessity", under which officials petition a court to suspend or remove online content. Two groups have sued to revoke that definition and two of the 14 content categories.
+- `content` Online content
+- `urgent` "Urgent" as defined
+- `court` Court
+- `stop` Suspended or removed
+- `suit` Groups sue to revoke
+- `petition` Officials petition
+:::
+
 According to a Daily News report of 21 July, the ministry's permanent secretary said the notification removed time constraints in the previous screening process. Illegal URLs had grown from tens of thousands to millions, and handling time could fall from several days to a few hours. The scope covers all kinds of online threats, such as mule accounts, deepfake investment scams, e-cigarette advertising and SMS scams. Ministry figures show 883,012 URLs blocked from October 2025 to 13 July 2026, before the notification took effect.
 
 In July, the law firm Tilleke & Gibbins advised platforms, e-commerce businesses and fintech companies to expect a significant increase in government-initiated takedown orders.

@@ -105,6 +105,16 @@ In a personal blog post titled "Fingerprints are the new cookies", the author su
 
 According to the same W3C document, clearing cookies or using a VPN does not prevent further correlation, and a fingerprint usually cannot be cleared or reset. In the document's assessment, technical measures already widely deployed are unlikely to remove fingerprinting entirely against a determined tracker, though specifications can still reduce it.
 
+:::figure Browser fingerprinting despite cleared cookies and a VPN
+A website can recognise the same browser from traits such as window size, fonts and small differences in rendering. According to a W3C document, clearing cookies or using a VPN does not prevent further correlation.
+- `traits` Window size, fonts and more
+- `fail` Does not stop it
+- `you` Your browser
+- `site` Site can recognise it
+- `cookie` Clearing cookies
+- `vpn` Using a VPN
+:::
+
 According to Google's 2019 blog post, users cannot clear a fingerprint and so cannot control how their information is collected, and Google at the time considered using fingerprints to track users wrong. In its December 2024 announcement to advertisers, Google tied the policy update to privacy-enhancing technologies and new ad channels such as connected TV, and neither that announcement nor the February 2025 policy update page mentions fingerprinting. "No longer prohibited" is the ICO's account of Google's notice to advertisers, a phrase that appears on neither of Google's public pages, and the ICO called the change irresponsible.
 
 According to the ICO, under data protection rules such as the UK's Privacy and Electronic Communications Regulations (PECR), companies must give users a fair choice before using fingerprinting and obtain consent where needed. These rules apply in the UK, and we, a community based in Taiwan, found no rule in Taiwan aimed specifically at device fingerprinting.

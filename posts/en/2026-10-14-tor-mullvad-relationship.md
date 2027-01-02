@@ -61,6 +61,14 @@ authors:
 
 After a political donation by a co-founder of VPN provider Mullvad drew criticism, the Tor Project published a statement on 9 October saying it would not end its relationship with Mullvad. The statement says it is setting clear boundaries: technical collaboration continues under the two parties' narrowly scoped agreement, proactive co-branding is paused, and Tor has revised how its own channels describe Mullvad Browser. As of 12 October, the latest stable release of both Tor Browser and Mullvad Browser is 15.0.24 from late September, and neither has announced a halt in maintenance.
 
+:::figure Changes to the Tor Project's work with Mullvad (October 2026)
+According to the Tor Project's statement of 9 October, technical collaboration with Mullvad continues under a narrowly scoped agreement, and proactive co-branding is paused.
+- `tor` Tor Project
+- `mullvad` Mullvad
+- `tech` Technical work continues
+- `promo` Co-branding paused
+:::
+
 The controversy began with a 26 June report by Swedish outlet Flamman: in 2025 one co-founder personally gave 5 million Swedish kronor to the Swedish party Örebropartiet, 72% of the party's income that year. Flamman calls it a populist party that advocates large-scale remigration. In a 20 July blog post, Mullvad said it was a private donation the company was not involved in, that it "does not condone it, nor condemn it", and that it "most likely was a bad idea".
 
 Tor's statement says the collaboration improved the structure, maintainability and auditability of Tor Browser's code and gave more people another free, open-source privacy tool. Tor's IRS Form 990 for July 2023 to June 2024 lists about US$1.4 million from Mullvad, the largest corporate source. The statement gives no figures, and as of 12 October Tor's financials page only goes up to the year ending June 2024.

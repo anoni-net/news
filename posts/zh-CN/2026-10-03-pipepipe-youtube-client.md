@@ -60,6 +60,15 @@ Android 开源客户端 PipePipe 于 9 月 24 日（UTC）发布 5.4.0 版，可
 
 安装渠道有 F-Droid（只收录开源 App 的 Android 仓库）与 IzzyOnDroid（兼容 F-Droid 客户端的第三方仓库），两边都标注 NonFreeNet 反功能（Anti-Features），即 App 依赖非自由的网络服务。截至 9 月 29 日，IzzyOnDroid 已更新到 5.4.0，F-Droid 仍是 9 月 12 日加入的 5.3.1。GitHub 发布页也提供 APK，多数设备选 `arm64-v8a`（按发布说明）。
 
+:::figure PipePipe 登录与不登录时的 YouTube 请求
+不登录也能使用，视频请求仍然直接发往 YouTube，匿名请求有时会受限。登录之后，带着 cookie 的播放请求能对应到账号。
+- `you` 你的 PipePipe
+- `anon` 不登录
+- `direct` YouTube 仍收到请求
+- `login` 登录
+- `linked` YouTube 可对应账号
+:::
+
 ## 导读观点 {#perspective}
 
 开发者置顶的问题反馈（issue）`#2757` 提到 PipePipe 需要连到 `googleapis.com`、`google.com` 与两者的子域名。GreatFire（监测中国网络审查的网站）对 `youtube.com` 最近三次有结论的测试都无法连上，最近一次在 9 月 21 日。`google.com` 最近 23 次有 87% 失败（最近一次 9 月 27 日），`googleapis.com` 截至 8 月 16 日的最近三次测试都受到干扰。由此推断，PipePipe 在中国大陆境内很可能无法直接播放 YouTube。

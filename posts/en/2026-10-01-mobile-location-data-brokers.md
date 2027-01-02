@@ -81,6 +81,16 @@ Acxiom, a data broker based in Arkansas, claims data on billions of people world
 
 Brokers can hold a phone's advertising ID, a smart TV's tracking identifier, a home IP address and a car's vehicle identification number (VIN). A researcher quoted in the report said location data might reveal visits to a military base, a school or a medical specialist.
 
+:::figure Phone data held by brokers and ways to share less
+Brokers may hold a phone's advertising ID and location. One broker's files listed buyers including insurers and banks, and records already sold cannot be recalled. Turning off the advertising ID and unneeded location permissions reduces what is collected from then on.
+- `you` Your phone
+- `data` Ad ID, location
+- `broker` Data broker
+- `sold` Profiles sold, no recall
+- `buyers` Insurers, banks
+- `settings` Two settings reduce this
+:::
+
 ## Perspective {#perspective}
 
 The Markup reports that opting out of one broker removes your data from that broker only, not from the copies already sold to others. A request to see what a company holds has the same limit, covering one company at a time. Several places in Asia grant that right.

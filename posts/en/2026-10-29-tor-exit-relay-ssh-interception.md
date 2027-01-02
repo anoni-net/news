@@ -52,6 +52,17 @@ The finder, a user connecting to SSH over Tor, saw a changed-host-key warning on
 
 According to the finder's write-up, once a user went on to log in, the interception server took the password and relayed the session to the real server, so every command typed passed through it. It then logged in to the server the user had meant to reach with the same password and tried to install Ebury, a backdoor that lets attackers log in again later; the finder did not see the installation complete. Ebury sits inside OpenSSH, the server's SSH software, and records the credentials typed at login. ESET's 2024 report counts about 400,000 servers compromised since 2009.
 
+:::figure SSH password theft via altered Tor exit relays (1–5 October 2026)
+When someone logged in over SSH with a password through an altered exit relay and accepted the fake host key, the interception server took the password and passed the session on to the real server. By the finder's account, encrypted web traffic was relayed as usual.
+- `you` You
+- `exit` Altered exit relay
+- `https` HTTPS sites as usual
+- `ssh` SSH login
+- `fake` Accepts fake key
+- `trap` Interceptor gets password
+- `yours` Your server
+:::
+
 The Tor Network Health team, which monitors the network, posted a notice at 17:50 UTC on 5 October (01:50 on 6 October Taipei time) saying the attacker had gained access to Linux hosts and edited Tor's configuration, even turning non-exits into exits. From the evening of 4 October UTC (early on 5 October Taipei time), the Tor directory authorities (the servers that publish the list of usable relays, known as the consensus) began flagging the affected relays as unusable as exits.
 
 A relay operator comparing public directory data found 377 relays from 59 operators that adopted the same exit policy, the setting that says which ports a relay will connect to, between 1 and 4 October. The analyst notes that this is a settings match and proves neither that every host was compromised nor that every relay intercepted SSH. At the peak these relays held about 7% of usable exit weight (the share of traffic the directory assigns each exit), and since clients pick exits roughly by weight, we estimate a Tor connection had about a 7% chance of using one.

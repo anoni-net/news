@@ -1,0 +1,17 @@
+<!-- 判斷圖：三種輸入方式遇到清單上的詞組，粗線的逐字輸入不受影響 -->
+<figure kind="decision" height="258">
+  <line d="M62 112C92 112 82 42 109 42" tone="key" arrow="end"/>
+  <line d="M65 125H112" arrow="end"/>
+  <line d="M62 138C92 138 82 208 112 208" arrow="end"/>
+  <line d="M173 42H223" tone="key" arrow="end"/>
+  <line d="M171 125H223" arrow="end"/>
+  <line d="M171 208H223" arrow="end"/>
+  <label text="phrase" x="58" y="24"/>
+  <node icon="cellphone" x="36" y="125" label="you" wrap="8"/>
+  <node icon="pencil-outline" x="146" y="42" tone="key" label="type" wrap="16"/>
+  <node icon="gesture-swipe" x="146" y="125" label="swipe" wrap="16"/>
+  <node icon="format-list-bulleted" x="146" y="208" label="predict" wrap="16"/>
+  <label text="ok" x="242" y="47" tone="key" align="start" wrap="14"/>
+  <label text="wrong" x="242" y="130" align="start" wrap="14"/>
+  <label text="hidden" x="242" y="213" align="start" wrap="14"/>
+</figure>

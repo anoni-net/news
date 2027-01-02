@@ -1,0 +1,12 @@
+<!-- 流向圖解：粗線是關閉廣告個人化之後仍會依目前的對話挑選廣告。細線是廣告主上傳名單的比對 -->
+<figure kind="flow" height="254">
+  <label text="unclear" x="200" y="245" scale="small"/>
+  <line d="M75 54H196C244 54 236 100 273 108" tone="key" arrow="end"/>
+  <line d="M71 176H131" arrow="end"/>
+  <line d="M195 176H206C244 176 240 134 274 126" arrow="end"/>
+  <label text="still" x="166" y="26" tone="key" wrap="30"/>
+  <node icon="message-text-outline" x="46" y="54" r="27" tone="key" label="chat" wrap="13"/>
+  <node icon="format-list-bulleted" x="44" y="176" label="list" wrap="12"/>
+  <node icon="account-search-outline" x="168" y="176" label="match" wrap="14"/>
+  <node icon="bullhorn-outline" x="312" y="116" label="ad" wrap="10"/>
+</figure>

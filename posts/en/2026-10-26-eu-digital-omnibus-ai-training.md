@@ -103,6 +103,16 @@ The permanent representatives of EU member states agreed the Council of the EU's
 
 Under Article 88bis of the Council's text, personal data may be processed under the GDPR's legitimate interest when developing and operating an AI system or model, with technical and organisational safeguards. The Commission's proposal listed data minimisation, enhanced transparency and an "unconditional right to object" in the article itself, and excluded cases where the rights of the people concerned override. The Council removed enhanced transparency and the overriding-rights exception from the article, and replaced the right to object with the one in Article 21 of the GDPR, which has to be based on a person's particular situation. Data minimisation and the overriding-rights balance moved to a recital (an explanatory passage before the articles that is not itself binding), and according to the same recital, developing or operating AI does not in itself constitute a legitimate interest and has to be assessed case by case.
 
+:::figure Personal data and AI in the EU Council's draft (October 2026)
+If the Council's version becomes law, companies developing AI could rely on legitimate interest without asking for consent first, subject to case-by-case assessment. People could object on grounds relating to their particular situation.
+- `if` If it becomes law
+- `you` Your data
+- `company` Company
+- `ai` Developing AI
+- `consent` No prior consent
+- `object` Object, with reasons
+:::
+
 The Commission had proposed changing the definition of personal data in Article 4(1) of the GDPR. In February the European Data Protection Board (EDPB, made up of national data protection authorities) and the European Data Protection Supervisor (EDPS, which oversees the EU institutions' own handling of personal data) strongly urged lawmakers not to adopt it, and the Council dropped the change. The Council added a new Article 25a, under which pseudonymised data (data in which fields that directly identify a person are replaced with codes) is not personal data for a third party that cannot identify the person.
 
 The Commission had proposed moving the cookie rules into the GDPR, but the Council kept them in the ePrivacy Directive, which governs privacy in electronic communications, and widened the cases where no user consent is needed. The new cases include showing ads and measuring their performance based only on the content of the page being viewed, without using personal data. Under the Council's version, a site may not ask again for the same purpose for at least four months after a user refuses. The Commission's proposal set the period at six months, so under the Council's version sites can ask again sooner.

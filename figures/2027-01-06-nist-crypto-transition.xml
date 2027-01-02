@@ -1,0 +1,26 @@
+<!-- 時間軸：橫軸照實際時間比例。三條界線都在年底，2027 年底畫在 @2028、2028 年底畫在 @2029、2032 年底畫在 @2033。
+     實心粗條是 acceptable，空心條是 deprecated，虛線是 disallowed。只畫簽章與建立新金鑰，逐格取自 NIST 的 crypto-status.csv -->
+<figure kind="timeline" height="326">
+  <axis x="22" y="250" w="316" from="2027" to="2033.8"/>
+  <label text="curves" x="22" y="20" align="start" tone="key"/>
+  <line d="M@2027 32H@2028V44H@2027V31"/>
+  <line d="M@2028 38H338" dash="yes"/>
+  <line d="M@2028 28V50"/>
+  <label text="end-first" x="@2028" y="67" align="start" tone="key"/>
+  <label text="classical" x="22" y="112" align="start"/>
+  <bar x1="@2027" x2="@2029" y="130"/>
+  <line d="M@2029 124H@2033V136H@2029"/>
+  <line d="M@2033 130H338" dash="yes"/>
+  <line d="M@2029 120V142"/>
+  <line d="M@2033 120V142"/>
+  <label text="end-second" x="@2029" align="start" y="159"/>
+  <label text="end-third" x="@2033" y="159"/>
+  <label text="pq" x="22" y="204" align="start"/>
+  <bar x1="@2027" x2="338" y="222"/>
+  <bar x1="8" x2="28" y="304"/>
+  <label text="ok" x="39" y="309" align="start" scale="small"/>
+  <line d="M100 298H122V310H100V297"/>
+  <label text="risky" x="130" y="309" align="start" scale="small"/>
+  <line d="M262 304H282" dash="yes"/>
+  <label text="no" x="290" y="309" align="start" scale="small"/>
+</figure>

@@ -69,6 +69,16 @@ Advertisers on ChatGPT can upload lists of email addresses, phone numbers or mob
 
 According to the Custom Audiences help page, a list can contain email addresses, phone numbers, SHA-256 hashes of either, or Google Advertising IDs (GAID, the advertising identifier on Android phones). A hash is a one-way function that turns data into a fixed-length string. Advertisers can also upload raw, unhashed data, and uploaded files are usually deleted within 24 hours. OpenAI matches the list against ChatGPT users, and only the people matched count towards the audience.
 
+:::figure Current chats and customer lists behind ChatGPT ads (October 2026)
+According to OpenAI's help pages, ChatGPT still picks ads based on the current conversation after ad personalisation is turned off. Advertisers can also upload lists of email addresses, phone numbers and similar data for OpenAI to match against its users. OpenAI has not said whether opting out also excludes list matching.
+- `unclear` Unclear if opt-out stops it
+- `still` Used even when opted out
+- `chat` Current chat
+- `list` Customer list
+- `match` OpenAI match
+- `ad` Ads you see
+:::
+
 A list can be used to show ads only to that audience, to exclude it, or to raise or lower the bid (what the advertiser is willing to pay for an impression or click) for it. Targeting an audience or adjusting bids requires at least 25,000 matched users, while an exclusion list can match fewer than 25,000. Ads Manager does not show which individuals were matched.
 
 According to Gizmodo's account of the 404 Media report, 404 Media ran two ad campaigns on ChatGPT to test the system. Per the same account, it is unclear whether OpenAI hashes raw data after receiving it. The 404 Media report is paywalled, with only its first two paragraphs public, so the remaining details rely on Gizmodo's account.

@@ -1,0 +1,16 @@
+<!-- 範圍圖：檢察官的傳票到 Signal，粗框是交出的兩項，虛線框是 Signal 沒有的內容 -->
+<figure kind="scope" height="240">
+  <line d="M52 93V128" arrow="end"/>
+  <line d="M81 152C112 148 108 56 130 56" tone="key" arrow="end"/>
+  <node icon="gavel" x="52" y="42" r="22" label="subpoena"/>
+  <node icon="server" x="52" y="166" r="27" label="signal"/>
+  <box x="142" y="6" w="212" h="106" tone="key"/>
+  <label text="given" x="248" y="28" tone="key"/>
+  <node icon="calendar" x="198" y="61" r="20" label="created" wrap="12"/>
+  <node icon="history" x="298" y="61" r="20" label="last" wrap="12"/>
+  <box x="142" y="126" w="212" h="106" dash="yes"/>
+  <label text="absent" x="248" y="148"/>
+  <node icon="message-text-outline" x="180" y="184" r="20" tone="off" label="messages"/>
+  <node icon="contacts-outline" x="248" y="184" r="20" tone="off" label="contacts"/>
+  <node icon="account-group-outline" x="316" y="184" r="20" tone="off" label="groups"/>
+</figure>

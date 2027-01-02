@@ -55,6 +55,15 @@ A home internet connection may be getting rented out to strangers through the An
 
 A residential proxy sends a paying customer's traffic out through an ordinary household's connection, so the destination records that household's IP address as the source. According to GTIG's analysis, the modules XCPE loaded were most often tied to residential proxies and bandwidth sharing, with some ad fraud modules as well. As many as three proxy software development kits (SDKs) were installed on a single device. The devices' owners neither knew nor agreed.
 
+:::figure Residential proxy path through XCPE TV boxes before the 2026 takedown
+A residential proxy sends a paying customer's traffic out through the TV box in a home, so the destination site records the household's IP address as the source. The device's owner neither knew nor agreed.
+- `home` Your home
+- `stranger` Paying stranger
+- `tvbox` Backdoored TV box
+- `site` Destination site
+- `ip` Records home IP
+:::
+
 According to IT Brief's report on analysis by the security company TrendAI, malicious traffic passed through ordinary home and office IP addresses, so attackers appeared as local users when accessing online services. Because the traffic came from real household connections, it could get past the IP reputation and geolocation checks that banks and retailers use to verify users. As of 8 November, the official documents we found did not address whether a home IP had been blocked or investigated as a result, or whether its owner could face legal liability.
 
 GTIG describes the backdoor as a package named `x.cpe` (`com.oemservice` in some builds), preloaded in firmware with system privileges. If a user uninstalls it, it reinstalls from the `/oem/` partition on reboot. It wipes the device's user consent settings and disables app verification in Google Play Protect (Android's built-in defense against malicious apps), then silently downloads and runs other files. GTIG found the same backdoor in the firmware of many brands and models over multiple years.

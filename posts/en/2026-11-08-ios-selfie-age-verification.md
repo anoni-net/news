@@ -88,9 +88,29 @@ Apple has added a new way to confirm adulthood in iOS and iPadOS 27.2: users tak
 
 The privacy advice site Privacy Guides covered the feature in a news brief on 29 October, which ends by saying that anyone living in Australia, Brazil, Singapore, South Korea, the UK or Texas has to confirm their age, without separating the places that offer selfies. We follow Apple's support documents on which places are covered, so users in South Korea and Texas have to use other methods.
 
+:::figure Places and methods of Apple age confirmation (7 November 2026)
+Users in Taiwan, Hong Kong and other places not on Apple's list do not need to confirm their age. Six listed places do require it, and the methods vary. The selfie is offered only in Australia, Brazil, Singapore and the UK, not in South Korea or Texas.
+- `you` You
+- `unlisted` Places not on the list
+- `none` Not required
+- `listed` Six listed, methods vary
+- `card` Credit card
+- `id` ID scan
+- `selfie` Selfie, four only
+:::
+
 Apple's documents say age confirmation may come up when creating a new account, updating the system, changing some safety settings, or downloading or buying apps rated 18+, depending on the region. Users who choose a selfie centre their face on screen and slowly turn their head in four directions so that every angle is captured. Once adulthood is confirmed, it does not have to be done again.
 
 The same document says the selfie is analysed by age estimation models both on the device and on Private Cloud Compute, Apple's cloud computing service, which Apple describes as extending the device's security and privacy protections to the cloud, with the results combined on the device. Apple writes that no one, Apple included, can access the selfie during analysis, and that it is deleted after confirmation and not kept in any form. Privacy Guides describes the model as running on the device "or" on Private Cloud Compute, while Apple's document says it runs on both.
+
+:::figure Selfie age estimation on the device and in the cloud
+According to Apple, the selfie is analysed by age estimation models both on the device and on Private Cloud Compute in the cloud. The results are combined on the device to judge whether the user is 18 or older.
+- `device` Your device
+- `selfie` Selfie
+- `cloud` Also analysed in Apple cloud
+- `local` Analysed on device
+- `result` Combined age result
+:::
 
 Besides the selfie, Apple lists a credit card in the user's name and scanning an ID (a passport, driver's licence or government-issued ID card), and does not accept debit or gift cards. For existing accounts, Apple first checks whether the account already holds a credit card or other qualifying information. Another Apple document says the ID image is used by Apple and its service providers to confirm age and prevent fraud, and is kept briefly and then deleted.
 

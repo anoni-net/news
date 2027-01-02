@@ -68,6 +68,15 @@ The developer forked NewPipe, an earlier open-source YouTube client, in early 20
 
 It is available from F-Droid, a repository of open-source Android apps, and IzzyOnDroid, a third-party repository for F-Droid clients. Both flag the NonFreeNet anti-feature because the app depends on non-free network services. As of 29 September, IzzyOnDroid carries 5.4.0, while F-Droid still offers 5.3.1, added on 12 September. APKs are on the GitHub releases page, where the notes say `arm64-v8a` suits most devices.
 
+:::figure YouTube requests from PipePipe with and without signing in
+The app works without signing in, but requests still go straight to YouTube, which sometimes restricts anonymous ones. After signing in, playback requests carry the login cookie and can be tied to your account.
+- `you` Your PipePipe
+- `anon` Not signed in
+- `direct` YouTube still gets requests
+- `login` Signed in
+- `linked` YouTube can tie to account
+:::
+
 ## Perspective {#perspective}
 
 With a third-party client you need no Google account, but requests still go straight to YouTube. When YouTube restricts an anonymous request, the app shows "Sign in to confirm you're not a bot". The community-maintained PipePipe Wiki's fix is to retry once, then try another network or VPN exit.

@@ -1,0 +1,20 @@
+<!-- 範圍圖：帳號與門號、付款紀錄都沒有連結（虛線），登入靠下方兩項，橘色粗線是遺失之後的結果 -->
+<figure kind="scope" height="252">
+  <line d="M73 60H149" dash="yes"/>
+  <line d="M211 60H287" dash="yes"/>
+  <badge icon="close-thick" x="111" y="60"/>
+  <badge icon="close-thick" x="249" y="60"/>
+  <label text="nolink" x="111" y="85" scale="small"/>
+  <label text="nolink" x="249" y="85" scale="small"/>
+  <line d="M180 91V121" arrow="end"/>
+  <box x="12" y="132" w="188" h="108"/>
+  <label text="keep" x="106" y="152" scale="small"/>
+  <line d="M200 186H278" tone="risk" arrow="end"/>
+  <label text="lose" x="244" y="170" tone="risk"/>
+  <node icon="sim" x="46" y="60" label="number" wrap="8"/>
+  <node icon="account" x="180" y="60" r="29" tone="key" label="account" wrap="28" at="above"/>
+  <node icon="credit-card-outline" x="314" y="60" label="payment" wrap="8"/>
+  <node icon="card-account-details-outline" x="57" y="190" r="22" label="aid"/>
+  <node icon="key-variant" x="151" y="190" r="22" label="rkey"/>
+  <node icon="account-alert-outline" x="316" y="186" r="27" tone="risk" label="gone" wrap="12"/>
+</figure>
