@@ -73,9 +73,28 @@ Mullvad published two notices in September, one affecting anyone using a VPN on 
 
 The flaw lies in keep-alive packets, small packets sent at intervals to hold a connection open. An app asks Android for a keep-alive UDP connection, which Android hands to the Wi-Fi or cellular chip to send. CyberInsider, a security news site, reports that the packets cannot carry arbitrary data but still reveal the device's real IP to the attacker's server.
 
+:::figure The Android keep-alive flaw and real IP exposure
+Ordinary connections reach websites through the VPN. A malicious app can use the flaw to send some packets around it, and the server that receives them sees the real IP, even with "Block connections without VPN" on.
+- `you` Your phone
+- `vpn` VPN
+- `site` Website
+- `flaw` Malicious app bypasses VPN
+- `receiver` Receiving server
+- `real` Real IP
+:::
+
 The researcher reported the flaw to Google's Android Vulnerability Reward Program on 15 May, and Google later marked it as a duplicate. No fix or CVE (a public vulnerability identifier) had been communicated before disclosure, and Mullvad's announcement says Google is unlikely to act.
 
 Mullvad's public encrypted DNS shuts down on 2 November. Its 3 September notice says running a privacy-focused public DNS is highly specialised work, so Mullvad will fund the Quad9 Foundation, a Swiss non-profit, instead. Mullvad VPN users are unaffected, because their queries go to the resolver on the VPN server.
+
+:::figure Changes needed when Mullvad's encrypted DNS ends (Nov 2026)
+Mullvad VPN users are unaffected, and Mullvad Browser on default settings moves to Quad9 automatically. Anyone who set up Mullvad's encrypted DNS by hand should switch before the service ends on 2 November.
+- `you` You
+- `default` VPN or browser default
+- `none` No change
+- `manual` DNS set by hand
+- `change` Switch before 2 Nov
+:::
 
 ## Perspective {#perspective}
 

@@ -108,6 +108,16 @@ Ars Technica reported on 21 September a flaw that let other apps and terminal co
 
 Each dot has its own cloud computer and connects to other apps through plug-ins. According to OpenAI's help pages, when it has not been given a task, a dot reads connected sources and saves private notes, but at that stage it cannot send messages, change content or control a browser. As of 2 October, individual dot memories cannot be viewed, deleted or edited, and the only way to remove them is to delete the whole dot. Deleting a dot leaves the files and conversations it created in place, and disconnecting an app stops new access without deleting what the dot has already absorbed.
 
+:::figure Memories and files after deleting a dot (Oct 2026)
+According to OpenAI, as of 2 October individual memories in Dots cannot be deleted, only the whole dot. Files and conversations the dot created stay in place.
+- `dot` Your dot (AI agent)
+- `delete` Delete the dot
+- `gone` Deleted
+- `memory` Its memory
+- `stay` Not deleted
+- `files` Files and conversations
+:::
+
 Prompt injection means instructions hidden in web pages, emails or documents that try to make the dot do something the user did not ask for. OpenAI's pages say its protections "help reduce the risk … but they do not eliminate it". For supported sign-in flows, passwords go through a separate form to the browser environment without reaching the model, though passwords shared in chats, documents or plug-ins are not covered.
 
 OpenAI's pages also say Dots can only be created on a computer and are not available to users under 18. As of 2 October we found no independent testing of Dots.

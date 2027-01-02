@@ -78,6 +78,7 @@ The requirement covers messaging app accounts registered with Indian mobile numb
 - `indian` Indian number
 - `check` SIM in the phone
 - `continue` Continue
+- `unbound` Still not bound
 - `limited` Limits, logout
 :::
 

@@ -1,0 +1,13 @@
+<!-- 流向圖解：粗線是網站寄到別名、由 Brave 轉寄的信，虛線是沒有交給網站的真實信箱 -->
+<figure kind="flow" height="226">
+  <line d="M71 66H142" tone="key" arrow="end"/>
+  <line d="M209 66H280" arrow="end"/>
+  <label text="alias" x="111" y="44" tone="key"/>
+  <label text="forward" x="248" y="44"/>
+  <line d="M314 120V178H46V130" dash="yes" arrow="end"/>
+  <badge icon="close-thick" x="180" y="178"/>
+  <label text="real" x="180" y="210"/>
+  <node icon="web" x="46" y="66" label="site"/>
+  <node icon="server" x="180" y="66" label="brave"/>
+  <node icon="email-outline" x="314" y="66" label="inbox" wrap="10"/>
+</figure>

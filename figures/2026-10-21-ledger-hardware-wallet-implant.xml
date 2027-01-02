@@ -1,0 +1,12 @@
+<!-- 流向圖解：橘色粗線是在遭加裝零件的裝置上設定時，復原詞外洩。虛線是真品驗證偵測不到 -->
+<figure kind="flow" height="246">
+  <line d="M71 160H129" arrow="end"/>
+  <line d="M197 160H271" tone="risk" arrow="end"/>
+  <line d="M164 83V121" dash="yes" arrow="end"/>
+  <label text="miss" x="180" y="108" align="start"/>
+  <node icon="account" x="44" y="160" label="you" wrap="12"/>
+  <node icon="checkbox-marked-outline" x="164" y="42" r="22"/>
+  <label text="check" x="196" y="47" align="start"/>
+  <node icon="chip" x="164" y="160" tone="risk" label="device" wrap="14"/>
+  <node icon="format-list-bulleted" x="308" y="160" r="27" tone="risk" label="phrase" wrap="14"/>
+</figure>

@@ -1,0 +1,11 @@
+<!-- 流向圖解：網站無法完美判斷使用者在哪裡，條款執行時只能對所有人做年齡驗證。條款已被法院暫停，所以粗線是虛線 -->
+<figure kind="flow" height="236">
+  <line d="M70 62C106 62 110 100 146 108" arrow="end"/>
+  <line d="M70 166C106 166 110 132 146 124" arrow="end"/>
+  <line d="M211 116H282" tone="key" dash="yes" arrow="end"/>
+  <label text="paused" x="272" y="48" tone="key" wrap="14"/>
+  <node icon="account" x="44" y="56" label="local" wrap="12"/>
+  <node icon="account" x="44" y="166" label="you" wrap="12"/>
+  <node icon="web" x="184" y="116" r="27" label="site" wrap="12"/>
+  <node icon="card-account-details-outline" x="318" y="116" r="27" tone="key" label="all" wrap="12"/>
+</figure>

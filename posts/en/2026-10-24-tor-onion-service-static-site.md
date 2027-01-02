@@ -70,6 +70,15 @@ In June, an author described on a personal blog how they put their static websit
 
 Anyone already running an onion service should update to the latest version. Visitors to such a site need to connect through Tor, for example with Tor Browser.
 
+:::figure Requirements and access path for an onion service website
+According to the Tor Project, an onion service needs no fixed IP address, no domain name and no open port. Visitors need to connect through Tor, for example with Tor Browser, and an ordinary browser cannot reach the site directly.
+- `site` Your website
+- `tor` Tor network
+- `visitor` Visitor on Tor Browser
+- `other` Ordinary browser
+- `free` Hosting needs no fixed IP
+:::
+
 Following the post and the official setup guide, the operator names a directory for the keys and a local port to forward to in tor's configuration file, `torrc`. After tor restarts, the `hostname` file in that directory holds the site's .onion address. The web server listens only on the local machine, and according to the post Tor already encrypts the connection, so no separate TLS (the encryption behind HTTPS) is needed. Static site generators write the site's address into internal links, so the author builds a second copy based on the .onion address, which keeps visitors on the onion service from being sent back to the ordinary address.
 
 The setup guide's further advice is to forward to a Unix socket (a channel that programs on the same computer use to exchange data) instead of a local network port, so the service does not leak onto the local network. The guide also warns that an onion service set up this way can be read by anyone who knows the address. To limit it to particular people, client authorization lets only those holding a private key connect. According to the Onion-Location page, operators of an existing HTTPS site can add that header so Tor Browser shows the .onion version in the address bar when someone opens the original site.

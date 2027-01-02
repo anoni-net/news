@@ -1,12 +1,12 @@
 <!-- 流向圖解：框是你的手機。銀行的簡訊驗證碼存在手機裡，木馬能讀取，歹徒也能透過木馬遠端操作手機 -->
-<figure kind="flow" height="210">
-  <box x="92" y="8" w="156" h="194"/>
-  <label text="phone" x="170" y="28"/>
+<figure kind="flow" height="216">
+  <box x="92" y="8" w="170" h="200"/>
+  <label text="phone" x="177" y="28"/>
   <line d="M60 72H95" arrow="end"/>
   <line d="M126 94V127" tone="risk" arrow="end"/>
   <line d="M157 158H284" tone="risk" arrow="both"/>
   <label text="read" x="138" y="117" align="start" tone="risk"/>
-  <label text="remote" x="222" y="146" tone="risk"/>
+  <label text="remote" x="204" y="146" tone="risk"/>
   <node icon="bank-outline" x="38" y="72" r="22" label="bank"/>
   <node icon="message-text-outline" x="126" y="72" r="22"/>
   <label text="code" x="155" y="77" align="start" wrap="12"/>

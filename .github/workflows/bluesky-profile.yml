@@ -1,0 +1,22 @@
+name: bluesky-profile
+
+# 把 @news.anoni.net 的頭像與橫幅換成 tools/ 裡的 bluesky_avatar.png 與 bluesky_banner.png，規則見 SPEC.md「Bluesky」。
+# 這兩張圖很少更換，只在維護者手動觸發時執行。線上已經是同一張時不更新
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  profile:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: 更新 Bluesky 的頭像與橫幅
+        env:
+          BLUESKY_APP_PASSWORD: ${{ secrets.BLUESKY_APP_PASSWORD }}
+        run: uv run tools/bluesky_profile.py

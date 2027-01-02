@@ -79,6 +79,17 @@ Online ads from the Israeli ad firm Discover-Tech were used to deliver mercenary
 
 Most online ads are sold through real-time bidding (RTB), an auction held each time an ad is about to be shown, in which advertisers bid to show a given ad to a particular user, and an ad can carry code that runs inside an app or browser. According to the report, many Discover-Tech ads carried a tag that, when displayed, connected back to the company's server and sent the user's advertising ID or cookie ID. The server returned code only for chosen targets, which customers of Discover-Tech's platform could select by a phone's advertising ID, a browser's cookie ID or an IP address, and everyone else received an empty response; in the report's assessment, those customers include spyware vendors such as Candiru. Per the report, this design meant Discover-Tech never had to hand the malicious code, or even a link to it, to the platforms that ran its ads.
 
+:::figure Recipients of spyware sent through targeted ads
+According to the report, these ads send an identifier back to the ad company's server when displayed. The server returns code only for chosen targets, and everyone else gets an empty response. Seeing an ad does not mean someone was targeted.
+- `id` Sends identifier
+- `most` Not chosen
+- `chosen` Chosen targets
+- `you` Your device
+- `server` Ad firm's server
+- `blank` Empty response
+- `code` Spyware code
+:::
+
 The researchers found two world-readable databases on Discover-Tech's website holding about 3.77 billion bid records from March to June 2026, of which about 440 million appear to have been won. At least 720 million of the bids were for ads that, judging by their names, carried a tag connecting back to these servers, and more than 70 percent of all the bids were in apps. The networks where the ads were shown, as listed in the report, include those of NATO, the United Nations, the European Parliament and the governments of more than 20 countries. In Citizen Lab's assessment, these impressions at least let Discover-Tech profile the devices and in some cases may have let other vendors' code run on them, but an impression is not confirmation of targeting or infection.
 
 According to the companies' replies attached to the report, Google ended Discover-Tech's bidding and ad serving on its ad exchange and uses Safe Browsing to show warnings for known domains. Beeswax, Vungle (Liftoff) and Eskimi also stopped or paused their work with the company. According to IAB Europe's letter, Discover-Tech has been suspended since 8 October from the vendor list (GVL) of its Transparency and Consent Framework after an audit found breaches of framework policy, while the report's main text describes it as removed. Discover-Tech and Candiru did not respond by the report's deadline, and as of 18 October we could find no public statement from either.

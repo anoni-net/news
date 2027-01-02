@@ -107,6 +107,16 @@ authors:
 
 PHP released 8.5.12, 8.4.27, 8.3.36 and 8.2.35 on 21 October, fixing two vulnerabilities, CVE-2026-109618 and CVE-2026-109619, which researchers and the media call php2shell. The php.net advisory says both may allow an attacker who is not logged in to execute code remotely on the server, that every PHP installation handling web requests is at risk, and that users should update immediately. According to W3Techs statistics for 21 October, 69.3% of websites whose server-side language is known use PHP. WordPress.org's announcement explains that this is not a vulnerability in WordPress itself and that no WordPress update will be released for it, since the PHP on the server is what needs updating.
 
+:::figure PHP vulnerability location and required update (October 2026)
+Both vulnerabilities are in the PHP on the server and may let an attacker who is not logged in run code, so PHP is what needs updating. This is not a vulnerability in WordPress itself, and no WordPress update will be released for it.
+- `site` Your website
+- `wp` WordPress
+- `php` PHP on the server
+- `attacker` Attacker, no login
+- `update` Update this part
+- `none` Flaw is not here
+:::
+
 According to a PHP Foundation blog post on 21 October, the two CVE IDs began circulating on forums and social media at around 15:00 UTC on 20 October (23:00 Taipei time). They came with a wrong release time and a wrong severity score (CVSS, out of 10) of 10.0, where PHP's own rating is 9.2, and no technical details leaked. At 19:30 UTC (03:30 on 21 October, Taipei time) PHP brought its pre-announcement forward and moved the release from 14:00 UTC on 22 October to 14:00 UTC on 21 October (22:00 Taipei time). It did not release at once because Linux distributions such as Debian, Ubuntu and Red Hat were still packaging the fix, and releasing immediately would have left many users without an easy way to update.
 
 The same post says that after the pre-announcement, one of the security firms that had reported the vulnerabilities mistakenly published a demonstration video, and copies quickly spread on social media. In the post's account, the video was one of the reasons various parties sped up work on proofs of concept (PoCs, code showing that a vulnerability can be exploited). By the time of public release, the PHP security team had not found a working exploit among the PoCs in circulation.
