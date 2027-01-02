@@ -3,7 +3,7 @@ title: Bypassed identity checks on Taiwan's MyData platform and the possible lea
 short_title: MyData identity check bypass in Taiwan
 description: Identity checks on MyData, the Taiwanese government's platform for downloading personal data, were bypassed, and the household registration records of 458,986 households may have been improperly downloaded or read. People can check whether they are affected by typing check.moda.gov.tw into a browser themselves. Tests by news outlets found that the lookup asks for a national ID number, name and date of birth. On 31 December the Ministry of Digital Affairs said it would notify those affected by paper letter. It does not use text messages, email or messaging apps, so do not click links in messages that claim to be such a notice.
 meta_description: Records of 458,986 households in Taiwan may have been improperly downloaded or read via MyData. How to check if you are affected, and what to ignore.
-date: {created: 2026-12-31T00:05:00+08:00, updated: 2027-01-01T11:48:00+08:00}
+date: {created: 2026-12-31T00:05:00+08:00, updated: 2027-01-02T19:33:00+08:00}
 slug: mydata-household-records
 categories: [security]
 regions:
@@ -80,6 +80,10 @@ sources:
     url: https://www.ithome.com.tw/news/181838
     publisher: iThome
     date: 2026-12-31
+  - title: 假檢警以「清查鈔票流水號」手法誘騙被害人自證清白
+    url: https://www.cib.npa.gov.tw/ch/app/news/view?module=news&id=1887&serno=819e2d4c-1a9c-4f37-8065-af82fcb23196
+    publisher: 刑事警察局
+    date: 2026-12-25
 authors:
   - anoni-net
 ---
@@ -95,6 +99,18 @@ People whose lookup shows that their data was leaked can apply to change their n
 If the lookup shows a leak of "戶政國民身分證資料" (national ID card data held by household registration offices), people can also keep their number and take their ID card to any household registration office for a free replacement.
 
 People who have never used MyData, and other members of a household, can each use the lookup too, since it only needs the three items above. As of 30 December, officials had not said whether people who never used MyData are also affected, or whether one person's result applies to the whole household. The Ministry of the Interior says the incident involves the records of entire households. MODA says the data suspected of leaking consists of the fields on a household registration transcript, such as the national ID number, and does not include credit cards, bank accounts, mobile numbers or email addresses.
+
+A scammer who obtained the leaked records could call you and recite your name, birthday and address. On 25 December Taiwan's Criminal Investigation Bureau published a case that used a similar method. Someone posing as MODA called to say that the victim's details had been used to apply for a phone number. The call was passed to a fake police officer and a fake prosecutor, and the victim ended up handing over NT$800,000 in cash. When the bureau published the case, the MyData incident had not yet been made public.
+
+We adapted five lines from that case so that you can practise with your family. Tell them it is a drill before you begin. One person reads the lines. When something sounds suspicious, the other hangs up, then says where they would look up a number to call back. If you get a real call like this in Taiwan, you can also check with the 165 anti-fraud hotline.
+
+| The caller says | What to notice |
+|---|---|
+| "Hello, this is the Ministry of Digital Affairs. Am I speaking to (name)?" | MODA said it would notify people by paper letter, so you can hang up here |
+| "Let me verify your details. Your birthday is (date) and your registered address is (address), correct?" | Correct details only prove that the caller has a copy of the data. You do not have to answer |
+| "Someone used your details to apply for a phone number, and that number is involved in fraud." | Being tied to a case makes people anxious. If you are worried, hang up and ask your carrier |
+| "I'll transfer you to the police so you can explain directly." | The next person is part of the same scam. The bureau advises against accepting a transfer |
+| "This is the police. We need to examine your assets. Withdraw your savings and give them to the person we send." | Police and prosecutors do not ask people to withdraw cash, transfer money or hand over valuables |
 
 The bypassed program went into use in July 2026, and MODA believes the attackers began reading data in early November. On 16 December MODA found an abnormal rise in activity on the system, reported it within an hour to the Administration for Cyber Security and the Executive Yuan (Taiwan's cabinet), and took steps to block the attack. The bypassed program has since been taken out of service, and MODA says the verification programs now available are working normally. MODA told the public only at a press conference on 29 December, with the lookup opening a day later.
 
