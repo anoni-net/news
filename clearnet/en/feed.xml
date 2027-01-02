@@ -6,7 +6,174 @@
 <atom:link href="https://anoni.net/news/en/feed.xml" rel="self" type="application/rss+xml"/>
 <description>News on privacy, anonymity networks and Internet censorship, read from a tech and open-source angle with a view from Asia. Every story links to its original sources.</description>
 <language>en</language>
-<lastBuildDate>Sat, 02 Jan 2027 00:10:00 +0800</lastBuildDate>
+<lastBuildDate>Sun, 03 Jan 2027 00:00:00 +0800</lastBuildDate>
+<item>
+<title>Card skimmers hidden in the code of shopping websites</title>
+<link>https://anoni.net/news/en/2027/01/card-skimming/</link>
+<guid isPermaLink="false">anoni-news:en/2027/01/card-skimming</guid>
+<pubDate>Sun, 03 Jan 2027 00:00:00 +0800</pubDate>
+<dc:creator>anoni.net community</dc:creator>
+<description>Card numbers typed into a shopping website can be copied and sent away by code hidden in the page, possibly before the shopper has pressed the pay button. In December 2026, security firms found more than 200 furniture and appliance stores on the US e-commerce platform RenCommerce loading the same infected file, and a skimmer also turned up in the shopping cart of the certificate authority DigiCert.</description>
+<content:encoded>&lt;p&gt;Based on 17 sources, including Sansec, Report URI, BankInfoSecurity&lt;/p&gt;
+&lt;div class=&#34;content&#34;&gt;
+&lt;p&gt;When a shopper types a credit card number into a shopping website, code hidden in the page may send the number away before the pay button is pressed. This is known as web skimming, and it is different from a skimming device attached to a card reader. The card number can be taken even if the card never leaves its owner&#39;s hands.&lt;/p&gt;
+&lt;p&gt;Malicious code was added on 25 November 2026 to a script file belonging to RenCommerce, a US e-commerce platform. The security firm Sansec reported it on 18 December, and the file had still not been cleaned up by 20 December. The platform&#39;s customers are furniture and appliance retailers. People who have filled in a card number since 25 November on the checkout page of a store that loads the file may be affected.&lt;/p&gt;
+&lt;p&gt;The skimmer got into the stores&#39; websites without the stores changing any code, because every store on the older version of the platform&#39;s storefront loads the same file from the platform&#39;s servers. Sansec has confirmed 220 stores that load it, and another security firm, Report URI, found 285 storefronts, including a small number of demonstration and development sites. These figures count stores that load the file, not stores where card numbers are confirmed to have been stolen, and both firms sell services that monitor this kind of web code.&lt;/p&gt;
+&lt;p&gt;The skimmer planted in the RenCommerce file waits until the shopper has filled in the card details, and sends them when the mouse pointer moves over the order button. It takes the card number, expiry date, security code, name, address, phone number and email address. On a phone or tablet, they are sent only when the button is tapped. The data travels over WebRTC, a browser technology for real-time connections, and leaves no trace in monitoring tools that check only ordinary web requests, so the store may not know.&lt;/p&gt;
+&lt;figure class=&#34;diagram&#34;&gt;&lt;figcaption&gt;Card details leaving the checkout page before payment&lt;/figcaption&gt;&lt;p class=&#34;diagram__alt&#34;&gt;The skimmer sits in a file supplied by the e-commerce platform and reaches the checkout page along with that file. Once you have filled in your card details, and before you pay the store, the skimmer may already send them to the attacker.&lt;/p&gt;&lt;/figure&gt;
+
+&lt;p&gt;A skimmer can also reach a page through another service the store uses. The one Sansec found in the shopping cart of the certificate authority DigiCert on 22 December 2026 came from a settings file that a translation service hosts for the company. A DigiCert spokesperson told the media that the service had been removed, that the problem was limited to the shopping cart, and that the issuing and validation of certificates were not affected. In comments reported on 24 December, DigiCert also advised people who had entered card details on its website in the past 30 days to watch their statements.&lt;/p&gt;
+&lt;p&gt;The altered file may also sit on a company&#39;s own servers. Report URI, for example, found that a skimmer had been added to a file on servers run by the US retailer Lowe&#39;s itself.&lt;/p&gt;
+&lt;p&gt;The technology used to pay affects what a skimmer can obtain.&lt;/p&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Payment technology&lt;/th&gt;
+&lt;th&gt;What it does against web skimming&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;Mobile payment (Apple Pay as the example)&lt;/td&gt;
+&lt;td&gt;The website receives a substitute number and a security code that differs for each transaction, and usually does not obtain the actual card number&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;Virtual card number&lt;/td&gt;
+&lt;td&gt;What is taken is usually not the actual card number, but a reusable virtual number may still be used fraudulently until it is replaced&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;3-D Secure&lt;/td&gt;
+&lt;td&gt;The card issuer verifies the cardholder, for example with a code sent by text message, but the card number typed into the page is not hidden&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;3-D Secure can only reduce fraudulent charges, not prevent them entirely. None of the three protects the name, address and phone number a shopper fills in on the page.&lt;/p&gt;
+&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
+&lt;p&gt;Websites can prevent some of this tampering with Subresource Integrity: the site records a hash of the file in advance, a string used to check whether the contents have changed, and the browser refuses to run the file if the hash does not match. The file altered at RenCommerce was jQuery, a library shared by many websites. Its contents do not change within a given version, which makes it well suited to this check, but none of the store websites Sansec checked had set it up for jQuery. Code that is updated often is hard to protect in the same way, because the hash changes with every release.&lt;/p&gt;
+&lt;p&gt;Stores face practical difficulties in managing the scripts on their checkout pages, meaning the code that runs in the shopper&#39;s browser. The file altered at RenCommerce, for example, sits on the platform&#39;s servers, and stores cannot replace it themselves. The card industry&#39;s security standard, PCI DSS, requires merchants to manage the scripts on payment pages and detect tampering, while feedback from the industry has been that this is too complex to implement. Since 2025, merchants that fully outsource card processing and only embed a payment form in their page have instead confirmed in their self-assessment that their site is not susceptible to script attacks, without having to confirm the two requirements one by one.&lt;/p&gt;
+&lt;p&gt;Even so, we think the responsibility for keeping files from being tampered with should rest on the website&#39;s side, because the store and the platform decide what code the checkout page loads. Shoppers cannot tell which script has been altered, and may not know which suppliers a website uses. Visitors to the websites involved in &lt;a href=&#34;https://anoni.net/news/en/2026/11/karte-breach/&#34; target=&#34;_blank&#34;&gt;the breach of the Japanese marketing platform KARTE&lt;/a&gt;, for example, did not necessarily know that those websites used KARTE. We count the e-commerce platform as part of the website&#39;s side too, because the file altered at RenCommerce is provided and managed by the platform.&lt;/p&gt;
+&lt;p&gt;In Taiwan, the Financial Supervisory Commission (FSC) publishes a model credit card contract, and banks&#39; terms must not give consumers less protection than the model does. Under the model, losses from fraudulent online transactions before the card is suspended and replaced are in principle borne by the card issuer. Cardholders still bear the loss themselves in some cases, such as when they let others learn a transaction password or similar proof of identity intentionally or through gross negligence, fail to notify the issuer immediately after learning of the fraud, refuse to replace the card, or do not cooperate with the investigation. Even when the bank bears the loss, it is the shopper who has to spot the charge, notify the bank and replace the card, so we care more about whether the website prevented the tampering in the first place.&lt;/p&gt;
+&lt;p&gt;In Hong Kong, a merchant choosing not to adopt additional authentication for an online card transaction, such as a one-time password, would be liable for the loss if the transaction was disputed, the government told the Legislative Council in December 2022. In mainland China, rules the central bank issued in 2015 require non-bank payment institutions to prohibit merchants, by agreement, from storing sensitive card data, including security codes and expiry dates. That limits what can leak from a merchant&#39;s records, but it would not stop a web skimmer, which reads the details straight from the checkout page and does not rely on the merchant having stored them.&lt;/p&gt;
+&lt;p&gt;Anyone who has entered a card number at an affected store since 25 November 2026 should, on Sansec&#39;s advice, ask their bank for a replacement card, and that includes people who did not complete an order. Neither security firm has published a list of the stores, so shoppers who are unsure can ask a store whether it uses RenCommerce and whether it loaded the infected file. A statement with no unfamiliar transactions does not mean the card number was not stolen, and shoppers can still contact the card issuer. For everyday shopping, where a website offers a mobile payment option such as Apple Pay, it can be the first choice, because the actual card number does not have to be typed into the page.&lt;/p&gt;
+&lt;/div&gt;
+&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
+  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (17)&lt;/h2&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://sansec.io/research/rencommerce-webrtc-skimmer&#34;&gt;WebRTC card skimmer targets furniture stores through RenCommerce&amp;#39;s CDN&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Sansec&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-18&#34;&gt;18 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.report-uri.com/one-jquery-file-285-stores-the-rencommerce-card-skimmer/&#34;&gt;One jQuery File, 285 Stores: The RenCommerce Card Skimmer&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Report URI&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-19&#34;&gt;19 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://sansec.io/research/quickfetch-supply-chain-attacks&#34;&gt;QuickFetch supply chain attacks hit DigiCert and Barnes &amp;amp; Noble&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Sansec&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-22&#34;&gt;22 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.bankinfosecurity.com/breach-roundup-digicert-falls-to-digital-skimming-attack-a-33819&#34;&gt;Breach Roundup: DigiCert Falls to Digital Skimming Attack&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;BankInfoSecurity&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-24&#34;&gt;24 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.report-uri.com/magecart-hits-the-fortune-100-lowes-infected-with-a-payment-card-skimmer/&#34;&gt;Magecart Hits the Fortune 100: Lowe&amp;#39;s Infected With a Payment Card Skimmer&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Report URI&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-16&#34;&gt;16 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.report-uri.com/magecart-supply-chain-attack-userway-accessibility-widget-compromised/&#34;&gt;Magecart Supply Chain Attack: UserWay Accessibility Widget Compromised&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Report URI&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-17&#34;&gt;17 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://rencomgroup.com/pages/about-renaissance&#34;&gt;Retail technology. Experienced people.&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Renaissance&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.pcisecuritystandards.org/important-updates-announced-for-merchants-validating-to-self-assessment-questionnaire-a&#34;&gt;Important Updates Announced for Merchants Validating to Self-Assessment Questionnaire A&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;PCI Security Standards Council&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-01-30&#34;&gt;30 January 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.pcisecuritystandards.org/faq-clarifies-new-saq-a-eligibility-criteria-for-e-commerce-merchants&#34;&gt;FAQ Clarifies New SAQ A Eligibility Criteria for E-Commerce Merchants&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;PCI Security Standards Council&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-02-28&#34;&gt;28 February 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://blog.pcisecuritystandards.org/new-information-supplement-payment-page-security-and-preventing-e-skimming&#34;&gt;New Information Supplement: Payment Page Security and Preventing E-Skimming&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;PCI Security Standards Council&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2025-03-10&#34;&gt;10 March 2025&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/101554&#34;&gt;Apple Pay security and privacy overview&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://chase.com/personal/credit-cards/education/basics/how-virtual-credit-card-numbers-protect-information&#34;&gt;How virtual credit card numbers protect your information&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Chase&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.emvco.com/emv-technologies/3-d-secure/&#34;&gt;EMV® 3-D Secure&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;EMVCo&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.banking.gov.tw/Chi/FLAW/PrintFLAW02.aspx?lsid=FL006555&#34;&gt;信用卡定型化契約範本&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;金融監督管理委員會銀行局&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0380055&#34;&gt;信用卡業務機構管理辦法&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;全國法規資料庫&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.info.gov.hk/gia/general/202212/07/P2022120600325.htm&#34;&gt;LCQ16: Fraudulent use of credit cards for online purchases&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Hong Kong Government&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2022-12-07&#34;&gt;7 December 2022&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+  &lt;div class=&#34;source-slip__item&#34;&gt;
+    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.gov.cn/gongbao/content/2016/content_5061699.htm&#34;&gt;中国人民银行公告（〔2015〕第43号）非银行支付机构网络支付业务管理办法&lt;/a&gt;&lt;/p&gt;
+    &lt;dl class=&#34;source-slip__meta&#34;&gt;
+      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;中国政府网&lt;/dd&gt;&lt;/div&gt;
+      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2015-12-28&#34;&gt;28 December 2015&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
+    &lt;/dl&gt;
+  &lt;/div&gt;
+&lt;/aside&gt;
+</content:encoded>
+</item>
 <item>
 <title>Weekly brief, 2026 week 53</title>
 <link>https://anoni.net/news/en/2027/01/weekly-brief-2026-w53/</link>
@@ -2485,102 +2652,6 @@
     &lt;dl class=&#34;source-slip__meta&#34;&gt;
       &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Bernama&lt;/dd&gt;&lt;/div&gt;
       &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-06-01&#34;&gt;1 June 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-&lt;/aside&gt;
-</content:encoded>
-</item>
-<item>
-<title>Apple Watch&#39;s beta Live Rewind, Siri Recap and nearby conversations</title>
-<link>https://anoni.net/news/en/2026/12/apple-mic/</link>
-<guid isPermaLink="false">anoni-news:en/2026/12/apple-mic</guid>
-<pubDate>Fri, 18 Dec 2026 00:00:00 +0800</pubDate>
-<dc:creator>anoni.net community</dc:creator>
-<description>Two Apple Watch features in the watchOS 27.3 beta, Live Rewind and Siri Recap, keep the microphone on and turn nearby speech into text or AI summaries. A 404 Media reporter testing them found they picked up conversations in a café that he was not part of. In Apple&#39;s description, neither feature keeps audio recordings, yet people nearby hear a chime only when Live Rewind is activated. As of 12 December they were offered only on the Series 12 and Ultra 4, had to be switched on by the wearer, and supported English only.</description>
-<content:encoded>&lt;p&gt;Based on 10 sources, including Apple, 404 Media, dbg.re&lt;/p&gt;
-&lt;div class=&#34;content&#34;&gt;
-&lt;p&gt;People chatting in a café may not know that the Apple Watch at the next table is turning their conversation into text or a summary. A 404 Media reporter tested Live Rewind and Siri Recap, two Apple Watch features still in testing, and his watch picked up conversations he was not part of, along with fragments of a phone call in another room. As of 12 December both features were offered only in beta and on two models, the Series 12 and the Ultra 4, had to be switched on by the wearer, and supported only English for now.&lt;/p&gt;
-&lt;p&gt;Once Live Rewind is switched on, the watch&#39;s microphone stays on, and according to Apple only the most recent stretch of audio is held on the watch, with new sound continually overwriting the old. Only when the wearer double-presses the Digital Crown are the last 15 seconds of audio sent to the iPhone and turned into text. 404 Media reported that this text does not mark who is speaking, and that, barring recognition errors, it is the conversation word for word. Siri Recap listens continuously during the times or at the places the wearer sets, such as &#34;only at work&#34;, and condenses the conversations from those periods into summaries.&lt;/p&gt;
-&lt;p&gt;The barista chatting with the reporter did not know that his watch was capturing their conversation and turning it into text, and about ten minutes later a summary of it appeared on the reporter&#39;s watch and iPhone. While the reporter sat in a corner typing and not listening, Siri Recap also summarised conversations between the barista and other customers, down to the city where someone&#39;s girlfriend&#39;s family lives. Apple describes Siri Recap as designed to summarise the conversation most audible to the wearer and to prioritise conversations the wearer takes part in, yet in the reporter&#39;s test other people&#39;s conversations were still captured.&lt;/p&gt;
-&lt;p&gt;The voices of people nearby are not saved as audio recordings, according to Apple, and Live Rewind&#39;s text disappears about 30 seconds after the watch display dims unless the wearer saves it. Siri Recap summaries are kept in the wearer&#39;s Siri app and can be set to delete automatically after up to 7 days, while those the wearer explicitly saves stay. With iCloud sync turned on, the summaries are synced with end-to-end encryption to the wearer&#39;s own other devices. The summaries do not mark who said what, but names mentioned in a conversation can still appear in them.&lt;/p&gt;
-&lt;p&gt;The data privacy unit of New Hampshire&#39;s Department of Justice is reviewing the two features and has been in contact with Apple, according to a department spokesperson&#39;s reply quoted in 404 Media&#39;s 7 December report. As 404 Media describes it, Apple reminded users to follow the relevant laws, and when asked whether the features are legal in every US state, it did not provide a statement. Apple&#39;s own support page asks wearers to be mindful of the people around them.&lt;/p&gt;
-&lt;figure class=&#34;diagram&#34;&gt;&lt;figcaption&gt;The 15 seconds captured before the Live Rewind beta chime&lt;/figcaption&gt;&lt;p class=&#34;diagram__alt&#34;&gt;The watch chimes only when the wearer double-presses the Digital Crown. By then the previous 15 seconds of nearby conversation have already been captured, and they are sent to the iPhone and turned into text.&lt;/p&gt;&lt;/figure&gt;
-
-&lt;h2 id=&#34;perspective&#34;&gt;Perspective&lt;/h2&gt;
-&lt;p&gt;The microphone has to stay on for the watch to have the previous 15 seconds when the Digital Crown is pressed, so Live Rewind&#39;s chime sounds only after that conversation has been captured. According to Apple&#39;s support page, when Live Rewind is activated the watch plays a chime even on silent and shows a full-screen animation and a microphone indicator, so that people nearby know. Siri Recap has no chime, and Apple&#39;s white paper gives the reason that no raw audio is retained. Its on and off switch, schedule and start and stop notifications are all shown only to the wearer.&lt;/p&gt;
-&lt;p&gt;In Taiwan, Article 315-1 of the Criminal Code of the Republic of China (Taiwan) punishes anyone who, without reason, uses tools or equipment to eavesdrop on another person&#39;s non-public conversations, or covertly records them on audio or electromagnetic media. When a watch takes in strangers&#39; talk in a café, whether the wearer acted &#34;without reason&#34; and whether that talk counts as &#34;non-public&#34; are the questions that would have to be settled before Article 315-1 applies.&lt;/p&gt;
-&lt;p&gt;Singapore applies the same rules and principles to audio recording regardless of the form factor of the device, as the Ministry of Digital Development and Information (MDDI) set out in a May 2026 written parliamentary answer on smart glasses and AI wearables. Under the Personal Data Protection Act (PDPA), recording in public spaces generally does not require consent, though organisations must ensure that any later use or disclosure of the data, including for AI features, is for a reasonable purpose. In mainland China, Siri Recap and Live Rewind are not available according to Apple&#39;s support page, and Siri AI, which both features require, is not offered there either.&lt;/p&gt;
-&lt;p&gt;Readers usually rely on the iPhone&#39;s microphone permission and orange indicator to tell whether an app is recording, and CVE-2026-65339, a vulnerability a researcher disclosed in November, concerns those two safeguards and has nothing to do with Live Rewind or Siri Recap on the Apple Watch. In tests with an app the researcher installed directly, which never went through App Store review, the app could still record after the user tapped Don&#39;t Allow, as long as the recording started in the foreground, and no orange dot appeared. Neither the researcher&#39;s write-up nor Apple&#39;s advisory mentions anyone exploiting it in practice. iPhones that can run iOS 26 were fixed by iOS 26.6.1 on 17 August, and according to the researcher&#39;s write-up the iPhone XS, XS Max and XR were fixed by iOS 18.7.11, so what readers need to do is check that their system is on one of these versions or later.&lt;/p&gt;
-&lt;p&gt;People sitting next to a wearer have no settings of their own to adjust, and all they can notice is the chime and the display after Live Rewind is pressed, by which point the previous 15 seconds have already been taken in. Both features are still in the watchOS 27.3 beta, support only English, and work only on the Series 12 and Ultra 4 paired with a recent iPhone. Given these limits, the chances of coming across someone using them nearby are probably low for now. Wearers who have already switched them on can turn off Live Rewind&#39;s &#34;Double Click Digital Crown&#34; under Siri in the Watch app on iPhone, and can turn Siri Recap off at any time from Control Center on the watch; summaries and text already saved have to be deleted separately in the Recaps tab of the Siri app.&lt;/p&gt;
-&lt;/div&gt;
-&lt;aside class=&#34;source-slip&#34; id=&#34;sources&#34; aria-labelledby=&#34;source-slip-heading&#34;&gt;
-  &lt;h2 class=&#34;source-slip__heading&#34; id=&#34;source-slip-heading&#34;&gt;Sources (10)&lt;/h2&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/148354&#34;&gt;About Audio Intelligence features on Apple Watch Series 12 and Apple Watch Ultra 4&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-03&#34;&gt;3 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.apple.com/privacy/docs/Audio_Intelligence_Privacy_Overview_Sep_2026.pdf&#34;&gt;Audio Intelligence Privacy Overview&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.404media.co/apple-watch-siri-recap-live-rewind-privacy/&#34;&gt;With the New Apple Watch, Everyone Will Record What Everyone Says, All of the Time&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;404 Media&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-02&#34;&gt;2 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.404media.co/state-attorneys-general-are-looking-into-apple-watchs-always-listening-ai-features/&#34;&gt;State Attorneys General Are Looking Into Apple Watch’s Always Listening AI Features&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;404 Media&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-07&#34;&gt;7 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/148282&#34;&gt;About the security content of iOS 26.6.1 and iPadOS 26.6.1&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-08-17&#34;&gt;17 August 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://dbg.re/posts/cve-2026-65339-audiomxd-microphone-permission-bypass/&#34;&gt;CVE-2026-65339: A Microphone Permission Bypass on iOS&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;dbg.re&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-09&#34;&gt;9 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://www.ithome.com.tw/news/181007&#34;&gt;Meta資安研究人員揭露iPhone麥克風權限漏洞，使用者拒絕開放仍可錄音&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;iThome&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-12-03&#34;&gt;3 December 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;zh-Hant&#34;&gt;&lt;a href=&#34;https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=C0000001&amp;amp;flno=315-1&#34;&gt;中華民國刑法 第 315-1 條&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Laws &amp;amp; Regulations Database of Taiwan&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://www.mddi.gov.sg/newsroom/mddi-s-response-to-pq-on-regulating-smart-glasses-and-ai-wearables-to-prevent-covert-recording-and-unconsented-data-collection/&#34;&gt;MDDI&amp;#39;s Response to PQ on Regulating Smart Glasses and AI Wearables to Prevent Covert Recording and Unconsented Data Collection&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Ministry of Digital Development and Information&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-05-06&#34;&gt;6 May 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
-    &lt;/dl&gt;
-  &lt;/div&gt;
-  &lt;div class=&#34;source-slip__item&#34;&gt;
-    &lt;p class=&#34;source-slip__title&#34; lang=&#34;en&#34;&gt;&lt;a href=&#34;https://support.apple.com/en-us/127893&#34;&gt;How to get Siri AI&lt;/a&gt;&lt;/p&gt;
-    &lt;dl class=&#34;source-slip__meta&#34;&gt;
-      &lt;div&gt;&lt;dt&gt;Publisher&lt;/dt&gt;&lt;dd&gt;Apple&lt;/dd&gt;&lt;/div&gt;
-      &lt;div&gt;&lt;dt&gt;Published&lt;/dt&gt;&lt;dd&gt;&lt;time datetime=&#34;2026-11-12&#34;&gt;12 November 2026&lt;/time&gt;&lt;/dd&gt;&lt;/div&gt;
     &lt;/dl&gt;
   &lt;/div&gt;
 &lt;/aside&gt;
