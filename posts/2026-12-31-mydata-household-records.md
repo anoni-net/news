@@ -9,8 +9,6 @@ regions:
 related:
   - title: 網路釣魚的辨識與防範
     url: https://anoni.net/docs/tools/phishing/
-  - title: 身分證字號或戶籍資料外流
-    url: https://anoni.net/docs/help/#identity-data-leak
 watch:
   - date: 2027-01-14
     note: 紙本通知信的寄送時間與樣式，有沒有公布 12 月 16 日到 29 日之間的處理經過。另看受影響的戶數或人數有沒有更新，以及沒用過 MyData 的人是否在內

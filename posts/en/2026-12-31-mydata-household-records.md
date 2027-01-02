@@ -11,8 +11,6 @@ regions:
 related:
   - title: Recognizing and preventing phishing
     url: https://anoni.net/docs/en/tools/phishing/
-  - title: ID number or household registration data leaked
-    url: https://anoni.net/docs/en/help/#identity-data-leak
 sources:
   - title: 因應AI新型態資安風險 數發部籲強化API驗證及系統安全管理
     url: https://moda.gov.tw/press/press-releases/21940

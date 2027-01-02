@@ -9,8 +9,6 @@ regions:
 related:
   - title: 网络钓鱼的辨识与防范
     url: https://anoni.net/docs/zh-cn/tools/phishing/
-  - title: 身份证字号或户籍资料外流
-    url: https://anoni.net/docs/zh-cn/help/#identity-data-leak
 sources:
   - title: 因應AI新型態資安風險 數發部籲強化API驗證及系統安全管理
     url: https://moda.gov.tw/press/press-releases/21940
