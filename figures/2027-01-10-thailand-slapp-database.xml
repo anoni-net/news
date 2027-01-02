@@ -1,0 +1,14 @@
+<!-- 判斷圖：被提告的人遇到兩種管道。上面是自訴，法院可以提早駁回，不限於認定惡意。下面的橘色粗線是報案，停在警察與檢察官的階段 -->
+<figure kind="decision" height="236">
+  <line d="M62 100C92 100 84 54 112 54H157" arrow="end"/>
+  <line d="M62 118C92 118 84 172 112 172H157" tone="risk" arrow="end"/>
+  <line d="M216 54H272" arrow="end"/>
+  <line d="M216 172H272" tone="risk" arrow="end"/>
+  <label text="private" x="128" y="26"/>
+  <label text="police" x="138" y="137" tone="risk"/>
+  <node icon="account" x="36" y="109" label="sued"/>
+  <node icon="gavel" x="191" y="54" label="court"/>
+  <node icon="file-document-outline" x="306" y="54" label="dismiss"/>
+  <node icon="file-document-multiple-outline" x="191" y="172" label="stage"/>
+  <node icon="clock-outline" x="306" y="172" r="27" tone="risk" label="stuck"/>
+</figure>
