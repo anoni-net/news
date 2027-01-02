@@ -33,6 +33,10 @@
 - 已用 2027 `01-06`｜事件｜事件日期 1977-01-06｜CS（布拉格）｜三人開車寄送與遞交《七七憲章》時，被國家安全局攔下帶走，連署人親筆寫下姓名與地址的卡片當天落入警方手中｜連署人原定隨憲章公開姓名，卡片收進偵查卷宗後，暫不公開姓名的至少 12 人也曝光。到 4 月 1 日警方偵訊 251 人，多為連署人｜來源：捷克極權政體研究所的連署卡展板 https://www.ustrcr.cz/data/pdf/charta77/panel01.pdf 與 https://www.ustrcr.cz/data/pdf/charta77/panel02.pdf 。「Rozvoz Charty 77 odstartovala honička Landovského a Havla s policií」https://echo24.cz/a/wjShr/rozvoz-charty-77-odstartovala-honicka-landovskeho-a-havla-s-policii ，發布者：Echo24（2017-01-05）。「Prague: The Story of the Chartists」https://www.nybooks.com/articles/1977/08/04/prague-the-story-of-the-chartists/ ，發布者：The New York Review of Books（1977-08-04）。1977-01-06 立案決定書的英譯 https://nsarchive.gwu.edu/sites/default/files/documents/roe1qp-90xik/cz06.pdf ，發布者：National Security Archive｜日期已對到一手來源（2026-12-30 核對。連署人數有 240、241、242 三種寫法，發言人當天的聲明列出四人被扣。暫不公開姓名的人數，當事人事後說 20 到 40 人。卡片是在車上還是住處扣到，沒有逐件紀錄，也沒有來源寫警方照卡片找人）｜畫面：約八輛車圍上來，劇作家在車裡說爭取人權的奮鬥開頭可真順利。塞進郵筒約 40 封信、卡片按姓氏字首分裝，2027 年沒有使用
 - `01-06`｜事件｜事件日期 1838-01-06｜US｜紐澤西 Speedwell 鐵工廠以約兩英里的電線傳送電報訊息｜電報起步的示範｜來源：「Samuel Morse unveils the telegraph, revolutionizing communication」https://www.history.com/this-day-in-history/january-6/morse-demonstrates-telegraph ，發布者：HISTORY｜日期有出入（HISTORY 寫 1 月 6 日首次示範，維基百科寫 1 月 6 日首次傳訊成功、1 月 11 日首次公開示範，2026-12-30 查證時史密森尼檔案館的頁面打不開，2027 的 `also` 沒有收）
 - `01-06`｜事件｜事件日期 2011-01-06｜TN｜突尼西亞的抗爭期間，兩名網路運動者失去聯絡，無國界記者組織接獲通報，至少六名部落客與運動者被捕或失聯｜抗爭期間對網路運動者的搜捕，同時有電子郵件與 Facebook 帳號遭釣魚盜用｜來源：「Tunisia arrests bloggers and rapper」https://www.aljazeera.com/news/2011/1/7/tunisia-arrests-bloggers-and-rapper ，發布者：Al Jazeera（2011-01-07）｜日期已對到當時的報導（2026-12-30 核對，2027 寫稿時當 01-06 的 `also`。六人是通報的總數，沒有寫都在 1 月 6 日）
+- 已用 2027 `01-07`｜事件｜事件日期 2009-01-07｜KR｜代號「Minerva（미네르바）」的匿名網路經濟評論者在家中遭檢方緊急逮捕，檢方用 Daum 的入會資料與 IP 位址查出他的身分｜匿名發文的人因為平台留有的紀錄被查出身分。2009-04-20 一審無罪，2010-12-28 憲法法院宣告《電氣通信基本法》第 47 條第 1 項違憲（他是併案的聲請人之一），該項 2015-12-22 刪除｜來源：「“미네르바는 30살 무직자”…검찰, 긴급체포」https://www.khan.co.kr/article/200901081830015 ，發布者：京鄉新聞（2009-01-08）。「'미네르바' 무죄, 허위 사실 인식했다고 볼 수 없어」https://www.lawtimes.co.kr/news/46561 ，發布者：法律新聞（2009-04-20）。憲法法院決定書 https://www.law.go.kr/LSW/detcInfoP.do?detcSeq=14697 ｜日期已對到當時的報導（2026-12-30 核對，決定書沒有寫逮捕日。《뉴데일리》1 月 8 日的稿子寫 1 月 6 日，京鄉新聞與韓國日報都寫 7 日。逮捕的時段有下午與晚上兩說，發文篇數有 100 餘、244、280 餘三說，都不要寫死。被起訴的兩篇貼文確有不實，一審法院也這樣認定，不要寫成因為說真話被捕。多數回顧報導的標題或內文有本名，不引用）｜畫面：外界以為他有證券業與海外工作的經歷，檢方說明他是靠自學的無業者
+- `01-07`｜事件｜事件日期 2011-01-07｜US、IS｜曾協助維基解密的冰島國會議員收到 Twitter 通知，得知美國司法部要求交出她的帳號資料｜平台通知當事人，封存的調取命令因此曝光，命令也涵蓋另外四人的帳號｜來源：「Feds Subpoena Twitter Seeking Information on Ex-WikiLeaks Volunteer」https://www.wired.com/2011/01/birgitta-jonsdottir/ ，發布者：WIRED（2011-01-07）｜日期已對到當時的報導（2026-12-30 核對，2027 寫稿時當 01-07 的 `also`。01-07 是當事人收到通知與報導的日期，命令日與解密日沒有對到法院文件。標題寫 subpoena，內文更新寫 court order）
+- `01-07`｜事件｜事件日期 2013-01-07｜CN｜民眾到廣州《南方周末》的報社外聚集，聲援罷工的記者｜接續 `01-03` 被改寫的新年社論，反對宣傳官員干預報導的抗議從編輯部擴大到街頭｜來源：「Chinese stage protests, strikes against media censorship」https://www.csmonitor.com/World/Latest-News-Wires/2013/0107/Chinese-stage-protests-strikes-against-media-censorship ，發布者：The Christian Science Monitor（刊登路透的報導，2013-01-07）｜日期已對到當時的報導（2026-12-30 核對，2027 寫稿時當 01-07 的 `also`。人數各家不同，不寫）｜畫面：在地上擺手寫標語，許多人拿著黃菊花
+- `01-07`｜法律與判決｜事件日期 2016-01-07｜PL｜波蘭總統簽署暫時性的媒體法，可以立即終止公共廣播與電視台主管的任期，6 月 30 日失效｜繼任者的任命權由獨立的委員會移到財政部長，歐盟領袖與記者擔心媒體自由｜來源：「Polish president signs media law despite major concerns」https://www.aljazeera.com/news/2016/1/7/polish-president-signs-media-law-despite-major-concerns ，發布者：Al Jazeera（AP 的報導，2016-01-07）｜日期已對到當時的報導（2026-12-30 核對，2027 寫稿時當 01-07 的 `also`，波蘭的公報沒有查）
 - 已用 2027 `01-08`｜事件｜事件日期 2009-01-08｜LK（可倫坡）｜《The Sunday Leader》總編輯開車上班途中遇襲，當天死亡，報社 1 月 11 日刊出署名他的社論｜社論預告了他的死，也寫到總統下令的調查不會有結果。警方多次重啟調查又停滯，2026-12-08 公安部長在國會表示再度重啟｜來源：「Top Sri Lankan editor shot dead」http://news.bbc.co.uk/2/hi/south_asia/7817422.stm ，發布者：BBC News（2009-01-08）。社論全文的轉載 https://newmatilda.com/2009/01/22/and-then-they-came-me/ ，發布者：New Matilda（2009-01-22）。「Evidence unfolding before courts on Lasantha's Murder」https://www.dailymirror.lk/expose/Evidence-unfolding-before-courts-on-Lasantha-s-Murder/333-147877 ，發布者：Daily Mirror。「Sri Lanka must deliver justice for Lasantha Wickrematunge as murder probe reopens」https://cpj.org/2026/12/sri-lanka-must-deliver-justice-for-lasantha-wickrematunge-as-murder-probe-reopens/ ，發布者：CPJ（2026-12-17）｜日期已對到當時的報導（2026-12-30 核對。死因有槍傷、頭骨刺傷與鈍器毆打三種說法，攻擊者人數也不一致，不要擇一寫成事實。社論有同事代筆的說法，沒有核對到原文，所以寫「署名他的社論」）｜畫面：遇害前在筆記本寫下兩個機車車牌號碼，警方紀錄簿登記號碼的幾頁後來被抽走。隔年續寫可用重啟調查的結果
 - `01-08`｜法律與判決｜事件日期 1974-01-08｜KR｜總統發布緊急措施第 1 號，當天 17 時施行，批評憲法、主張修憲或散布謠言的人可以不經法官的令狀逮捕，處 15 年以下徒刑｜維新體制以緊急措施處罰言論的開始｜來源：「대통령긴급조치제1호」https://ko.wikisource.org/wiki/%EB%8C%80%ED%86%B5%EB%A0%B9%EA%B8%B4%EA%B8%89%EC%A1%B0%EC%B9%98%EC%A0%9C1%ED%98%B8 ，發布者：韓文維基文庫｜日期已對到條文（2026-12-30 核對，2027 寫稿時當 01-08 的 `also`。憲法法院 2013-03-21 宣告違憲只見於搜尋摘要，寫之前要核對）
 - `01-08`｜事件｜事件日期 1996-01-08｜TR｜土耳其記者在伊斯坦堡採訪獄中死者的葬禮時遭警方拘押，之後死亡｜警察因記者在拘押中死亡而受審｜來源：「CPJ Expresses Dismay Over Goktepe Verdict」https://cpj.org/1999/07/cpj-expresses-dismay-over-goktepe-verdict/ ，發布者：CPJ（1999-07-12）｜只有二手來源（2026-12-30 查證，受審人數與刑度各來源不一。以特定個人為主角，`also` 不收，是 2027 年 `01-08` 主事件的備選）
@@ -173,6 +177,8 @@
 - `01-03` 2013 《南方周末》被改寫的新年社論
 - `01-03` 2016 香港銅鑼灣書店五人失蹤後的抗議
 - `01-06` 2011 突尼西亞抗爭期間的部落客搜捕
+- `01-07` 2013 《南方周末》報社外聲援罷工記者的聚集
+- `01-07` 2016 波蘭總統簽署暫時性媒體法
 - `01-08` 1974 韓國緊急措施第 1 號
 - `01-08` 2009 斯里蘭卡總編輯遇害與死後刊出的社論
 - `01-09` 2013 《新京報》刊出《環球時報》的社評
@@ -204,6 +210,7 @@
 - `01-04` 1975 美國設立委員會調查 CIA 在境內的活動
 - `01-05` 1895 德雷福斯的公開拔階與沒有告知辯方的秘密檔案
 - `01-06` 1977 《七七憲章》連署卡落入秘密警察手中
+- `01-07` 2011 美國司法部向 Twitter 調取維基解密相關帳號的資料
 - `12-15` 1791 美國第四修正案
 - `12-18` 1967 美國電話竊聽需令狀
 - `12-18` 1996 印度電話竊聽程序準則
@@ -220,6 +227,7 @@
 
 ### 身分與實名
 - `01-05` 2004 美國 US-VISIT 對入境外國人採集指紋與照片
+- `01-07` 2009 韓國匿名經濟評論者 Minerva 的緊急逮捕
 - `01-10` 1908 川斯瓦的亞洲人登記制度與甘地入獄
 - `12-11` 2014 香港金鐘清場時的離場登記
 - `12-12` 1931 戶籍法
