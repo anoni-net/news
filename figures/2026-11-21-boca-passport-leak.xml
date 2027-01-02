@@ -1,0 +1,11 @@
+<!-- 判斷圖：照片經確認外洩的人，粗線是護照照常有效，細線是可以自行決定要不要免費換照 -->
+<figure kind="decision" height="230">
+  <line d="M65 109H119" arrow="end"/>
+  <line d="M184 100C214 92 212 50 240 50H263" tone="key" arrow="end"/>
+  <line d="M184 118C214 126 212 164 240 164H266" arrow="end"/>
+  <node icon="account" x="36" y="109" label="you"/>
+  <node icon="image-outline" x="156" y="109" label="leaked" wrap="14"/>
+  <node icon="passport" x="300" y="50" r="27" tone="key" label="valid" wrap="14"/>
+  <node icon="passport" x="300" y="164" label="renew" wrap="16"/>
+  <label text="choice" x="300" y="222" scale="small"/>
+</figure>

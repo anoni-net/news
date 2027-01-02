@@ -100,6 +100,15 @@ According to Quad9, the list of domains in the May ruling later grew to 58, and 
 
 Quad9's announcement says its service is free, requires no registration, and holds no data mapping users to countries. Quad9 therefore cannot tell whom the ruling applies to, and adding the domains to its global blocklist would apply a French ruling to users worldwide.
 
+:::figure Reasons for Quad9's exit from France on 24 November
+A French court ordered Quad9 to block a list of domains for users in France. Quad9 says it holds no data on which country its users are in and that a global block would affect users worldwide, so it will stop serving users in France from 24 November.
+- `court` French court order
+- `quad9` Quad9
+- `unknown` No user country data
+- `global` Global block, not used
+- `exit` Exit from France
+:::
+
 In a separate case brought by the French pay-TV company Canal+, Quad9's December 2024 announcement says it then blocked the listed sites for users in all regions. In litigation in Germany, Quad9 once blocked by region based on IP address, and after the rightsholder connected through a VPN, the court found the measure insufficient and imposed a fine. Quad9 won on appeal in December 2023, when the Higher Regional Court of Dresden held that a resolver is not liable for infringement.
 
 According to TorrentFreak, Quad9's explanation for the difference between the German case and this one is that the German block was an interim measure during litigation and each case is handled on its own. How the Canal+ case relates to this one is not explained in the report.

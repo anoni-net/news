@@ -1,0 +1,12 @@
+<!-- 流向圖解：付費客戶的流量經過家中的電視盒送出，橘色粗線是網站記錄到的來源變成你家的 IP -->
+<figure kind="flow" height="200">
+  <box x="110" y="8" w="124" h="184"/>
+  <line d="M73 106H136" arrow="end"/>
+  <line d="M204 106H284" tone="risk" arrow="end"/>
+  <icon icon="home-outline" x="172" y="30" size="24"/>
+  <label text="home" x="172" y="60"/>
+  <node icon="account" x="46" y="106" label="stranger" wrap="10"/>
+  <node icon="television" x="172" y="106" r="27" tone="risk" label="tvbox" wrap="14"/>
+  <node icon="web" x="318" y="106" label="site" wrap="12"/>
+  <label text="ip" x="298" y="58" tone="risk" wrap="14"/>
+</figure>

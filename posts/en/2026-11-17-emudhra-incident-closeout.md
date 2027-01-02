@@ -64,6 +64,16 @@ The Indian certificate authority eMudhra (certificate brand emSign) had eight in
 
 People who use the built-in git, curl, python3 or similar tools on a Mac to reach `https://` URLs should update to one of these versions, and everyone else needs no extra setup. According to Apple's support document, Safari, Mail and apps that use Apple's networking and security frameworks were already blocking the affected certificates automatically, with no update to install. According to Microsoft's notice, the related updates for Edge and WebView2 arrive through component updates.
 
+:::figure Mac users who need to update after the eMudhra incident
+People who only use apps such as Safari and Mail do not need to do anything. People who connect to websites with the built-in command-line tools on a Mac, such as git and curl, should update macOS.
+- `you` Your Mac
+- `event` After incident
+- `apps` Only Safari and Mail
+- `none` No action
+- `cli` Command line
+- `update` Update
+:::
+
 Apple's support document, revised on 9 November, says that from macOS 27.2.1 the command-line tools that ship with macOS and the Xcode Command Line Tools also block the 12 affected intermediate certificates. Six of the eight ECDSA intermediates revoked in October are TLS intermediates, and each exists as two certificates, 12 in all: one chains to eMudhra's root emSign ECC Root CA - G3, and the other is cross-signed by Sectigo and chains to AAA Certificate Services. The update also removes five root certificates from `/etc/ssl/cert.pem`, including those two roots and emSign Root CA - G1, and the corresponding fixes for macOS 26 and macOS 15 are 26.7.3 and 15.8.3.
 
 According to the incident report, eMudhra revoked eight RSA-4096 intermediate certificates (the G2B and G2C series) on 7 November. Together with the eight ECDSA intermediates revoked on 18 October, that makes 16 affected intermediates. The revocation reason given on 7 November was cessation of operation (`cessationOfOperation`), while the earlier ECDSA batch was revoked for CA key compromise (`caCompromise`).

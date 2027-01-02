@@ -1,0 +1,13 @@
+<!-- 流向圖解：粗線是自拍也會送到 Apple 的雲端分析，細線是在裝置上分析，兩邊的結果在裝置上合併 -->
+<figure kind="flow" height="272">
+  <box x="8" y="128" w="344" h="136"/>
+  <label text="device" x="180" y="152"/>
+  <line d="M54 170V48H139" tone="key" arrow="end"/>
+  <line d="M212 48H306V160" tone="key" arrow="end"/>
+  <line d="M85 196H141" arrow="end"/>
+  <line d="M209 196H270" arrow="end"/>
+  <node icon="server" x="177" y="48" r="27" tone="key" label="cloud" wrap="24"/>
+  <node icon="camera-outline" x="54" y="196" label="selfie" wrap="10"/>
+  <node icon="brain" x="177" y="196" label="local" wrap="14"/>
+  <node icon="account" x="306" y="196" label="result" wrap="12"/>
+</figure>

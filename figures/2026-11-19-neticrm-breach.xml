@@ -1,0 +1,13 @@
+<!-- 範圍圖：管理主機遭入侵，主機有各組織網站的管理權限。粗線是已公告遭複製的一個組織，其餘服務商沒有說明 -->
+<figure kind="scope" height="240">
+  <line d="M66 110H103" arrow="end"/>
+  <line d="M169 100C200 92 194 60 226 60H287"/>
+  <line d="M169 120C200 128 194 172 226 172H289"/>
+  <label text="access" x="204" y="114" align="start"/>
+  <node icon="account-alert-outline" x="38" y="110" label="attacker"/>
+  <node icon="server" x="138" y="110" r="27" label="host" wrap="12"/>
+  <node icon="database-outline" x="314" y="60" r="27" tone="risk" label="copied" at="above" wrap="14"/>
+  <label text="dup" x="314" y="104" scale="small" tone="risk" wrap="12"/>
+  <node icon="database-outline" x="314" y="172" label="others" wrap="14"/>
+  <label text="checking" x="314" y="231" scale="small"/>
+</figure>

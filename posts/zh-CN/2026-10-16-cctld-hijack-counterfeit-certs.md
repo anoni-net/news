@@ -64,6 +64,16 @@ Google 10 月 6 日公告，.gh（加纳）、.sl（塞拉利昂）与 .as（美
 
 Google 先用 CRLSets（Chrome 紧急拦截特定证书用的清单）拦截 Google 域名的证书，并请签发的证书颁发机构吊销。之后从证书透明度（CT，公开记录每一张已签发证书的日志）找到可能受同一波攻击影响的其他组织，包括几个全球大型品牌与广泛使用的在线服务，也在 Chrome 拦截了这些证书。
 
+:::figure 未经授权证书的发现与 Chrome 的拦截范围
+Google 从公开的证书日志找到这批未经授权的证书，并在 Chrome 拦截。这项拦截无法可靠地保护其他浏览器的用户，Google 也不能保证已经全部找出。
+- `cert` 未经授权证书
+- `log` 公开日志
+- `block` 找到的证书
+- `chrome` Chrome 已拦下
+- `unsure` 不保证拦下
+- `others` 其他浏览器
+:::
+
 Let's Encrypt 的工作人员在论坛确认，该机构签发过 Google 与 YouTube 的证书，已经吊销。澳大利亚媒体 iTnews 自行比对 CT 日志与 Chrome 的拦截清单，找到 9 月 22 日到 27 日之间发给攻击者的 32 张证书。CircleID 注明这个数字还没有经过其他人独立复现。
 
 ## 导读观点 {#perspective}

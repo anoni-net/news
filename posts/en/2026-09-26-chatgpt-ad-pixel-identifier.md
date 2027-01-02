@@ -31,6 +31,18 @@ A security researcher found that while you use ChatGPT, OpenAI's ad collector `b
 
 Advertisers install OpenAI's pixel on their own sites. When you visit one, the pixel returns `__obi` to OpenAI with the URL path, form fields and text on the page. Email addresses, phone numbers and names are hashed with SHA-256, while country, region, city and postcode are sent in the clear. Query strings were stripped, but a path alone can reveal something like a medical condition.
 
+:::figure ChatGPT's ad identifier in Chrome on Android
+While you use ChatGPT, OpenAI's ad collector sets an identifier in your browser. When you later visit an advertiser's site, the pixel there returns the identifier to OpenAI along with page data. The researcher observed this only in Chrome on Android.
+- `set` Set while you use ChatGPT
+- `visit` Visit
+- `send` Returned by ad pixel
+- `you` Your browser
+- `site` Advertiser's site
+- `openai` OpenAI
+- `id` Identifier
+- `page` Page data
+:::
+
 The cookie is set even when you are logged out. Every sync token examined was filed under the consent category "analytics", so allowing analytics while refusing marketing still delivers `__obi`.
 
 The researcher reproduced this on their own phone, captured traffic in two ways and analysed 936 advertiser pixels on more than a thousand domains. The write-up states its limits: sync tokens appeared in about one in five sessions, desktop Chrome was not tested, and the server-side mapping back to accounts is inferred from the design rather than observed. OpenAI's support team received the researcher's questions on 14 September without answering them.

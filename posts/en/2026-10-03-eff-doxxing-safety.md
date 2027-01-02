@@ -59,6 +59,18 @@ Prevention starts with auditing yourself: check breach databases, list the sites
 
 Once an incident starts, keep a log of times, places, people and what you saw. To check forums where harassers gather, EFF recommends Tor Browser (a browser that hides where you connect from) and no engagement. Turn on two-factor authentication, consider shutting down targeted accounts and, where providers offer them, add security passwords or PINs to phone and bank accounts to block SIM swapping, where an attacker impersonates you to take over your number and then the accounts tied to it. Friends can share the monitoring, and Part II suggests a PACE plan (primary, alternate, contingency, escape/emergency).
 
+:::figure Doxxing preparation and response
+Before anything happens, check whether your data has leaked, ask data brokers to delete it and set social accounts to private. Once an incident starts, log it first, then turn on two-factor authentication and, where your carrier offers it, a security password against SIM swapping.
+- `before` Before
+- `check` Check for leaks
+- `remove` Request deletion
+- `private` Private accounts
+- `after` During an incident
+- `log` Keep a log first
+- `twofa` Two-factor login
+- `pin` Carrier password
+:::
+
 ## Perspective {#perspective}
 
 Doxxers piece together scraps from breach databases, data brokers and public records into a dossier. Some remedies exist only in the US: address confidentiality programmes in some states, which substitute a proxy address in public records, and California's DROP, which lets residents send one deletion request to all active data brokers. Following EFF's Tor Browser advice takes an extra step in mainland China, where GreatFire's tests show torproject.org blocked (checked 29 September). The Tor Project recommends on its support page that users there get the browser through GetTor and connect with bridges (unlisted entry points to the Tor network).

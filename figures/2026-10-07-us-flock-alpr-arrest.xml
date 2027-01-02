@@ -1,0 +1,12 @@
+<!-- 流向圖解：車經過鏡頭就留下紀錄，警察之後可以查。橘色是警察查詢時，部分原因只填待定 -->
+<figure kind="flow" height="196">
+  <line d="M60 100H88" arrow="end"/>
+  <line d="M145 100H173" arrow="end"/>
+  <line d="M290 100H244" tone="risk" arrow="end"/>
+  <icon icon="alert" x="267" y="16" size="22" tone="risk"/>
+  <label text="reason" x="267" y="44" tone="risk" wrap="16"/>
+  <node icon="car" x="36" y="100" r="23" label="car" wrap="10"/>
+  <node icon="camera-outline" x="121" y="100" r="23" label="camera" wrap="10"/>
+  <node icon="database-outline" x="208" y="100" r="25" label="log" wrap="12"/>
+  <node icon="magnify" x="322" y="100" r="25" tone="risk" label="police" wrap="10"/>
+</figure>

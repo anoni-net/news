@@ -1,0 +1,14 @@
+<!-- 判斷圖：現在就要安裝的人走上面的粗線，選已經支援的機型。Pixel 11 走下面的虛線，兩個步驟都還沒完成 -->
+<figure kind="decision" height="240">
+  <line d="M62 100C96 100 84 50 120 50H281" tone="key" arrow="end"/>
+  <line d="M62 118C86 118 74 172 87 172" dash="yes" arrow="end"/>
+  <line d="M254 172H284" dash="yes" arrow="end"/>
+  <label text="now" x="194" y="38" tone="key"/>
+  <label text="wait" x="176" y="124"/>
+  <box x="98" y="134" w="156" h="78" dash="yes"/>
+  <node icon="file-code-outline" x="140" y="164" r="19" label="source" wrap="8"/>
+  <node icon="update" x="212" y="164" r="19" label="port" wrap="8"/>
+  <node icon="account" x="36" y="109" label="you"/>
+  <node icon="cellphone" x="318" y="50" r="27" tone="key" label="ready" wrap="12"/>
+  <node icon="cellphone" x="318" y="172" r="23" label="next"/>
+</figure>

@@ -70,9 +70,28 @@ VPN 業者 Mullvad 9 月的兩則公告，分別影響在 Android 上使用 VPN 
 
 漏洞出在 keep-alive 封包（為了維持連線、定期送出的小封包）。惡意 App 可以要求 Android 建立一條 keep-alive 連線，由 Android 交給 Wi-Fi 或行動網路晶片送出。資安新聞網站 CyberInsider 報導，封包格式由 Android 決定，無法夾帶任意資料。接收的伺服器仍能看到裝置在 VPN 之外的真實 IP。
 
+:::figure Android 的 keep-alive 漏洞與真實 IP 外洩
+一般連線經過 VPN 才到網站。惡意 App 可以利用漏洞讓部分封包繞過 VPN，接收的伺服器會看到真實 IP，開啟「封鎖沒有 VPN 的連線」也無法阻擋。
+- `you` 你的手機
+- `vpn` VPN
+- `site` 網站
+- `flaw` 惡意 App 繞過 VPN
+- `receiver` 接收的 伺服器
+- `real` 真實 IP
+:::
+
 研究者 5 月 15 日把漏洞回報給 Google 的 Android 漏洞獎勵計畫，之後被標記為重複回報。公開前，Google 沒有告知修正或配發 CVE（公開漏洞的統一編號）。Mullvad 9 月 10 日的公告寫到，Google 不太可能處理。
 
 依 9 月 3 日關於 DNS 的公告，經營注重隱私的公開 DNS 需要高度專業，Mullvad 決定改為資助 Quad9 基金會（提供公開 DNS 的瑞士非營利組織）。使用 Mullvad VPN 的人不受影響，查詢由 VPN 伺服器處理。使用預設設定的 Mullvad Browser 會自動改用 Quad9，手動選過其他 Mullvad DNS 變體的人要改回預設。iOS 與 macOS 上 Mullvad 的 DNS 描述檔則會失效。
+
+:::figure Mullvad 加密 DNS 停用後需要更換的人（2026/11）
+使用 Mullvad VPN 的人不受影響，使用預設設定的 Mullvad Browser 會自動改用 Quad9。手動設定過 Mullvad 加密 DNS 的人，要在 11 月 2 日停止服務前更換。
+- `you` 你
+- `default` VPN 或 瀏覽器預設
+- `none` 不必更改
+- `manual` 手動設定過 DNS
+- `change` 11/2 前更換
+:::
 
 ## 導讀觀點 {#perspective}
 

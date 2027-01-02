@@ -73,6 +73,20 @@ OpenSSH 在 11 月 5 日发布 10.6p2，修补一个用超长密码就能登录�
 
 依 Alpine 的安全公告，四个条件同时成立才受影响。sshd 用的是 Alpine 默认不含 PAM 的 `openssh-server`，或是含 PAM 的版本但设成 `UsePAM no`。密码登录保持开启，这是 OpenSSH 的默认值。机器上有密码字段为 `*` 的账号（只用密钥登录、没有设密码的账号常是这样），另外至少还有一个账号设了密码。
 
+:::figure OpenSSH 长密码漏洞的影响范围与更新条件
+Debian、Ubuntu、Red Hat 这类用 glibc 的系统不受影响。Alpine Linux 上有运行 sshd 的机器，四个条件同时成立时才受影响，需要更新 OpenSSH。其他用 musl、又装了 OpenSSH 的系统也需要检查。
+- `you` 你的服务器
+- `most` Debian、Ubuntu 等
+- `safe` 不受影响
+- `alpine` Alpine
+- `all` 同时符合
+- `pam` 不经 PAM
+- `login` 允许 密码登录
+- `star` 一个账号 没设密码
+- `other` 另一账号 有密码
+- `update` 更新 OpenSSH
+:::
+
 符合条件时，攻击者只要知道那个 `*` 账号的名称，发送 257 到 1,024 字节的任意密码就能登录。公告写只需要一次连接，每次都会成功。
 
 依同一份公告的说明，不经 PAM 时 sshd 用 `crypt()` 把收到的密码算成哈希，再跟账号的密码字段比对。字段太短、放不下 salt（混进密码一起计算的随机值）时，sshd 会借用其他账号的 salt。musl 的 `crypt()` 遇到超过 256 字节的密码时返回字符串 `*` 当作错误标记，跟没有密码的账号字段相同，比对就成立了。依 oss-security 邮件列表上的通报，修补版改成检查哈希的最短长度，不再接受 `*`。

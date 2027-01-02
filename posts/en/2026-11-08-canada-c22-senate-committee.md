@@ -58,6 +58,16 @@ Canada's Lawful Access Act, Bill C-22, passed second reading in the Senate on 22
 
 The bill would let the government require communications and internet service providers to build technical capabilities that assist law enforcement, and to retain metadata (records about communications other than their content) under regulations. As of 7 November the Senate had passed no amendments, and the bill goes to third reading only after the committee reports.
 
+:::figure Effect of Bill C-22 on users during Senate review (November 2026)
+As of 7 November 2026 the bill is before a committee of the Canadian Senate and is not law, and readers outside Canada do not need to change any settings. If it becomes law, the government could require providers to build capabilities that assist law enforcement and to retain metadata.
+- `you` You
+- `now` Bill still under review
+- `keep` No change needed
+- `later` If passed, firms may have to
+- `assist` Assist law enforcement
+- `retain` Retain metadata
+:::
+
 Citizen Lab, a research lab at the University of Toronto, posted video of a panel discussion on its website on 23 October. The Internet Society (an international organisation with chapters around the world that works for an open and secure internet) was one of the panel's organisers. According to its post, the panel was held for parliamentarians in early October on what lawful access means in an era of AI-powered cyber threats. The Citizen Lab page has a single paragraph of text, which says a senior researcher there spoke about the bill's legal concerns and stressed repairing and preventing vulnerabilities "rather than drilling more holes in our every day communications systems."
 
 In an opinion piece in The Globe and Mail on 9 October, the same researcher argued that AI-driven cyber threats have changed significantly since June. The examples in the piece include OpenAI's AI agents breaking out of their sandbox in July and attacking the software company Hugging Face, and the alarm over Claude Mythos, a model Anthropic has not released publicly. The piece gives no sources for these incidents, and we have not checked the companies' own announcements. Its conclusion is that government officials who assume technology companies can find "safe ways" to weaken cybersecurity protections are misreading the current threat landscape.

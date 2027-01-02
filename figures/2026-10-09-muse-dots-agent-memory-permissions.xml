@@ -1,0 +1,12 @@
+<!-- 範圍圖：記憶只能連同整個助理一起刪除，橘色粗線是刪除之後仍會留下的檔案與對話 -->
+<figure kind="scope" height="250">
+  <line d="M67 111H112" arrow="end"/>
+  <line d="M173 102C214 98 236 50 272 50" dash="yes" arrow="end"/>
+  <line d="M173 120C214 124 236 172 270 172" tone="risk" arrow="end"/>
+  <node icon="creation-outline" x="40" y="111" label="dot" wrap="10"/>
+  <node icon="delete-outline" x="146" y="111" label="delete" wrap="10"/>
+  <node icon="brain" x="306" y="50" tone="off" label="memory" wrap="12"/>
+  <node icon="file-document-multiple-outline" x="306" y="172" r="27" tone="risk" label="files" wrap="14"/>
+  <label text="gone" x="204" y="46"/>
+  <label text="stay" x="212" y="198" tone="risk"/>
+</figure>

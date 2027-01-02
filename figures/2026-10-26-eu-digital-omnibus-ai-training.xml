@@ -1,0 +1,13 @@
+<!-- 流向圖解：虛線框是理事會版本若成為法律之後。粗線是企業不必先取得同意，下方是當事人提出反對的路 -->
+<figure kind="flow" height="258">
+  <box x="6" y="8" w="348" h="242" dash="yes"/>
+  <label text="if" x="180" y="30"/>
+  <line d="M79 104H146" tone="key" arrow="end"/>
+  <line d="M209 104H272" arrow="end"/>
+  <line d="M52 131V190H149" arrow="end"/>
+  <label text="consent" x="114" y="126" tone="key" scale="small" wrap="9"/>
+  <node icon="account" x="52" y="104" label="you" at="above" wrap="12"/>
+  <node icon="office-building-outline" x="180" y="104" label="company" at="above"/>
+  <node icon="message-text-outline" x="180" y="190" r="22" label="object" wrap="22"/>
+  <node icon="brain" x="306" y="104" label="ai" at="above" wrap="12"/>
+</figure>

@@ -52,6 +52,19 @@ Signal 在社群論壇的公告寫明，付款使用跟捐款系統相同的零�
 
 註冊完成後會取得一組 Account ID 與 Recovery Key，作用相當於帳號與密碼。帳號沒有 PIN，也沒有其他復原管道，其中任一項遺失，帳號就無法找回。
 
+:::figure Signal 測試版免門號帳號的連結與遺失風險
+這種帳號不綁門號，依 Signal 的公告，付款紀錄與帳號之間也沒有連結。帳號靠 Account ID 與 Recovery Key 登入，遺失其中任一項，帳號就無法找回。
+- `nolink` 無連結
+- `number` 門號
+- `account` 你的免門號帳號
+- `payment` 付款紀錄
+- `keep` 自行保存這兩項
+- `aid` Account ID
+- `rkey` Recovery Key
+- `lose` 遺失任一項
+- `gone` 帳號無法找回
+:::
+
 使用者名稱可以另外設定，沒有設定的話，別人無法搜尋到這個帳號，只能參與自己發起的對話。註冊後可以在設定裡加上兩步驗證，到 9 月 26 日為止支援 TOTP 驗證器，passkey 與硬體金鑰會在之後加入。
 
 ## 導讀觀點 {#perspective}

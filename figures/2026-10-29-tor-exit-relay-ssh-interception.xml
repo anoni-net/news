@@ -1,0 +1,14 @@
+<!-- 流向圖解：HTTPS 照常。橘色粗線是接受假金鑰、輸入密碼之後，密碼被攔截伺服器取走 -->
+<figure kind="flow" height="264">
+  <line d="M65 100H99" arrow="end"/>
+  <line d="M160 90C196 84 220 50 279 50" arrow="end"/>
+  <line d="M132 128V194H191" tone="risk" arrow="end"/>
+  <line d="M252 194H288" arrow="end"/>
+  <label text="ssh" x="65" y="184" tone="risk"/>
+  <label text="fake" x="65" y="206" tone="risk" wrap="12"/>
+  <node icon="account" x="38" y="100" label="you"/>
+  <node icon="torproject" x="132" y="100" label="exit" at="above" wrap="16"/>
+  <node icon="web" x="313" y="50" label="https" wrap="14"/>
+  <node icon="account-alert-outline" x="224" y="194" tone="risk" label="trap" wrap="14"/>
+  <node icon="server" x="320" y="194" r="22" label="yours" wrap="12"/>
+</figure>

@@ -1,5 +1,5 @@
-<!-- 判斷圖：用其他地方門號的人走上面的粗線，不在要求範圍。用印度門號的人走下面，依 SIM 卡是否在手機裡分成兩種結果 -->
-<figure kind="decision" height="272">
+<!-- 判斷圖：用其他地方門號的人走上面的粗線，不在要求範圍。用印度門號的人走下面，SIM 卡在手機裡就能繼續使用，經過協助仍無法綁定時受到限制 -->
+<figure kind="decision" height="284">
   <line d="M62 92C92 92 82 42 116 42H281" tone="key" arrow="end"/>
   <line d="M62 112C92 112 72 176 108 176" arrow="end"/>
   <label text="other" x="194" y="30" tone="key"/>
@@ -9,8 +9,8 @@
   <line d="M171 176H218C238 176 224 146 236 146H285" arrow="end"/>
   <line d="M171 186C200 186 206 222 236 222H285" arrow="end"/>
   <badge icon="check-bold" x="259" y="146" tone="key"/>
-  <badge icon="close-thick" x="259" y="222"/>
+  <label text="unbound" x="236" y="248" wrap="12"/>
   <node icon="sim" x="142" y="180" r="25" label="check" wrap="14"/>
   <node icon="cellphone" x="316" y="146" r="22" label="continue"/>
-  <node icon="lock-outline" x="316" y="222" r="22" label="limited"/>
+  <node icon="lock-outline" x="316" y="222" r="22" label="limited" wrap="10"/>
 </figure>

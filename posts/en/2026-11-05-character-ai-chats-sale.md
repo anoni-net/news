@@ -73,6 +73,16 @@ According to PPC Land, the attorneys general of 39 states and Washington, D.C. f
 
 As of 2 November, the stalking horse bidder (the party that bids first, so that other buyers can bid above it) was Disney. According to PPC Land, Disney offered $20 million for a non-exclusive, perpetual licence to some of the company's intellectual property, a licence that excludes the app, the brand, and user data and conversations. Also according to PPC Land, the company wrote in its reply of 27 October that Disney is not purchasing personally identifiable information.
 
+:::figure User chats in the Character.AI bankruptcy sale (2 November 2026)
+According to PPC Land, Disney has bid for a licence to some of the company's intellectual property, which excludes user data and conversations. As of 2 November 2026, whether users' chats will be sold with other assets had not been decided.
+- `chat` Your chats
+- `company` Bankrupt company
+- `excluded` Chats excluded
+- `disney` Disney licence bid
+- `undecided` Sale not decided
+- `buyers` Other buyers
+:::
+
 According to Implicator's report of 14 October, the company had not said at that point whether users' conversations were among the assets for sale, and the platform will shut down if no buyer is willing to keep it running. As quoted by Straight Arrow News, the company wrote in its bankruptcy announcement that user data "continues to be protected under our Privacy Policy".
 
 According to the summary in front of MLex's paywall, the judge did not require the company to engage a privacy ombudsman at the 30 October hearing, but "strongly encourage[d]" it to consider doing so. Under the proposed timeline compiled by PPC Land, bids are due on 20 November, followed by an auction on 23 November and a sale hearing on 24 November. As of 2 November, we had not found whether the bidding procedures were approved or whether an ombudsman had been appointed.

@@ -1,0 +1,11 @@
+<!-- 流向圖解：粗的虛線是排除之後 Siri AI 讀不到的 App，細線是沒有排除的 App -->
+<figure kind="flow" height="222">
+  <line d="M81 50H196C236 50 240 92 267 97" tone="key" dash="yes"/>
+  <line d="M79 160H196C236 160 240 122 268 115" arrow="end"/>
+  <badge icon="close-thick" x="138" y="50" tone="key"/>
+  <label text="blocked" x="176" y="28" tone="key"/>
+  <label text="open" x="176" y="184"/>
+  <node icon="application-outline" x="46" y="50" r="27" tone="key" label="excluded" wrap="14"/>
+  <node icon="application-outline" x="46" y="160" label="others" wrap="12"/>
+  <node icon="creation-outline" x="306" y="106" r="27" label="siri"/>
+</figure>

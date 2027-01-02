@@ -1,0 +1,10 @@
+<!-- 流向圖解：在下載資料夾啟動 AI 代理時，代理讀到裡面的指引檔，橘色粗線是可能照著執行 -->
+<figure kind="flow" height="190">
+  <box x="8" y="8" w="224" h="174"/>
+  <label text="folder" x="120" y="30"/>
+  <line d="M85 88H136" arrow="end"/>
+  <line d="M202 88H280" tone="risk" arrow="end"/>
+  <node icon="file-code-outline" x="54" y="88" label="file" wrap="12"/>
+  <node icon="creation-outline" x="172" y="88" label="agent" wrap="12"/>
+  <node icon="console" x="316" y="88" tone="risk" label="run" wrap="10"/>
+</figure>

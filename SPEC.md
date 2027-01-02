@@ -68,7 +68,7 @@ tools/
   make_cards.py          # 維護者產生預覽卡片，上傳到 assets.anoni.net 並登記
   ingest_images.py       # 維護者合併前把稿件裡的圖片搬到 assets.anoni.net
   figure_blind.sh        # 圖解的盲測，在沒有專案背景的對話裡看圖
-  figure_preview.py      # 畫圖解時的預覽、文字重疊檢查與盲測用的圖
+  figure_preview.py      # 畫圖解時的預覽、標籤間距的檢查與盲測用的圖
   merge_prs.sh           # 依序更新分支、等 CI、合併幾個已同意合併的 PR
 authors.yml              # 署名清單，front matter 的 authors 對應這裡的鍵
 site.toml                # 兩個輸出目標的差異
@@ -544,7 +544,16 @@ zh-CN 與 en 照同樣的結構放在 `/news/zh-cn/history/` 與 `/news/en/histo
 - 圖最寬 30rem，再寬圖裡的字會比內文大
 - 列印時全部改成黑色，高對比模式改用系統色，靠粗細、虛實與圖示分辨
 
-`tools/figure_preview.py` 產生三個語系、深色模式與列印的預覽，檢查文字有沒有重疊或超出圖框，並輸出盲測用的無標題版本。
+`tools/figure_preview.py` 產生三個語系、深色模式與列印的預覽，並輸出盲測用的無標題版本，可以一次給好幾篇。三個語系都照文字的筆畫範圍檢查下面幾項，單位跟構圖檔的座標相同：
+
+| 檢查 | 問題，工具以 1 結束 | 提醒，看過預覽再決定 |
+|---|---|---|
+| 兩個標籤的距離 | 並排不到 6 且上下不到 2 | 並排不到 8 且上下不到 3 |
+| 標籤跟範圍框的框線、連線與箭頭的距離 | 不到 2 | 不到 4 |
+| 標籤壓到圖示或圓框、超出圖框 | 有 | |
+| 中文標題在手機寬度換行時切開一個詞 | | 有 |
+
+標題照 jieba 的斷詞判斷，斷詞會出錯，所以只提醒。jieba 只在 dev 群組，`build.py` 不處理標題的換行，遇到時改寫標題。
 
 已發布的文章補上圖解、內文沒有改變時，跟補上 `related` 一樣不算更正，`date.updated` 不動。
 
@@ -727,7 +736,9 @@ clearnet 用路徑，跟文件站的 `anoni.net/docs` 同一個模式，官網�
 ### 帳號與失敗處理
 
 - 登入用 Bluesky 的 app password，存在 repo 的 GitHub secret `BLUESKY_APP_PASSWORD`，帳號名稱寫在 `site.toml`。app password 無法變更帳號密碼或刪除帳號，外洩時在 Bluesky 的設定撤銷，再產生一組新的。secret 沒有設定時，整個步驟跳過
-- 頭像是 `tools/bluesky_avatar.png`（1000×1000，原始檔是同名的 SVG），網站頁首的深青色底配白色標誌，跟白底的主帳號 `@anoni.net` 分得開。要換頭像時改這兩個檔案，合併後手動觸發 `bluesky-avatar` workflow，由 `tools/bluesky_avatar.py` 上傳。線上已經是同一張時不更新，顯示名稱與簡介照原樣保留，這兩項仍在 Bluesky 上修改
+- 頭像是 `tools/bluesky_avatar.png`（1000×1000，原始檔是同名的 SVG），網站頁首的深青色底配白色標誌，跟白底的主帳號 `@anoni.net` 分得開。要換頭像時改這兩個檔案
+- 橫幅是 `tools/bluesky_banner.png`（3000×1000），由 `tools/make_bluesky_banner.sh` 從 `tools/bluesky_banner.html` 產生。六角形鋪滿整面，一格是一個分類，配色與圖案照預覽卡片（見「預覽卡片」），跟時間軸上的卡片是同一套。橫幅不放字，正下方就是顯示名稱與簡介，貼文又分成中英文兩種。網頁版會裁掉上下，手機會裁掉左右，左下角被頭像蓋住，所以圖案平均分布，不把重點放在某一處。改了預覽卡片的配色或圖案，或新增分類時，橫幅要不要跟著改由維護者決定，不影響建置
+- 換了頭像或橫幅，合併後手動觸發 `bluesky-profile` workflow，由 `tools/bluesky_profile.py` 上傳。只換跟線上不同的那一張，顯示名稱與簡介照原樣保留，這兩項仍在 Bluesky 上修改
 - 刊頭、頁尾、文章末的訂閱行與訂閱頁都有連到 `@news.anoni.net` 的連結，跟 RSS 與電子報放在一起。zh-CN 的訂閱頁註明貼文沒有簡體中文版，而且 Bluesky 在中國大陸無法直接連線
 - 發文是 deploy workflow 裡獨立的 job，失敗不影響網站上線，錯誤留在 workflow 的紀錄
 - `uv run tools/bluesky_post.py --dry-run` 列出這一輪會發的貼文，不登入也不發文。`--now` 可以指定當下的時間，用來預覽某一天會發什麼
